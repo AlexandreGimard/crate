@@ -1,0 +1,85 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 4250773,
+   "join": "",
+   "name": "CATFM",
+   "resource_url": "https://api.discogs.com/artists/4250773",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "White Label"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Stamped"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 6650811,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/1zldUfK2aFRdrCMoisNJb0mts57DmG_WxjQ7PGCXLOI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTA4/MTEtMTQyMzg3Mjgy/NS00MTMyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/1zldUfK2aFRdrCMoisNJb0mts57DmG_WxjQ7PGCXLOI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTA4/MTEtMTQyMzg3Mjgy/NS00MTMyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/4SBnfJWMi-6sFZ-6B6WMVhJRmCDwc37CRkWeX5Aco2Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTA4/MTEtMTQyMzg3Mjgy/NS00MTMyLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DSCVRY07",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 297813,
+   "name": "Discovery Recordings",
+   "resource_url": "https://api.discogs.com/labels/297813",
+   "thumbnail_url": "https://i.discogs.com/sN0qbR9o1D3yAKZ472x4_71QhL0ZYa9BNB-v8mxuvfE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5Nzgx/My0xNDUxODk5MTM1/LTQ2MDQucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2015-01-21",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Drumparti ",
+ "tracklist": [
+  {
+   "duration": "6:58",
+   "position": "A",
+   "title": "Drumparti ",
+   "type_": "track"
+  },
+  {
+   "duration": "6:14",
+   "position": "B",
+   "title": "Niteanat ",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6650811-CATFM-Drumparti-",
+ "videos": [
+  {
+   "duration": 419,
+   "title": "CATFM - Drumparti",
+   "uri": "https://www.youtube.com/watch?v=MBKAijTuWTs"
+  },
+  {
+   "duration": 374,
+   "title": "CATFM - Thoughts",
+   "uri": "https://www.youtube.com/watch?v=10phDXzWP9Q"
+  }
+ ],
+ "year": 2015
+}

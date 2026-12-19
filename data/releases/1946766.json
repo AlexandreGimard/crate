@@ -1,0 +1,186 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 41157,
+   "join": "",
+   "name": "The Jackson 5",
+   "resource_url": "https://api.discogs.com/artists/41157",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ciFQCdMkx9g3ApPGF8swT0NSOZyk9v7-6P7YvJ2qnm0/rs:fit/g:sm/q:90/h:276/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQxMTU3/LTE0NDIwNzQwODct/NjMxOS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1946766,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/XFJGRbUGPc_7e_IkXa2YMefn3CgCgZEKjvoVP0erNRs/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDY3/NjYtMTYzMzU1MDg1/NS0zNzgwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/XFJGRbUGPc_7e_IkXa2YMefn3CgCgZEKjvoVP0erNRs/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDY3/NjYtMTYzMzU1MDg1/NS0zNzgwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/oNkRPdn6YQBopPUv2JCbnsUXHMzZfWd6Pde7ncwkeiQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDY3/NjYtMTYzMzU1MDg1/NS0zNzgwLmpwZWc.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "5250ML",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": "Originally Released 10/15/70",
+ "released": null,
+ "styles": [
+  "Rhythm & Blues",
+  "Soul",
+  "Holiday"
+ ],
+ "title": "Jackson 5 Christmas Album",
+ "tracklist": [
+  {
+   "duration": "5:10",
+   "position": "A1",
+   "title": "Have Yourself A Merry Little Christmas",
+   "type_": "track"
+  },
+  {
+   "duration": "2:25",
+   "position": "A2",
+   "title": "Santa Claus Is Comin' To Town",
+   "type_": "track"
+  },
+  {
+   "duration": "2:45",
+   "position": "A3",
+   "title": "The Christmas Song",
+   "type_": "track"
+  },
+  {
+   "duration": "3:11",
+   "position": "A4",
+   "title": "Up On The Housetop",
+   "type_": "track"
+  },
+  {
+   "duration": "2:30",
+   "position": "A5",
+   "title": "Frosty The Snowman",
+   "type_": "track"
+  },
+  {
+   "duration": "3:06",
+   "position": "B1",
+   "title": "The Little Drummer Boy",
+   "type_": "track"
+  },
+  {
+   "duration": "2:30",
+   "position": "B2",
+   "title": "Rudolph The Red-Nosed Reindeer",
+   "type_": "track"
+  },
+  {
+   "duration": "2:30",
+   "position": "B3",
+   "title": "Christmas Won't Be The Same This Year",
+   "type_": "track"
+  },
+  {
+   "duration": "2:58",
+   "position": "B4",
+   "title": "Give Love On Christmas Day",
+   "type_": "track"
+  },
+  {
+   "duration": "2:38",
+   "position": "B5",
+   "title": "Someday At Christmas",
+   "type_": "track"
+  },
+  {
+   "duration": "2:59",
+   "position": "B6",
+   "title": "I Saw Mommy Kissing Santa Claus",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1946766-The-Jackson-5-Jackson-5-Christmas-Album",
+ "videos": [
+  {
+   "duration": 315,
+   "title": "Jackson 5 - Have Yourself A Merry Little Christmas (Official Visualizer)",
+   "uri": "https://www.youtube.com/watch?v=n2JtrQT0Cec"
+  },
+  {
+   "duration": 188,
+   "title": "Jackson 5 - Santa Claus Is Coming To Town (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=HhiUOCo8LYQ"
+  },
+  {
+   "duration": 190,
+   "title": "Jackson 5 - Up On The House Top (Official Visualizer)",
+   "uri": "https://www.youtube.com/watch?v=TXe-Q21jEbQ"
+  },
+  {
+   "duration": 179,
+   "title": "Jackson 5 - I Saw Mommy Kissing Santa Claus (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=O89sPooBhyE"
+  },
+  {
+   "duration": 174,
+   "title": "Jackson 5 - The Christmas Song (Official Visualizer)",
+   "uri": "https://www.youtube.com/watch?v=MZzKuuuV7yM"
+  },
+  {
+   "duration": 169,
+   "title": "Jackson 5 - Someday At Christmas (Official Visualizer)",
+   "uri": "https://www.youtube.com/watch?v=aitVUnYx-cE"
+  },
+  {
+   "duration": 159,
+   "title": "Jackson 5 - Frosty The Snowman (Official Visualizer)",
+   "uri": "https://www.youtube.com/watch?v=xBtoF0307fQ"
+  },
+  {
+   "duration": 170,
+   "title": "Jackson 5 - Give Love On Christmas Day (Official Visualizer)",
+   "uri": "https://www.youtube.com/watch?v=7M62UmK2jc4"
+  },
+  {
+   "duration": 193,
+   "title": "Jackson 5 - Little Drummer Boy (Official Visualizer)",
+   "uri": "https://www.youtube.com/watch?v=hWEpc3oifR8"
+  },
+  {
+   "duration": 152,
+   "title": "Jackson 5 - Rudolph The Red-Nosed Reindeer (Official Visualizer)",
+   "uri": "https://www.youtube.com/watch?v=DC_meSD1P6M"
+  },
+  {
+   "duration": 155,
+   "title": "Jackson 5 - Christmas Won't Be The Same This Year (Official Visualizer)",
+   "uri": "https://www.youtube.com/watch?v=n6viCNYvs7o"
+  }
+ ],
+ "year": 0
+}

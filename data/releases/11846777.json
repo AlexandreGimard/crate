@@ -1,0 +1,409 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 106717,
+   "join": "",
+   "name": "High Tone",
+   "resource_url": "https://api.discogs.com/artists/106717",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/GskcnxSuV39z4lY6qyvm_P7KfturMeTMuXgoiBLhe5I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNjcx/Ny0xNTIzMTE2MDk0/LTUzNjkuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation"
+   ],
+   "name": "Vinyl",
+   "qty": "2",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Reggae"
+ ],
+ "id": 11846777,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/eOZPsK-HNMjO1sNN8OZrYlmi69TmXBfOywewYr73Qcs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODQ2/Nzc3LTE1MjMzODk1/MzEtOTE4OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/eOZPsK-HNMjO1sNN8OZrYlmi69TmXBfOywewYr73Qcs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODQ2/Nzc3LTE1MjMzODk1/MzEtOTE4OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/AvX6qF9MExxNvFQDIQGGMnvk95EBlj1zEAYjvCkGie0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODQ2/Nzc3LTE1MjMzODk1/MzEtOTE4OS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FX 141",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 14882,
+   "name": "Jarring Effects",
+   "resource_url": "https://api.discogs.com/labels/14882",
+   "thumbnail_url": "https://i.discogs.com/D0Nrp4IBPGS6GaeH2rHkOewpJ-jvUB29tJUN7nXXDgk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0ODgy/LTEzNDMyMDYyOTAt/NTgyMi5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Vinyl version of [r11129073]\n\nThe tracks remixed are issued from :\n[m891874] – Jarring Effects (2001)\n[m163057] – Jarring Effects (2002)\n[m111697] – Jarring Effects (2006)\n[m258878] – Jarring Effects (2010)\n[m674201] – Jarring Effects (2014)\n[r6911100] – Jarring Effects (2015)\n\nJarring Effects - FX141, In collaboration with [l165359] label",
+ "released": "2018-03-30",
+ "styles": [
+  "Dub",
+  "Dubstep"
+ ],
+ "title": "Remixed - Dub To Dub",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1571398,
+     "join": "",
+     "name": "Ondubground",
+     "resource_url": "https://api.discogs.com/artists/1571398",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "The Orientalist Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1571392,
+     "join": "",
+     "name": "Panda Dub",
+     "resource_url": "https://api.discogs.com/artists/1571392",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A2",
+   "title": "Raagstep Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2223678,
+     "join": "",
+     "name": "Mahom",
+     "resource_url": "https://api.discogs.com/artists/2223678",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1560287,
+     "join": "",
+     "name": "Pupajim",
+     "resource_url": "https://api.discogs.com/artists/1560287",
+     "role": "Featuring [Uncredited]",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Rubadub Anthem Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1961442,
+     "join": ",",
+     "name": "Alpha Steppa",
+     "resource_url": "https://api.discogs.com/artists/1961442",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2939314,
+     "join": "",
+     "name": "Dub Dynasty",
+     "resource_url": "https://api.discogs.com/artists/2939314",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 459762,
+     "join": "",
+     "name": "Martin Campbell",
+     "resource_url": "https://api.discogs.com/artists/459762",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Urban Style Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 434355,
+     "join": "",
+     "name": "Jacin",
+     "resource_url": "https://api.discogs.com/artists/434355",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "Zentown Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5232332,
+     "join": "",
+     "name": "Adi Shankara",
+     "resource_url": "https://api.discogs.com/artists/5232332",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "All This Things Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1259253,
+     "join": "",
+     "name": "Radikal Guru",
+     "resource_url": "https://api.discogs.com/artists/1259253",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 154744,
+     "join": "",
+     "name": "Shanti D",
+     "resource_url": "https://api.discogs.com/artists/154744",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Until The Last Drop Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 832602,
+     "join": "",
+     "name": "Dub Engine",
+     "resource_url": "https://api.discogs.com/artists/832602",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B4",
+   "title": "Emperor Dub Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2744947,
+     "join": "",
+     "name": "Tetra Hydro K",
+     "resource_url": "https://api.discogs.com/artists/2744947",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Sabry",
+     "id": 3254778,
+     "join": "",
+     "name": "Sabrina Ferro",
+     "resource_url": "https://api.discogs.com/artists/3254778",
+     "role": "Featuring [Uncredited]",
+     "tracks": ""
+    }
+   ],
+   "position": "C1",
+   "title": "Enter The Dragon Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Mayd Hubb",
+     "id": 1075440,
+     "join": "",
+     "name": "Maÿd Hubb",
+     "resource_url": "https://api.discogs.com/artists/1075440",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "C2",
+   "title": "Afraid Of Nothing Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 673009,
+     "join": "",
+     "name": "Rakoon",
+     "resource_url": "https://api.discogs.com/artists/673009",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "C3",
+   "title": "Dirty Human Beat Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2749094,
+     "join": "",
+     "name": "Full Dub",
+     "resource_url": "https://api.discogs.com/artists/2749094",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "D1",
+   "title": "Glowing Fire Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1961442,
+     "join": ",",
+     "name": "Alpha Steppa",
+     "resource_url": "https://api.discogs.com/artists/1961442",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2939314,
+     "join": "",
+     "name": "Dub Dynasty",
+     "resource_url": "https://api.discogs.com/artists/2939314",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 459762,
+     "join": "",
+     "name": "Martin Campbell",
+     "resource_url": "https://api.discogs.com/artists/459762",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "D2",
+   "title": "Urban Style Dub Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 755533,
+     "join": "",
+     "name": "Ackboo",
+     "resource_url": "https://api.discogs.com/artists/755533",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "D3",
+   "title": "Echo Logik Remix",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3914412,
+     "join": "",
+     "name": "Roots Raid",
+     "resource_url": "https://api.discogs.com/artists/3914412",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 154744,
+     "join": "",
+     "name": "Shanti D",
+     "resource_url": "https://api.discogs.com/artists/154744",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "D4",
+   "title": "Dry Remix",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/11846777-High-Tone-Remixed-Dub-To-Dub",
+ "videos": [
+  {
+   "duration": 3651,
+   "title": "High Tone Remixed - Dub to Dub - Full Album",
+   "uri": "https://www.youtube.com/watch?v=aFyDgwvCMHY"
+  }
+ ],
+ "year": 2018
+}

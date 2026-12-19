@@ -1,0 +1,404 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 437260,
+   "join": "",
+   "name": "Château Flight",
+   "resource_url": "https://api.discogs.com/artists/437260",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/sxcAamaj1EKr2aNNs-6DA5F-W7zIAHj5iBAgFYZJstE/rs:fit/g:sm/q:90/h:393/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQzNzI2/MC0xNTE3NjcxNzg4/LTI5NzMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Compilation"
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1109580,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/nJXVHXhO77uEYyVSoF6SyCzCeiIPHAzX4gOFNyM57V8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDk1/ODAtMTE5Mjg5Mjgz/Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/nJXVHXhO77uEYyVSoF6SyCzCeiIPHAzX4gOFNyM57V8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDk1/ODAtMTE5Mjg5Mjgz/Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/7PY0_iwUeMMrMFf7L7kWxA0fCcQFXrQ3gniY6zMfG4A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDk1/ODAtMTE5Mjg5Mjgz/Ni5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GPMLP 018",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8847,
+   "name": "Get Physical Music",
+   "resource_url": "https://api.discogs.com/labels/8847",
+   "thumbnail_url": "https://i.discogs.com/VNkgU-pJmo9njWUmJ9UPQEmI56Tt7KjGkRr96hx9ZIw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg4NDct/MTcyNjI0MzA4MS01/OTY2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2007",
+ "styles": [
+  "Tech House",
+  "Minimal"
+ ],
+ "title": "Body Language Five",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 437260,
+     "join": "",
+     "name": "Château Flight",
+     "resource_url": "https://api.discogs.com/artists/437260",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 437260,
+     "join": "",
+     "name": "Château Flight",
+     "resource_url": "https://api.discogs.com/artists/437260",
+     "role": "Performer, Producer, Mixed By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Baltringue (The Body Language Remix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Bogdan Irkük",
+     "id": 797781,
+     "join": "",
+     "name": "Bogdan Irkük a.k.a. Bulgari",
+     "resource_url": "https://api.discogs.com/artists/797781",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 339740,
+     "join": "",
+     "name": "Arken",
+     "resource_url": "https://api.discogs.com/artists/339740",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 797781,
+     "join": "",
+     "name": "Bogdan Irkük a.k.a. Bulgari",
+     "resource_url": "https://api.discogs.com/artists/797781",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "The Distant Message (Arken Remix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Fox'N Wolf",
+     "id": 120940,
+     "join": "",
+     "name": "Fox N'Wolf",
+     "resource_url": "https://api.discogs.com/artists/120940",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 104450,
+     "join": "",
+     "name": "Snuten",
+     "resource_url": "https://api.discogs.com/artists/104450",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 132082,
+     "join": "",
+     "name": "Todd Terje",
+     "resource_url": "https://api.discogs.com/artists/132082",
+     "role": "Remix, Producer [Additional Production]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 107831,
+     "join": "",
+     "name": "Ivar Winther",
+     "resource_url": "https://api.discogs.com/artists/107831",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 540212,
+     "join": "",
+     "name": "Magnus Engstedt",
+     "resource_url": "https://api.discogs.com/artists/540212",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Mirejam Shala",
+     "id": 172253,
+     "join": "",
+     "name": "Mirejam",
+     "resource_url": "https://api.discogs.com/artists/172253",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Claws Against Knives (Todd Terje Remix / BL Edit)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 510364,
+     "join": "",
+     "name": "Punto",
+     "resource_url": "https://api.discogs.com/artists/510364",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 984791,
+     "join": "",
+     "name": "Donato Scaramuzzi",
+     "resource_url": "https://api.discogs.com/artists/984791",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 484319,
+     "join": "",
+     "name": "Jacopo Carreras",
+     "resource_url": "https://api.discogs.com/artists/484319",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "3 Tempo 3",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 243738,
+     "join": "",
+     "name": "Riz Ortolani",
+     "resource_url": "https://api.discogs.com/artists/243738",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 243738,
+     "join": "",
+     "name": "Riz Ortolani",
+     "resource_url": "https://api.discogs.com/artists/243738",
+     "role": "Written-By [Compositore Di]",
+     "tracks": ""
+    }
+   ],
+   "position": "C1",
+   "title": "Il Corpo Di Linda",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 13098,
+     "join": "",
+     "name": "Syncom Data",
+     "resource_url": "https://api.discogs.com/artists/13098",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "J. Katsma",
+     "id": 600912,
+     "join": "",
+     "name": "Jan Katsma",
+     "resource_url": "https://api.discogs.com/artists/600912",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. De Vries",
+     "id": 600914,
+     "join": "",
+     "name": "Raoul De Vries",
+     "resource_url": "https://api.discogs.com/artists/600914",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "C2",
+   "title": "Beyond The Stars (Beats)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 605767,
+     "join": "",
+     "name": "Brifo",
+     "resource_url": "https://api.discogs.com/artists/605767",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 16881,
+     "join": "",
+     "name": "Alex Attias",
+     "resource_url": "https://api.discogs.com/artists/16881",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 605767,
+     "join": "",
+     "name": "Brifo",
+     "resource_url": "https://api.discogs.com/artists/605767",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D1",
+   "title": "Mi Piano Rojo (Alex Attias Mixes: Main & Percumix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 149910,
+     "join": "",
+     "name": "Henrik Schwarz",
+     "resource_url": "https://api.discogs.com/artists/149910",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 149910,
+     "join": "",
+     "name": "Henrik Schwarz",
+     "resource_url": "https://api.discogs.com/artists/149910",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "D2",
+   "title": "Jimis 2006",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1109580-Château-Flight-Body-Language-Five",
+ "videos": [
+  {
+   "duration": 256,
+   "title": "Chateau Flight - Baltringue (The Body Language Remix)",
+   "uri": "https://www.youtube.com/watch?v=L0A9PYvo99k"
+  },
+  {
+   "duration": 253,
+   "title": "Château Flight ' Baltringue Body Language Remix",
+   "uri": "https://www.youtube.com/watch?v=Nc68hhCMD3o"
+  },
+  {
+   "duration": 418,
+   "title": "The Distant Message (Arken Remix)",
+   "uri": "https://www.youtube.com/watch?v=nkx_8iE2xpY"
+  },
+  {
+   "duration": 391,
+   "title": "Fox N' Wolf - Claws Against Knives (Todd Terje Remix)",
+   "uri": "https://www.youtube.com/watch?v=_cn9I8CZ8IY"
+  },
+  {
+   "duration": 526,
+   "title": "Punto - 3tempo3",
+   "uri": "https://www.youtube.com/watch?v=yoktDFNmPZE"
+  },
+  {
+   "duration": 236,
+   "title": "RIZ ORTOLANI | IL CORPO DI LINDA",
+   "uri": "https://www.youtube.com/watch?v=-rtPkVeyGe4"
+  },
+  {
+   "duration": 428,
+   "title": "Syncom Data - Beyond The Stars (Beats)",
+   "uri": "https://www.youtube.com/watch?v=_qqTzdFEAmk"
+  },
+  {
+   "duration": 280,
+   "title": "Chateau Flight Mix  (Brifo - Mi Piano Rojo) 2007",
+   "uri": "https://www.youtube.com/watch?v=Hsv85kLDdf0"
+  },
+  {
+   "duration": 642,
+   "title": "Henrik Schwarz - Jimis",
+   "uri": "https://www.youtube.com/watch?v=S8sUyKey1dY"
+  }
+ ],
+ "year": 2007
+}

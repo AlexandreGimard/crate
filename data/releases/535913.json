@@ -1,0 +1,116 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 33200,
+   "join": "",
+   "name": "Cheryl Lynn",
+   "resource_url": "https://api.discogs.com/artists/33200",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/eOBbxO08U-ACbz1ddBDmmxPJwBMYTB-FTgRMI_9C2K4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzMjAw/LTEzMTg2NzQ1OTMu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 535913,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/_NmaekXGCrxFZ3KPKp5oqNPfIq1HU2kKl6EElAVbdCA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNTkx/My0xMTcyMjcxNDAx/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_NmaekXGCrxFZ3KPKp5oqNPfIq1HU2kKl6EElAVbdCA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNTkx/My0xMTcyMjcxNDAx/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/lKTcDuuzBkuDX9iU96cTnDsfWTu7EWgy8XYZQeZkAYE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNTkx/My0xMTcyMjcxNDAx/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "43-02103",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Special Version of the Columbia Lp: \"In The Night\" FC 37034\r\nProduced, Engineered and Mixed at Ameraycan Studios\r\n℗ 1981 CBS Inc.\r\n",
+ "released": "1981",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Shake It Up Tonight",
+ "tracklist": [
+  {
+   "duration": "5:39",
+   "extraartists": [
+    {
+     "anv": "M. Sutton - B. Sutton",
+     "id": 58030,
+     "join": "",
+     "name": "Mike & Brenda Sutton",
+     "resource_url": "https://api.discogs.com/artists/58030",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Shake It Up Tonight",
+   "type_": "track"
+  },
+  {
+   "duration": "4:20",
+   "extraartists": [
+    {
+     "anv": "C. Lynn",
+     "id": 33200,
+     "join": "",
+     "name": "Cheryl Lynn",
+     "resource_url": "https://api.discogs.com/artists/33200",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Parker, Jr.",
+     "id": 169574,
+     "join": "",
+     "name": "Ray Parker Jr.",
+     "resource_url": "https://api.discogs.com/artists/169574",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Baby",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/535913-Cheryl-Lynn-Shake-It-Up-Tonight",
+ "videos": [
+  {
+   "duration": 340,
+   "title": "Cheryl Lynn – Shake It Up Tonight (Ray Parker Jr.)",
+   "uri": "https://www.youtube.com/watch?v=oSrzskTEKu0"
+  },
+  {
+   "duration": 261,
+   "title": "Baby",
+   "uri": "https://www.youtube.com/watch?v=lFwenA4qHGE"
+  }
+ ],
+ "year": 1981
+}

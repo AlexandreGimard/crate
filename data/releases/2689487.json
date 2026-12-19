@@ -1,0 +1,106 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 989372,
+   "join": "",
+   "name": "Mic Newman",
+   "resource_url": "https://api.discogs.com/artists/989372",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/tT_m20VkywipSS1IbzBaUnDvAHDIxl2cvvQxsck_I_g/rs:fit/g:sm/q:90/h:333/w:333/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk4OTM3/Mi0xMzQ2MjQ4NTM4/LTkyNTcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 2689487,
+ "images": [
+  {
+   "height": 570,
+   "resource_url": "https://i.discogs.com/GeZdkEJkgIxxCNkqj9-jhlE-RdCuLkGrggWHaKM4Kjo/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODk0/ODctMTI5NjY3MTc0/MC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/GeZdkEJkgIxxCNkqj9-jhlE-RdCuLkGrggWHaKM4Kjo/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODk0/ODctMTI5NjY3MTc0/MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/ns6zZJOKFo8LoR5lx4R2L2f3w35YkkBRNiJLuuE11Hw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODk0/ODctMTI5NjY3MTc0/MC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FINA 001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 229433,
+   "name": "Fina Records",
+   "resource_url": "https://api.discogs.com/labels/229433",
+   "thumbnail_url": "https://i.discogs.com/ttPNAwS6a6YKSB7y5Gh7Y3NfFo361nrl0hgnYUruwAc/rs:fit/g:sm/q:90/h:331/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyOTQz/My0xMzAxNzMyOTU1/LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Published by Sound 2020 Publishing Ltd. 2010\n",
+ "released": "2011-01-31",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Live East, Die Young E.P.",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Die Young",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Live East",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 741928,
+     "join": "",
+     "name": "Runaway",
+     "resource_url": "https://api.discogs.com/artists/741928",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Live East (Runaway Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2689487-Mic-Newman-Live-East-Die-Young-EP",
+ "videos": [
+  {
+   "duration": 420,
+   "title": "Mic Newman - Die Young (FINA001)",
+   "uri": "https://www.youtube.com/watch?v=nMt3CDwkxpk"
+  },
+  {
+   "duration": 390,
+   "title": "Mic Newman -  Live East (FINA001)",
+   "uri": "https://www.youtube.com/watch?v=zdKOq95Dpbk"
+  },
+  {
+   "duration": 390,
+   "title": "Mic Newman - Live East, Runaway Mix (FINA001)",
+   "uri": "https://www.youtube.com/watch?v=TYdyPJxsaSU"
+  }
+ ],
+ "year": 2011
+}

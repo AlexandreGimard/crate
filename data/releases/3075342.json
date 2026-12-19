@@ -1,0 +1,186 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 124506,
+   "join": "",
+   "name": "Genesis",
+   "resource_url": "https://api.discogs.com/artists/124506",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/z0zMUi4CK4C8YPEUOKKzzU0pEOcA0zmZ_9ZHQ-p3Vz4/rs:fit/g:sm/q:90/h:200/w:273/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNDUw/Ni0xNDk4NjYwNjM0/LTg4MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 3075342,
+ "images": [
+  {
+   "height": 578,
+   "resource_url": "https://i.discogs.com/qABb1J9S9WU90xfKMcHYymDVIwwQC9gRJBmm1zqbtLg/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzUz/NDItMTMxNDU0NDA2/Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/qABb1J9S9WU90xfKMcHYymDVIwwQC9gRJBmm1zqbtLg/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzUz/NDItMTMxNDU0NDA2/Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/rFkuL9n5z_-yHYw8liG8rEjdfk2Qup8S7KFPPZFSt0k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzUz/NDItMTMxNDU0NDA2/Ni5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "9103 121",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3109,
+   "name": "Charisma",
+   "resource_url": "https://api.discogs.com/labels/3109",
+   "thumbnail_url": "https://i.discogs.com/xdXicj-QfyH-4lFVjrsR2vmkUdyh03Zm8Z33V9ui65E/rs:fit/g:sm/q:90/h:477/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMDkt/MTM1NDY1MzA1My0z/NTk3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Publication Phonogram.\n\n(P) 1978\nMade in France\n\nCharisma black label\n\n12\" French lyrics printed light blue on white paper - both sides.\n\nReissue with price code  PG 220, original French issue has earlier price code SE.",
+ "released": null,
+ "styles": [
+  "Pop Rock"
+ ],
+ "title": "...And Then There Were Three…",
+ "tracklist": [
+  {
+   "duration": "5:25",
+   "position": "A1",
+   "title": "Down And Out",
+   "type_": "track"
+  },
+  {
+   "duration": "4:45",
+   "position": "A2",
+   "title": "Undertow",
+   "type_": "track"
+  },
+  {
+   "duration": "4:43",
+   "position": "A3",
+   "title": "Ballad Of Big",
+   "type_": "track"
+  },
+  {
+   "duration": "4:29",
+   "position": "A4",
+   "title": "Snowbound",
+   "type_": "track"
+  },
+  {
+   "duration": "7:07",
+   "position": "A5",
+   "title": "Burning Rope",
+   "type_": "track"
+  },
+  {
+   "duration": "5:14",
+   "position": "B1",
+   "title": "Deep In The Motherlode",
+   "type_": "track"
+  },
+  {
+   "duration": "3:29",
+   "position": "B2",
+   "title": "Many Too Many",
+   "type_": "track"
+  },
+  {
+   "duration": "3:29",
+   "position": "B3",
+   "title": "Scenes From A Night's Dream",
+   "type_": "track"
+  },
+  {
+   "duration": "4:18",
+   "position": "B4",
+   "title": "Say It's Alright Joe",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "position": "B5",
+   "title": "The Lady Lies",
+   "type_": "track"
+  },
+  {
+   "duration": "3:55",
+   "position": "B6",
+   "title": "Follow You Follow Me",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3075342-Genesis-And-Then-There-Were-Three",
+ "videos": [
+  {
+   "duration": 329,
+   "title": "Down and Out (2007 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=Ynp5lu67HHQ"
+  },
+  {
+   "duration": 288,
+   "title": "Undertow (2007 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=R7FbdftNfLo"
+  },
+  {
+   "duration": 291,
+   "title": "Ballad of Big (2007 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=WQSc0AjuVIc"
+  },
+  {
+   "duration": 272,
+   "title": "Snowbound (2007 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=36YxorzDZwA"
+  },
+  {
+   "duration": 431,
+   "title": "Burning Rope (2007 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=oyQ0GAqb_pM"
+  },
+  {
+   "duration": 316,
+   "title": "Deep in the Motherlode (2007 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=tNTyyvk3oBk"
+  },
+  {
+   "duration": 212,
+   "title": "Many Too Many (2007 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=WiQj1ll8OEo"
+  },
+  {
+   "duration": 210,
+   "title": "Scenes from a Night's Dream (2007 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=2FjY57hNvuc"
+  },
+  {
+   "duration": 262,
+   "title": "Say It's Alright Joe (2007 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=PjKbf8tTpeE"
+  },
+  {
+   "duration": 369,
+   "title": "The Lady Lies (2007 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=k3Z34_OVzps"
+  },
+  {
+   "duration": 240,
+   "title": "Follow You Follow Me (2007 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=F2Iv8EkqEsk"
+  }
+ ],
+ "year": 0
+}

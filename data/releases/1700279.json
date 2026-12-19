@@ -1,0 +1,378 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 28384,
+   "join": "",
+   "name": "Thelma Houston",
+   "resource_url": "https://api.discogs.com/artists/28384",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/D0MsXfiC6RR0pO0M6CB9sZSor9WoDYt7QYz-jYNUhz0/rs:fit/g:sm/q:90/h:431/w:487/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI4Mzg0/LTE1MDAxOTQ4Njct/NTE4Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1700279,
+ "images": [
+  {
+   "height": 581,
+   "resource_url": "https://i.discogs.com/Gs1qwsvlGVT1oGfQ4ZJrYi5jFxbwjQ_6SlLNKdlqc1U/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDAy/NzktMTQ0MDI2OTg3/MS04Njc5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Gs1qwsvlGVT1oGfQ4ZJrYi5jFxbwjQ_6SlLNKdlqc1U/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDAy/NzktMTQ0MDI2OTg3/MS04Njc5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/6LyfxC3lyCzHaZexxHrh9yH0KkSDdpGZQxwLzNCIAnA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDAy/NzktMTQ0MDI2OTg3/MS04Njc5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "T-358S1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6200,
+   "name": "Tamla",
+   "resource_url": "https://api.discogs.com/labels/6200",
+   "thumbnail_url": "https://i.discogs.com/l-KaQZ-9cX4RGXbHVqDnr_YwG3UPzjR1_Pt2LxpEaH0/rs:fit/g:sm/q:90/h:345/w:341/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYyMDAt/MTY5NzY0NjM1MC02/NjQ3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Runouts all etched",
+ "released": "1977",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "The Devil In Me",
+ "tracklist": [
+  {
+   "duration": "6:31",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 319988,
+     "join": "",
+     "name": "Brenda Sutton",
+     "resource_url": "https://api.discogs.com/artists/319988",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 280082,
+     "join": "",
+     "name": "Kathy Wakefield",
+     "resource_url": "https://api.discogs.com/artists/280082",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 391752,
+     "join": "",
+     "name": "Michael B. Sutton",
+     "resource_url": "https://api.discogs.com/artists/391752",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "I'm Here Again",
+   "type_": "track"
+  },
+  {
+   "duration": "4:23",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 319988,
+     "join": "",
+     "name": "Brenda Sutton",
+     "resource_url": "https://api.discogs.com/artists/319988",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 391752,
+     "join": "",
+     "name": "Michael B. Sutton",
+     "resource_url": "https://api.discogs.com/artists/391752",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 360451,
+     "join": "",
+     "name": "Pam Sawyer",
+     "resource_url": "https://api.discogs.com/artists/360451",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "It's Just Me Feeling Good",
+   "type_": "track"
+  },
+  {
+   "duration": "4:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 319988,
+     "join": "",
+     "name": "Brenda Sutton",
+     "resource_url": "https://api.discogs.com/artists/319988",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 195791,
+     "join": "",
+     "name": "Brian Holland",
+     "resource_url": "https://api.discogs.com/artists/195791",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 987784,
+     "join": "",
+     "name": "Richard Davis (7)",
+     "resource_url": "https://api.discogs.com/artists/987784",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "I Can't Go On Living Without Your Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:01",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 381781,
+     "join": "",
+     "name": "Greg White",
+     "resource_url": "https://api.discogs.com/artists/381781",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 874618,
+     "join": "",
+     "name": "Karin Patterson",
+     "resource_url": "https://api.discogs.com/artists/874618",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Triflin'",
+   "type_": "track"
+  },
+  {
+   "duration": "3:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 875768,
+     "join": "",
+     "name": "Bob Siller",
+     "resource_url": "https://api.discogs.com/artists/875768",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 875767,
+     "join": "",
+     "name": "Don Dunn",
+     "resource_url": "https://api.discogs.com/artists/875767",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 349482,
+     "join": "",
+     "name": "Michel Rubini",
+     "resource_url": "https://api.discogs.com/artists/349482",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Give Me Something To Believe In",
+   "type_": "track"
+  },
+  {
+   "duration": "4:12",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 875768,
+     "join": "",
+     "name": "Bob Siller",
+     "resource_url": "https://api.discogs.com/artists/875768",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 349482,
+     "join": "",
+     "name": "Michel Rubini",
+     "resource_url": "https://api.discogs.com/artists/349482",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Memories",
+   "type_": "track"
+  },
+  {
+   "duration": "6:26",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 623976,
+     "join": "",
+     "name": "Harold Beatty",
+     "resource_url": "https://api.discogs.com/artists/623976",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 349482,
+     "join": "",
+     "name": "Michel Rubini",
+     "resource_url": "https://api.discogs.com/artists/349482",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "I've Got The Devil In Me",
+   "type_": "track"
+  },
+  {
+   "duration": "2:52",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 724897,
+     "join": "",
+     "name": "Barbara Wyrick",
+     "resource_url": "https://api.discogs.com/artists/724897",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 455678,
+     "join": "",
+     "name": "Mickey Buckins",
+     "resource_url": "https://api.discogs.com/artists/455678",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Baby, I Love You Too Much",
+   "type_": "track"
+  },
+  {
+   "duration": "3:11",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 41107,
+     "join": "",
+     "name": "Michael Masser",
+     "resource_url": "https://api.discogs.com/artists/41107",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 360451,
+     "join": "",
+     "name": "Pam Sawyer",
+     "resource_url": "https://api.discogs.com/artists/360451",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Your Eyes",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1700279-Thelma-Houston-The-Devil-In-Me",
+ "videos": [
+  {
+   "duration": 393,
+   "title": "I'm Here Again",
+   "uri": "https://www.youtube.com/watch?v=5PzEdFLkd3w"
+  },
+  {
+   "duration": 266,
+   "title": "It's Just Me Feeling Good",
+   "uri": "https://www.youtube.com/watch?v=SwRAcczwFBQ"
+  },
+  {
+   "duration": 272,
+   "title": "I Can't Go On Living Without Your Love (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=y__WiEr7No8"
+  },
+  {
+   "duration": 245,
+   "title": "Triflin'",
+   "uri": "https://www.youtube.com/watch?v=aN-vxGfaqHM"
+  },
+  {
+   "duration": 241,
+   "title": "Give Me Something To Believe In",
+   "uri": "https://www.youtube.com/watch?v=1TjBCKXJ-58"
+  },
+  {
+   "duration": 254,
+   "title": "Memories",
+   "uri": "https://www.youtube.com/watch?v=uVE5GyhN6aA"
+  },
+  {
+   "duration": 388,
+   "title": "I've Got The Devil In Me",
+   "uri": "https://www.youtube.com/watch?v=sBbBAjentEI"
+  },
+  {
+   "duration": 175,
+   "title": "Baby, I Love You Too Much",
+   "uri": "https://www.youtube.com/watch?v=_b1cKWmdNUo"
+  },
+  {
+   "duration": 194,
+   "title": "Your Eyes",
+   "uri": "https://www.youtube.com/watch?v=_DvWYYmmeBY"
+  }
+ ],
+ "year": 1977
+}

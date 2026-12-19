@@ -1,0 +1,236 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 170554,
+   "join": "",
+   "name": "Spyro Gyra",
+   "resource_url": "https://api.discogs.com/artists/170554",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/lU-xXvhl7DLEe2mipZ-liv-WZfPXbPRecMAq0Oeknno/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3MDU1/NC0xNjM2OTg5Mzkx/LTIwODYuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Repress",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz"
+ ],
+ "id": 16175459,
+ "images": [
+  {
+   "height": 592,
+   "resource_url": "https://i.discogs.com/kyaWPUHF5CU2Be6yaa8QH_i9zIEUhvVq0HJS9zEieR0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTc1/NDU5LTE2NTkxNzc2/NzItOTE1MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/kyaWPUHF5CU2Be6yaa8QH_i9zIEUhvVq0HJS9zEieR0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTc1/NDU5LTE2NTkxNzc2/NzItOTE1MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Hccn1tRqZ8Fg-nwyN7Zj9LDpt-IHnCjCG1IevzVIbfo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTc1/NDU5LTE2NTkxNzc2/NzItOTE1MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "250 417-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  },
+  {
+   "catno": "MCA 5238",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  }
+ ],
+ "notes": "Embossed 'W' (Warner logo) on back sleeve.\n(P) 1981 MCA Records Inc, on labels. \n(P) 1981 TRANSCONTINENT RECORD SALES, ING. & (C) 1981 MCA RECORDS ING, on cover. \n\n\n\nManufactured in Germany., on cover\nMade in Germany, on labels.\n\nRunouts are stamped, except\nOn Variant 1 runouts, \"II (Roman number)\" on side A & \"DK\" on side B are etched.\nOn Variant 2 runouts, \"II (Roman number) 9\" on side A & \"GR 7 GB-deleted\" on side B are etched. ",
+ "released": null,
+ "styles": [
+  "Jazz-Rock"
+ ],
+ "title": "Freetime",
+ "tracklist": [
+  {
+   "duration": "6:03",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Tom Schuman",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 306768,
+     "join": "",
+     "name": "Eli Konikoff",
+     "resource_url": "https://api.discogs.com/artists/306768",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Freetime",
+   "type_": "track"
+  },
+  {
+   "duration": "5:18",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 261358,
+     "join": "",
+     "name": "Jay Beckenstein",
+     "resource_url": "https://api.discogs.com/artists/261358",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Telluride",
+   "type_": "track"
+  },
+  {
+   "duration": "5:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Jeremy Wall",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Summer Strut",
+   "type_": "track"
+  },
+  {
+   "duration": "4:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Jeremy Wall",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Elegy For Trane",
+   "type_": "track"
+  },
+  {
+   "duration": "7:53",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 306773,
+     "join": "",
+     "name": "Tom Schuman",
+     "resource_url": "https://api.discogs.com/artists/306773",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Pacific Sunrise",
+   "type_": "track"
+  },
+  {
+   "duration": "5:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 261358,
+     "join": "",
+     "name": "Jay Beckenstein",
+     "resource_url": "https://api.discogs.com/artists/261358",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Amber Dream",
+   "type_": "track"
+  },
+  {
+   "duration": "3:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Jim Kurzdorfer",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "String Soup",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/16175459-Spyro-Gyra-Freetime",
+ "videos": [
+  {
+   "duration": 307,
+   "title": "Spyro Gyra - Summer Strut",
+   "uri": "https://www.youtube.com/watch?v=6PQVA_IcTdQ"
+  },
+  {
+   "duration": 209,
+   "title": "Spyro Gyra - String Soup",
+   "uri": "https://www.youtube.com/watch?v=RNsRuV4It8w"
+  },
+  {
+   "duration": 371,
+   "title": "Spyro Gyra - Freetime",
+   "uri": "https://www.youtube.com/watch?v=MbuJzQVk-fQ"
+  },
+  {
+   "duration": 314,
+   "title": "Spyro Gyra - Telluride",
+   "uri": "https://www.youtube.com/watch?v=QTSWPDOL0ZY"
+  },
+  {
+   "duration": 280,
+   "title": "Spyro Gyra - Elegy for Trane",
+   "uri": "https://www.youtube.com/watch?v=qbJNdLsyYlI"
+  },
+  {
+   "duration": 472,
+   "title": "Spyro Gyra - Pacific Sunrise",
+   "uri": "https://www.youtube.com/watch?v=serP_cfAujo"
+  },
+  {
+   "duration": 311,
+   "title": "Spyro Gyra - Amber Dream",
+   "uri": "https://www.youtube.com/watch?v=HkbmcyR_yNk"
+  }
+ ],
+ "year": 0
+}

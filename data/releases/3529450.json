@@ -1,0 +1,196 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10263,
+   "join": "",
+   "name": "David Bowie",
+   "resource_url": "https://api.discogs.com/artists/10263",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Nc1FSm4J27mP2ZdvaR9uluSd7T8Vhn6uf5jw2SHdI3I/rs:fit/g:sm/q:90/h:591/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMjYz/LTEzNDA4NzIyMTMt/OTc4MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "2",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 3529450,
+ "images": [
+  {
+   "height": 569,
+   "resource_url": "https://i.discogs.com/v8efJ5lREoJPx78GOhJta7e9g6i4WEVhxhjaxGMTHbc/rs:fit/g:sm/q:90/h:569/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Mjk0/NTAtMTMzNDA0NDQ5/OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/v8efJ5lREoJPx78GOhJta7e9g6i4WEVhxhjaxGMTHbc/rs:fit/g:sm/q:90/h:569/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Mjk0/NTAtMTMzNDA0NDQ5/OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/pqAkLB0tmqOS0VxGs-dMxGfTYSwCTg2LCXIXJCMoAgs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Mjk0/NTAtMTMzNDA0NDQ5/OS5qcGVn.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CPL2-0771",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11358,
+   "name": "RCA Victor",
+   "resource_url": "https://api.discogs.com/labels/11358",
+   "thumbnail_url": "https://i.discogs.com/ZCo68cHzmhLrSleTHNX_kOp4d2Rwy6waokVzr-sHxWs/rs:fit/g:sm/q:90/h:256/w:306/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMzU4/LTE1NDgyODQ5ODMt/OTY5OS5wbmc.jpeg"
+  }
+ ],
+ "notes": "This Live album was culled from performances on the 14th & 15th July 1974 at the Tower Theatre, Philadelphia. It is complete and exact. No studio overdubs or re-recording of voices, instruments or audience have been added with the exception of several backing vocals due to loss of theatre mike contact. \n\nMixed at Electric Lady Studios, New York\n\nDisc 1 contains sides A & D, disc 2 contains sides B & C.\n\nComes with two inserts\n\nPrice code ( I x 1 )",
+ "released": "1974",
+ "styles": [
+  "Glam",
+  "Classic Rock"
+ ],
+ "title": "David Live",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "1984",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Rebel Rebel",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Moonage Daydream",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Sweet Thing",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Changes",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Suffragette City",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Aladdin Sane",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "All The Young Dudes",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Cracked Actor",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Peace",
+     "id": 0,
+     "join": "",
+     "name": "Warren Peace",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "C1",
+   "title": "When You Rock 'N' Roll With Me",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C2",
+   "title": "Watch That Man",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C3",
+   "title": "Knock On Wood",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Eddie Floyd",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Steve Cropper",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "C4",
+   "title": "Diamond Dogs",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D1",
+   "title": "Big Brother",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D2",
+   "title": "Width Of A Circle",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D3",
+   "title": "Jean Genie",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D4",
+   "title": "Rock 'N' Roll Suicide",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3529450-David-Bowie-David-Live",
+ "videos": [],
+ "year": 1974
+}

@@ -1,0 +1,255 @@
+{
+ "artists": [
+  {
+   "anv": "The Pink Floyd",
+   "id": 45467,
+   "join": "",
+   "name": "Pink Floyd",
+   "resource_url": "https://api.discogs.com/artists/45467",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zyUnsv1bfvK-OuPqgGHpTYazY9OB1edCnmQLhPynrwc/rs:fit/g:sm/q:90/h:600/w:482/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1NDY3/LTE1NzE0OTkzMDkt/NTY1My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1301599,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/o9ZH-Pxy1mpppKWzcRT8Y34vHKXGLYd2QiPZKNi409I/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDE1/OTktMTUxNDI4Mjk4/OC02NDYyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/o9ZH-Pxy1mpppKWzcRT8Y34vHKXGLYd2QiPZKNi409I/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDE1/OTktMTUxNDI4Mjk4/OC02NDYyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/T3ZAZWg1psaG-nGhVYFse6bnW1Ah0VNS1jSZLwtEB5M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDE1/OTktMTUxNDI4Mjk4/OC02NDYyLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "1C 064-04 292",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  },
+  {
+   "catno": "1C 064-04 292",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 26126,
+   "name": "EMI",
+   "resource_url": "https://api.discogs.com/labels/26126",
+   "thumbnail_url": "https://i.discogs.com/kyUkdCkRdB9c0UbyACsewybDBqUqAVAU6ndQAp2VII4/rs:fit/g:sm/q:90/h:331/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2MTI2/LTEyMDY0Njg0NTEu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Both sleeve and vinyl made in Germany.\n\nPrinted in Germany.\n\nSixth issue\nhttps://pinkfloydarchives.com/DGerLPPF.htm#Piper4\n\nAlmost identical to [r11124138], but there is no THE PINK FLOYD writing (tilted) in the lower right corner of the back cover.\n",
+ "released": null,
+ "styles": [
+  "Psychedelic Rock"
+ ],
+ "title": "The Piper At The Gates Of Dawn",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Astronomy Dominé",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Lucifer Sam",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Matilda Mother",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Flaming",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Mason",
+     "id": 246097,
+     "join": "",
+     "name": "Nick Mason",
+     "resource_url": "https://api.discogs.com/artists/246097",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Wright",
+     "id": 110861,
+     "join": "",
+     "name": "Richard Wright",
+     "resource_url": "https://api.discogs.com/artists/110861",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Waters",
+     "id": 110862,
+     "join": "",
+     "name": "Roger Waters",
+     "resource_url": "https://api.discogs.com/artists/110862",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Barrett",
+     "id": 178489,
+     "join": "",
+     "name": "Syd Barrett",
+     "resource_url": "https://api.discogs.com/artists/178489",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Pow R. Toc H.",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Waters",
+     "id": 110862,
+     "join": "",
+     "name": "Roger Waters",
+     "resource_url": "https://api.discogs.com/artists/110862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Take Up Thy Stethoscope And Walk",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Mason",
+     "id": 246097,
+     "join": "",
+     "name": "Nick Mason",
+     "resource_url": "https://api.discogs.com/artists/246097",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Wright",
+     "id": 110861,
+     "join": "",
+     "name": "Richard Wright",
+     "resource_url": "https://api.discogs.com/artists/110861",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Waters",
+     "id": 110862,
+     "join": "",
+     "name": "Roger Waters",
+     "resource_url": "https://api.discogs.com/artists/110862",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Barrett",
+     "id": 178489,
+     "join": "",
+     "name": "Syd Barrett",
+     "resource_url": "https://api.discogs.com/artists/178489",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Interstellar Overdrive",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "The Gnome",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Chapter 24",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "The Scarecrow",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Bike",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1301599-The-Pink-Floyd-The-Piper-At-The-Gates-Of-Dawn",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Pink Floyd - 1st UK Mono press - The Piper at the Gates of Dawn - side 1",
+   "uri": "https://www.youtube.com/watch?v=fWqL9ZTMmkY"
+  },
+  {
+   "duration": 582,
+   "title": "Pink Floyd - Interstellar Overdrive [Mono Version]",
+   "uri": "https://www.youtube.com/watch?v=ibKV7tPTXn4"
+  },
+  {
+   "duration": 135,
+   "title": "Pink Floyd - The Gnome [Mono Version]",
+   "uri": "https://www.youtube.com/watch?v=gc9gqBHp_V8"
+  },
+  {
+   "duration": 234,
+   "title": "Pink Floyd - Chapter 24 [Mono Version]",
+   "uri": "https://www.youtube.com/watch?v=usO8Tshf0wI"
+  },
+  {
+   "duration": 131,
+   "title": "Pink Floyd - The Scarecrow [Mono Version]",
+   "uri": "https://www.youtube.com/watch?v=vlU0rjDPDKE"
+  },
+  {
+   "duration": 208,
+   "title": "Pink Floyd - Bike [Mono Version]",
+   "uri": "https://www.youtube.com/watch?v=QQc6mlGIotQ"
+  }
+ ],
+ "year": 0
+}

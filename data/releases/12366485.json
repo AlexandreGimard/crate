@@ -1,0 +1,127 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1954767,
+   "join": "/",
+   "name": "Awanto 3",
+   "resource_url": "https://api.discogs.com/artists/1954767",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Vqx1wwaNtBHamlK90JYYCTiKUQzk6LwqV_QKiRSxp74/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE5NTQ3/NjctMTQ4NDI0Mzcw/MS03ODg0LmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 5719124,
+   "join": "",
+   "name": "Meditation Tunnel",
+   "resource_url": "https://api.discogs.com/artists/5719124",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Yellow"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 12366485,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Z6JocqeYRwaHeudJULAYJhWsfG-m7RhSJb3veKniH9Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzY2/NDg1LTE1MzM4MTE4/NjEtNTExOC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/Z6JocqeYRwaHeudJULAYJhWsfG-m7RhSJb3veKniH9Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzY2/NDg1LTE1MzM4MTE4/NjEtNTExOC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/qcPlU7pZfdKXbawuA2GdN_-E3uI8Mz_Z63aCb-K7Pwo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzY2/NDg1LTE1MzM4MTE4/NjEtNTExOC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "LADBLZ 02",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1359744,
+   "name": "Blitz (17)",
+   "resource_url": "https://api.discogs.com/labels/1359744",
+   "thumbnail_url": "https://i.discogs.com/-isViRPx8VPG6bBPMf52x2cmbV074oBOZJESiMUEinQ/rs:fit/g:sm/q:90/h:78/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNTk3/NDQtMTY0Mzg0MjIz/Mi02MzE3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2017-10-00",
+ "styles": [
+  "House"
+ ],
+ "title": "The Phone We Call It / La La La",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "This Side",
+   "type_": "heading"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1954767,
+     "join": "",
+     "name": "Awanto 3",
+     "resource_url": "https://api.discogs.com/artists/1954767",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "7:37",
+   "position": "A",
+   "title": "The Phone We Call It",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "That Side",
+   "type_": "heading"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5719124,
+     "join": "",
+     "name": "Meditation Tunnel",
+     "resource_url": "https://api.discogs.com/artists/5719124",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "9:18",
+   "position": "B",
+   "title": "La La La",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/12366485-Awanto-3-Meditation-Tunnel-The-Phone-We-Call-It-La-La-La",
+ "videos": [
+  {
+   "duration": 458,
+   "title": "Awanto 3 - The Phone We Call It [LADBLZ02 - Blitz - 2017]",
+   "uri": "https://www.youtube.com/watch?v=wEMOqP4liTo"
+  },
+  {
+   "duration": 558,
+   "title": "Meditation Tunnel - La La La [LADBLZ02 - Blitz - 2017]",
+   "uri": "https://www.youtube.com/watch?v=LSzcoeFn138"
+  }
+ ],
+ "year": 2017
+}

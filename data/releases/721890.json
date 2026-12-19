@@ -1,0 +1,239 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 115722,
+   "join": "",
+   "name": "Blade (3)",
+   "resource_url": "https://api.discogs.com/artists/115722",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/C0C-TVcl4VOXMhJ2SIcGKtkzZHBQ44j2qC2tAYMarzo/rs:fit/g:sm/q:90/h:600/w:440/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExNTcy/Mi0xNTQ3MDEwNTMz/LTE5MjUuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Hip Hop"
+ ],
+ "id": 721890,
+ "images": [
+  {
+   "height": 503,
+   "resource_url": "https://i.discogs.com/GVTpCvM74-i3fz-2G0VZiILtQvJCOSWhZzanJi9nT3o/rs:fit/g:sm/q:90/h:503/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMTg5/MC0xMTUxODQ2Njc5/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/GVTpCvM74-i3fz-2G0VZiILtQvJCOSWhZzanJi9nT3o/rs:fit/g:sm/q:90/h:503/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMTg5/MC0xMTUxODQ2Njc5/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/QqtAzrZFMblhBSCNLbF4wOZvJBQS7zY2zGAO4CrVfok/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMTg5/MC0xMTUxODQ2Njc5/LmpwZWc.jpeg",
+   "width": 493
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BLADE 1202",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 9367,
+   "name": "Raw Bass",
+   "resource_url": "https://api.discogs.com/labels/9367",
+   "thumbnail_url": "https://i.discogs.com/lAzZQIMThmvge3MC3M8czpKqzmzGLcqhP7sw86_Yt-g/rs:fit/g:sm/q:90/h:163/w:311/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkzNjct/MTE0Mzk0Mzg4Ni5q/cGVn.jpeg"
+  },
+  {
+   "catno": "BLADE1202",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 9367,
+   "name": "Raw Bass",
+   "resource_url": "https://api.discogs.com/labels/9367",
+   "thumbnail_url": "https://i.discogs.com/lAzZQIMThmvge3MC3M8czpKqzmzGLcqhP7sw86_Yt-g/rs:fit/g:sm/q:90/h:163/w:311/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkzNjct/MTE0Mzk0Mzg4Ni5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "This release is the second release as there are 10 copies which were released on 691 Records (prior to the use of the Influential name), re-release on 691 Influential.  This was again re-issued on Raw Bass Records in 2005.\n\nThis version is issued in a 'thin' style 'glossy' 12\" picture sleeve.\n \nRecorded at Cold Storage, Brixton, South London.\n\nTrack durations printed on centre labels.\n\nRaw Bass Records Ltd.",
+ "released": "1989",
+ "styles": [
+  "Britcore"
+ ],
+ "title": "Lyrical Maniac",
+ "tracklist": [
+  {
+   "duration": "4:36",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 239183,
+     "join": "",
+     "name": "2000 ADEE",
+     "resource_url": "https://api.discogs.com/artists/239183",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 115722,
+     "join": "",
+     "name": "Blade (3)",
+     "resource_url": "https://api.discogs.com/artists/115722",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Lyrical Maniac (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:05",
+   "extraartists": [
+    {
+     "anv": "Renegade",
+     "id": 207066,
+     "join": "",
+     "name": "DJ Renegade (3)",
+     "resource_url": "https://api.discogs.com/artists/207066",
+     "role": "Scratches [On The D.E.X.]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 239183,
+     "join": "",
+     "name": "2000 ADEE",
+     "resource_url": "https://api.discogs.com/artists/239183",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 115722,
+     "join": "",
+     "name": "Blade (3)",
+     "resource_url": "https://api.discogs.com/artists/115722",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "The Comin' Is Near (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:02",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 115722,
+     "join": "",
+     "name": "Blade (3)",
+     "resource_url": "https://api.discogs.com/artists/115722",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 117734,
+     "join": "",
+     "name": "Mastermix",
+     "resource_url": "https://api.discogs.com/artists/117734",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Sparkie",
+     "id": 227956,
+     "join": "",
+     "name": "Sparki",
+     "resource_url": "https://api.discogs.com/artists/227956",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "We're Going Independent (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 239183,
+     "join": "",
+     "name": "2000 ADEE",
+     "resource_url": "https://api.discogs.com/artists/239183",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 115722,
+     "join": "",
+     "name": "Blade (3)",
+     "resource_url": "https://api.discogs.com/artists/115722",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "The Comin' Is Near (Instrumental)",
+   "type_": "track"
+  },
+  {
+   "duration": "1:23",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 117734,
+     "join": "",
+     "name": "Mastermix",
+     "resource_url": "https://api.discogs.com/artists/117734",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "Sparkie",
+     "id": 227956,
+     "join": "",
+     "name": "Sparki",
+     "resource_url": "https://api.discogs.com/artists/227956",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Lyrical Maniac (Bonus)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/721890-Blade-3-Lyrical-Maniac",
+ "videos": [
+  {
+   "duration": 275,
+   "title": "Blade * Lyrical Maniac",
+   "uri": "https://www.youtube.com/watch?v=RnkFBOfYRyQ"
+  },
+  {
+   "duration": 184,
+   "title": "Blade * The Comin' Is Near",
+   "uri": "https://www.youtube.com/watch?v=ylGX-7OyVWU"
+  },
+  {
+   "duration": 244,
+   "title": "We're Going Independent",
+   "uri": "https://www.youtube.com/watch?v=hOTXxihB6Hc"
+  },
+  {
+   "duration": 179,
+   "title": "BLADE   THE COMIN' IS NEAR (INSTRUMENTAL)",
+   "uri": "https://www.youtube.com/watch?v=VwBOs0qG7pA"
+  }
+ ],
+ "year": 1989
+}

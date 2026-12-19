@@ -1,0 +1,175 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2266,
+   "join": "",
+   "name": "George Benson",
+   "resource_url": "https://api.discogs.com/artists/2266",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/-TAwJsNja-TUD6RmuiEaINrNhep-EZ_B4zRyLgbOo2I/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyNjYt/MTc0OTc5NjA1MS01/MzUzLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 822689,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/s_-mWhioRSNCd9XSFNUk9MRxi7jR4w4tvAnuX1xm2Ck/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMjY4/OS0xNjY0MDk5MDYw/LTg0MDkuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/s_-mWhioRSNCd9XSFNUk9MRxi7jR4w4tvAnuX1xm2Ck/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMjY4/OS0xNjY0MDk5MDYw/LTg0MDkuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/3HfZMJgRFG-7-Yn4Q-aFpOH6_cy9qfogOHxn4Xji-SY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMjY4/OS0xNjY0MDk5MDYw/LTg0MDkuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "17 653",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  },
+  {
+   "catno": "17 653",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6723,
+   "name": "Qwest Records",
+   "resource_url": "https://api.discogs.com/labels/6723",
+   "thumbnail_url": "https://i.discogs.com/QZ-ezfTxdF7muM_qMD4d1ARF31YRI56V_pQdp8ofp6Q/rs:fit/g:sm/q:90/h:494/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY3MjMt/MTU1NzgxNTkyMi00/MDk3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "17653",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  },
+  {
+   "catno": "17653",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6723,
+   "name": "Qwest Records",
+   "resource_url": "https://api.discogs.com/labels/6723",
+   "thumbnail_url": "https://i.discogs.com/QZ-ezfTxdF7muM_qMD4d1ARF31YRI56V_pQdp8ofp6Q/rs:fit/g:sm/q:90/h:494/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY3MjMt/MTU1NzgxNTkyMi00/MDk3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Publishing:\nA. Rodsongs\nB. Kidada Music Inc./Brammus Music\n\n℗ 1980 Warner Bros Records Inc.\n\nIssued with a opening on top\nMade in France\nExtrait de l'album \"[m=52671]\" 56823",
+ "released": "1980",
+ "styles": [
+  "Disco",
+  "Soul-Jazz"
+ ],
+ "title": "Give Me The Night",
+ "tracklist": [
+  {
+   "duration": "3:52",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 148175,
+     "join": "",
+     "name": "Rod Temperton",
+     "resource_url": "https://api.discogs.com/artists/148175",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Give Me The Night",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 83771,
+     "join": "",
+     "name": "Ivan Lins",
+     "resource_url": "https://api.discogs.com/artists/83771",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 449214,
+     "join": "",
+     "name": "Vitor Martins",
+     "resource_url": "https://api.discogs.com/artists/449214",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Dinorah, Dinorah",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/822689-George-Benson-Give-Me-The-Night",
+ "videos": [
+  {
+   "duration": 584,
+   "title": "The World Is a Ghetto",
+   "uri": "https://www.youtube.com/watch?v=IpbvGRDQ0Gk"
+  },
+  {
+   "duration": 224,
+   "title": "George Benson - Give Me The Night (Official Music Video) [HD Remaster]",
+   "uri": "https://www.youtube.com/watch?v=FIF7wKJb2iU"
+  },
+  {
+   "duration": 337,
+   "title": "George Benson - Breezin 1976 (Original Studio Version)",
+   "uri": "https://www.youtube.com/watch?v=zgxL-khJ--Q"
+  },
+  {
+   "duration": 223,
+   "title": "1980 HITS ARCHIVE: Give Me The Night - George Benson (stereo 45 single version--#1 R&B hit)",
+   "uri": "https://www.youtube.com/watch?v=osRyqxNR2uM"
+  },
+  {
+   "duration": 304,
+   "title": "George Benson - Give Me The Night (Long Version) - written by Rod Temperton",
+   "uri": "https://www.youtube.com/watch?v=BFU9uGzDYME"
+  },
+  {
+   "duration": 312,
+   "title": "George Benson - Give Me The Night (Slayd5000)",
+   "uri": "https://www.youtube.com/watch?v=V3uN39w1uWA"
+  },
+  {
+   "duration": 342,
+   "title": "George Benson - Dinorah Dinorah - 12inch Promo only - HQ vinyl 96k 24bit Audio",
+   "uri": "https://www.youtube.com/watch?v=OVi7c7aiYDc"
+  },
+  {
+   "duration": 301,
+   "title": "George Benson The Ghetto",
+   "uri": "https://www.youtube.com/watch?v=smMTJb19Qms"
+  }
+ ],
+ "year": 1980
+}

@@ -1,0 +1,206 @@
+{
+ "artists": [
+  {
+   "anv": "Deodato",
+   "id": 83740,
+   "join": "",
+   "name": "Eumir Deodato",
+   "resource_url": "https://api.discogs.com/artists/83740",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/PBMZyfynsKXYe_EB9gG2L7ipJ19Tq2NX_FGyacK37fo/rs:fit/g:sm/q:90/h:368/w:544/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgzNzQw/LTEyMzMxNjg1MDku/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1572896,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/YqHja7H_gMT0vFic1IlRXTOpWv1ESB95WscEmCrUj0w/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzI4/OTYtMTY2ODUxODM4/OC02NzU3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/YqHja7H_gMT0vFic1IlRXTOpWv1ESB95WscEmCrUj0w/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzI4/OTYtMTY2ODUxODM4/OC02NzU3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/JDSumxt3AMQstnZhxUGRRC0IUJM7_SV-gHup1IyMm6k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzI4/OTYtMTY2ODUxODM4/OC02NzU3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "929 148-7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Side A: From the Warner Bros. album [r=198854] 925 175-1\nSide B:  From the Warner Bros. album [m=84866]\n\nRunouts: 'R/S Alsdorf 929148-7 A', 'R/S Alsdorf 929148-7 B' and 'STERLING' are stamped. The rest is etched.\n",
+ "released": "1984",
+ "styles": [
+  "Synth-pop",
+  "Disco"
+ ],
+ "title": "S.O.S. Fire In The Sky",
+ "tracklist": [
+  {
+   "duration": "3:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 235923,
+     "join": "",
+     "name": "Alan Palanker",
+     "resource_url": "https://api.discogs.com/artists/235923",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 622228,
+     "join": "",
+     "name": "Rick Suchow",
+     "resource_url": "https://api.discogs.com/artists/622228",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "S.O.S. Fire In The Sky",
+   "type_": "track"
+  },
+  {
+   "duration": "4:35",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 83740,
+     "join": "",
+     "name": "Eumir Deodato",
+     "resource_url": "https://api.discogs.com/artists/83740",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 297267,
+     "join": "",
+     "name": "Sergio Dias",
+     "resource_url": "https://api.discogs.com/artists/297267",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 117150,
+     "join": "",
+     "name": "Van Gibbs",
+     "resource_url": "https://api.discogs.com/artists/117150",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "East Side Strut",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1572896-Deodato-SOS-Fire-In-The-Sky",
+ "videos": [
+  {
+   "duration": 242,
+   "title": "DEODATO - S.O.S. Fire In The Sky (7'' Version) - 1984",
+   "uri": "https://www.youtube.com/watch?v=I85ueamO7ho"
+  },
+  {
+   "duration": 280,
+   "title": "DEODATO - East Side Strut (7'' Version) - 1984",
+   "uri": "https://www.youtube.com/watch?v=Ell_OLDopKQ"
+  },
+  {
+   "duration": 411,
+   "title": "Fire In The Sky - Deodato 1984",
+   "uri": "https://www.youtube.com/watch?v=0-4unKoFthI"
+  },
+  {
+   "duration": 379,
+   "title": "S.O.S., Fire in the Sky",
+   "uri": "https://www.youtube.com/watch?v=3S9pIfsnkyI"
+  },
+  {
+   "duration": 431,
+   "title": "Deodato - S.O.S Fire In The Sky (12 Inch Version) 1984",
+   "uri": "https://www.youtube.com/watch?v=h3fdIPiv3go"
+  },
+  {
+   "duration": 411,
+   "title": "Deodato ~ S.O.S. Fire In The Sky [HQ Sound]",
+   "uri": "https://www.youtube.com/watch?v=w_TUSPLCrZQ"
+  },
+  {
+   "duration": 402,
+   "title": "Deodato – S.O.S. Fire In The Sky (Special 12\" Disarmamix) 1984",
+   "uri": "https://www.youtube.com/watch?v=F0auWdXN-Bw"
+  },
+  {
+   "duration": 243,
+   "title": "Deodato - SOS Fire In The Sky (1984 - Single 45T)",
+   "uri": "https://www.youtube.com/watch?v=HxwrAm5hGjQ"
+  },
+  {
+   "duration": 410,
+   "title": "Deodato - S.O.S. Fire in the sky 1984",
+   "uri": "https://www.youtube.com/watch?v=4hJa60ITnYI"
+  },
+  {
+   "duration": 305,
+   "title": "Deodato - SOS Fire In The Sky (Glenn Dale Rework)",
+   "uri": "https://www.youtube.com/watch?v=3jeikJf0AeM"
+  },
+  {
+   "duration": 382,
+   "title": "DEODATO MOTION-S.O.S.,FIRE IN THE SKY",
+   "uri": "https://www.youtube.com/watch?v=wQh5s-H6Was"
+  },
+  {
+   "duration": 409,
+   "title": "S.0.S. Fire in the Sky (Extended) - Deodato 🔊🎧💥",
+   "uri": "https://www.youtube.com/watch?v=n1Xezmho8RY"
+  },
+  {
+   "duration": 230,
+   "title": "Deodato- SOS Fire in the sky 1984 (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=x3ReAnWNLyQ"
+  },
+  {
+   "duration": 401,
+   "title": "DEODATO S O S fire in the sky (special 12’’ disarmamix) (1984)",
+   "uri": "https://www.youtube.com/watch?v=KkrzlfZ9NQs"
+  },
+  {
+   "duration": 335,
+   "title": "DEODATO  East side strut (LP version) (1980)",
+   "uri": "https://www.youtube.com/watch?v=GoCmVB_paZY"
+  },
+  {
+   "duration": 238,
+   "title": "Deodato - SOS Fire in the Sky [single version]",
+   "uri": "https://www.youtube.com/watch?v=OqjQI-Ig8w4"
+  }
+ ],
+ "year": 1984
+}

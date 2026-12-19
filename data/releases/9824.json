@@ -1,0 +1,85 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10143,
+   "join": "",
+   "name": "Supabeatpusher",
+   "resource_url": "https://api.discogs.com/artists/10143",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Nv_U10342hSHnx_mwibMqM293uZMz4rfz2r6Om0DGxg/rs:fit/g:sm/q:90/h:600/w:484/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMTQz/LTE2NDkyNTQwMjQt/NTc1OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 9824,
+ "images": [
+  {
+   "height": 584,
+   "resource_url": "https://i.discogs.com/ad2YZ7SIAoebOOnrHcugZC-6EFSa4HukxkI2uKnwU3w/rs:fit/g:sm/q:90/h:584/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MjQt/MDAxLmpwZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ad2YZ7SIAoebOOnrHcugZC-6EFSa4HukxkI2uKnwU3w/rs:fit/g:sm/q:90/h:584/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MjQt/MDAxLmpwZw.jpeg",
+   "uri150": "https://i.discogs.com/LLEfJiJF7UQkszvpG_kPBXpQRKBZBrapd0_gmYxw7MU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MjQt/MDAxLmpwZw.jpeg",
+   "width": 584
+  }
+ ],
+ "labels": [
+  {
+   "catno": "03",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2215,
+   "name": "Poumtchak",
+   "resource_url": "https://api.discogs.com/labels/2215",
+   "thumbnail_url": "https://i.discogs.com/Rln_Brypm8emZfzmGj4fHxFf3bUETymEB4OqKceNycQ/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyMTUt/MTI2MjQ2Njc2OS5q/cGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1997",
+ "styles": [
+  "House",
+  "Breakbeat"
+ ],
+ "title": "Rollercoaster 80",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Rollercoaster 80",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Olskoolyser",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9824-Supabeatpusher-Rollercoaster-80",
+ "videos": [
+  {
+   "duration": 435,
+   "title": "Supabeatpusher - Rollercoaster 80",
+   "uri": "https://www.youtube.com/watch?v=7gJUkR5gb5Q"
+  },
+  {
+   "duration": 526,
+   "title": "Supabeatpusher - Olskoolyser",
+   "uri": "https://www.youtube.com/watch?v=Ydf1stDJhRI"
+  }
+ ],
+ "year": 1997
+}

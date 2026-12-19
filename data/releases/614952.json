@@ -1,0 +1,122 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 303215,
+   "join": "",
+   "name": "Chad",
+   "resource_url": "https://api.discogs.com/artists/303215",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ywKYL8CPKCkUjekCqXYJeKNJ8WIocXZtEjcR5zIXO50/rs:fit/g:sm/q:90/h:505/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwMzIx/NS0xMjcxNTQwMTU4/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 614952,
+ "images": [
+  {
+   "height": 550,
+   "resource_url": "https://i.discogs.com/1iamjY6M8157s8e86Uh78YZEorFPHbY0PCVkNlMTmE8/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNDk1/Mi0xMTU1MjE2NDkw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/1iamjY6M8157s8e86Uh78YZEorFPHbY0PCVkNlMTmE8/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNDk1/Mi0xMTU1MjE2NDkw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/X4YemmvwLrvcyZx7xiJBUdrXmmfU6H6KSXfYQ1wtj3Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNDk1/Mi0xMTU1MjE2NDkw/LmpwZWc.jpeg",
+   "width": 550
+  }
+ ],
+ "labels": [
+  {
+   "catno": "7672-1-RD",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 895,
+   "name": "RCA",
+   "resource_url": "https://api.discogs.com/labels/895",
+   "thumbnail_url": "https://i.discogs.com/q-zL2IXAAZL18V9Ova8MTy7NXCoGMloDEKM1yaHpays/rs:fit/g:sm/q:90/h:287/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5NS0x/NzY4MDgxMjYxLTMw/NDIuanBlZw.jpeg"
+  },
+  {
+   "catno": "7672-1-RD",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11358,
+   "name": "RCA Victor",
+   "resource_url": "https://api.discogs.com/labels/11358",
+   "thumbnail_url": "https://i.discogs.com/ZCo68cHzmhLrSleTHNX_kOp4d2Rwy6waokVzr-sHxWs/rs:fit/g:sm/q:90/h:256/w:306/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMzU4/LTE1NDgyODQ5ODMt/OTY5OS5wbmc.jpeg"
+  }
+ ],
+ "notes": "Made in U.S.A.",
+ "released": "1987",
+ "styles": [
+  "Disco",
+  "Funk"
+ ],
+ "title": "Fast Music, Love & Promises (Remix)",
+ "tracklist": [
+  {
+   "duration": "5:30",
+   "position": "A1",
+   "title": "Fast Music, Love & Promises (Remix) (Extended Radio Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:10",
+   "position": "A2",
+   "title": "Fast Music, Love & Promises (Remix) (Single Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "position": "A3",
+   "title": "Fast Music, Love & Promises (Remix) (Album Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "9:10",
+   "position": "B1",
+   "title": "Fast Music, Love & Promises (Remix) (Extended Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:45",
+   "position": "B2",
+   "title": "Fast Music, Love & Promises (Remix) (Piano Party Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/614952-Chad-Fast-Music-Love-Promises-Remix",
+ "videos": [
+  {
+   "duration": 316,
+   "title": "Chad - Fast Music, Love & Promises (1987)",
+   "uri": "https://www.youtube.com/watch?v=zDMNOa-kZeY"
+  },
+  {
+   "duration": 338,
+   "title": "Chad Voluptuous",
+   "uri": "https://www.youtube.com/watch?v=D2Zt8Eck2Hc"
+  },
+  {
+   "duration": 546,
+   "title": "CHAD - fast music love & promises  (extended club mix)",
+   "uri": "https://www.youtube.com/watch?v=uNRQDs_bIbc"
+  },
+  {
+   "duration": 365,
+   "title": "Chad-Fast Music Love(piano mix)",
+   "uri": "https://www.youtube.com/watch?v=FMpx46Bp3eQ"
+  }
+ ],
+ "year": 1987
+}

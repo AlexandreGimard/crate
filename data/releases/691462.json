@@ -1,0 +1,154 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 54650,
+   "join": "",
+   "name": "INXS",
+   "resource_url": "https://api.discogs.com/artists/54650",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Up0uk-fWne--jsPjxVO-TKEtfMcunJA65I5Ynk5xQnI/rs:fit/g:sm/q:90/h:600/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU0NjUw/LTE3NTkwMTAyNjAt/MTM5Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Blue Injection Moulded Label"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock",
+  "Pop"
+ ],
+ "id": 691462,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/BWDMHbEQcyMn7TgCCodK_tkGZwcvjsAbn8_C2ekNre4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MTQ2/Mi0xMTY2NzkzMTc3/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/BWDMHbEQcyMn7TgCCodK_tkGZwcvjsAbn8_C2ekNre4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MTQ2/Mi0xMTY2NzkzMTc3/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/1TSpza38UMBxczXyW2UaswYFxEOiul7v40opgz5OQvg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MTQ2/Mi0xMTY2NzkzMTc3/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "818 635-7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "On label A:\nRecorded at the Powerstation New York\n℗ 1983 Phonogram Int. B.V.. Baarn, The Netherlands\n\nOn label B:\nRecorded live at Magic Mountain California. USA\n℗ 1983 Phonogram Int. B.V.. Baarn, The Netherlands\n\nOn back cover:\nLyrics printed permission of Deluxe Music.\nImprimé en France.",
+ "released": "1983",
+ "styles": [
+  "Pop Rock",
+  "Synth-pop",
+  "New Wave"
+ ],
+ "title": "Original Sin",
+ "tracklist": [
+  {
+   "duration": "3:47",
+   "extraartists": [
+    {
+     "anv": "N. Rodgers",
+     "id": 49758,
+     "join": "",
+     "name": "Nile Rodgers",
+     "resource_url": "https://api.discogs.com/artists/49758",
+     "role": "Producer, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "A Farriss",
+     "id": 256093,
+     "join": "",
+     "name": "Andrew Farriss",
+     "resource_url": "https://api.discogs.com/artists/256093",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M Hutchence",
+     "id": 192303,
+     "join": "",
+     "name": "Michael Hutchence",
+     "resource_url": "https://api.discogs.com/artists/192303",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Original Sin",
+   "type_": "track"
+  },
+  {
+   "duration": "3:39",
+   "extraartists": [
+    {
+     "anv": "A. Farriss",
+     "id": 256093,
+     "join": "",
+     "name": "Andrew Farriss",
+     "resource_url": "https://api.discogs.com/artists/256093",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 256093,
+     "join": "",
+     "name": "Andrew Farriss",
+     "resource_url": "https://api.discogs.com/artists/256093",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "To Look At You",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/691462-INXS-Original-Sin",
+ "videos": [
+  {
+   "duration": 227,
+   "title": "INXS - Original Sin (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=PTULqzrhBWA"
+  },
+  {
+   "duration": 385,
+   "title": "INXS - Original Sin (extended version)",
+   "uri": "https://www.youtube.com/watch?v=5eGQGf0EQqk"
+  },
+  {
+   "duration": 355,
+   "title": "INXS Original sin (dance dub) (1983)",
+   "uri": "https://www.youtube.com/watch?v=3VFK2qs8fi0"
+  },
+  {
+   "duration": 385,
+   "title": "INXS - Original Sin (Long Version)",
+   "uri": "https://www.youtube.com/watch?v=XyEWw12gvgk"
+  },
+  {
+   "duration": 317,
+   "title": "Original Sin (Album Version) by INXS",
+   "uri": "https://www.youtube.com/watch?v=BNS4YYk0w7c"
+  }
+ ],
+ "year": 1983
+}

@@ -1,0 +1,117 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 35328,
+   "join": "",
+   "name": "Sun Ra",
+   "resource_url": "https://api.discogs.com/artists/35328",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/7yi8FqQ8bjXTbAK2p1IZauthHYPGaQ0SBJap4-c_NOs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1MzI4/LTE2NjIzOTUzMzgt/Njk4Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Jazz"
+ ],
+ "id": 527276,
+ "images": [
+  {
+   "height": 330,
+   "resource_url": "https://i.discogs.com/JN1-1ztD7ShjM8dN3LWjyYVipVlsYwgjb-KA8tVkYYU/rs:fit/g:sm/q:90/h:330/w:330/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNzI3/Ni0xMTg1MjY0MTAy/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/JN1-1ztD7ShjM8dN3LWjyYVipVlsYwgjb-KA8tVkYYU/rs:fit/g:sm/q:90/h:330/w:330/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNzI3/Ni0xMTg1MjY0MTAy/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/B3iYtChG4eKYJYX8AHnx6TK2iQwG3jvSXQ5J-vhBDx4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNzI3/Ni0xMTg1MjY0MTAy/LmpwZWc.jpeg",
+   "width": 330
+  }
+ ],
+ "labels": [
+  {
+   "catno": "djv 3000007",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 21436,
+   "name": "Dejavu",
+   "resource_url": "https://api.discogs.com/labels/21436",
+   "thumbnail_url": "https://i.discogs.com/Up-baWgDVvgf0ZSyxoThqyHIL20pCPEkCKgRayO_qsw/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxNDM2/LTEwNzc4MzA3MTMu/Z2lm.jpeg"
+  }
+ ],
+ "notes": "A: Additional production and remix by Jana Valdevit for Kontrapunkt Kolecktive, Zagreb 2005.\r\nMixed at Morris Studio, Zagreb.\r\n\r\nAA: Recorded in Milan at Lo Greco Studio.\r\n",
+ "released": "2005",
+ "styles": [
+  "Broken Beat",
+  "Future Jazz",
+  "Latin Jazz"
+ ],
+ "title": "Sun Ra Tribute",
+ "tracklist": [
+  {
+   "duration": "5:28",
+   "extraartists": [
+    {
+     "anv": "Miro 'Joze' Vidovic",
+     "id": 311524,
+     "join": "",
+     "name": "Miro Vidović",
+     "resource_url": "https://api.discogs.com/artists/311524",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 215810,
+     "join": "",
+     "name": "Jana Valdevit",
+     "resource_url": "https://api.discogs.com/artists/215810",
+     "role": "Producer [Additional], Remix [Credited To]",
+     "tracks": ""
+    },
+    {
+     "anv": "Yannah Valdevit",
+     "id": 215810,
+     "join": "",
+     "name": "Jana Valdevit",
+     "resource_url": "https://api.discogs.com/artists/215810",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Stardust From Tomorrow (Yannah Valdevit Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:38",
+   "position": "AA1",
+   "title": "Stardust From Tomorrow (Dissociated Moods Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:35",
+   "position": "AA2",
+   "title": "Stardust From Tomorrow (Tomorrow Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/527276-Sun-Ra-Sun-Ra-Tribute",
+ "videos": [
+  {
+   "duration": 388,
+   "title": "Sun Ra - Stardust From Tomorrow (Gerardo Frisina's Tomorrow Remix)",
+   "uri": "https://www.youtube.com/watch?v=aEMsFiX4bds"
+  }
+ ],
+ "year": 2005
+}

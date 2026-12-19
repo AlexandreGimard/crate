@@ -1,0 +1,97 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10497,
+   "join": "",
+   "name": "Mandrill",
+   "resource_url": "https://api.discogs.com/artists/10497",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Lvm-2po-8QpXOcjcq4ZQ2HIW9iEZiDmUQj9VIXe5-rs/rs:fit/g:sm/q:90/h:485/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNDk3/LTE0ODAxNTI3OTUt/MjgzNi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1219633,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/gqWowvRA_OXaEV3piLuGx93fJHolsCG9ovkHk9Ert_Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTk2/MzMtMTIwMTU4MDY0/Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/gqWowvRA_OXaEV3piLuGx93fJHolsCG9ovkHk9Ert_Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTk2/MzMtMTIwMTU4MDY0/Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/XcrnXo1RCtd2A_nBp02VrjhfpzNb1IveS-sxmDsVI6Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTk2/MzMtMTIwMTU4MDY0/Ni5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "79902",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 32264,
+   "name": "Montage Records",
+   "resource_url": "https://api.discogs.com/labels/32264",
+   "thumbnail_url": "https://i.discogs.com/wPTcu60_m7gRZERYq_EOWGtmbOxX7aYs956wkzqb-KA/rs:fit/g:sm/q:90/h:131/w:235/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMyMjY0/LTEyNTkyMTM0MDAu/cG5n.jpeg"
+  }
+ ],
+ "notes": "From the LP \"Energize\" ST-72008.\nProduced and Arranged for Mandrill Productions.\nPublished by Deep Canyon Music / Mandrill Music, Inc. - ASCAP.\n(P) 1982 Montage Records\n(C) 1981 Montage Records",
+ "released": "1982",
+ "styles": [
+  "Funk",
+  "Disco",
+  "Boogie"
+ ],
+ "title": "Put Your Money Where The Funk Is",
+ "tracklist": [
+  {
+   "duration": "5:24",
+   "position": "A",
+   "title": "Put Your Money Where The Funk Is",
+   "type_": "track"
+  },
+  {
+   "duration": "5:03",
+   "position": "B",
+   "title": "Put Your Money Where The Funk Is (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1219633-Mandrill-Put-Your-Money-Where-The-Funk-Is",
+ "videos": [
+  {
+   "duration": 322,
+   "title": "Mandrill - Put Your Money Where The Funk Is (1982)",
+   "uri": "https://www.youtube.com/watch?v=ZLH1l6CvVW4"
+  },
+  {
+   "duration": 321,
+   "title": "Mandrill - Put Your Money Where the Funk Is",
+   "uri": "https://www.youtube.com/watch?v=v2hXJiH6cww"
+  },
+  {
+   "duration": 302,
+   "title": "Mandrill - Put Your Money Where the Funk Is (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=GuvWfZ_hogA"
+  },
+  {
+   "duration": 224,
+   "title": "Mandrill - Put Your Money Where the Funk Is (Radio Mix)",
+   "uri": "https://www.youtube.com/watch?v=yogaiuTwdRU"
+  }
+ ],
+ "year": 1982
+}

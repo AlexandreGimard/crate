@@ -1,0 +1,148 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 7028,
+   "join": "",
+   "name": "Doug Lazy",
+   "resource_url": "https://api.discogs.com/artists/7028",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/z4QdFtrUpsQ3CklfZi_kLZk5LfaeGli4XM14o9RgQ4Q/rs:fit/g:sm/q:90/h:309/w:292/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcwMjgt/MTIzMTgyNjI4Mi5q/cGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Hip Hop"
+ ],
+ "id": 187459,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/MSCIrI93axY4MfeJKlJMO3XIGFOP-L6Ck_Kcg9SP7hw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzQ1/OS0xNzE4MjYwNTQ1/LTE1NzcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/MSCIrI93axY4MfeJKlJMO3XIGFOP-L6Ck_Kcg9SP7hw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzQ1/OS0xNzE4MjYwNTQ1/LTE1NzcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/1EgejxwIh5Wy4S5c3gYwOpA6auoPPNwMtbEezhf-e_0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzQ1/OS0xNzE4MjYwNTQ1/LTE1NzcuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "0-86119",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": "Remix & Additional Production for Def Mix Productions. \nMastered at The Hit Factory\nRemixed from the Atlantic Album 82066- \"Doug Lazy Gettin' Crazy\"",
+ "released": "1990",
+ "styles": [
+  "House",
+  "Techno"
+ ],
+ "title": "H.O.U.S.E.",
+ "tracklist": [
+  {
+   "duration": "7:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3686,
+     "join": "",
+     "name": "Benji Candelario",
+     "resource_url": "https://api.discogs.com/artists/3686",
+     "role": "Edited By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "H.O.U.S.E. (Benadef Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:50",
+   "position": "B1",
+   "title": "H.O.U.S.E. (Red Zone Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:07",
+   "position": "B2",
+   "title": "H.O.U.S.E. (Ozone Layer Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/187459-Doug-Lazy-HOUSE",
+ "videos": [
+  {
+   "duration": 419,
+   "title": "Doug Lazy – H.O.U.S.E. (Def Mix) 1990",
+   "uri": "https://www.youtube.com/watch?v=sdmS6REFwk4"
+  },
+  {
+   "duration": 336,
+   "title": "Doug Lazy – H.O.U.S.E. (12\" DMC Remix) 1990",
+   "uri": "https://www.youtube.com/watch?v=eIZ6anuD68w"
+  },
+  {
+   "duration": 333,
+   "title": "Doug Lazy ‎– H O U S E   (The Remodelled Remix)",
+   "uri": "https://www.youtube.com/watch?v=P8MVl6TNL9U"
+  },
+  {
+   "duration": 354,
+   "title": "Doug Lazy – H.O.U.S.E. (Red Zone Mix) 1990",
+   "uri": "https://www.youtube.com/watch?v=qujRzrplziY"
+  },
+  {
+   "duration": 332,
+   "title": "Doug Lazy ‎– H O U S E",
+   "uri": "https://www.youtube.com/watch?v=vWMYS8ww8XM"
+  },
+  {
+   "duration": 443,
+   "title": "DOUG LAZY - H.O.U.S.E. (BENADEF MIX)",
+   "uri": "https://www.youtube.com/watch?v=euqoTdAwBf0"
+  },
+  {
+   "duration": 358,
+   "title": "Doug Lazy  - Ahh Get It",
+   "uri": "https://www.youtube.com/watch?v=ijlfX5vmPgg"
+  },
+  {
+   "duration": 354,
+   "title": "Doug Lazy - HOUSE (Red Zone Mix)",
+   "uri": "https://www.youtube.com/watch?v=N4GDZ_TuOgY"
+  },
+  {
+   "duration": 373,
+   "title": "Doug Lazy, H.O.U.S.E. (Ozone Layer Mix) - 1990",
+   "uri": "https://www.youtube.com/watch?v=AmBavDdGAn8"
+  },
+  {
+   "duration": 181,
+   "title": "Doug Lazy - H.O.U.S.E. (Radio Edit Of Def Mix)",
+   "uri": "https://www.youtube.com/watch?v=0Y_3nPfLoLM"
+  },
+  {
+   "duration": 335,
+   "title": "Doug Lazy H.O.U.S.E. (Re-Modelled mix)",
+   "uri": "https://www.youtube.com/watch?v=MIzKjXP85Rk"
+  }
+ ],
+ "year": 1990
+}

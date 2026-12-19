@@ -1,0 +1,225 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 251517,
+   "join": "",
+   "name": "Supertramp",
+   "resource_url": "https://api.discogs.com/artists/251517",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wm1xagaMNDgCFdW3NYDspY83UEIzHc5v67REqUh3Yus/rs:fit/g:sm/q:90/h:360/w:508/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1MTUx/Ny0xMzU0NTA3MDUw/LTU5MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 3058365,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/QPsZEbMdZIamCkRuPNfmNJbqtLAeoCtsbVQOMsavFGA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTgz/NjUtMTQ2MDMwMjQ3/MS01NjczLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/QPsZEbMdZIamCkRuPNfmNJbqtLAeoCtsbVQOMsavFGA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTgz/NjUtMTQ2MDMwMjQ3/MS01NjczLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/7bzaUi6WbdfOHj8mE3IH36_B3lERHoEDYVH3zd6ZO6Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTgz/NjUtMTQ2MDMwMjQ3/MS01NjczLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AMLK 63732",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": "Issued in a single sleeve printed in magenta inside and with a printed picture inner sleeve with full lyrics and credits.\n\nRunout structure\nStamped ['EDP' circled]: AMLK 63732 A1 TML - S ['Trumpet' symbol] EDP\nEtched: SP-03732 A - RE1 EUR.-2-RE 1  INT M1 SF1 SM14\n\nVariant 7 side A, AMLK 63732, the 2 has overstamped a 1.",
+ "released": "1982-10-00",
+ "styles": [
+  "Pop Rock",
+  "AOR"
+ ],
+ "title": "\"...Famous Last Words...\"",
+ "tracklist": [
+  {
+   "duration": "4:47",
+   "position": "A1",
+   "title": "Crazy",
+   "type_": "track"
+  },
+  {
+   "duration": "4:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 299585,
+     "join": "",
+     "name": "Ann Wilson",
+     "resource_url": "https://api.discogs.com/artists/299585",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 276418,
+     "join": "",
+     "name": "Nancy Wilson (2)",
+     "resource_url": "https://api.discogs.com/artists/276418",
+     "role": "Backing Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Put On Your Old Brown Shoes",
+   "type_": "track"
+  },
+  {
+   "duration": "4:25",
+   "position": "A3",
+   "title": "It's Raining Again",
+   "type_": "track"
+  },
+  {
+   "duration": "5:37",
+   "position": "A4",
+   "title": "Bonnie",
+   "type_": "track"
+  },
+  {
+   "duration": "4:58",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 93909,
+     "join": "",
+     "name": "Richard Hewson",
+     "resource_url": "https://api.discogs.com/artists/93909",
+     "role": "Arranged By [String]",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Know Who You Are",
+   "type_": "track"
+  },
+  {
+   "duration": "5:12",
+   "position": "B1",
+   "title": "My Kind Of Lady",
+   "type_": "track"
+  },
+  {
+   "duration": "5:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 299585,
+     "join": "",
+     "name": "Ann Wilson",
+     "resource_url": "https://api.discogs.com/artists/299585",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 276418,
+     "join": "",
+     "name": "Nancy Wilson (2)",
+     "resource_url": "https://api.discogs.com/artists/276418",
+     "role": "Backing Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "C'est Le Bon",
+   "type_": "track"
+  },
+  {
+   "duration": "6:32",
+   "position": "B3",
+   "title": "Waiting So Long",
+   "type_": "track"
+  },
+  {
+   "duration": "6:25",
+   "extraartists": [
+    {
+     "anv": "Claire Diamant",
+     "id": 2294257,
+     "join": "",
+     "name": "Claire Diament",
+     "resource_url": "https://api.discogs.com/artists/2294257",
+     "role": "Backing Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Don't Leave Me Now",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3058365-Supertramp-Famous-Last-Words",
+ "videos": [
+  {
+   "duration": 338,
+   "title": "Bonnie",
+   "uri": "https://www.youtube.com/watch?v=4yc6Qq3Hz70"
+  },
+  {
+   "duration": 285,
+   "title": "Crazy",
+   "uri": "https://www.youtube.com/watch?v=NEQV8hN0Knc"
+  },
+  {
+   "duration": 263,
+   "title": "Put On Your Old Brown Shoes",
+   "uri": "https://www.youtube.com/watch?v=wm2GBJyw7UU"
+  },
+  {
+   "duration": 265,
+   "title": "It's Raining Again",
+   "uri": "https://www.youtube.com/watch?v=ySy1y10JIpM"
+  },
+  {
+   "duration": 300,
+   "title": "Know Who You Are",
+   "uri": "https://www.youtube.com/watch?v=N4raehDCJfw"
+  },
+  {
+   "duration": 316,
+   "title": "My Kind Of Lady",
+   "uri": "https://www.youtube.com/watch?v=-zy8kG3y4M8"
+  },
+  {
+   "duration": 333,
+   "title": "C'est Le Bon",
+   "uri": "https://www.youtube.com/watch?v=EzJ4-AM01iA"
+  },
+  {
+   "duration": 395,
+   "title": "Waiting So Long",
+   "uri": "https://www.youtube.com/watch?v=pCFCSRiIvNY"
+  },
+  {
+   "duration": 385,
+   "title": "Supertramp - Don't Leave Me Now (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=9F8KKBBKs8U"
+  }
+ ],
+ "year": 1982
+}

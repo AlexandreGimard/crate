@@ -1,0 +1,380 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 48865,
+   "join": "",
+   "name": "Kool & The Gang",
+   "resource_url": "https://api.discogs.com/artists/48865",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/yZlvJOjMa_2HcXwJcBqCug2rZRDsZs46PO95x3VHM0E/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ4ODY1/LTE2MjI5NjYxMTct/NTQ3Mi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "Album"
+   ],
+   "name": "CD",
+   "qty": "1",
+   "text": "Polygram"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 9346137,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/sU-wfaVJGcmJOt3LXnrIr0V-Ea0EjAWfcY7hgpytZWE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNDYx/MzctMTY4MDA4NTU1/NC0yMTYxLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/sU-wfaVJGcmJOt3LXnrIr0V-Ea0EjAWfcY7hgpytZWE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNDYx/MzctMTY4MDA4NTU1/NC0yMTYxLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/CV1Vxs42xdBrgUvZhWMGhgFnkOU2EJNpqHY6pccdKGM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNDYx/MzctMTY4MDA4NTU1/NC0yMTYxLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "822943-2",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  },
+  {
+   "catno": "822 943-2 M-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "© 1984 Polygram Records, Inc., USA \n℗ 1984 Polygram Records, Inc., USA \n\nMade in W.-Germany by PolyGram.\n\nSimilar version [url=https://www.discogs.com/Kool-The-Gang-Emergency/release/4400416]MADE BY PDO, GERMANY[/url],\nSimilar version [url=https://www.discogs.com/Kool-The-Gang-Emergency/release/8742906]MADE BY PMDC, GERMANY[/url].",
+ "released": "1984",
+ "styles": [
+  "Disco",
+  "Funk"
+ ],
+ "title": "Emergency",
+ "tracklist": [
+  {
+   "duration": "5:17",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 258910,
+     "join": "",
+     "name": "Clifford Adams",
+     "resource_url": "https://api.discogs.com/artists/258910",
+     "role": "Backing Vocals [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 261265,
+     "join": "",
+     "name": "George Brown",
+     "resource_url": "https://api.discogs.com/artists/261265",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "1",
+   "title": "Emergency",
+   "type_": "track"
+  },
+  {
+   "duration": "4:22",
+   "extraartists": [
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 153544,
+     "join": "",
+     "name": "Sandy Linzer",
+     "resource_url": "https://api.discogs.com/artists/153544",
+     "role": "Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "2",
+   "title": "Fresh",
+   "type_": "track"
+  },
+  {
+   "duration": "4:56",
+   "extraartists": [
+    {
+     "anv": "Kendal \"Sheep\" Stubbs",
+     "id": 520469,
+     "join": "",
+     "name": "Kendal Stubbs",
+     "resource_url": "https://api.discogs.com/artists/520469",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108893,
+     "join": "",
+     "name": "Ronald Bell",
+     "resource_url": "https://api.discogs.com/artists/108893",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "3",
+   "title": "Misled",
+   "type_": "track"
+  },
+  {
+   "duration": "4:45",
+   "extraartists": [
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108893,
+     "join": "",
+     "name": "Ronald Bell",
+     "resource_url": "https://api.discogs.com/artists/108893",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "4",
+   "title": "Cherish",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 151436,
+     "join": "",
+     "name": "Curtis Williams",
+     "resource_url": "https://api.discogs.com/artists/151436",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "5",
+   "title": "Surrender",
+   "type_": "track"
+  },
+  {
+   "duration": "5:35",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 261265,
+     "join": "",
+     "name": "George Brown",
+     "resource_url": "https://api.discogs.com/artists/261265",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "6",
+   "title": "Bad Woman",
+   "type_": "track"
+  },
+  {
+   "duration": "7:00",
+   "extraartists": [
+    {
+     "anv": "C. Williams",
+     "id": 151436,
+     "join": "",
+     "name": "Curtis Williams",
+     "resource_url": "https://api.discogs.com/artists/151436",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "7",
+   "title": "You Are The One",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9346137-Kool-The-Gang-Emergency",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Kool & The Gang - Emergency (1984) [Full Album]",
+   "uri": "https://www.youtube.com/watch?v=KF2iDvJA30U"
+  },
+  {
+   "duration": 305,
+   "title": "Kool & The Gang - Surrender (1984)",
+   "uri": "https://www.youtube.com/watch?v=9NBzgTbnIvc"
+  },
+  {
+   "duration": 250,
+   "title": "Kool & The Gang - Cherish",
+   "uri": "https://www.youtube.com/watch?v=s09LuDYX12g"
+  },
+  {
+   "duration": 231,
+   "title": "Kool & The Gang - Fresh",
+   "uri": "https://www.youtube.com/watch?v=sTJ1XwGDcA4"
+  },
+  {
+   "duration": 342,
+   "title": "Bad Woman",
+   "uri": "https://www.youtube.com/watch?v=GCVmhBOjpH4"
+  },
+  {
+   "duration": 267,
+   "title": "Fresh",
+   "uri": "https://www.youtube.com/watch?v=D5Bu8CkITtk"
+  },
+  {
+   "duration": 301,
+   "title": "Misled",
+   "uri": "https://www.youtube.com/watch?v=-o5R6LaQfa4"
+  },
+  {
+   "duration": 305,
+   "title": "Surrender",
+   "uri": "https://www.youtube.com/watch?v=RsblR5MLNuI"
+  },
+  {
+   "duration": 423,
+   "title": "You Are The One",
+   "uri": "https://www.youtube.com/watch?v=YSNK4qZjbMw"
+  }
+ ],
+ "year": 1984
+}

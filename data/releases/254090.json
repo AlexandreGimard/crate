@@ -1,0 +1,89 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 38863,
+   "join": "",
+   "name": "Aretha Franklin",
+   "resource_url": "https://api.discogs.com/artists/38863",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/skfOuVLaEBQBCqzflLQOXygt6XvHiKA8pYdSWKGUUbc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM4ODYz/LTE2NDk1MTkyNjQt/MTA3OC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 254090,
+ "images": [
+  {
+   "height": 450,
+   "resource_url": "https://i.discogs.com/bwvnNuABc4_ls--w7AKH4ixSfdOqwhcwPQRLMShEWu4/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDA5/MC0xMjE2NjE2NTQ2/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/bwvnNuABc4_ls--w7AKH4ixSfdOqwhcwPQRLMShEWu4/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDA5/MC0xMjE2NjE2NTQ2/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/YA_T_G6PEiVQoyhbC1GZo2u8r2ZgfxbGJcqEdgwJjTI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDA5/MC0xMjE2NjE2NTQ2/LmpwZWc.jpeg",
+   "width": 450
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ADP-2703",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 362,
+   "name": "Arista",
+   "resource_url": "https://api.discogs.com/labels/362",
+   "thumbnail_url": "https://i.discogs.com/LtFQ5vk9L_iX2QuscmOFE0TAcLtsQB7olAcijyQUZdA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2Mi0x/NTUwNzg3ODg4LTc0/ODguanBlZw.jpeg"
+  }
+ ],
+ "notes": "LOANED FOR PROMOTIONAL USE ONLY",
+ "released": "1994",
+ "styles": [
+  "House",
+  "Soul",
+  "Disco"
+ ],
+ "title": "Jump To It",
+ "tracklist": [
+  {
+   "duration": "11:15",
+   "position": "A",
+   "title": "Jump To It (CJ's Master Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:15",
+   "position": "B1",
+   "title": "Jump To It (Gorda Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:40",
+   "position": "B2",
+   "title": "Jump To It (Original Extended Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/254090-Aretha-Franklin-Jump-To-It",
+ "videos": [
+  {
+   "duration": 405,
+   "title": "Aretha Franklin - Jump To It (12\" Disco Version)",
+   "uri": "https://www.youtube.com/watch?v=rQBuf3ju-uo"
+  }
+ ],
+ "year": 1994
+}

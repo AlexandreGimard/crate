@@ -1,0 +1,122 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 117355,
+   "join": "",
+   "name": "Aphria",
+   "resource_url": "https://api.discogs.com/artists/117355",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 516092,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/IcNrS4D2BhKW-zCTNbWoP9LiFwxXfW3x501pY4DTf7E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNjA5/Mi0xNzc1NzY5NDQ2/LTkyMjIuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/IcNrS4D2BhKW-zCTNbWoP9LiFwxXfW3x501pY4DTf7E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNjA5/Mi0xNzc1NzY5NDQ2/LTkyMjIuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/0rNpAbF7Cx1CZVnNd7EnNYrNxHEuxUx2urzsEoN2--I/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNjA5/Mi0xNzc1NzY5NDQ2/LTkyMjIuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BET 001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 47679,
+   "name": "Betty Cann Research. Inc.",
+   "resource_url": "https://api.discogs.com/labels/47679"
+  }
+ ],
+ "notes": null,
+ "released": "1999",
+ "styles": [
+  "Garage House"
+ ],
+ "title": "I Got It",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "I Got It (Original Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Bobby & Steve",
+     "id": 21963,
+     "join": "",
+     "name": "Bobbi & Steve",
+     "resource_url": "https://api.discogs.com/artists/21963",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 59564,
+     "join": "",
+     "name": "Brian Tharme",
+     "resource_url": "https://api.discogs.com/artists/59564",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "I Got It (Bobby & Steve Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Bobby & Steve",
+     "id": 21963,
+     "join": "",
+     "name": "Bobbi & Steve",
+     "resource_url": "https://api.discogs.com/artists/21963",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 59564,
+     "join": "",
+     "name": "Brian Tharme",
+     "resource_url": "https://api.discogs.com/artists/59564",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "I Got It (Instrumental Dub Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/516092-Aphria-I-Got-It",
+ "videos": [
+  {
+   "duration": 455,
+   "title": "Aphria - I Got It",
+   "uri": "https://www.youtube.com/watch?v=08VfiXSbigg"
+  }
+ ],
+ "year": 1999
+}

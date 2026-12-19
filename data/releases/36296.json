@@ -1,0 +1,247 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 28123,
+   "join": "",
+   "name": "Umosia",
+   "resource_url": "https://api.discogs.com/artists/28123",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 36296,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/82ZZR_-omj6C9tGwmRxw2Hjl5uz9Rt9zLu435IYIu_k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mjk2/LTE2MDg4MjE0NTMt/MTQzMi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/82ZZR_-omj6C9tGwmRxw2Hjl5uz9Rt9zLu435IYIu_k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mjk2/LTE2MDg4MjE0NTMt/MTQzMi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/WKlE2BEnbnfSKGmBaI0u0JmY4H7-orfyQQDilsXF1Yw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mjk2/LTE2MDg4MjE0NTMt/MTQzMi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "NER 20053",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 251,
+   "name": "Nervous Records",
+   "resource_url": "https://api.discogs.com/labels/251",
+   "thumbnail_url": "https://i.discogs.com/V00RlxSv1WChVdN-DvTxQ5XW5bJ2u3W11rJR73t4F2Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1MS0x/MzcyNzczMTM0LTk5/MTUuanBlZw.jpeg"
+  }
+ ],
+ "notes": "℗ & © 1993 Max Entertainment, Inc. \n\nEng. and mixed [...] at Streeteville Studios.\n\nSpecial thanks to: Tony Humphries, DJ Pierre, Marshall, Terry Hunter, 4 On The Floor, Masters At Work, Frankie Feliciano, Naomi Collis, Phil Cheeseman, Alan Russel the Man, and Sarah HB of Kiss FM London.\n",
+ "released": "1993",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "Love, Don't Let Me Down",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "Forest Hill Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "5:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 131755,
+     "join": "",
+     "name": "Tom Miller",
+     "resource_url": "https://api.discogs.com/artists/131755",
+     "role": "Engineer, Mixed By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Love, Don't Let Me Down (Primal Auto Soul Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 131755,
+     "join": "",
+     "name": "Tom Miller",
+     "resource_url": "https://api.discogs.com/artists/131755",
+     "role": "Engineer, Mixed By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Love, Don't Let Me Down (Instrumental Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Battersea Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "5:35",
+   "extraartists": [
+    {
+     "anv": "Moses LaPorte",
+     "id": 63622,
+     "join": "",
+     "name": "Moise LaPorte",
+     "resource_url": "https://api.discogs.com/artists/63622",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "Moses LaPorte",
+     "id": 63622,
+     "join": "",
+     "name": "Moise LaPorte",
+     "resource_url": "https://api.discogs.com/artists/63622",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5311,
+     "join": "",
+     "name": "Wayne Gardiner",
+     "resource_url": "https://api.discogs.com/artists/5311",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5311,
+     "join": "",
+     "name": "Wayne Gardiner",
+     "resource_url": "https://api.discogs.com/artists/5311",
+     "role": "Producer [Reproduced], Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Love, Don't Let Me Down (Soft Reprise Mixdown)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:25",
+   "extraartists": [
+    {
+     "anv": "Moses LaPorte",
+     "id": 63622,
+     "join": "",
+     "name": "Moise LaPorte",
+     "resource_url": "https://api.discogs.com/artists/63622",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "Moses LaPorte",
+     "id": 63622,
+     "join": "",
+     "name": "Moise LaPorte",
+     "resource_url": "https://api.discogs.com/artists/63622",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5311,
+     "join": "",
+     "name": "Wayne Gardiner",
+     "resource_url": "https://api.discogs.com/artists/5311",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5311,
+     "join": "",
+     "name": "Wayne Gardiner",
+     "resource_url": "https://api.discogs.com/artists/5311",
+     "role": "Producer [Reproduced], Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Love, Don't Let Me Down (Soft Reprise Instr.)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:45",
+   "extraartists": [
+    {
+     "anv": "Moses LaPorte",
+     "id": 63622,
+     "join": "",
+     "name": "Moise LaPorte",
+     "resource_url": "https://api.discogs.com/artists/63622",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 28124,
+     "join": "",
+     "name": "Classic Man",
+     "resource_url": "https://api.discogs.com/artists/28124",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Love, Don't Let Me Down (A Classic Man Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/36296-Umosia-Love-Dont-Let-Me-Down",
+ "videos": [
+  {
+   "duration": 365,
+   "title": "Umosia - Love Don't Let Me Down (Prima Auto Soul Mix)",
+   "uri": "https://www.youtube.com/watch?v=DdJO3xG2nwA"
+  },
+  {
+   "duration": 267,
+   "title": "Umosia - Love Dont Let Me Down( Instrumental Dub)",
+   "uri": "https://www.youtube.com/watch?v=uLcOe6seBV8"
+  },
+  {
+   "duration": 336,
+   "title": "Umosia - Love, Don't Let Me Down (Soft Reprise Mixdown)",
+   "uri": "https://www.youtube.com/watch?v=bZ6y17qXak8"
+  },
+  {
+   "duration": 344,
+   "title": "Umosia - Love Don't Let Me Down Soft Reprise Instrumental",
+   "uri": "https://www.youtube.com/watch?v=xJoZzDeWxNU"
+  },
+  {
+   "duration": 374,
+   "title": "umosia-love don't let me down(classic man dub)-nervous records 1993",
+   "uri": "https://www.youtube.com/watch?v=feyeWCoiAwY"
+  }
+ ],
+ "year": 1993
+}

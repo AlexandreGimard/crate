@@ -1,0 +1,98 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1840339,
+   "join": "",
+   "name": "Tornado Wallace",
+   "resource_url": "https://api.discogs.com/artists/1840339",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/MH3cSr8LspHlWO5EbBOX4difE2VcFWs3UhpYARh54aU/rs:fit/g:sm/q:90/h:320/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4NDAz/MzktMTI4MzQ0NzQy/Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 8978700,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/rITv8ns0D6AM3crnB3-jElBzoXeXaDxJ0X_McnldzbU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Nzg3/MDAtMTQ3MjY0OTU0/MS0zMzIwLmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/rITv8ns0D6AM3crnB3-jElBzoXeXaDxJ0X_McnldzbU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Nzg3/MDAtMTQ3MjY0OTU0/MS0zMzIwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/IgZTue-iRJvWv-NPgGaAwCdJTSOkefY7UbCH81XmNYc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Nzg3/MDAtMTQ3MjY0OTU0/MS0zMzIwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "Second Circle 005",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 694286,
+   "name": "Second Circle",
+   "resource_url": "https://api.discogs.com/labels/694286",
+   "thumbnail_url": "https://i.discogs.com/9tjoEoxqh5VazzDqWYs-TGnb5yHN2_3Gz-CRxTjT5Ng/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY5NDI4/Ni0xNjQyMzM0MTMw/LTgxNzgucG5n.jpeg"
+  }
+ ],
+ "notes": "Side A: 33 ⅓ RPM\nSide B: 45 RPM",
+ "released": "2016",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "Tornado Wallace",
+ "tracklist": [
+  {
+   "duration": "6:33",
+   "position": "A1",
+   "title": "Falling Sun",
+   "type_": "track"
+  },
+  {
+   "duration": "4:41",
+   "position": "A2",
+   "title": "Singing Planet",
+   "type_": "track"
+  },
+  {
+   "duration": "8:15",
+   "position": "B",
+   "title": "Kakadu",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8978700-Tornado-Wallace-Tornado-Wallace",
+ "videos": [
+  {
+   "duration": 394,
+   "title": "Tornado Wallace - \"Falling Sun\" - Boiler Room Debuts",
+   "uri": "https://www.youtube.com/watch?v=uyIBBs4BTTw"
+  },
+  {
+   "duration": 281,
+   "title": "Tornado Wallace- Singing Planet",
+   "uri": "https://www.youtube.com/watch?v=GNQxH0UvfzI"
+  },
+  {
+   "duration": 485,
+   "title": "Tornado Wallace - Kakadu",
+   "uri": "https://www.youtube.com/watch?v=I7p97wqEMM8"
+  }
+ ],
+ "year": 2016
+}

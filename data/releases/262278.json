@@ -1,0 +1,222 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 156517,
+   "join": "Featuring",
+   "name": "Bass Hit Crew",
+   "resource_url": "https://api.discogs.com/artists/156517",
+   "role": "",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 62824,
+   "join": "/",
+   "name": "Diana King",
+   "resource_url": "https://api.discogs.com/artists/62824",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ttfNKkoKpJyMuGRAuZqOCtX10k7Euv_Id3oCIrGJ5Ug/rs:fit/g:sm/q:90/h:567/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYyODI0/LTE2NDk5NTY2NDEt/MTY4Mi5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 42369,
+   "join": "",
+   "name": "SNK",
+   "resource_url": "https://api.discogs.com/artists/42369",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Unofficial Release",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 262278,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/pTqcoI0H9yg3LRIeJ5m0YRtjDA8uoMMquXWeKZX8evo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjI3/OC0xMzI3NjA2NDMy/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/pTqcoI0H9yg3LRIeJ5m0YRtjDA8uoMMquXWeKZX8evo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjI3/OC0xMzI3NjA2NDMy/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/rahoOAAdSjpPI5VjMDLCWO1hn3v3WfGSixx7y217mr4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjI3/OC0xMzI3NjA2NDMy/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FR 1012",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 14546,
+   "name": "Fresh Tracks",
+   "resource_url": "https://api.discogs.com/labels/14546"
+  }
+ ],
+ "notes": "Tracklists on labels are incomplete or partially correct: track A2; B1 and B2 appear on [url=http://www.discogs.com/SNK-Samurai-Remix/release/52469]SNK - Samurai (Remix)[/url].\n",
+ "released": "1995",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "You Give Good Love / Samurai Remix",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 156517,
+     "join": "Featuring",
+     "name": "Bass Hit Crew",
+     "resource_url": "https://api.discogs.com/artists/156517",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 62824,
+     "join": "",
+     "name": "Diana King",
+     "resource_url": "https://api.discogs.com/artists/62824",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 62824,
+     "join": "",
+     "name": "Diana King",
+     "resource_url": "https://api.discogs.com/artists/62824",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "You Give Good Love",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 42369,
+     "join": "",
+     "name": "SNK",
+     "resource_url": "https://api.discogs.com/artists/42369",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Pierre",
+     "id": 2053,
+     "join": "",
+     "name": "DJ Pierre",
+     "resource_url": "https://api.discogs.com/artists/2053",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Samurai Remix (Imperial Sundance)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 42369,
+     "join": "",
+     "name": "SNK",
+     "resource_url": "https://api.discogs.com/artists/42369",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "MAW",
+     "id": 142,
+     "join": "",
+     "name": "Masters At Work",
+     "resource_url": "https://api.discogs.com/artists/142",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Samurai Remix (True Garage Spirits)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 42369,
+     "join": "",
+     "name": "SNK",
+     "resource_url": "https://api.discogs.com/artists/42369",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 8,
+     "join": "",
+     "name": "Mood II Swing",
+     "resource_url": "https://api.discogs.com/artists/8",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Samurai Remix (Summer's Gone: Winter's Here)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/262278-Bass-Hit-Crew-Featuring-Diana-King-SNK-You-Give-Good-Love-Samurai-Remix",
+ "videos": [
+  {
+   "duration": 363,
+   "title": "Shinsekai Gakkyokuzatsugidan   Summer Is Gone, Winter Is Here Mood II Swing Mix",
+   "uri": "https://www.youtube.com/watch?v=fDWRr5pHBNk"
+  },
+  {
+   "duration": 490,
+   "title": "True Garage Spirits - Masters At Work - Samurai Remix - Nite Grooves",
+   "uri": "https://www.youtube.com/watch?v=pmegGTx9ERg"
+  },
+  {
+   "duration": 574,
+   "title": "Bass Hit Crew feat. Diana King - You Give Good Love (Good Love mix)",
+   "uri": "https://www.youtube.com/watch?v=WDzREsG3biA"
+  },
+  {
+   "duration": 594,
+   "title": "Imperial Sundance - D J Pierre - Pitch mix - Samurai Remix - Nite Grooves",
+   "uri": "https://www.youtube.com/watch?v=i5KT2jZPYPQ"
+  }
+ ],
+ "year": 1995
+}

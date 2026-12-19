@@ -1,0 +1,183 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 635448,
+   "join": "",
+   "name": "Peter Matson",
+   "resource_url": "https://api.discogs.com/artists/635448",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/t4Sg0gtka4DmOK61BPh_FCDkDJqcQ5jpOa8VNn7GBY4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYzNTQ0/OC0xNTYxODEwMDQ5/LTEwMzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 13092593,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/zMGSMjhFUSNAyQUACJz62tzH71L_skSEd_Drr_JgEUw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDky/NTkzLTE1NTczMTM4/NTQtMzA0NC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/zMGSMjhFUSNAyQUACJz62tzH71L_skSEd_Drr_JgEUw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDky/NTkzLTE1NTczMTM4/NTQtMzA0NC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/jARYHkxAD8Laribudoo9cYgrR0ZikC1Ei2WoJhFsg7U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDky/NTkzLTE1NTczMTM4/NTQtMzA0NC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BJ040",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 7680,
+   "name": "Bastard Jazz Recordings",
+   "resource_url": "https://api.discogs.com/labels/7680",
+   "thumbnail_url": "https://i.discogs.com/509usHcu0jKt7svSPCJ8529ELGxk9mJlyT4Oqoq77ro/rs:fit/g:sm/q:90/h:600/w:338/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc2ODAt/MTYxMzA0MDYxMC0y/MDQ2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2019-01-00",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Short Trips EP ",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 649893,
+     "join": "",
+     "name": "Abe Seiferth",
+     "resource_url": "https://api.discogs.com/artists/649893",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "Domenica",
+     "id": 2538695,
+     "join": "",
+     "name": "Domenica Fossati",
+     "resource_url": "https://api.discogs.com/artists/2538695",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Roma Norte",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 582,
+     "join": "",
+     "name": "Jimpster",
+     "resource_url": "https://api.discogs.com/artists/582",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "Domenica",
+     "id": 2538695,
+     "join": "",
+     "name": "Domenica Fossati",
+     "resource_url": "https://api.discogs.com/artists/2538695",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Roma Norte (Jimpster Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 649893,
+     "join": "",
+     "name": "Abe Seiferth",
+     "resource_url": "https://api.discogs.com/artists/649893",
+     "role": "Mixed By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "3AM To Sete",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 635448,
+     "join": "",
+     "name": "Peter Matson",
+     "resource_url": "https://api.discogs.com/artists/635448",
+     "role": "Mixed By, Drum Machine [Roland 808], Synthesizer [SH-101], Synthesizer [Juno 106], Percussion, Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 770227,
+     "join": "",
+     "name": "Morgan Wiley",
+     "resource_url": "https://api.discogs.com/artists/770227",
+     "role": "Synth",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "126",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/13092593-Peter-Matson-Short-Trips-EP-",
+ "videos": [
+  {
+   "duration": 391,
+   "title": "Peter Matson - 3am to Sete (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=5toeWQHB-TQ"
+  },
+  {
+   "duration": 282,
+   "title": "Peter Matson - 126 (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=8uwMJYy8WV0"
+  },
+  {
+   "duration": 336,
+   "title": "Peter Matson - Roma Norte (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=E4R3w-cxQt4"
+  },
+  {
+   "duration": 405,
+   "title": "Peter Matson - Roma Norte (Jimpster Remix)",
+   "uri": "https://www.youtube.com/watch?v=xnGC3Th8axU"
+  },
+  {
+   "duration": 335,
+   "title": "Peter Matson - Roma Norte (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=IiTBB0HBOqY"
+  }
+ ],
+ "year": 2019
+}

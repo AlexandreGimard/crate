@@ -1,0 +1,121 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 257876,
+   "join": "",
+   "name": "France Gall",
+   "resource_url": "https://api.discogs.com/artists/257876",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wwUR4rYAMTrxDxqSNlfMPA63p-c2_Jf8Eh6pGgquIMA/rs:fit/g:sm/q:90/h:600/w:545/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1Nzg3/Ni0xNzM0MTQxMzgy/LTM3MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 7339680,
+ "images": [
+  {
+   "height": 480,
+   "resource_url": "https://i.discogs.com/p6i3uhw7jihwrhC2WC767Hvkjxsv4x9Zer627LHMEPw/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMzk2/ODAtMTQzOTI4MTkz/OS0xMDQwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/p6i3uhw7jihwrhC2WC767Hvkjxsv4x9Zer627LHMEPw/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMzk2/ODAtMTQzOTI4MTkz/OS0xMDQwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/j1aXa1-zepTdcjNABBTWBXXfQKe9EUUr5agRIcpYl4E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMzk2/ODAtMTQzOTI4MTkz/OS0xMDQwLmpwZWc.jpeg",
+   "width": 480
+  }
+ ],
+ "labels": [
+  {
+   "catno": "50 364",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1977",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Dancing Disco",
+ "tracklist": [
+  {
+   "duration": "5:45",
+   "position": "A1",
+   "title": "Dancing Disco\t",
+   "type_": "track"
+  },
+  {
+   "duration": "3:05",
+   "position": "A2",
+   "title": "Chanson De Maggie",
+   "type_": "track"
+  },
+  {
+   "duration": "2:10",
+   "position": "A3",
+   "title": "Une Nuit A Paris\t",
+   "type_": "track"
+  },
+  {
+   "duration": "1:45",
+   "position": "A4",
+   "title": "Quand On Est Enfant:",
+   "type_": "track"
+  },
+  {
+   "duration": "5:20",
+   "position": "B1",
+   "title": "Musique",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "position": "B2",
+   "title": "Le Meilleur De Soi-Même\t",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "position": "B3",
+   "title": "Ce Garçon Qui Danse\t:",
+   "type_": "track"
+  },
+  {
+   "duration": "2:55",
+   "position": "B4",
+   "title": "Si, Maman, Si",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7339680-France-Gall-Dancing-Disco",
+ "videos": [
+  {
+   "duration": 345,
+   "title": "France Gall \"Dancing disco\" 1977 Atlantic",
+   "uri": "https://www.youtube.com/watch?v=4q1waU-sMqo"
+  },
+  {
+   "duration": 320,
+   "title": "France Gall \"Musique\" 1977 Atlantic",
+   "uri": "https://www.youtube.com/watch?v=uPQgBaltRk8"
+  }
+ ],
+ "year": 1977
+}

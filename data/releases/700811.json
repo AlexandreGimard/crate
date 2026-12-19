@@ -1,0 +1,186 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 126301,
+   "join": "",
+   "name": "Lady Peachena",
+   "resource_url": "https://api.discogs.com/artists/126301",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/camxgcOeupclZ-aq99EU2IdslZWQ31p_Z-xywksJ3nU/rs:fit/g:sm/q:90/h:582/w:338/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNjMw/MS0xMzAwNTA3NDE4/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 700811,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/QVqgrOtnUhmks74seglhQ1F9oosLncFw04fd6TGW4F0/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMDgx/MS0xNjkwMTk5MzM0/LTI4NTguanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/QVqgrOtnUhmks74seglhQ1F9oosLncFw04fd6TGW4F0/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMDgx/MS0xNjkwMTk5MzM0/LTI4NTguanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/clFzwGvHlFYH_ADhrt54xpxgDq26SLBz6lnuI9gNGns/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMDgx/MS0xNjkwMTk5MzM0/LTI4NTguanBlZw.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "0-96801",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 9638,
+   "name": "Cotillion",
+   "resource_url": "https://api.discogs.com/labels/9638",
+   "thumbnail_url": "https://i.discogs.com/RNOYM6nVFn4A0XF-TivufnKJ2datvpFMciasOFA-BJU/rs:fit/g:sm/q:90/h:261/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk2Mzgt/MTU4NDAzMDc0NS0z/MDk3LnBuZw.jpeg"
+  }
+ ],
+ "notes": "Sum Very Peachy Music, ASCAP\nComes with a hype sticker and a company outer sleeve",
+ "released": "1986",
+ "styles": [
+  "Boogie",
+  "Gospel",
+  "House",
+  "Soul"
+ ],
+ "title": "Save Me",
+ "tracklist": [
+  {
+   "duration": "5:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 251443,
+     "join": "",
+     "name": "Jon Evans",
+     "resource_url": "https://api.discogs.com/artists/251443",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 126302,
+     "join": "",
+     "name": "George Rodriguez",
+     "resource_url": "https://api.discogs.com/artists/126302",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Save Me (Vocal/Dance Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:24",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 126302,
+     "join": "",
+     "name": "George Rodriguez",
+     "resource_url": "https://api.discogs.com/artists/126302",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "Kevin Griffiths",
+     "id": 4516952,
+     "join": "",
+     "name": "Kevin Griffith",
+     "resource_url": "https://api.discogs.com/artists/4516952",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Save Me (Dub Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 126302,
+     "join": "",
+     "name": "George Rodriguez",
+     "resource_url": "https://api.discogs.com/artists/126302",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "Kevin Griffiths",
+     "id": 4516952,
+     "join": "",
+     "name": "Kevin Griffith",
+     "resource_url": "https://api.discogs.com/artists/4516952",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Save Me (A Capella Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:38",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 126302,
+     "join": "",
+     "name": "George Rodriguez",
+     "resource_url": "https://api.discogs.com/artists/126302",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "Kevin Griffiths",
+     "id": 4516952,
+     "join": "",
+     "name": "Kevin Griffith",
+     "resource_url": "https://api.discogs.com/artists/4516952",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Save Me (A Capella With Big Bonus Beats)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/700811-Lady-Peachena-Save-Me",
+ "videos": [
+  {
+   "duration": 444,
+   "title": "Save me (Dub Version) - Lady Peachena",
+   "uri": "https://www.youtube.com/watch?v=HbOgTMT6fuY"
+  },
+  {
+   "duration": 353,
+   "title": "Lady Peachena   Save Me Vocal Dance Mix",
+   "uri": "https://www.youtube.com/watch?v=LfGepEcqkdI"
+  },
+  {
+   "duration": 295,
+   "title": "\"Save Me\" (Original)(1985) Lady Peachena",
+   "uri": "https://www.youtube.com/watch?v=XIrVib7KuuI"
+  }
+ ],
+ "year": 1986
+}

@@ -1,0 +1,109 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 622173,
+   "join": "",
+   "name": "Jason 13",
+   "resource_url": "https://api.discogs.com/artists/622173",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Maxi-Single",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Hip Hop"
+ ],
+ "id": 881892,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/KfI589i0I_iINP7SmtwI20_E7K1UauO5bc_QvK6X5qI/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MTg5/Mi0xMTcwNjY5Nzc2/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/KfI589i0I_iINP7SmtwI20_E7K1UauO5bc_QvK6X5qI/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MTg5/Mi0xMTcwNjY5Nzc2/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Q54RQ_jmHFKEY0o9nJ1eIGOwsz6FLvs2DDVKtleYZWw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MTg5/Mi0xMTcwNjY5Nzc2/LmpwZWc.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MORE 011-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 17671,
+   "name": "More Music Recordings",
+   "resource_url": "https://api.discogs.com/labels/17671",
+   "thumbnail_url": "https://i.discogs.com/-GWA7xmDs6FklkV2sXpg6zHH4sL3_SczE3lOn23OX0s/rs:fit/g:sm/q:90/h:139/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3Njcx/LTEwODUyNDAxNDgu/anBn.jpeg"
+  }
+ ],
+ "notes": "P+C 1997 MORE Music GmbH & Co. KG / MORE Music Rec.\n",
+ "released": "1997",
+ "styles": [
+  "RnB/Swing",
+  "Trance"
+ ],
+ "title": "Body & Soul",
+ "tracklist": [
+  {
+   "duration": "4:58",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 44281,
+     "join": "",
+     "name": "Chuck Mellow",
+     "resource_url": "https://api.discogs.com/artists/44281",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Body & Soul (Chuck Mellow Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:52",
+   "position": "B1",
+   "title": "Body & Soul (Video Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:46",
+   "extraartists": [
+    {
+     "anv": "IBuddha In The Chocolate Box",
+     "id": 150507,
+     "join": "",
+     "name": "Buddha In The Chocolate Box",
+     "resource_url": "https://api.discogs.com/artists/150507",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Body & Soul (IBuddha In The Chocolate Box Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/881892-Jason-13-Body-Soul",
+ "videos": [
+  {
+   "duration": 233,
+   "title": "Jason 13 - Body & Soul",
+   "uri": "https://www.youtube.com/watch?v=KD9mnkkG6Fw"
+  }
+ ],
+ "year": 1997
+}

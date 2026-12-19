@@ -1,0 +1,97 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 44581,
+   "join": "",
+   "name": "Thompson Twins",
+   "resource_url": "https://api.discogs.com/artists/44581",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/_DnoVOAFnkH94QnvnQnw1wvynnnklFuA3Bnaz1khjIc/rs:fit/g:sm/q:90/h:600/w:578/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ0NTgx/LTEzNjgxOTYxMzkt/MTcwOC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Maxi-Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 179840,
+ "images": [
+  {
+   "height": 589,
+   "resource_url": "https://i.discogs.com/xr_ZTtoMy_LmzGIpbW4sZ-ZiFuLeeexJ-Ympdd6idNg/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTg0/MC0xNTczMDM5MjUz/LTE2ODkuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/xr_ZTtoMy_LmzGIpbW4sZ-ZiFuLeeexJ-Ympdd6idNg/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTg0/MC0xNTczMDM5MjUz/LTE2ODkuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/2NrRnsRLqWiB0ln9bWmqeUwEFKMqaGElDyVO4avDzlw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTg0/MC0xNTczMDM5MjUz/LTE2ODkuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "601 942",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 362,
+   "name": "Arista",
+   "resource_url": "https://api.discogs.com/labels/362",
+   "thumbnail_url": "https://i.discogs.com/LtFQ5vk9L_iX2QuscmOFE0TAcLtsQB7olAcijyQUZdA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2Mi0x/NTUwNzg3ODg4LTc0/ODguanBlZw.jpeg"
+  }
+ ],
+ "notes": "\"Don't Mess With Doctor Dream\" Taken the forthcoming album/cassette \"[m=85876]\".\r\nAlbum: 207164. Cassette: 407164.\r\n\r\n℗ 1985 Arista Records Ltd.\r\n© 1985 Arista Records Ltd.\r\n\r\nPrinted in Western Germany by TOPAC.",
+ "released": "1985",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Don't Mess With Doctor Dream (Smackattack!)",
+ "tracklist": [
+  {
+   "duration": "6:10",
+   "position": "A",
+   "title": "Don't Mess With Doctor Dream (Smackattack!)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:06",
+   "position": "B",
+   "title": "Very Big Business",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/179840-Thompson-Twins-Dont-Mess-With-Doctor-Dream-Smackattack",
+ "videos": [
+  {
+   "duration": 228,
+   "title": "Thompson Twins - Don't Mess with Doctor Dream (Official Video) (4K Remaster)",
+   "uri": "https://www.youtube.com/watch?v=B9gdaY2GT3A"
+  },
+  {
+   "duration": 371,
+   "title": "Thompson Twins - Don't mess with doctor dream (1985 Smackattack!)",
+   "uri": "https://www.youtube.com/watch?v=tSxHYgYPeL0"
+  },
+  {
+   "duration": 306,
+   "title": "Thompson Twins - Very big business (1985)",
+   "uri": "https://www.youtube.com/watch?v=UUFIafOvOg8"
+  },
+  {
+   "duration": 382,
+   "title": "Thompson Twins - Don't mess with Dr. Dream (1985 Remix)",
+   "uri": "https://www.youtube.com/watch?v=SQCev9x9nig"
+  }
+ ],
+ "year": 1985
+}

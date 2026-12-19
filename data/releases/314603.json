@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 42288,
+   "join": "",
+   "name": "City Man",
+   "resource_url": "https://api.discogs.com/artists/42288",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Belgium",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 314603,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/7f8Bx5ZElbqqH43fM6vAItm7GRbHjIhGRv6gWJYc57o/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDYw/My0xMjMyOTYzNDk5/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/7f8Bx5ZElbqqH43fM6vAItm7GRbHjIhGRv6gWJYc57o/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDYw/My0xMjMyOTYzNDk5/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/_eY2TJIYDPu04BIM6xfh9aTNNnfaKRFcZy1VYpl84es/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDYw/My0xMjMyOTYzNDk5/LmpwZWc.jpeg",
+   "width": 589
+  }
+ ],
+ "labels": [
+  {
+   "catno": "USA 1160",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5275,
+   "name": "USA Import Music",
+   "resource_url": "https://api.discogs.com/labels/5275",
+   "thumbnail_url": "https://i.discogs.com/kG2jIrSdwHwQm8i0U85d-flYRNacX_PNADaIZvoRiGo/rs:fit/g:sm/q:90/h:579/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUyNzUt/MTQ4NDY4NDQ4MC0y/Nzc4LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1995",
+ "styles": [
+  "Techno",
+  "Acid"
+ ],
+ "title": "High Line / I Feel Good",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "High Line",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "I Feel Good",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/314603-City-Man-High-Line-I-Feel-Good",
+ "videos": [
+  {
+   "duration": 378,
+   "title": "City Man - I Feel Good (Acid Trance 1995)",
+   "uri": "https://www.youtube.com/watch?v=_UzqNr0BSUI"
+  },
+  {
+   "duration": 397,
+   "title": "City Man - Highline (Techno 1995)",
+   "uri": "https://www.youtube.com/watch?v=czA8OetC_us"
+  }
+ ],
+ "year": 1995
+}

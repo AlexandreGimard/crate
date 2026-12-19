@@ -1,0 +1,236 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 79827,
+   "join": "",
+   "name": "John Frusciante",
+   "resource_url": "https://api.discogs.com/artists/79827",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/_SaUUXYgakgzu-uwUileDZ8nBy6C0HTye493uYdCzJc/rs:fit/g:sm/q:90/h:430/w:388/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc5ODI3/LTE1MTI4MTQ5ODct/OTQwNC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": null,
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "45 RPM",
+    "Album",
+    "Reissue",
+    "Unofficial Release",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock"
+ ],
+ "id": 22788662,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/Mwl25QUDdRKyOiDgaGfvmmu0R4dktF0vTnrX-IONHdo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzg4/NjYyLTE2ODU2NDk3/MTctNDM4Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Mwl25QUDdRKyOiDgaGfvmmu0R4dktF0vTnrX-IONHdo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzg4/NjYyLTE2ODU2NDk3/MTctNDM4Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Mm0XRzZP_SIdmjPGJWtI6fnhRwuBZ1J9DeZ9f_6n3oM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzg4/NjYyLTE2ODU2NDk3/MTctNDM4Ny5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TSUN105LP",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2863799,
+   "name": "Twelve Suns (2)",
+   "resource_url": "https://api.discogs.com/labels/2863799"
+  }
+ ],
+ "notes": "No Insert",
+ "released": "2022",
+ "styles": [
+  "Experimental",
+  "Art Rock",
+  "New Wave",
+  "Synth-pop",
+  "Psychedelic Rock",
+  "Lo-Fi"
+ ],
+ "title": "To Record Only Water For Ten Days",
+ "tracklist": [
+  {
+   "duration": "3:36",
+   "position": "A1",
+   "title": "Going Inside",
+   "type_": "track"
+  },
+  {
+   "duration": "1:52",
+   "position": "A2",
+   "title": "Someone's",
+   "type_": "track"
+  },
+  {
+   "duration": "4:13",
+   "position": "A3",
+   "title": "The First Season",
+   "type_": "track"
+  },
+  {
+   "duration": "1:59",
+   "position": "A4",
+   "title": "Wind Up Space",
+   "type_": "track"
+  },
+  {
+   "duration": "4:09",
+   "position": "B1",
+   "title": "Away & Anywhere",
+   "type_": "track"
+  },
+  {
+   "duration": "3:57",
+   "position": "B2",
+   "title": "Remain",
+   "type_": "track"
+  },
+  {
+   "duration": "2:10",
+   "position": "B3",
+   "title": "Fallout",
+   "type_": "track"
+  },
+  {
+   "duration": "1:11",
+   "position": "B4",
+   "title": "Ramparts",
+   "type_": "track"
+  },
+  {
+   "duration": "3:32",
+   "position": "C1",
+   "title": "With No One",
+   "type_": "track"
+  },
+  {
+   "duration": "2:41",
+   "position": "C2",
+   "title": "Murderers",
+   "type_": "track"
+  },
+  {
+   "duration": "2:21",
+   "position": "C3",
+   "title": "Invisible Movement",
+   "type_": "track"
+  },
+  {
+   "duration": "1:46",
+   "position": "C4",
+   "title": "Representing",
+   "type_": "track"
+  },
+  {
+   "duration": "2:13",
+   "position": "D1",
+   "title": "In Rime",
+   "type_": "track"
+  },
+  {
+   "duration": "3:03",
+   "position": "D2",
+   "title": "Saturation",
+   "type_": "track"
+  },
+  {
+   "duration": "3:20",
+   "position": "D3",
+   "title": "Moments Have You",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/22788662-John-Frusciante-To-Record-Only-Water-For-Ten-Days",
+ "videos": [
+  {
+   "duration": 216,
+   "title": "Going Inside",
+   "uri": "https://www.youtube.com/watch?v=xDkBcvPkZVI"
+  },
+  {
+   "duration": 114,
+   "title": "Someone's",
+   "uri": "https://www.youtube.com/watch?v=u6xHicxtevY"
+  },
+  {
+   "duration": 254,
+   "title": "The First Season",
+   "uri": "https://www.youtube.com/watch?v=CYwSW1eS8Uo"
+  },
+  {
+   "duration": 119,
+   "title": "Wind up Space",
+   "uri": "https://www.youtube.com/watch?v=9kvO5ilpgjg"
+  },
+  {
+   "duration": 246,
+   "title": "Away & Anywhere",
+   "uri": "https://www.youtube.com/watch?v=Ax7lPIzI8hs"
+  },
+  {
+   "duration": 237,
+   "title": "Remain",
+   "uri": "https://www.youtube.com/watch?v=F4J_sgvihZQ"
+  },
+  {
+   "duration": 131,
+   "title": "Fallout",
+   "uri": "https://www.youtube.com/watch?v=eYyAsBZ3eW4"
+  },
+  {
+   "duration": 71,
+   "title": "Ramparts",
+   "uri": "https://www.youtube.com/watch?v=S4nXL81S_oY"
+  },
+  {
+   "duration": 212,
+   "title": "With No One",
+   "uri": "https://www.youtube.com/watch?v=xXDZT3x-eWI"
+  },
+  {
+   "duration": 161,
+   "title": "Murderers",
+   "uri": "https://www.youtube.com/watch?v=w8JcXrATdeI"
+  },
+  {
+   "duration": 141,
+   "title": "Invisible Movement",
+   "uri": "https://www.youtube.com/watch?v=UILH5ArHfOM"
+  },
+  {
+   "duration": 105,
+   "title": "Representing",
+   "uri": "https://www.youtube.com/watch?v=_ZeS5Wr4tMg"
+  },
+  {
+   "duration": 133,
+   "title": "In Rime",
+   "uri": "https://www.youtube.com/watch?v=Z3C0DMDNkqM"
+  },
+  {
+   "duration": 181,
+   "title": "Saturation",
+   "uri": "https://www.youtube.com/watch?v=MwL_6PCbRUQ"
+  },
+  {
+   "duration": 210,
+   "title": "Moments Have You",
+   "uri": "https://www.youtube.com/watch?v=6KQBpRG5MtY"
+  }
+ ],
+ "year": 2022
+}

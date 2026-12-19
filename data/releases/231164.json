@@ -1,0 +1,168 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 66253,
+   "join": "",
+   "name": "Spandau Ballet",
+   "resource_url": "https://api.discogs.com/artists/66253",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ghisURD5IjHNk3y90DGFaGvSg4pOrs-nideAR9b5Bog/rs:fit/g:sm/q:90/h:600/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY2MjUz/LTE2MDY5NjcxMzEt/MjA4OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 231164,
+ "images": [
+  {
+   "height": 586,
+   "resource_url": "https://i.discogs.com/HOeAisw2Mh54Tcl70xrk6ydqLDFil_087DaH-G3QwLE/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTE2/NC0xMTUyNDY1OTY1/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/HOeAisw2Mh54Tcl70xrk6ydqLDFil_087DaH-G3QwLE/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTE2/NC0xMTUyNDY1OTY1/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/3lB7Cr6KqinXNZoUbSEII8KCoYgI73bNedltDsK6slQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTE2/NC0xMTUyNDY1OTY1/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "205 297",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3198,
+   "name": "Chrysalis",
+   "resource_url": "https://api.discogs.com/labels/3198",
+   "thumbnail_url": "https://i.discogs.com/4R9zV_8WYdi_hDTzFDEooGSsS0H_A0-g_2JpPMuInA0/rs:fit/g:sm/q:90/h:600/w:495/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxOTgt/MTYzOTI2NzA5NS0y/MTA1LmpwZWc.jpeg"
+  },
+  {
+   "catno": "205 297-320",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3198,
+   "name": "Chrysalis",
+   "resource_url": "https://api.discogs.com/labels/3198",
+   "thumbnail_url": "https://i.discogs.com/4R9zV_8WYdi_hDTzFDEooGSsS0H_A0-g_2JpPMuInA0/rs:fit/g:sm/q:90/h:600/w:495/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxOTgt/MTYzOTI2NzA5NS0y/MTA1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "This release comes in different versions \n- GEMA / STEMRA version, no France and Germany numbers on back-sleeve. (This Release)\n-[url=http://www.discogs.com/release/2388070] GEMA STEMRA BIEM[/url] (non-boxed) version, with the additional numbers on back-sleeve.\n-[url=http://www.discogs.com/release/4138553] GEMA STEMRA BIEM[/url] (in box) version, with the additional numbers on back-sleeve.\n\nAriola-Eurodisc GmbH, München\n\nMade in Germany\n",
+ "released": "1983",
+ "styles": [
+  "Funk",
+  "Soul",
+  "Ballad"
+ ],
+ "title": "True",
+ "tracklist": [
+  {
+   "duration": "3:30",
+   "position": "A1",
+   "title": "Pleasure",
+   "type_": "track"
+  },
+  {
+   "duration": "3:37",
+   "position": "A2",
+   "title": "Communication",
+   "type_": "track"
+  },
+  {
+   "duration": "5:10",
+   "position": "A3",
+   "title": "Code Of Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:49",
+   "position": "A4",
+   "title": "Gold",
+   "type_": "track"
+  },
+  {
+   "duration": "3:33",
+   "position": "B1",
+   "title": "Lifeline",
+   "type_": "track"
+  },
+  {
+   "duration": "4:24",
+   "position": "B2",
+   "title": "Heaven Is A Secret",
+   "type_": "track"
+  },
+  {
+   "duration": "4:04",
+   "position": "B3",
+   "title": "Foundation",
+   "type_": "track"
+  },
+  {
+   "duration": "6:30",
+   "position": "B4",
+   "title": "True",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/231164-Spandau-Ballet-True",
+ "videos": [
+  {
+   "duration": 391,
+   "title": "True | Spandau Ballet | 1983 Chrysalis LP",
+   "uri": "https://www.youtube.com/watch?v=oT8471yIEj8"
+  },
+  {
+   "duration": 394,
+   "title": "True (2003 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=sWBueqYA2Es"
+  },
+  {
+   "duration": 267,
+   "title": "Heaven Is a Secret (2003 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=4KTZgoyzhY4"
+  },
+  {
+   "duration": 312,
+   "title": "Code of Love (2003 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=poPVQ6Ztq8c"
+  },
+  {
+   "duration": 215,
+   "title": "Pleasure (2003 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=gI-UNoK-jeM"
+  },
+  {
+   "duration": 317,
+   "title": "Spandau Ballet - True",
+   "uri": "https://www.youtube.com/watch?v=AR8D2yqgQ1U"
+  },
+  {
+   "duration": 247,
+   "title": "Foundation (2003 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=7SnZ3yaS0bg"
+  },
+  {
+   "duration": 221,
+   "title": "Communication (2003 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=fWM6kDbxT9g"
+  },
+  {
+   "duration": 232,
+   "title": "Spandau Ballet - Gold (HD Remastered)",
+   "uri": "https://www.youtube.com/watch?v=ntG50eXbBtc"
+  }
+ ],
+ "year": 1983
+}

@@ -1,0 +1,435 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 29815,
+   "join": "",
+   "name": "Steve Miller Band",
+   "resource_url": "https://api.discogs.com/artists/29815",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/LBWy2VzDBR-tzhGdkm-uFZrtm_ZclthLFPp71GTVTfk/rs:fit/g:sm/q:90/h:474/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5ODE1/LTE0MzUzMjk5OTgt/Mzc0Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 2085432,
+ "images": [
+  {
+   "height": 590,
+   "resource_url": "https://i.discogs.com/QskhSKyepu9cza7jXDA_SNiq2tURXCgjhLLYUIlQ-go/rs:fit/g:sm/q:90/h:590/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODU0/MzItMTM1NDY0MTgy/My0yMjM3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/QskhSKyepu9cza7jXDA_SNiq2tURXCgjhLLYUIlQ-go/rs:fit/g:sm/q:90/h:590/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODU0/MzItMTM1NDY0MTgy/My0yMjM3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Ufu3iY3LAzxI97KD-IbFKUUWBbaGxXBagL255JecCmo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODU0/MzItMTM1NDY0MTgy/My0yMjM3LmpwZWc.jpeg",
+   "width": 590
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6303 926",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  },
+  {
+   "catno": "6303 926 A",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Back cover cat#  6303 926 A.\n\n",
+ "released": "1977",
+ "styles": [
+  "Pop Rock",
+  "Classic Rock"
+ ],
+ "title": "Book Of Dreams",
+ "tracklist": [
+  {
+   "duration": "1:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 58862,
+     "join": "",
+     "name": "Steve Miller",
+     "resource_url": "https://api.discogs.com/artists/58862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Threshold",
+   "type_": "track"
+  },
+  {
+   "duration": "4:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 274864,
+     "join": "",
+     "name": "Paul Pena",
+     "resource_url": "https://api.discogs.com/artists/274864",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Jet Airliner",
+   "type_": "track"
+  },
+  {
+   "duration": "3:10",
+   "extraartists": [
+    {
+     "anv": "Bob Globb",
+     "id": 260499,
+     "join": "",
+     "name": "Bob Glaub",
+     "resource_url": "https://api.discogs.com/artists/260499",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 271643,
+     "join": "",
+     "name": "Norton Buffalo",
+     "resource_url": "https://api.discogs.com/artists/271643",
+     "role": "Harmonica",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 58862,
+     "join": "",
+     "name": "Steve Miller",
+     "resource_url": "https://api.discogs.com/artists/58862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Winter Time",
+   "type_": "track"
+  },
+  {
+   "duration": "3:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 732497,
+     "join": "",
+     "name": "Chris McCarty",
+     "resource_url": "https://api.discogs.com/artists/732497",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 58862,
+     "join": "",
+     "name": "Steve Miller",
+     "resource_url": "https://api.discogs.com/artists/58862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Swingtown",
+   "type_": "track"
+  },
+  {
+   "duration": "2:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 58862,
+     "join": "",
+     "name": "Steve Miller",
+     "resource_url": "https://api.discogs.com/artists/58862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "True Fine Love",
+   "type_": "track"
+  },
+  {
+   "duration": "3:38",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 58862,
+     "join": "",
+     "name": "Steve Miller",
+     "resource_url": "https://api.discogs.com/artists/58862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Wish Upon A Star",
+   "type_": "track"
+  },
+  {
+   "duration": "3:06",
+   "extraartists": [
+    {
+     "anv": "Greg Douglas",
+     "id": 481378,
+     "join": "",
+     "name": "Greg Douglass",
+     "resource_url": "https://api.discogs.com/artists/481378",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 402537,
+     "join": "",
+     "name": "Lonnie Turner",
+     "resource_url": "https://api.discogs.com/artists/402537",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Jungle Love",
+   "type_": "track"
+  },
+  {
+   "duration": "0:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 58862,
+     "join": "",
+     "name": "Steve Miller",
+     "resource_url": "https://api.discogs.com/artists/58862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Electro Lux Imbroglio",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 426558,
+     "join": "",
+     "name": "Curley Cooke",
+     "resource_url": "https://api.discogs.com/artists/426558",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Charles Calimise",
+     "id": 426559,
+     "join": "",
+     "name": "Charles Calamise",
+     "resource_url": "https://api.discogs.com/artists/426559",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 426556,
+     "join": "",
+     "name": "Kenny Johnson",
+     "resource_url": "https://api.discogs.com/artists/426556",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 432844,
+     "join": "",
+     "name": "Les Dudek",
+     "resource_url": "https://api.discogs.com/artists/432844",
+     "role": "Guitar, Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Jachym Young",
+     "id": 426557,
+     "join": "",
+     "name": "Joachim Young",
+     "resource_url": "https://api.discogs.com/artists/426557",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 426558,
+     "join": "",
+     "name": "Curley Cooke",
+     "resource_url": "https://api.discogs.com/artists/426558",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Sacrifice",
+   "type_": "track"
+  },
+  {
+   "duration": "3:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 271643,
+     "join": "",
+     "name": "Norton Buffalo",
+     "resource_url": "https://api.discogs.com/artists/271643",
+     "role": "Harmonica",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 511828,
+     "join": "",
+     "name": "David Denny",
+     "resource_url": "https://api.discogs.com/artists/511828",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "The Stake",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 941291,
+     "join": "",
+     "name": "Bobby Winkelman",
+     "resource_url": "https://api.discogs.com/artists/941291",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2765473,
+     "join": "",
+     "name": "Joseph M. Cooper",
+     "resource_url": "https://api.discogs.com/artists/2765473",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "My Own Space",
+   "type_": "track"
+  },
+  {
+   "duration": "2:31",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 58862,
+     "join": "",
+     "name": "Steve Miller",
+     "resource_url": "https://api.discogs.com/artists/58862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "Babes In The Wood",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2085432-Steve-Miller-Band-Book-Of-Dreams",
+ "videos": [
+  {
+   "duration": 67,
+   "title": "Threshold",
+   "uri": "https://www.youtube.com/watch?v=68vOu7hpZ98"
+  },
+  {
+   "duration": 266,
+   "title": "Jet Airliner",
+   "uri": "https://www.youtube.com/watch?v=JHa1hiFYbFQ"
+  },
+  {
+   "duration": 193,
+   "title": "Winter Time",
+   "uri": "https://www.youtube.com/watch?v=HUv7pXgZ9NA"
+  },
+  {
+   "duration": 237,
+   "title": "Swingtown",
+   "uri": "https://www.youtube.com/watch?v=6Wg0Y8EkNKI"
+  },
+  {
+   "duration": 160,
+   "title": "True Fine Love",
+   "uri": "https://www.youtube.com/watch?v=_jRnorE5vxg"
+  },
+  {
+   "duration": 220,
+   "title": "Wish Upon A Star",
+   "uri": "https://www.youtube.com/watch?v=opAy3vUG2gA"
+  },
+  {
+   "duration": 188,
+   "title": "Jungle Love",
+   "uri": "https://www.youtube.com/watch?v=qGnCyMc_X-4"
+  },
+  {
+   "duration": 58,
+   "title": "Electro Lux Imbroglio",
+   "uri": "https://www.youtube.com/watch?v=5vYYDb2LlRk"
+  },
+  {
+   "duration": 321,
+   "title": "Sacrifice",
+   "uri": "https://www.youtube.com/watch?v=pTV6-Wcv_zo"
+  },
+  {
+   "duration": 239,
+   "title": "The Stake",
+   "uri": "https://www.youtube.com/watch?v=EFOjLc6vjas"
+  },
+  {
+   "duration": 185,
+   "title": "My Own Space",
+   "uri": "https://www.youtube.com/watch?v=0mSSpDZ8tkk"
+  },
+  {
+   "duration": 153,
+   "title": "Babes In The Wood",
+   "uri": "https://www.youtube.com/watch?v=j8eh93CoJpY"
+  }
+ ],
+ "year": 1977
+}

@@ -1,0 +1,107 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 185,
+   "join": "",
+   "name": "J.T. Donaldson",
+   "resource_url": "https://api.discogs.com/artists/185",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/H2UvQc9mREJD2eDLSC4HhB2AjI9qHgZ9KEEqnQH5ryc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4NS0x/NjQ5NzA4Mzg2LTE0/NDkuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 15099,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/_F1DwGmKC8AzTroZQmlLYSJt0IqQiznUA6gzeRgw5wA/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDk5/LTE1NzkzNjc1NjQt/ODk5MC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_F1DwGmKC8AzTroZQmlLYSJt0IqQiznUA6gzeRgw5wA/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDk5/LTE1NzkzNjc1NjQt/ODk5MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/rWJmKKzBuMtXLwfEKAjwu8IpOdlXAlY94nGmD1MHyMY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDk5/LTE1NzkzNjc1NjQt/ODk5MC5qcGVn.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AER006",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2248,
+   "name": "Aesoteric Records",
+   "resource_url": "https://api.discogs.com/labels/2248",
+   "thumbnail_url": "https://i.discogs.com/BGVQpvoITLl43JQ04ekMsYdiekHthfFRa3dmFZoU9Cg/rs:fit/g:sm/q:90/h:545/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyNDgt/MTc2NTgzMjIwNi02/MTA1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2001-00-00",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "Blueprints EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Stepper's Delight",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Half Past Three",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Never Be The Same",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "A Little Off Kilter",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/15099-JT-Donaldson-Blueprints-EP",
+ "videos": [
+  {
+   "duration": 444,
+   "title": "J.T. Donaldson - Never Be The Same",
+   "uri": "https://www.youtube.com/watch?v=cXlGPvjzEv4"
+  },
+  {
+   "duration": 400,
+   "title": "J.T. Donaldson - A Little Off Kilter",
+   "uri": "https://www.youtube.com/watch?v=m__mzi7jR4A"
+  },
+  {
+   "duration": 359,
+   "title": "J.T. Donaldson - Half Past Three",
+   "uri": "https://www.youtube.com/watch?v=hyUMmRRzXGE"
+  },
+  {
+   "duration": 518,
+   "title": "J.T. Donaldson - Stepper's Delight",
+   "uri": "https://www.youtube.com/watch?v=roknZutK_cQ"
+  }
+ ],
+ "year": 2001
+}

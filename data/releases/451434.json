@@ -1,0 +1,186 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 97664,
+   "join": "",
+   "name": "Bee Gees",
+   "resource_url": "https://api.discogs.com/artists/97664",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/xvyoCUTm_iLzUa3SbgWIWBvKFuT2Amywgd0ssRaf6LU/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk3NjY0/LTE2NjUxNjMyMTkt/NDk2NC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "PRC Compton Press, Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 451434,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/zMswa_wcryixtIbawuSgFVuMBk4AloK9eO3Si6WS-H4/rs:fit/g:sm/q:90/h:598/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTQz/NC0xMjcxMTcxNzQw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/zMswa_wcryixtIbawuSgFVuMBk4AloK9eO3Si6WS-H4/rs:fit/g:sm/q:90/h:598/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTQz/NC0xMjcxMTcxNzQw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/T_gTPj2M68rXtIPmvtXtwnRhP3tL1xiQqKyqcdGt7fc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTQz/NC0xMjcxMTcxNzQw/LmpwZWc.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RS-1-3041",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5811,
+   "name": "RSO",
+   "resource_url": "https://api.discogs.com/labels/5811",
+   "thumbnail_url": "https://i.discogs.com/emEe66Gp2XvOoHl6oPc_oLLCfpaBG0sJj0YfBdpXZgM/rs:fit/g:sm/q:90/h:357/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU4MTEt/MTQ3NzA0Njg2OC0y/MTU0LnBuZw.jpeg"
+  }
+ ],
+ "notes": "Original copies came in a gatefold cover with inner photo sleeve with band members.\n\nRecorded March - November 1978 at Criteria Recording Studios, Miami.\nMastered at Sterling Sound, New York.\nStrings recorded at Sound Mixers Studio, New York.\n\nAll titles written by Barry, Robin & Maurice Gibb and published by Stigwood Music, Inc. (Unichappell Music, Admin.) (BMI)\nexcept A2 published by Music for UNICEF (BMI)\n\nTrack A2 ℗1978 RSO Records, Inc.\n© ℗1979 RSO Records, Inc.\nManufactured and marketed by RSO Records, Inc.\nDistributed by Polygram Distribution, Inc.",
+ "released": "1979-01-24",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Spirits Having Flown",
+ "tracklist": [
+  {
+   "duration": "5:00",
+   "position": "A1",
+   "title": "Tragedy",
+   "type_": "track"
+  },
+  {
+   "duration": "4:54",
+   "position": "A2",
+   "title": "Too Much Heaven",
+   "type_": "track"
+  },
+  {
+   "duration": "4:08",
+   "position": "A3",
+   "title": "Love You Inside Out",
+   "type_": "track"
+  },
+  {
+   "duration": "4:04",
+   "position": "A4",
+   "title": "Reaching Out",
+   "type_": "track"
+  },
+  {
+   "duration": "5:17",
+   "position": "A5",
+   "title": "Spirits (Having Flown)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:11",
+   "position": "B1",
+   "title": "Search, Find",
+   "type_": "track"
+  },
+  {
+   "duration": "6:37",
+   "position": "B2",
+   "title": "Stop (Think Again)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:18",
+   "position": "B3",
+   "title": "Living Together",
+   "type_": "track"
+  },
+  {
+   "duration": "3:53",
+   "position": "B4",
+   "title": "I'm Satisfied",
+   "type_": "track"
+  },
+  {
+   "duration": "2:25",
+   "position": "B5",
+   "title": "Until",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/451434-Bee-Gees-Spirits-Having-Flown",
+ "videos": [
+  {
+   "duration": 240,
+   "title": "Bee Gees - How Deep Is Your Love (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=XpqqjU7u5Yc"
+  },
+  {
+   "duration": 236,
+   "title": "I'm Satisfied",
+   "uri": "https://www.youtube.com/watch?v=_m7kD5MoT50"
+  },
+  {
+   "duration": 0,
+   "title": "Spirits [Having Flown] [Full Album] | Bee Gees 🔴",
+   "uri": "https://www.youtube.com/watch?v=6bJ_fJFaA6E"
+  },
+  {
+   "duration": 304,
+   "title": "Tragedy",
+   "uri": "https://www.youtube.com/watch?v=WFd-Yk73U_o"
+  },
+  {
+   "duration": 296,
+   "title": "Too Much Heaven",
+   "uri": "https://www.youtube.com/watch?v=gdqVP35IQqQ"
+  },
+  {
+   "duration": 251,
+   "title": "Love You Inside Out",
+   "uri": "https://www.youtube.com/watch?v=W4Rw2CnX43I"
+  },
+  {
+   "duration": 247,
+   "title": "Reaching Out",
+   "uri": "https://www.youtube.com/watch?v=vfHUS5Mf00Q"
+  },
+  {
+   "duration": 320,
+   "title": "Spirits (Having Flown)",
+   "uri": "https://www.youtube.com/watch?v=w3nWSYILvdQ"
+  },
+  {
+   "duration": 254,
+   "title": "Search, Find",
+   "uri": "https://www.youtube.com/watch?v=iuByDuwdN0c"
+  },
+  {
+   "duration": 401,
+   "title": "Stop (Think Again)",
+   "uri": "https://www.youtube.com/watch?v=uxfd6uQZnS8"
+  },
+  {
+   "duration": 263,
+   "title": "Living Together",
+   "uri": "https://www.youtube.com/watch?v=1U9noJETLU0"
+  },
+  {
+   "duration": 148,
+   "title": "Until",
+   "uri": "https://www.youtube.com/watch?v=SX9xHN23Ru8"
+  }
+ ],
+ "year": 1979
+}

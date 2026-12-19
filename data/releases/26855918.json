@@ -1,0 +1,104 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10632502,
+   "join": "",
+   "name": "Wrekin Havoc",
+   "resource_url": "https://api.discogs.com/artists/10632502",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 26855918,
+ "images": [],
+ "labels": [
+  {
+   "catno": "WH003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2583436,
+   "name": "Wrekin Havoc",
+   "resource_url": "https://api.discogs.com/labels/2583436",
+   "thumbnail_url": "https://i.discogs.com/14kbRAOBOxCjvJbXSLCN0C6dCrIg0Z-o3aXVOKzwbTo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1ODM0/MzYtMTY0MjU0OTcw/OS01Njk0LnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2023",
+ "styles": [
+  "Balearic",
+  "Nu-Disco",
+  "Disco",
+  "House"
+ ],
+ "title": "Name Changer EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Double Deb",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Boon Rocks",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Kool Keith",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Splash Gordon",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/26855918-Wrekin-Havoc-Name-Changer-EP",
+ "videos": [
+  {
+   "duration": 367,
+   "title": "Wrekin Havoc - Splash Gordon",
+   "uri": "https://www.youtube.com/watch?v=mnqnRSRVUVo"
+  },
+  {
+   "duration": 480,
+   "title": "Wrekin Havoc - Double Deb",
+   "uri": "https://www.youtube.com/watch?v=JsUY4Tg-T5Y"
+  },
+  {
+   "duration": 405,
+   "title": "Wrekin Havoc - Kool Keith",
+   "uri": "https://www.youtube.com/watch?v=TXCIv8BNEIk"
+  },
+  {
+   "duration": 389,
+   "title": "Wrekin Havoc - Boon Rocks",
+   "uri": "https://www.youtube.com/watch?v=HlmxLZaaVKU"
+  },
+  {
+   "duration": 367,
+   "title": "Wrekin Havoc - Splash Gordon",
+   "uri": "https://www.youtube.com/watch?v=GUMMRanhJnM"
+  }
+ ],
+ "year": 2023
+}

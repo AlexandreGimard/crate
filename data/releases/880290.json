@@ -1,0 +1,161 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 251517,
+   "join": "",
+   "name": "Supertramp",
+   "resource_url": "https://api.discogs.com/artists/251517",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wm1xagaMNDgCFdW3NYDspY83UEIzHc5v67REqUh3Yus/rs:fit/g:sm/q:90/h:360/w:508/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1MTUx/Ny0xMzU0NTA3MDUw/LTU5MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 880290,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/0ayehKirUADn5riMcNQoi6PUWsS6-8FPBuCQL9xP4_A/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MDI5/MC0xNDgzMzk3NDM3/LTI2MzguanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/0ayehKirUADn5riMcNQoi6PUWsS6-8FPBuCQL9xP4_A/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MDI5/MC0xNDgzMzk3NDM3/LTI2MzguanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/nnEWAPPOqo6dkQkjAhOio7EBrjjdfl3JkthJKfzB4r0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MDI5/MC0xNDgzMzk3NDM3/LTI2MzguanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "A&M 985008",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": "To Sam\nRecorded at Trident, Ramport Studios and Scorpio Sound, London between February and June, 1974.\n℗ 1974\n\nCame with 12\"x12\" lyrics insert.\n\nMade in France",
+ "released": "1974",
+ "styles": [
+  "Pop Rock"
+ ],
+ "title": "Crime Of The Century",
+ "tracklist": [
+  {
+   "duration": "5:35",
+   "position": "A1",
+   "title": "School",
+   "type_": "track"
+  },
+  {
+   "duration": "4:26",
+   "position": "A2",
+   "title": "Bloody Well Right",
+   "type_": "track"
+  },
+  {
+   "duration": "6:52",
+   "position": "A3",
+   "title": "Hide In Your Shell",
+   "type_": "track"
+  },
+  {
+   "duration": "6:30",
+   "position": "A4",
+   "title": "Asylum",
+   "type_": "track"
+  },
+  {
+   "duration": "3:33",
+   "position": "B1",
+   "title": "Dreamer",
+   "type_": "track"
+  },
+  {
+   "duration": "7:18",
+   "position": "B2",
+   "title": "Rudy",
+   "type_": "track"
+  },
+  {
+   "duration": "4:01",
+   "position": "B3",
+   "title": "If Everyone Was Listening",
+   "type_": "track"
+  },
+  {
+   "duration": "5:30",
+   "position": "B4",
+   "title": "Crime Of The Century",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/880290-Supertramp-Crime-Of-The-Century",
+ "videos": [
+  {
+   "duration": 335,
+   "title": "Supertramp - School (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=JgJRM_8GWHg"
+  },
+  {
+   "duration": 272,
+   "title": "Supertramp - Bloody Well Right (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=4Hydi04OYC0"
+  },
+  {
+   "duration": 213,
+   "title": "Supertramp - Dreamer (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=fW-lYTNW-P0"
+  },
+  {
+   "duration": 409,
+   "title": "Supertramp - Hide In Your Shell (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=J3_UPuNxx74"
+  },
+  {
+   "duration": 212,
+   "title": "Supertramp - Dreamer",
+   "uri": "https://www.youtube.com/watch?v=B885n08hOmw"
+  },
+  {
+   "duration": 409,
+   "title": "Supertramp - Asylum (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=OHUF6dAudOg"
+  },
+  {
+   "duration": 440,
+   "title": "Supertramp - Rudy (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=gIIJ7LXrDeg"
+  },
+  {
+   "duration": 246,
+   "title": "Supertramp - If Everyone Was Listening (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=-KQ8iqGpwHY"
+  },
+  {
+   "duration": 333,
+   "title": "Supertramp - Crime Of The Century (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=S_VhxdfKE9A"
+  },
+  {
+   "duration": 210,
+   "title": "Dreamer  - Supertramp - with lyrics",
+   "uri": "https://www.youtube.com/watch?v=SD1MJRXnZfE"
+  }
+ ],
+ "year": 1974
+}

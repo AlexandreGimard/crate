@@ -1,0 +1,138 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 106085,
+   "join": "",
+   "name": "Arpeggio (2)",
+   "resource_url": "https://api.discogs.com/artists/106085",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/r8H5n79tkoIgUC7VyFXrAUuSZgCdZ6nUwbuSz-XL_YU/rs:fit/g:sm/q:90/h:132/w:196/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNjA4/NS0xMTE1OTk2MDc5/LmpwZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "26"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 13690320,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/H0BdrFLYJMzhgVaAELPO431nzmuZdP2b-2cIFWb5fyY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjkw/MzIwLTE1NTkwODgw/MTItMzg3Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/H0BdrFLYJMzhgVaAELPO431nzmuZdP2b-2cIFWb5fyY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjkw/MzIwLTE1NTkwODgw/MTItMzg3Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/LZFCefySqDcpNqD8SamCq87rxKEyCzLoe4H-eUGmHm4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjkw/MzIwLTE1NTkwODgw/MTItMzg3Ny5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PD D 515",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  },
+  {
+   "catno": "2141 201",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 75760,
+   "name": "Harem Records (2)",
+   "resource_url": "https://api.discogs.com/labels/75760",
+   "thumbnail_url": "https://i.discogs.com/9HcbviEfx0oukz3_1BVKAgu5Uxh9SW-pDjJfhTX_HQA/rs:fit/g:sm/q:90/h:274/w:433/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1NzYw/LTE0MjczNDkwMDQt/NDk1My5qcGVn.jpeg"
+  }
+ ],
+ "notes": "From Album PD-1 6230 \"Breakout\"\n℗ 1979 Polydor Incorporated    \n",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Saturday Night - Breakout",
+ "tracklist": [
+  {
+   "duration": "10:48",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "",
+     "position": "A.1",
+     "title": "Saturday Night",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "A. 2",
+     "title": "Breakout",
+     "type_": "track"
+    }
+   ],
+   "title": "Saturday Night-Breakout",
+   "type_": "index"
+  },
+  {
+   "duration": "5:17",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 370595,
+     "join": "",
+     "name": "Sam Brown III",
+     "resource_url": "https://api.discogs.com/artists/370595",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 151505,
+     "join": "",
+     "name": "Simon Soussan",
+     "resource_url": "https://api.discogs.com/artists/151505",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Breakout",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/13690320-Arpeggio-2-Saturday-Night-Breakout",
+ "videos": [
+  {
+   "duration": 417,
+   "title": "Arpeggio / Breakout",
+   "uri": "https://www.youtube.com/watch?v=JC1UCeJGZQo"
+  },
+  {
+   "duration": 649,
+   "title": "Arpeggio \" Saturday Night - Breakout \" ( Version Discotheque )",
+   "uri": "https://www.youtube.com/watch?v=A0vW-AKaPjI"
+  },
+  {
+   "duration": 415,
+   "title": "ARPEGGIO - BREAKOUT",
+   "uri": "https://www.youtube.com/watch?v=wzJaCgSKavM"
+  },
+  {
+   "duration": 0,
+   "title": "ARPEGGIO - Saturday Night - Breakout (Long Version) 1979",
+   "uri": "https://www.youtube.com/watch?v=kekTxQsBpNI"
+  }
+ ],
+ "year": 1979
+}

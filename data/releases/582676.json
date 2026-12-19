@@ -1,0 +1,537 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 63628,
+   "join": "",
+   "name": "Al Jarreau",
+   "resource_url": "https://api.discogs.com/artists/63628",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/tZTXttocTDmFxz0OevyJ47EuujSAXpPhMfo-erju3a0/rs:fit/g:sm/q:90/h:533/w:472/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYzNjI4/LTE1MDIwMzgwMDUt/OTA3Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Specialty Pressing"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Jazz"
+ ],
+ "id": 582676,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/wx2Usp8agmCYXNpJ-V6_OPSzxgL2GfXkDHis8TH0Rc4/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MjY3/Ni0xNTY0NTM1Mjk0/LTg0NDYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/wx2Usp8agmCYXNpJ-V6_OPSzxgL2GfXkDHis8TH0Rc4/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MjY3/Ni0xNTY0NTM1Mjk0/LTg0NDYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/rLPxHW8k-wAHWenC5uKVgX58ZoRUbSmj8dWPR2h_01M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MjY3/Ni0xNTY0NTM1Mjk0/LTg0NDYuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "9 25106-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  },
+  {
+   "catno": "1-25106",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Spine cat#: 9 25106-1\nLabels cat#: 1-25106\n\nAlbum comes with inner sleeve with lyrics and other information.\n\nRunouts are etched except \"SRC\" logo stamped which denotes a [l27576] pressing.\n",
+ "released": "1984-10-29",
+ "styles": [
+  "Soul-Jazz"
+ ],
+ "title": "High Crime",
+ "tracklist": [
+  {
+   "duration": "4:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 63628,
+     "join": "",
+     "name": "Al Jarreau",
+     "resource_url": "https://api.discogs.com/artists/63628",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112808,
+     "join": "",
+     "name": "Jay Graydon",
+     "resource_url": "https://api.discogs.com/artists/112808",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 114977,
+     "join": "",
+     "name": "Robbie Buchanan",
+     "resource_url": "https://api.discogs.com/artists/114977",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Raging Waters",
+   "type_": "track"
+  },
+  {
+   "duration": "4:45",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 63628,
+     "join": "",
+     "name": "Al Jarreau",
+     "resource_url": "https://api.discogs.com/artists/63628",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 136469,
+     "join": "",
+     "name": "Clif Magness",
+     "resource_url": "https://api.discogs.com/artists/136469",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 136470,
+     "join": "",
+     "name": "Glen Ballard",
+     "resource_url": "https://api.discogs.com/artists/136470",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112808,
+     "join": "",
+     "name": "Jay Graydon",
+     "resource_url": "https://api.discogs.com/artists/112808",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Imagination",
+   "type_": "track"
+  },
+  {
+   "duration": "4:06",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 112808,
+     "join": "",
+     "name": "Jay Graydon",
+     "resource_url": "https://api.discogs.com/artists/112808",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 366823,
+     "join": "",
+     "name": "Paul Bliss",
+     "resource_url": "https://api.discogs.com/artists/366823",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 126975,
+     "join": "",
+     "name": "Steve Kipner",
+     "resource_url": "https://api.discogs.com/artists/126975",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Murphy's Law",
+   "type_": "track"
+  },
+  {
+   "duration": "4:33",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 63628,
+     "join": "",
+     "name": "Al Jarreau",
+     "resource_url": "https://api.discogs.com/artists/63628",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108475,
+     "join": "",
+     "name": "Greg Phillinganes",
+     "resource_url": "https://api.discogs.com/artists/108475",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112808,
+     "join": "",
+     "name": "Jay Graydon",
+     "resource_url": "https://api.discogs.com/artists/112808",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Tell Me",
+   "type_": "track"
+  },
+  {
+   "duration": "4:18",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 329187,
+     "join": "",
+     "name": "Jeremy Lubbock",
+     "resource_url": "https://api.discogs.com/artists/329187",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 114977,
+     "join": "",
+     "name": "Robbie Buchanan",
+     "resource_url": "https://api.discogs.com/artists/114977",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 63628,
+     "join": "",
+     "name": "Al Jarreau",
+     "resource_url": "https://api.discogs.com/artists/63628",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 79751,
+     "join": "",
+     "name": "David Foster",
+     "resource_url": "https://api.discogs.com/artists/79751",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112808,
+     "join": "",
+     "name": "Jay Graydon",
+     "resource_url": "https://api.discogs.com/artists/112808",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "After All",
+   "type_": "track"
+  },
+  {
+   "duration": "4:29",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 63628,
+     "join": "",
+     "name": "Al Jarreau",
+     "resource_url": "https://api.discogs.com/artists/63628",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10081,
+     "join": "",
+     "name": "Bobby Lyle",
+     "resource_url": "https://api.discogs.com/artists/10081",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112808,
+     "join": "",
+     "name": "Jay Graydon",
+     "resource_url": "https://api.discogs.com/artists/112808",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "High Crime",
+   "type_": "track"
+  },
+  {
+   "duration": "3:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 640326,
+     "join": "",
+     "name": "John Lang (2)",
+     "resource_url": "https://api.discogs.com/artists/640326",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112808,
+     "join": "",
+     "name": "Jay Graydon",
+     "resource_url": "https://api.discogs.com/artists/112808",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 96452,
+     "join": "",
+     "name": "Richard Page",
+     "resource_url": "https://api.discogs.com/artists/96452",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 281035,
+     "join": "",
+     "name": "Steve George",
+     "resource_url": "https://api.discogs.com/artists/281035",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Let's Pretend",
+   "type_": "track"
+  },
+  {
+   "duration": "4:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 63628,
+     "join": "",
+     "name": "Al Jarreau",
+     "resource_url": "https://api.discogs.com/artists/63628",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108475,
+     "join": "",
+     "name": "Greg Phillinganes",
+     "resource_url": "https://api.discogs.com/artists/108475",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112808,
+     "join": "",
+     "name": "Jay Graydon",
+     "resource_url": "https://api.discogs.com/artists/112808",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Sticky Wicket",
+   "type_": "track"
+  },
+  {
+   "duration": "3:57",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 63628,
+     "join": "",
+     "name": "Al Jarreau",
+     "resource_url": "https://api.discogs.com/artists/63628",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112808,
+     "join": "",
+     "name": "Jay Graydon",
+     "resource_url": "https://api.discogs.com/artists/112808",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 524589,
+     "join": "",
+     "name": "Marcel East",
+     "resource_url": "https://api.discogs.com/artists/524589",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 215920,
+     "join": "",
+     "name": "Nathan East",
+     "resource_url": "https://api.discogs.com/artists/215920",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Love Speaks Louder Than Words",
+   "type_": "track"
+  },
+  {
+   "duration": "4:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 112808,
+     "join": "",
+     "name": "Jay Graydon",
+     "resource_url": "https://api.discogs.com/artists/112808",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1637484,
+     "join": "",
+     "name": "Glenn Friedman",
+     "resource_url": "https://api.discogs.com/artists/1637484",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112807,
+     "join": "",
+     "name": "Bill Champlin",
+     "resource_url": "https://api.discogs.com/artists/112807",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 95825,
+     "join": "",
+     "name": "Richard Feldman",
+     "resource_url": "https://api.discogs.com/artists/95825",
+     "role": "Written-By, Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Fallin'",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/582676-Al-Jarreau-High-Crime",
+ "videos": [
+  {
+   "duration": 255,
+   "title": "Al Jarreau - Raging Waters (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=44EWLFoKX94"
+  },
+  {
+   "duration": 271,
+   "title": "Al Jarreau – High Crime ☆ Live In London • 1984 [HQ AUDIO]",
+   "uri": "https://www.youtube.com/watch?v=mdmcRvDswWg"
+  },
+  {
+   "duration": 258,
+   "title": "Al Jarreau - After All (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=2xt9qTgtKDI"
+  },
+  {
+   "duration": 284,
+   "title": "Imagination",
+   "uri": "https://www.youtube.com/watch?v=0A5MlSlyhNQ"
+  },
+  {
+   "duration": 251,
+   "title": "Murphy's Law",
+   "uri": "https://www.youtube.com/watch?v=LHZGEgbjOXA"
+  },
+  {
+   "duration": 276,
+   "title": "Tell Me",
+   "uri": "https://www.youtube.com/watch?v=lrU2s0_u-1U"
+  },
+  {
+   "duration": 260,
+   "title": "Al Jarreau - After All",
+   "uri": "https://www.youtube.com/watch?v=7W3DPXDuHFs"
+  },
+  {
+   "duration": 272,
+   "title": "High Crime",
+   "uri": "https://www.youtube.com/watch?v=Geb1nk_vBLk"
+  },
+  {
+   "duration": 241,
+   "title": "Let's Pretend",
+   "uri": "https://www.youtube.com/watch?v=B1zwOE6OPe0"
+  },
+  {
+   "duration": 260,
+   "title": "Sticky Wicket",
+   "uri": "https://www.youtube.com/watch?v=EOsj84OvEEw"
+  },
+  {
+   "duration": 237,
+   "title": "Love Speaks Louder Than Words",
+   "uri": "https://www.youtube.com/watch?v=83ENHPV7AuY"
+  },
+  {
+   "duration": 295,
+   "title": "Fallin'",
+   "uri": "https://www.youtube.com/watch?v=Z3ceGJMX2Uo"
+  }
+ ],
+ "year": 1984
+}

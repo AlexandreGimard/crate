@@ -1,0 +1,239 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 56347,
+   "join": "",
+   "name": "Vikki Love",
+   "resource_url": "https://api.discogs.com/artists/56347",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/uRZlW-_qYknZsCfFW_rd6tXJffnHT13YBORvexoceZw/rs:fit/g:sm/q:90/h:600/w:397/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU2MzQ3/LTEzMjc2ODY2Njcu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 2839506,
+ "images": [
+  {
+   "height": 564,
+   "resource_url": "https://i.discogs.com/L3xC41Ylp-AuWShl9zndVYlRp97odeLe4ufdVpAK5WU/rs:fit/g:sm/q:90/h:564/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzk1/MDYtMTM5NTc3NTE0/MS01NzU3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/L3xC41Ylp-AuWShl9zndVYlRp97odeLe4ufdVpAK5WU/rs:fit/g:sm/q:90/h:564/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzk1/MDYtMTM5NTc3NTE0/MS01NzU3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Qwx0esu4nnY4rMywHEk8MCqjrSnaI7TEcJiU2ZgOc7Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzk1/MDYtMTM5NTc3NTE0/MS01NzU3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PRO-418",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 158452,
+   "name": "4th & Broadway",
+   "resource_url": "https://api.discogs.com/labels/158452",
+   "thumbnail_url": "https://i.discogs.com/GFAI8-3CAzc_RQ5AmzIA4V-VKkI742-NTo0YmICce3U/rs:fit/g:sm/q:90/h:399/w:385/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1ODQ1/Mi0xNzIwNjE2NTk3/LTMzNjMuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Published by Fresh Ideas / MCA Music, a division of MCA Music Inc. (ASCAP).\n℗ 1985 Island Records Inc.\n\nHoused inside company die-cut sleeve.",
+ "released": "1985",
+ "styles": [
+  "Freestyle",
+  "Electro",
+  "Rhythm & Blues"
+ ],
+ "title": "Stop Playing On Me",
+ "tracklist": [
+  {
+   "duration": "5:44",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 21152,
+     "join": "",
+     "name": "Mark Kamins",
+     "resource_url": "https://api.discogs.com/artists/21152",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 56346,
+     "join": "",
+     "name": "Ron Dean Miller",
+     "resource_url": "https://api.discogs.com/artists/56346",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1302947,
+     "join": "",
+     "name": "Nancy McDuffie",
+     "resource_url": "https://api.discogs.com/artists/1302947",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 56346,
+     "join": "",
+     "name": "Ron Dean Miller",
+     "resource_url": "https://api.discogs.com/artists/56346",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Stop Playing On Me (Long Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 21152,
+     "join": "",
+     "name": "Mark Kamins",
+     "resource_url": "https://api.discogs.com/artists/21152",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 56346,
+     "join": "",
+     "name": "Ron Dean Miller",
+     "resource_url": "https://api.discogs.com/artists/56346",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1302947,
+     "join": "",
+     "name": "Nancy McDuffie",
+     "resource_url": "https://api.discogs.com/artists/1302947",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 56346,
+     "join": "",
+     "name": "Ron Dean Miller",
+     "resource_url": "https://api.discogs.com/artists/56346",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Stop Playing On Me (Short Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:21",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 21152,
+     "join": "",
+     "name": "Mark Kamins",
+     "resource_url": "https://api.discogs.com/artists/21152",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 56346,
+     "join": "",
+     "name": "Ron Dean Miller",
+     "resource_url": "https://api.discogs.com/artists/56346",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1302947,
+     "join": "",
+     "name": "Nancy McDuffie",
+     "resource_url": "https://api.discogs.com/artists/1302947",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R.D. Miller",
+     "id": 56346,
+     "join": "",
+     "name": "Ron Dean Miller",
+     "resource_url": "https://api.discogs.com/artists/56346",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Stop Playing On Me (Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 56346,
+     "join": "",
+     "name": "Ron Dean Miller",
+     "resource_url": "https://api.discogs.com/artists/56346",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 56346,
+     "join": "",
+     "name": "Ron Dean Miller",
+     "resource_url": "https://api.discogs.com/artists/56346",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "You're The One For Me",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2839506-Vikki-Love-Stop-Playing-On-Me",
+ "videos": [
+  {
+   "duration": 386,
+   "title": "Vikki Love with Nuance - Stop playing on me [dub]",
+   "uri": "https://www.youtube.com/watch?v=JYYrXdm63Zk"
+  },
+  {
+   "duration": 347,
+   "title": "Vikki Love With Nuance - Stop Playing On Me - Long Vocal '85",
+   "uri": "https://www.youtube.com/watch?v=LQyvubWD8ac"
+  },
+  {
+   "duration": 216,
+   "title": "Vikki Love :you're the one for me (1985,raro)",
+   "uri": "https://www.youtube.com/watch?v=tRNutjKV4CM"
+  }
+ ],
+ "year": 1985
+}

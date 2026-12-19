@@ -1,0 +1,102 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 14765054,
+   "join": "",
+   "name": "Ed Temple (5)",
+   "resource_url": "https://api.discogs.com/artists/14765054",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ty938jkAlyS0QslnjXC7wWxM_JoNIHXaaKEGZ-iwgi8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0NzY1/MDU0LTE3MTk0MDc3/MTMtODU2MS5wbmc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Norway",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "EP",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 19645648,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/5FGKwHlYNu7bd1RZDPCudFcaiydDRIiRtG1zZ7TvigQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjQ1/NjQ4LTE2Mjc0MDQ4/MjItODM2MC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/5FGKwHlYNu7bd1RZDPCudFcaiydDRIiRtG1zZ7TvigQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjQ1/NjQ4LTE2Mjc0MDQ4/MjItODM2MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/DAQgNPl0BjAvtub2d_0SviP1tNP-Grh5yR0ddsub7fI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjQ1/NjQ4LTE2Mjc0MDQ4/MjItODM2MC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "Int048",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 99778,
+   "name": "Internasjonal",
+   "resource_url": "https://api.discogs.com/labels/99778",
+   "thumbnail_url": "https://i.discogs.com/5cehc6fwWsaVdKr4VVv6q5qFTiSNIT5btARio1Olies/rs:fit/g:sm/q:90/h:267/w:379/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk5Nzc4/LTEyMDU0MTg4MjMu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Written & produced by Ben Smith\nAdd prod & final mix down by Prins Thomas",
+ "released": "2021-05-28",
+ "styles": [
+  "House"
+ ],
+ "title": "Love Machine",
+ "tracklist": [
+  {
+   "duration": "6:02",
+   "position": "A1",
+   "title": "Love Machine",
+   "type_": "track"
+  },
+  {
+   "duration": "5:09",
+   "position": "A2",
+   "title": "Love Machine II",
+   "type_": "track"
+  },
+  {
+   "duration": "5:14",
+   "position": "B1",
+   "title": "Preview ",
+   "type_": "track"
+  },
+  {
+   "duration": "6:33",
+   "position": "B2",
+   "title": "Xanga",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/19645648-Ed-Temple-5-Love-Machine",
+ "videos": [
+  {
+   "duration": 363,
+   "title": "Love Machine",
+   "uri": "https://www.youtube.com/watch?v=QaBFf4g1I5w"
+  },
+  {
+   "duration": 310,
+   "title": "Love Machine II",
+   "uri": "https://www.youtube.com/watch?v=k2YAxKUWnVU"
+  },
+  {
+   "duration": 394,
+   "title": "Temple - Xanga",
+   "uri": "https://www.youtube.com/watch?v=ffAskyIug0Y"
+  }
+ ],
+ "year": 2021
+}

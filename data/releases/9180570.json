@@ -1,0 +1,225 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 45467,
+   "join": "",
+   "name": "Pink Floyd",
+   "resource_url": "https://api.discogs.com/artists/45467",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zyUnsv1bfvK-OuPqgGHpTYazY9OB1edCnmQLhPynrwc/rs:fit/g:sm/q:90/h:600/w:482/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1NDY3/LTE1NzE0OTkzMDkt/NTY1My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue",
+    "Remastered",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "180g"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 9180570,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/DaUbb7ZXNUZ-QH9CUQ_NbOS01zpG_ZGU6WPy5cJRwWM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxODA1/NzAtMTY3NDY2MzA3/NC0zODU3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/DaUbb7ZXNUZ-QH9CUQ_NbOS01zpG_ZGU6WPy5cJRwWM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxODA1/NzAtMTY3NDY2MzA3/NC0zODU3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/vefxpojDHQnXP4h5dsBP4F5JmxH_PJDyUn_nGcFL930/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxODA1/NzAtMTY3NDY2MzA3/NC0zODU3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PFRLP9",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 983890,
+   "name": "Pink Floyd Records",
+   "resource_url": "https://api.discogs.com/labels/983890",
+   "thumbnail_url": "https://i.discogs.com/pwLmGePtehVK-ElkFckuhgJ-Xq9j_HrqAEpVsRa9MYo/rs:fit/g:sm/q:90/h:294/w:294/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk4Mzg5/MC0xNDYwNzIwMTM2/LTc0NjYuanBlZw.jpeg"
+  },
+  {
+   "catno": "5099902988016",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 983890,
+   "name": "Pink Floyd Records",
+   "resource_url": "https://api.discogs.com/labels/983890",
+   "thumbnail_url": "https://i.discogs.com/pwLmGePtehVK-ElkFckuhgJ-Xq9j_HrqAEpVsRa9MYo/rs:fit/g:sm/q:90/h:294/w:294/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk4Mzg5/MC0xNDYwNzIwMTM2/LTc0NjYuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Almost identical to [r=25885156] but this edition does NOT show the cat# number on the lower right side of the inner sleeve.\n\nThe stereo remastered album on Heavyweight 180 vinyl.\nRemastered from the original analogue tapes by James Guthrie, Joel Plante and Bernie Grundman.\nOriginal UK release date: September 1975\nMade in the E.U.\nwww.pinkfloyd.com\n\nIncludes a printed inner sleeve, postcard and download code card.\nThe album is concealed in black shrink-wrap (making the front cover art \"absent\"). On the front of the shrink wrap is a George Hardie designed sticker depicting two mechanical hands engaged in a handshake.\n\n℗ & © 2016 Pink Floyd Music Ltd.\n\nAdditional runout information:\n- Runouts are etched\n- The Optimal Media plating symbols (\"geometric\" marks) are mirrored, e.g. '51' and '=4' (variant 1), '15=Λ' and '+I ̶L̶ ' (variant 3), '12=X' (variant 4), '17+T' and 'IhI' (variant 5), and '17=' & '11I' (variant 6). See 'Notes on vinyl records' section on [l313190]",
+ "released": "2016-10-14",
+ "styles": [
+  "Art Rock",
+  "Prog Rock"
+ ],
+ "title": "Wish You Were Here",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "",
+     "position": "A1.1",
+     "title": "Part 1",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "A1.2",
+     "title": "Part 2",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "A1.3",
+     "title": "Part 3",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "A1.4",
+     "title": "Part 4",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "A1.5",
+     "title": "Part 5",
+     "type_": "track"
+    }
+   ],
+   "title": "Shine On You Crazy Diamond (1 - 5)",
+   "type_": "index"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Waters",
+     "id": 110862,
+     "join": "",
+     "name": "Roger Waters",
+     "resource_url": "https://api.discogs.com/artists/110862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Welcome To The Machine",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 252756,
+     "join": "",
+     "name": "Roy Harper",
+     "resource_url": "https://api.discogs.com/artists/252756",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Waters",
+     "id": 110862,
+     "join": "",
+     "name": "Roger Waters",
+     "resource_url": "https://api.discogs.com/artists/110862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Have A Cigar",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Gilmour",
+     "id": 110863,
+     "join": "",
+     "name": "David Gilmour",
+     "resource_url": "https://api.discogs.com/artists/110863",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Waters",
+     "id": 110862,
+     "join": "",
+     "name": "Roger Waters",
+     "resource_url": "https://api.discogs.com/artists/110862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Wish You Were Here",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "",
+     "position": "B3.1",
+     "title": "Part 6",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B3.2",
+     "title": "Part 7",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B3.3",
+     "title": "Part 8",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B3.4",
+     "title": "Part 9",
+     "type_": "track"
+    }
+   ],
+   "title": "Shine On You Crazy Diamond (6 - 9)",
+   "type_": "index"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9180570-Pink-Floyd-Wish-You-Were-Here",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Pink Floyd - 1st UK press - Wish You Were Here - side 1",
+   "uri": "https://www.youtube.com/watch?v=fYpB74QF_BA"
+  },
+  {
+   "duration": 0,
+   "title": "Pink Floyd - 1st UK press - Wish You Were Here - side 2",
+   "uri": "https://www.youtube.com/watch?v=RzXaG_WZlTY"
+  }
+ ],
+ "year": 2016
+}

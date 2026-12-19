@@ -1,0 +1,280 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 9707,
+   "join": "",
+   "name": "War",
+   "resource_url": "https://api.discogs.com/artists/9707",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/dkqqifv3PqxH77SFO0h0R4WonrLiFrjrVxAGk3PAvAo/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk3MDct/MTU4NjMyMDk4MS01/MjEwLnBuZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 203963,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/M7BsM9WrV1Ff52IpOZyCbKueaf4DIJp-j6tVjFdR1Ns/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzk2/My0xNDIyNTg4MzA1/LTc2MDguanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/M7BsM9WrV1Ff52IpOZyCbKueaf4DIJp-j6tVjFdR1Ns/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzk2/My0xNDIyNTg4MzA1/LTc2MDguanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/WB7vTaimEU8988PoK_YtGwBt8qTOElb3NpofglJMaLw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzk2/My0xNDIyNTg4MzA1/LTc2MDguanBlZw.jpeg",
+   "width": 596
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCA-13913",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  }
+ ],
+ "notes": "℗ 1979 MCA Records, Inc.\n℗ 1978 MCA Records, Inc.\n-\nMastered by Capitol\n \n",
+ "released": "1979",
+ "styles": [
+  "Funk",
+  "Disco"
+ ],
+ "title": "Good, Good Feelin' / Galaxy",
+ "tracklist": [
+  {
+   "duration": "7:43",
+   "extraartists": [
+    {
+     "anv": "JS",
+     "id": 382705,
+     "join": "",
+     "name": "Jeff Sanders",
+     "resource_url": "https://api.discogs.com/artists/382705",
+     "role": "Lacquer Cut By",
+     "tracks": ""
+    },
+    {
+     "anv": "Miller",
+     "id": 401129,
+     "join": "",
+     "name": "Charles Miller",
+     "resource_url": "https://api.discogs.com/artists/401129",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Brown",
+     "id": 401128,
+     "join": "",
+     "name": "Harold Brown",
+     "resource_url": "https://api.discogs.com/artists/401128",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Scott",
+     "id": 280474,
+     "join": "",
+     "name": "Howard Scott",
+     "resource_url": "https://api.discogs.com/artists/280474",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Goldstein",
+     "id": 160600,
+     "join": "",
+     "name": "Jerry Goldstein",
+     "resource_url": "https://api.discogs.com/artists/160600",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Oskar",
+     "id": 327676,
+     "join": "",
+     "name": "Lee Oskar",
+     "resource_url": "https://api.discogs.com/artists/327676",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Jordan",
+     "id": 160601,
+     "join": "",
+     "name": "Lonnie Jordan",
+     "resource_url": "https://api.discogs.com/artists/160601",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Rabb",
+     "id": 533789,
+     "join": "",
+     "name": "Luther Rabb",
+     "resource_url": "https://api.discogs.com/artists/533789",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Allen",
+     "id": 401127,
+     "join": "",
+     "name": "Papa Dee Allen",
+     "resource_url": "https://api.discogs.com/artists/401127",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Good, Good Feelin'",
+   "type_": "track"
+  },
+  {
+   "duration": "7:28",
+   "extraartists": [
+    {
+     "anv": "Wally",
+     "id": 360250,
+     "join": "",
+     "name": "Wally Traugott",
+     "resource_url": "https://api.discogs.com/artists/360250",
+     "role": "Lacquer Cut By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 156199,
+     "join": "",
+     "name": "Manny Slali",
+     "resource_url": "https://api.discogs.com/artists/156199",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "Dickerson",
+     "id": 401662,
+     "join": "",
+     "name": "B.B. Dickerson",
+     "resource_url": "https://api.discogs.com/artists/401662",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Miller",
+     "id": 401129,
+     "join": "",
+     "name": "Charles Miller",
+     "resource_url": "https://api.discogs.com/artists/401129",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Brown",
+     "id": 401128,
+     "join": "",
+     "name": "Harold Brown",
+     "resource_url": "https://api.discogs.com/artists/401128",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Scott",
+     "id": 280474,
+     "join": "",
+     "name": "Howard Scott",
+     "resource_url": "https://api.discogs.com/artists/280474",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Goldstein",
+     "id": 160600,
+     "join": "",
+     "name": "Jerry Goldstein",
+     "resource_url": "https://api.discogs.com/artists/160600",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Oskar",
+     "id": 327676,
+     "join": "",
+     "name": "Lee Oskar",
+     "resource_url": "https://api.discogs.com/artists/327676",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Jordan",
+     "id": 160601,
+     "join": "",
+     "name": "Lonnie Jordan",
+     "resource_url": "https://api.discogs.com/artists/160601",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Allen",
+     "id": 401127,
+     "join": "",
+     "name": "Papa Dee Allen",
+     "resource_url": "https://api.discogs.com/artists/401127",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Galaxy",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/203963-War-Good-Good-Feelin-Galaxy",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "War: \"Good, Good Feelin'\" b/w \"Galaxy\" 12-inch single",
+   "uri": "https://www.youtube.com/watch?v=p1KkhWwM7-Y"
+  },
+  {
+   "duration": 507,
+   "title": "The Music Band",
+   "uri": "https://www.youtube.com/watch?v=4NyUSnLTUk4"
+  },
+  {
+   "duration": 464,
+   "title": "WAR- Good,Good Feeling(1978)",
+   "uri": "https://www.youtube.com/watch?v=9U85lq1LBaE"
+  },
+  {
+   "duration": 312,
+   "title": "War  -  Baby Face She Said Do Do Do Do!!",
+   "uri": "https://www.youtube.com/watch?v=ffrAFanzHgI"
+  },
+  {
+   "duration": 493,
+   "title": "WAR - Galaxy (12 inch 1977)",
+   "uri": "https://www.youtube.com/watch?v=-L3SdXqJTlo"
+  },
+  {
+   "duration": 442,
+   "title": "War - Galaxy (Disco Mix).wmv",
+   "uri": "https://www.youtube.com/watch?v=Xn99MObCXC0"
+  }
+ ],
+ "year": 1979
+}

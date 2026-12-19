@@ -1,0 +1,152 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1139863,
+   "join": "/",
+   "name": "Tarifbereich_B",
+   "resource_url": "https://api.discogs.com/artists/1139863",
+   "role": "",
+   "tracks": ""
+  },
+  {
+   "anv": "Sweet 'n' Candy",
+   "id": 79220,
+   "join": "",
+   "name": "Sweet 'n Candy",
+   "resource_url": "https://api.discogs.com/artists/79220",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/PvFCK9geiWRTrJkUedzWRP6VEYYin8ECXBvJqia6Kik/rs:fit/g:sm/q:90/h:404/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc5MjIw/LTE1NzAzNTE2OTIt/NjI3OC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1358426,
+ "images": [
+  {
+   "height": 298,
+   "resource_url": "https://i.discogs.com/twD7qU3wHZegbGHlUS2bsoduKc4w-o0vymx8z89bG7k/rs:fit/g:sm/q:90/h:298/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTg0/MjYtMTIxMjU4NTUw/MC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/twD7qU3wHZegbGHlUS2bsoduKc4w-o0vymx8z89bG7k/rs:fit/g:sm/q:90/h:298/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTg0/MjYtMTIxMjU4NTUw/MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/TfaGJWl2o81WnjjLCSONHExoM6v5pfGCX6j-0elXewk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTg0/MjYtMTIxMjU4NTUw/MC5qcGVn.jpeg",
+   "width": 300
+  }
+ ],
+ "labels": [
+  {
+   "catno": "kassette 004",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 81209,
+   "name": "Kassette Records",
+   "resource_url": "https://api.discogs.com/labels/81209",
+   "thumbnail_url": "https://i.discogs.com/V9DKlmhw_4KOQ9vorQpJW_uKozp9pnUbNukoJ2CNMM4/rs:fit/g:sm/q:90/h:61/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgxMjA5/LTExNzM3ODM2MzQu/anBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2008-05-23",
+ "styles": [
+  "Tech House",
+  "Minimal"
+ ],
+ "title": "Hits & Splits",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1139863,
+     "join": "",
+     "name": "Tarifbereich_B",
+     "resource_url": "https://api.discogs.com/artists/1139863",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 827983,
+     "join": "",
+     "name": "Click | Click",
+     "resource_url": "https://api.discogs.com/artists/827983",
+     "role": "Written By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 819897,
+     "join": "",
+     "name": "Niko Schwind",
+     "resource_url": "https://api.discogs.com/artists/819897",
+     "role": "Written By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Kurzstrecke",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Sweet 'n' Candy",
+     "id": 79220,
+     "join": "",
+     "name": "Sweet 'n Candy",
+     "resource_url": "https://api.discogs.com/artists/79220",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 208250,
+     "join": "",
+     "name": "Rico Henschel",
+     "resource_url": "https://api.discogs.com/artists/208250",
+     "role": "Written By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Supa Noise",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1358426-Tarifbereich_B-Sweet-n-Candy-Hits-Splits",
+ "videos": [
+  {
+   "duration": 590,
+   "title": "Sweet n Candy - Tacky Wake Up (Dominik Eulberg Rmx) [HQ]",
+   "uri": "https://www.youtube.com/watch?v=ph3WeSTiMMY"
+  },
+  {
+   "duration": 597,
+   "title": "Sweet 'n' Candy - Tackywakeup (Dominik Eulberg Mix)",
+   "uri": "https://www.youtube.com/watch?v=rqNnjuk-4_A"
+  },
+  {
+   "duration": 86,
+   "title": "KASSETTE 004: Tarifbereich_B, Sweet´n´Candy - HITS & SPLITS",
+   "uri": "https://www.youtube.com/watch?v=UQicJYIWpi4"
+  }
+ ],
+ "year": 2008
+}

@@ -1,0 +1,127 @@
+{
+ "artists": [
+  {
+   "anv": "Soulstation",
+   "id": 48447,
+   "join": "",
+   "name": "Soul Station",
+   "resource_url": "https://api.discogs.com/artists/48447",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 189292,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/dZkVitAfjH3zPjsf56ZP-CMV0GO7OFERqv2BW8il4-Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTI5/Mi0xNjgyMTA5MTkz/LTY4NTguanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/dZkVitAfjH3zPjsf56ZP-CMV0GO7OFERqv2BW8il4-Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTI5/Mi0xNjgyMTA5MTkz/LTY4NTguanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/saF6ngC0h_jUFZ9nFg-8UCIZTiop3MMQgdbVXz58hmM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTI5/Mi0xNjgyMTA5MTkz/LTY4NTguanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WES 1022",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1325,
+   "name": "West End Records",
+   "resource_url": "https://api.discogs.com/labels/1325",
+   "thumbnail_url": "https://i.discogs.com/6ny_alZaKU9f21OBvAP4mthvO0Aq4CiTh0c-FSIvvxY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzMjUt/MTYxMzU0MTg5My00/MzU0LnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2003",
+ "styles": [
+  "House"
+ ],
+ "title": "You",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1905,
+     "join": "",
+     "name": "DJ Spinna",
+     "resource_url": "https://api.discogs.com/artists/1905",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "You (DJ Spinna Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "You (Original Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1905,
+     "join": "",
+     "name": "DJ Spinna",
+     "resource_url": "https://api.discogs.com/artists/1905",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "You (DJ Spinna Instrumental Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "You (Original Instrumental Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/189292-Soulstation-You",
+ "videos": [
+  {
+   "duration": 324,
+   "title": "You (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=RFqJMS4Pi3c"
+  },
+  {
+   "duration": 328,
+   "title": "(2003) Soul Station - You [Original Mix]",
+   "uri": "https://www.youtube.com/watch?v=761SEjvuUrU"
+  },
+  {
+   "duration": 565,
+   "title": "You (DJ Spinna Mix)",
+   "uri": "https://www.youtube.com/watch?v=o6x-mtNZjfc"
+  },
+  {
+   "duration": 566,
+   "title": "You (DJ Spinna Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=VB4xuGb-JXM"
+  }
+ ],
+ "year": 2003
+}

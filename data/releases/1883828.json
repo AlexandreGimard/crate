@@ -1,0 +1,626 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 124506,
+   "join": "=",
+   "name": "Genesis",
+   "resource_url": "https://api.discogs.com/artists/124506",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/z0zMUi4CK4C8YPEUOKKzzU0pEOcA0zmZ_9ZHQ-p3Vz4/rs:fit/g:sm/q:90/h:200/w:273/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNDUw/Ni0xNDk4NjYwNjM0/LTg4MzcuanBlZw.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "ジェネシス",
+   "id": 124506,
+   "join": "",
+   "name": "Genesis",
+   "resource_url": "https://api.discogs.com/artists/124506",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/z0zMUi4CK4C8YPEUOKKzzU0pEOcA0zmZ_9ZHQ-p3Vz4/rs:fit/g:sm/q:90/h:200/w:273/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNDUw/Ni0xNDk4NjYwNjM0/LTg4MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Japan",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation"
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1883828,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Q7jto2OdTQGimHWh3kXOgIA-tNzZoRLed6GtREa2VqQ/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODM4/MjgtMTczNDQxMDM3/My0xNDI3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Q7jto2OdTQGimHWh3kXOgIA-tNzZoRLed6GtREa2VqQ/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODM4/MjgtMTczNDQxMDM3/My0xNDI3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/nPbpIC5Scq23CvuZ6oyEtMo1gV17K0Xu8D0ARSHMx64/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODM4/MjgtMTczNDQxMDM3/My0xNDI3LmpwZWc.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SFX-10061~2",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3109,
+   "name": "Charisma",
+   "resource_url": "https://api.discogs.com/labels/3109",
+   "thumbnail_url": "https://i.discogs.com/xdXicj-QfyH-4lFVjrsR2vmkUdyh03Zm8Z33V9ui65E/rs:fit/g:sm/q:90/h:477/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMDkt/MTM1NDY1MzA1My0z/NTk3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Japan-only compilation release.\n\nGatefold cover with purple obi.\n\nIssued with an 8-page photo booklet and a 4-page fold-out lyrics insert in English and Japanese.\n\nMistakes on release:\n[A1] \"The Knife\" has an incorrect duration of 9:57 instead of 8:57.\n[B1] \"Supper's Ready\" is misspelt as \"Super's Ready\" on side B's label.\n[B2] \"I Know What I Like (In Your Wardrobe)\" is missing Peter Gabriel writing credit on the labels. \n[B2] \"I Know What I Like (In Your Wardrobe)\" is misspelt in Japanese as \"アイ・ノウ・ファット・アイ・ライク\" on the obi and side B label.\n\n[A1] taken from [url=https://www.discogs.com/master/29373]Trespass[/url].\n[A2] taken from [url=https://www.discogs.com/master/29138]Nursery Cryme[/url].\n[A3, B1] taken from [url=https://www.discogs.com/master/28853]Foxtrot[/url].\n[B2] taken from [url=https://www.discogs.com/master/29224]Selling England By The Pound[/url].\n[C1] taken from [url=https://www.discogs.com/master/29256]The Lamb Lies Down On Broadway[/url].\n[C2 to C4] taken from [url=https://www.discogs.com/master/28748]A Trick Of The Tail[/url].\n[D1, D2] taken from [url=https://www.discogs.com/master/29409]Wind & Wuthering[/url].\n[D3, D4] taken from [url=https://www.discogs.com/master/28715]...And Then There Were Three...[/url]\n\nRunouts are stamped.\nJapanese Industrial Standards symbol 〄 appears in side B and D runouts.",
+ "released": "1978",
+ "styles": [
+  "Prog Rock",
+  "Art Rock",
+  "Pop Rock"
+ ],
+ "title": "The Story Of Genesis = ジェネシス・ストーリー",
+ "tracklist": [
+  {
+   "duration": "8:57",
+   "extraartists": [
+    {
+     "anv": "Phillips",
+     "id": 65784,
+     "join": "",
+     "name": "Anthony Phillips",
+     "resource_url": "https://api.discogs.com/artists/65784",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "The Knife = ナイフ",
+   "type_": "track"
+  },
+  {
+   "duration": "10:28",
+   "extraartists": [
+    {
+     "anv": "M. Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "The Musical Box = 怪奇のオルゴール",
+   "type_": "track"
+  },
+  {
+   "duration": "7:23",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Watcher Of The Skies = ウォッチャー・アブ・ザ・スカイズ",
+   "type_": "track"
+  },
+  {
+   "duration": "22:59",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "",
+     "position": "B1.1",
+     "title": "Lover's Leap = ラバーズ・リープ",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1.2",
+     "title": "The Guaranteed Eternal Sanctuary Man = ザ・ギャランティード・イターナル・サンクチャリー・マン",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1.3",
+     "title": "Ikhnaton And Itsacon And Their Band Of Merry Men = イクナートン・アンド・イトサコン・アンド・ゼア・バンド・オブ・メリー・メン",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1.4",
+     "title": "How Dare I Be So Beautiful = ハウ・デア・アイ・ビィ・ソー・ビューティフル",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1.5",
+     "title": "Willow Farm = ウィロウ・ファーム",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1.6",
+     "title": "Apocalypse In 9/8 (Co-Starring The Delicious Talents Of Gabbie Ratchet) = アポカリプス・イン・9/8",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1.7",
+     "title": "As Sure As Eggs Is Eggs (Aching Men's Feet) = アズ・シュア・アズ・エッグ・イズ・エッグ",
+     "type_": "track"
+    }
+   ],
+   "title": "Supper's Ready = サパーズ・レディー",
+   "type_": "index"
+  },
+  {
+   "duration": "4:08",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "I Know What I Like (In Your Wardrobe) = アイ・ノウ・ファット・アイ・ライク",
+   "type_": "track"
+  },
+  {
+   "duration": "4:49",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "C1",
+   "title": "The Lamb Lies Down On Broadway = 眩惑のブロードウェイ",
+   "type_": "track"
+  },
+  {
+   "duration": "5:54",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "C2",
+   "title": "Dance On A Volcano = ダンス・オン・ア・ボルケーノ",
+   "type_": "track"
+  },
+  {
+   "duration": "6:29",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "C3",
+   "title": "Squonk = スコンク",
+   "type_": "track"
+  },
+  {
+   "duration": "8:05",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "C4",
+   "title": "Ripples = さざなみ",
+   "type_": "track"
+  },
+  {
+   "duration": "7:40",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D1",
+   "title": "Eleventh Earl Of Mar = イレブンス・アール・オブ・マー",
+   "type_": "track"
+  },
+  {
+   "duration": "6:16",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D2",
+   "title": "Your Own Special Way = ユア・オウン・スペシャル・ウェイ",
+   "type_": "track"
+  },
+  {
+   "duration": "7:09",
+   "extraartists": [
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D3",
+   "title": "Burning Rope = バーニング・ロープ",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D4",
+   "title": "Follow You Follow Me = フォロー・ユー・フォロー・ミー",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1883828-Genesis-ジェネシス-The-Story-Of-Genesis-ジェネシスストーリー",
+ "videos": [],
+ "year": 1978
+}

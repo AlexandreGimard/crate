@@ -1,0 +1,119 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 32990,
+   "join": "",
+   "name": "George Michael",
+   "resource_url": "https://api.discogs.com/artists/32990",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RaEZ5_Gs_bXoA_QM8Viykl9Z4xXrwvv0nL4jFTK7_vw/rs:fit/g:sm/q:90/h:600/w:486/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMyOTkw/LTE2MDc1MDY3MTYt/NTg0My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Maxi-Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 396813,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/YqvztPuUqgxJMeU-ZHM1ozpuQr6NKxmAD4TXqHTqqgw/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Njgx/My0xNzYxOTAxMzg4/LTc1NzIuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/YqvztPuUqgxJMeU-ZHM1ozpuQr6NKxmAD4TXqHTqqgw/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Njgx/My0xNzYxOTAxMzg4/LTc1NzIuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/lSXdBTujgwZmm97dkhphBM15MBHPq_OVf0PpV-R8FDs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Njgx/My0xNzYxOTAxMzg4/LTc1NzIuanBlZw.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPCA 12-4603",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "EPCA 12.4603",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "A 12.4603",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "[Labels]\n℗ 1984 CBS Records\nMorrison Leahy Music Ltd.\nMade in Holland\n\n[Cover rear]\n℗ 1984 CBS Records / © 1984 CBS Records.  Epic & [Logo] are trademarks of CBS Inc. Made in Holland. Distribution CBS Records CBS Disques S.A. \n\n\"This record is dedicated to my mother and father five minutes in return for 21 years\"\n\nCat# on cover-spine: EPCA 12.4603\nCat# on label: EPCA 12-4603\nCat# on back cover: A 12.4603\n\nAll the \"I\" printed in the runout matrix are actually meant to be \"1\" as can be read in description of pressing plant \"CBS, Haarlem\" under section \"1977-1987\". Confirming this, on the label, the label code \"11-004603-1\" is given. ",
+ "released": "1984",
+ "styles": [
+  "Ballad"
+ ],
+ "title": "Careless Whisper (Extended Mix)",
+ "tracklist": [
+  {
+   "duration": "6:30",
+   "position": "A",
+   "title": "Careless Whisper (Extended Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:02",
+   "position": "B",
+   "title": "Careless Whisper (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/396813-George-Michael-Careless-Whisper-Extended-Mix",
+ "videos": [
+  {
+   "duration": 301,
+   "title": "George Michael - Careless Whisper (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=izGwDsrQ1eQ"
+  },
+  {
+   "duration": 343,
+   "title": "George Michael - Careless Whisper (Live From Madison Square Garden)",
+   "uri": "https://www.youtube.com/watch?v=01nJlU8IHYM"
+  },
+  {
+   "duration": 306,
+   "title": "George Michael - Careless Whisper (Instrumental - Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=IxJx124O8zE"
+  },
+  {
+   "duration": 392,
+   "title": "George Michael - Careless Whisper (Extended Mix - Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=5qqM8h_ZwUQ"
+  },
+  {
+   "duration": 280,
+   "title": "Wham Careless Whisper Jerry Wexler remix",
+   "uri": "https://www.youtube.com/watch?v=YshpGrI-v2U"
+  }
+ ],
+ "year": 1984
+}

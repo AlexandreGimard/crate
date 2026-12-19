@@ -1,0 +1,167 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 928876,
+   "join": "A Project With",
+   "name": "Midnight Blue (4)",
+   "resource_url": "https://api.discogs.com/artists/928876",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/IX65lXQCzTy8amU1nWg7o1AHjq9KEsMuCb-58JFnpyc/rs:fit/g:sm/q:90/h:391/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTkyODg3/Ni0xNTc0Mjc3MjY5/LTI5MzgucG5n.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 274588,
+   "join": "",
+   "name": "Louise Tucker",
+   "resource_url": "https://api.discogs.com/artists/274588",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/AzeUf9I95ehcc7IfSElJj3uh7cGVzEbKB3qhymYxs3s/rs:fit/g:sm/q:90/h:426/w:391/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI3NDU4/OC0xMTY0MDYyMzQ3/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 711623,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/pjBEGVQvsyzU7O5gr4UWuVGcxQy97iKRhzDc6SWqZdc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMTYy/My0xMjM5NTU3OTAy/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/pjBEGVQvsyzU7O5gr4UWuVGcxQy97iKRhzDc6SWqZdc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMTYy/My0xMjM5NTU3OTAy/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/_x18Te-Adn1sWqPYhOiYPPutKfWmQItD1cYVq4u7OJo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMTYy/My0xMjM5NTU3OTAy/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "104 695",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5410,
+   "name": "Ariola",
+   "resource_url": "https://api.discogs.com/labels/5410",
+   "thumbnail_url": "https://i.discogs.com/-1ZfKzcCj3AOCmF3ri1qWVR90cRHzolJ-_mEHQLV6PQ/rs:fit/g:sm/q:90/h:270/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0MTAt/MTU4OTgyODU4Mi04/MDU0LnBuZw.jpeg"
+  },
+  {
+   "catno": "104 695-100",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5410,
+   "name": "Ariola",
+   "resource_url": "https://api.discogs.com/labels/5410",
+   "thumbnail_url": "https://i.discogs.com/-1ZfKzcCj3AOCmF3ri1qWVR90cRHzolJ-_mEHQLV6PQ/rs:fit/g:sm/q:90/h:270/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0MTAt/MTU4OTgyODU4Mi04/MDU0LnBuZw.jpeg"
+  }
+ ],
+ "notes": "℗ 1982 Ariola Holland \r\nChartel Music\r\nDistributed by the Ariola group of companies.\r\nPrinted in Western Germany.\r\nImprimé en République Fédérale d'Allemagne\r\n\r\nLouise Tucker appears as artist on inner labels",
+ "released": "1982",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Midnight Blue",
+ "tracklist": [
+  {
+   "duration": "4:13",
+   "position": "A",
+   "title": "Midnight Blue",
+   "type_": "track"
+  },
+  {
+   "duration": "4:33",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 441977,
+     "join": "",
+     "name": "Pat Stapley",
+     "resource_url": "https://api.discogs.com/artists/441977",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Voices In The Wind",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/711623-Midnight-Blue-4-A-Project-With-Louise-Tucker-Midnight-Blue",
+ "videos": [
+  {
+   "duration": 154,
+   "title": "Midnight Blue Louise Tucker Charlie Skarbek",
+   "uri": "https://www.youtube.com/watch?v=9Szjt3-2F5U"
+  },
+  {
+   "duration": 381,
+   "title": "Midnight Blue (12''Mix Version) - Louise Tucker",
+   "uri": "https://www.youtube.com/watch?v=dAONBxRosow"
+  },
+  {
+   "duration": 381,
+   "title": "Midnight Blue (12'' Mix Version 1982)",
+   "uri": "https://www.youtube.com/watch?v=9DfR9c4UGx8"
+  },
+  {
+   "duration": 270,
+   "title": "Hush",
+   "uri": "https://www.youtube.com/watch?v=6twcH9XjFUA"
+  },
+  {
+   "duration": 273,
+   "title": "Louise Tucker - Hush",
+   "uri": "https://www.youtube.com/watch?v=nNoRZf7dQ64"
+  },
+  {
+   "duration": 230,
+   "title": "Louise Tucker - Midnight Blue • TopPop",
+   "uri": "https://www.youtube.com/watch?v=UeFXuuOM8-o"
+  },
+  {
+   "duration": 252,
+   "title": "Midnight Blue (7\" Version)",
+   "uri": "https://www.youtube.com/watch?v=b7SPV-JgxtE"
+  },
+  {
+   "duration": 269,
+   "title": "Voices in the Wind",
+   "uri": "https://www.youtube.com/watch?v=UN-iQKnj6qI"
+  },
+  {
+   "duration": 237,
+   "title": "Midnight Blue",
+   "uri": "https://www.youtube.com/watch?v=MyKfuFKoGSQ"
+  },
+  {
+   "duration": 258,
+   "title": "Midnight Blue (7\" Dance Mix)",
+   "uri": "https://www.youtube.com/watch?v=UPeo8nKsNWY"
+  },
+  {
+   "duration": 242,
+   "title": "Midnight Blue (US 1990 Mix)",
+   "uri": "https://www.youtube.com/watch?v=W40yNzPUVfM"
+  },
+  {
+   "duration": 242,
+   "title": "Midnight Blue (7'' Remix)",
+   "uri": "https://www.youtube.com/watch?v=Mi3M5aIRZPo"
+  }
+ ],
+ "year": 1982
+}

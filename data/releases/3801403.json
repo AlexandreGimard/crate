@@ -1,0 +1,82 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1413868,
+   "join": "",
+   "name": "Brigo",
+   "resource_url": "https://api.discogs.com/artists/1413868",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/VECTX3tD1FuS72AcpGIZljAIb6SrV-cow9uQkn5ebHk/rs:fit/g:sm/q:90/h:300/w:247/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0MTM4/NjgtMTU1NzE1MDYx/My00NTA5LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Stereo",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Reggae",
+  "Funk / Soul"
+ ],
+ "id": 3801403,
+ "images": [
+  {
+   "height": 589,
+   "resource_url": "https://i.discogs.com/4jQSLyksAt0pQffE5YUy2KXXgkUCQSRBoC0uYHAWfKI/rs:fit/g:sm/q:90/h:589/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDE0/MDMtMTM0NDk2NDY0/MS0zNTc5LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/4jQSLyksAt0pQffE5YUy2KXXgkUCQSRBoC0uYHAWfKI/rs:fit/g:sm/q:90/h:589/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDE0/MDMtMTM0NDk2NDY0/MS0zNTc5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/CI4wxohUzj-A0dDUdfqtBRcufiW6irXURe8iR0BysjU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDE0/MDMtMTM0NDk2NDY0/MS0zNTc5LmpwZWc.jpeg",
+   "width": 587
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SBR-004",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 134361,
+   "name": "Starburst Records",
+   "resource_url": "https://api.discogs.com/labels/134361",
+   "thumbnail_url": "https://i.discogs.com/tGll-7XCABML0tJL3CYA7y8dikthFjTWct3XS7hQzQA/rs:fit/g:sm/q:90/h:174/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNDM2/MS0xMzEyOTM0NDIw/LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "(p) 1979\nMusic by T.N.T. Rainbow\nCucumber Music\nRec. & Mfg. by Semp Studios, Trinidad\n",
+ "released": "1979",
+ "styles": [
+  "Calypso",
+  "Disco"
+ ],
+ "title": "Obey",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Obey",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Obey (Inst.)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3801403-Brigo-Obey",
+ "videos": [
+  {
+   "duration": 266,
+   "title": "Obey",
+   "uri": "https://www.youtube.com/watch?v=6NEq6OvJpfw"
+  }
+ ],
+ "year": 1979
+}

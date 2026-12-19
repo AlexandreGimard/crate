@@ -1,0 +1,343 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 47333,
+   "join": "",
+   "name": "Fleetwood Mac",
+   "resource_url": "https://api.discogs.com/artists/47333",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/mFpLK1pH2AmmXuZiuoU81KfXGqyvlOosOTGUxPcnQRM/rs:fit/g:sm/q:90/h:600/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3MzMz/LTE1NjY1NjE1NDkt/MzM1NS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 10048393,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/a8bh7tZwSfpKvk7T3CUS7ret6GroCdHzay6RufbNPR0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDQ4/MzkzLTE1MjQ5NDk0/NDQtMTgxNy5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/a8bh7tZwSfpKvk7T3CUS7ret6GroCdHzay6RufbNPR0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDQ4/MzkzLTE1MjQ5NDk0/NDQtMTgxNy5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/PKrWOTG9D241KRyhqdHUdKCrk3ZOqD5XuF73rVpPQTA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDQ4/MzkzLTE1MjQ5NDk0/NDQtMTgxNy5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WB 56952",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  },
+  {
+   "catno": "WB K 56 952",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Third label variant of the German versions.\nIt has \"Label Code 0392\" at 1 o' clock like variant 1 and rimtext all around the label like variant 2.\n\nIssued with a printed inner sleeve.\n\nRecorded at Le Chateau, Herouville, France; Larrabee Sound, Los Angeles; Record Plant, Los Angeles.\nMastered at Precision Lacquer, Hollywood.\n\nOn labels:\nMade in Germany By WEA Musik GmbH\n\nOn back sleeve:\n(9 23607-1)\nGermany: Ⓤ\nManufactured in Germany by Records Service GmbH, Alsdorf.\n\nEmbossed Warner Bros logo on lower left backside sleeve.",
+ "released": "1982-06-24",
+ "styles": [
+  "Pop Rock"
+ ],
+ "title": "Mirage",
+ "tracklist": [
+  {
+   "duration": "3:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 205020,
+     "join": "",
+     "name": "Christine McVie",
+     "resource_url": "https://api.discogs.com/artists/205020",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 884777,
+     "join": "",
+     "name": "Jim Recor",
+     "resource_url": "https://api.discogs.com/artists/884777",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Love In Store",
+   "type_": "track"
+  },
+  {
+   "duration": "2:42",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 264436,
+     "join": "",
+     "name": "Lindsey Buckingham",
+     "resource_url": "https://api.discogs.com/artists/264436",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Can't Go Back",
+   "type_": "track"
+  },
+  {
+   "duration": "3:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "That's Alright",
+   "type_": "track"
+  },
+  {
+   "duration": "3:21",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 264436,
+     "join": "",
+     "name": "Lindsey Buckingham",
+     "resource_url": "https://api.discogs.com/artists/264436",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 257503,
+     "join": "",
+     "name": "Richard Dashut",
+     "resource_url": "https://api.discogs.com/artists/257503",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Book Of Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:24",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Gypsy",
+   "type_": "track"
+  },
+  {
+   "duration": "4:08",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 205020,
+     "join": "",
+     "name": "Christine McVie",
+     "resource_url": "https://api.discogs.com/artists/205020",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Only Over You",
+   "type_": "track"
+  },
+  {
+   "duration": "2:51",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 264436,
+     "join": "",
+     "name": "Lindsey Buckingham",
+     "resource_url": "https://api.discogs.com/artists/264436",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 257503,
+     "join": "",
+     "name": "Richard Dashut",
+     "resource_url": "https://api.discogs.com/artists/257503",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Empire State",
+   "type_": "track"
+  },
+  {
+   "duration": "4:17",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 338813,
+     "join": "",
+     "name": "Ray Lindsey",
+     "resource_url": "https://api.discogs.com/artists/338813",
+     "role": "Guitar [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Straight Back",
+   "type_": "track"
+  },
+  {
+   "duration": "3:44",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 205020,
+     "join": "",
+     "name": "Christine McVie",
+     "resource_url": "https://api.discogs.com/artists/205020",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 679108,
+     "join": "",
+     "name": "Robbie Patton",
+     "resource_url": "https://api.discogs.com/artists/679108",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Hold Me",
+   "type_": "track"
+  },
+  {
+   "duration": "2:33",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 264436,
+     "join": "",
+     "name": "Lindsey Buckingham",
+     "resource_url": "https://api.discogs.com/artists/264436",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 257503,
+     "join": "",
+     "name": "Richard Dashut",
+     "resource_url": "https://api.discogs.com/artists/257503",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Oh Diane",
+   "type_": "track"
+  },
+  {
+   "duration": "3:44",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 264436,
+     "join": "",
+     "name": "Lindsey Buckingham",
+     "resource_url": "https://api.discogs.com/artists/264436",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Eyes Of The World",
+   "type_": "track"
+  },
+  {
+   "duration": "4:45",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 205020,
+     "join": "",
+     "name": "Christine McVie",
+     "resource_url": "https://api.discogs.com/artists/205020",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 516215,
+     "join": "",
+     "name": "Colin Allen",
+     "resource_url": "https://api.discogs.com/artists/516215",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "Wish You Were Here",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/10048393-Fleetwood-Mac-Mirage",
+ "videos": [
+  {
+   "duration": 232,
+   "title": "Fleetwood Mac - Hold Me (Official Music Video) [HD]",
+   "uri": "https://www.youtube.com/watch?v=E0sha1XfHxw"
+  }
+ ],
+ "year": 1982
+}

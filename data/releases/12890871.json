@@ -1,0 +1,161 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 12890871,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/vgZOGONxwhFKj5mFBCd3M1bmGU7aFAsflNnP9vit55M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODkw/ODcxLTE2NDgxMDEy/ODYtMzUyNC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/vgZOGONxwhFKj5mFBCd3M1bmGU7aFAsflNnP9vit55M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODkw/ODcxLTE2NDgxMDEy/ODYtMzUyNC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/1yQU7EqhCFfOhw6NIdyZZLJo6cBqQjGPXmFnmZow55w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODkw/ODcxLTE2NDgxMDEy/ODYtMzUyNC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GRVNC03",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1194882,
+   "name": "Groovence",
+   "resource_url": "https://api.discogs.com/labels/1194882",
+   "thumbnail_url": "https://i.discogs.com/3p8CFVrb5FEFIwLghFrNxiFls84Hju7pAhgD21IM2Cg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExOTQ4/ODItMTczMDg2OTcz/Mi0zMjIwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2019-01-10",
+ "styles": [
+  "Breakbeat",
+  "House",
+  "Deep House"
+ ],
+ "title": "Dolce Vita",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3107687,
+     "join": "Feat.",
+     "name": "Moonee",
+     "resource_url": "https://api.discogs.com/artists/3107687",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5067982,
+     "join": "",
+     "name": "Mangabey",
+     "resource_url": "https://api.discogs.com/artists/5067982",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:48",
+   "position": "A1",
+   "title": "Hanging Out ",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5303435,
+     "join": "",
+     "name": "DJ Heure",
+     "resource_url": "https://api.discogs.com/artists/5303435",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "5:24",
+   "position": "A2",
+   "title": "Moonlit",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 355,
+     "join": "",
+     "name": "Unknown Artist",
+     "resource_url": "https://api.discogs.com/artists/355",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "5:42",
+   "position": "B1",
+   "title": "Swoazy",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 7070502,
+     "join": "",
+     "name": "Momo (113)",
+     "resource_url": "https://api.discogs.com/artists/7070502",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "5:30",
+   "position": "B2",
+   "title": "Vibrance ",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/12890871-Various-Dolce-Vita",
+ "videos": [
+  {
+   "duration": 289,
+   "title": "PREMIERE: Moonee Feat. Mangabey - Hanging Out [Groovence Records]",
+   "uri": "https://www.youtube.com/watch?v=2kuJ6M3eMx8"
+  },
+  {
+   "duration": 342,
+   "title": "Unknown Artist - Swoazy",
+   "uri": "https://www.youtube.com/watch?v=r3VejTViqt0"
+  },
+  {
+   "duration": 325,
+   "title": "DJ Heure - Moonlit",
+   "uri": "https://www.youtube.com/watch?v=WxIqcqwU80g"
+  },
+  {
+   "duration": 331,
+   "title": "MOMO - Vibrance",
+   "uri": "https://www.youtube.com/watch?v=yCeg5yycGKE"
+  }
+ ],
+ "year": 2019
+}

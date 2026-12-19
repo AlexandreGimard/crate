@@ -1,0 +1,160 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 14099,
+   "join": "",
+   "name": "Donna Allen",
+   "resource_url": "https://api.discogs.com/artists/14099",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Nk4TBwP7MzKXLx4Lx8hai31xEvSWYXvAJpMkP6qvGwE/rs:fit/g:sm/q:90/h:600/w:427/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0MDk5/LTExMTU3NjAyMTIu/anBn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 129111,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/nfA3nyXlrcsIdlhMsNS8h1itshSOZfOS6YChRgYS1nE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTEx/MS0xNjM5ODQ3OTE5/LTUxMjQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/nfA3nyXlrcsIdlhMsNS8h1itshSOZfOS6YChRgYS1nE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTEx/MS0xNjM5ODQ3OTE5/LTUxMjQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/4_ENEFOGBlGKc_VOzWZuvy-GGWlWb3vJV-W5hZxX1eE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTEx/MS0xNjM5ODQ3OTE5/LTUxMjQuanBlZw.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "0-96575",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3781399,
+   "name": "Oceana Records (5)",
+   "resource_url": "https://api.discogs.com/labels/3781399",
+   "thumbnail_url": "https://i.discogs.com/KV9gyJoq4KW4EASUl5X04SBhQPkAvilFnU2S3RJviBM/rs:fit/g:sm/q:90/h:127/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3ODEz/OTktMTcyMjExMTkw/NS0zOTc0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Runouts are etched except \"STERLING\" is stamped.",
+ "released": "1988",
+ "styles": [
+  "Contemporary R&B",
+  "Boogie",
+  "Garage House"
+ ],
+ "title": "Joy And Pain",
+ "tracklist": [
+  {
+   "duration": "4:12",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 100370,
+     "join": "",
+     "name": "Eric Schilling",
+     "resource_url": "https://api.discogs.com/artists/100370",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Joy And Pain (Edited Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:53",
+   "position": "A2",
+   "title": "Joy And Pain (LP Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 90958,
+     "join": "",
+     "name": "Bruce Weeden",
+     "resource_url": "https://api.discogs.com/artists/90958",
+     "role": "Engineer [Mix]",
+     "tracks": ""
+    },
+    {
+     "anv": "Nick Martinelli And David Todd",
+     "id": 577831,
+     "join": "",
+     "name": "Nick Martinelli & David Todd",
+     "resource_url": "https://api.discogs.com/artists/577831",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Joy And Pain (Dance Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 90958,
+     "join": "",
+     "name": "Bruce Weeden",
+     "resource_url": "https://api.discogs.com/artists/90958",
+     "role": "Engineer [Mix]",
+     "tracks": ""
+    },
+    {
+     "anv": "Nick Martinelli And David Todd",
+     "id": 577831,
+     "join": "",
+     "name": "Nick Martinelli & David Todd",
+     "resource_url": "https://api.discogs.com/artists/577831",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Joy And Pain (Edited Dance Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/129111-Donna-Allen-Joy-And-Pain",
+ "videos": [
+  {
+   "duration": 247,
+   "title": "Donna Allen   Joy  Pain Official Video",
+   "uri": "https://www.youtube.com/watch?v=HuzNBkgA1Ng"
+  },
+  {
+   "duration": 291,
+   "title": "Joy And Pain",
+   "uri": "https://www.youtube.com/watch?v=TsLmFhaPTS4"
+  },
+  {
+   "duration": 405,
+   "title": "Joy And Pain (Dance Version)",
+   "uri": "https://www.youtube.com/watch?v=8nC-oyOLwX0"
+  },
+  {
+   "duration": 434,
+   "title": "Donna Allen - Joy And Pain - Dance Version '88",
+   "uri": "https://www.youtube.com/watch?v=6zB2FBZ8LOE"
+  }
+ ],
+ "year": 1988
+}

@@ -1,0 +1,156 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 83592,
+   "join": "",
+   "name": "Jacci McGhee",
+   "resource_url": "https://api.discogs.com/artists/83592",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/V0w2NSk_8nbei2d8FLMvSdiPCcdUaBsQ4VA84rNY9Ng/rs:fit/g:sm/q:90/h:517/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgzNTky/LTE0MDE0NzYxNTQt/NDU4Mi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Hip Hop"
+ ],
+ "id": 1042611,
+ "images": [
+  {
+   "height": 416,
+   "resource_url": "https://i.discogs.com/eXk-WebQa17lVVdprbOKGyM_xND5x4O93UYhAK248QE/rs:fit/g:sm/q:90/h:416/w:416/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDI2/MTEtMTIzMTg1NzQ2/Mi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/eXk-WebQa17lVVdprbOKGyM_xND5x4O93UYhAK248QE/rs:fit/g:sm/q:90/h:416/w:416/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDI2/MTEtMTIzMTg1NzQ2/Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/edZ0QEH5r5tpr14yBANEPoLK9x8kYU_I_jxFNjWKNuc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDI2/MTEtMTIzMTg1NzQ2/Mi5qcGVn.jpeg",
+   "width": 416
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCA 12-54438",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1992",
+ "styles": [
+  "RnB/Swing"
+ ],
+ "title": "Skeeza",
+ "tracklist": [
+  {
+   "duration": "4:59",
+   "position": "A",
+   "title": "Skeeza (Full Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:52",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 924614,
+     "join": "",
+     "name": "I Rock",
+     "resource_url": "https://api.discogs.com/artists/924614",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 924613,
+     "join": "",
+     "name": "Righteous (2)",
+     "resource_url": "https://api.discogs.com/artists/924613",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Skeeza (T.H.Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:52",
+   "position": "B2",
+   "title": "Skeeza (Acapella)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1042611-Jacci-McGhee-Skeeza",
+ "videos": [
+  {
+   "duration": 285,
+   "title": "Jacci Mcghee \"Skeeza\"",
+   "uri": "https://www.youtube.com/watch?v=Ida_zPZHpKc"
+  },
+  {
+   "duration": 301,
+   "title": "Jacci McGhee - Skeeza",
+   "uri": "https://www.youtube.com/watch?v=YcMhUVIqgyo"
+  },
+  {
+   "duration": 284,
+   "title": "Skeeza",
+   "uri": "https://www.youtube.com/watch?v=S1BTx2yL5iQ"
+  },
+  {
+   "duration": 294,
+   "title": "Skeeza (TH Mix)",
+   "uri": "https://www.youtube.com/watch?v=u0wRiiQX-w0"
+  },
+  {
+   "duration": 300,
+   "title": "Jacci McGhee Featuring The Turn Out Brothers - Skeeza (Full Mix)",
+   "uri": "https://www.youtube.com/watch?v=3VTTk6cmkYA"
+  },
+  {
+   "duration": 296,
+   "title": "Jacci McGhee - Skeeza [HD Widescreen Music Video]",
+   "uri": "https://www.youtube.com/watch?v=xcdlKoA-FvA"
+  },
+  {
+   "duration": 284,
+   "title": "Jacci McGhee - Skeeza",
+   "uri": "https://www.youtube.com/watch?v=RSIgyrd7OP8"
+  },
+  {
+   "duration": 310,
+   "title": "Jacci McGhee - Skeeza",
+   "uri": "https://www.youtube.com/watch?v=n57I2qxLqr8"
+  },
+  {
+   "duration": 293,
+   "title": "Jacci McGhee Featuring The Turn Out Brothers - Skeeza (T.H. 12\" Mix)",
+   "uri": "https://www.youtube.com/watch?v=g7hOdop7QII"
+  },
+  {
+   "duration": 310,
+   "title": "Jacci McGhee - Skeeza (1992)",
+   "uri": "https://www.youtube.com/watch?v=Ltv51_xLPwg"
+  },
+  {
+   "duration": 394,
+   "title": "Jacci McGhee - Skeeza [Chopped & Screwed]",
+   "uri": "https://www.youtube.com/watch?v=cRks67hV6DI"
+  }
+ ],
+ "year": 1992
+}

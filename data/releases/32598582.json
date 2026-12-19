@@ -1,0 +1,156 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 98606,
+   "join": "",
+   "name": "Wish Key",
+   "resource_url": "https://api.discogs.com/artists/98606",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/YqrStBkhQZmhsGnNYaDyzMx_5_MF11pXYOcS1XKJU0s/rs:fit/g:sm/q:90/h:499/w:452/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk4NjA2/LTE2NTM5Njc3NTMt/MzMzOC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Maxi-Single",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Transparent Red Vinyl"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 32598582,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/dFg3BCBKvWZ9_BpslVjpCdJgjluE67XcE45VLsli6OQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTk4/NTgyLTE3MzQ1MjMz/NjEtODAxNS5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/dFg3BCBKvWZ9_BpslVjpCdJgjluE67XcE45VLsli6OQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTk4/NTgyLTE3MzQ1MjMz/NjEtODAxNS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/7dp5uzbrOO4Pdks6B5ruH_dNHpoIsoboOFSqo8TTfCU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTk4/NTgyLTE3MzQ1MjMz/NjEtODAxNS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MAXI 1159-12",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 561,
+   "name": "ZYX Music",
+   "resource_url": "https://api.discogs.com/labels/561",
+   "thumbnail_url": "https://i.discogs.com/l7GwQFzMSBUYyQBsmWg8nrB0WXmzoHybupPs5-_Y7ro/rs:fit/g:sm/q:90/h:91/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2MS0x/NzA1NjQyODUzLTUw/NDIucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2024-12-18",
+ "styles": [
+  "Italo-Disco"
+ ],
+ "title": "Life",
+ "tracklist": [
+  {
+   "duration": "6:45",
+   "position": "A1",
+   "title": "Life (Vocal Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:03",
+   "position": "A2",
+   "title": "Life (Percussion Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:11",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 549172,
+     "join": "",
+     "name": "Flemming Dalum",
+     "resource_url": "https://api.discogs.com/artists/549172",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Life (Flemming Dalum Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:12",
+   "extraartists": [
+    {
+     "anv": "A.P. Mono",
+     "id": 5813655,
+     "join": "",
+     "name": "Also Playable Mono",
+     "resource_url": "https://api.discogs.com/artists/5813655",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Life (A.P. Mono Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/32598582-Wish-Key-Life",
+ "videos": [
+  {
+   "duration": 406,
+   "title": "Life (Italo Disco)",
+   "uri": "https://www.youtube.com/watch?v=QKo0KVo4NqE"
+  },
+  {
+   "duration": 197,
+   "title": "Wish Key - Life",
+   "uri": "https://www.youtube.com/watch?v=9lRe2jHHUxE"
+  },
+  {
+   "duration": 373,
+   "title": "Wish Key - Life (A.P. Mono Remix)",
+   "uri": "https://www.youtube.com/watch?v=bdUcaElPjAo"
+  },
+  {
+   "duration": 308,
+   "title": "Wish Key - Life (12\" Percussion Mix)",
+   "uri": "https://www.youtube.com/watch?v=L2fNewnQ61Y"
+  },
+  {
+   "duration": 60,
+   "title": "Wish Key - Life",
+   "uri": "https://www.youtube.com/watch?v=Q_oEW59CPUo"
+  },
+  {
+   "duration": 371,
+   "title": "Life (Flemming Dalum Remix)",
+   "uri": "https://www.youtube.com/watch?v=UV1x6EwNGj4"
+  },
+  {
+   "duration": 406,
+   "title": "Wish Key - Life.1987",
+   "uri": "https://www.youtube.com/watch?v=I481m5p7O0M"
+  },
+  {
+   "duration": 205,
+   "title": "Wish Key - Life (Discoring 1985) - (Dance Anni '80) -#italodisco",
+   "uri": "https://www.youtube.com/watch?v=Y6RfpVvcsFY"
+  },
+  {
+   "duration": 196,
+   "title": "Wish Key - Life",
+   "uri": "https://www.youtube.com/watch?v=4cJ6NKE-x9E"
+  }
+ ],
+ "year": 2024
+}

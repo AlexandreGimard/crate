@@ -1,0 +1,104 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 46764,
+   "join": "",
+   "name": "Terence Trent D'Arby",
+   "resource_url": "https://api.discogs.com/artists/46764",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/GnEbu5U8pa5WRxicVxmjd0XPQi0Ac0epG1iUMfvXCCI/rs:fit/g:sm/q:90/h:600/w:460/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ2NzY0/LTE0MDA3OTE3NTUt/MTAwMS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single",
+    "White Label"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock",
+  "Reggae"
+ ],
+ "id": 547796,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/NG_w3PoJ89bG5hm8pT2Oa8ypXYA-zXVCXoDEN8CU_Gk/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Nzc5/Ni0xNTcyMTkzNDg1/LTc5NzQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/NG_w3PoJ89bG5hm8pT2Oa8ypXYA-zXVCXoDEN8CU_Gk/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Nzc5/Ni0xNTcyMTkzNDg1/LTc5NzQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/9Qc7O5AF0WXKbr-Mcthe0VXbrxZF-MqaP_b2AQECL_0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Nzc5/Ni0xNTcyMTkzNDg1/LTc5NzQuanBlZw.jpeg",
+   "width": 593
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CAS 01181",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Same track on both sides.\n\nSome copies issued with artist, track and mix title stamped on label and some copies feature labels signed by the artist.\n\nRunout details are etched except N stamped. \nThe N might be another letter (M).",
+ "released": "1987",
+ "styles": [
+  "Dub",
+  "Downtempo"
+ ],
+ "title": "Sign Your Name (The Lee \"Scratch\" Perry Remix)",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Sign Your Name (The Lee \"Scratch\" Perry Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "AA",
+   "title": "Sign Your Name (The Lee \"Scratch\" Perry Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/547796-Terence-Trent-DArby-Sign-Your-Name-The-Lee-Scratch-Perry-Remix",
+ "videos": [
+  {
+   "duration": 319,
+   "title": "Sign Your Name (Lee 'Scratch' Perry Remix)",
+   "uri": "https://www.youtube.com/watch?v=F11Hr7hngdo"
+  },
+  {
+   "duration": 290,
+   "title": "Sananda Maitreya - Sign Your Name",
+   "uri": "https://www.youtube.com/watch?v=dluHzQhLcME"
+  },
+  {
+   "duration": 351,
+   "title": "Terence Trent D'Arby – Sign Your Name (Extended Version) **HQ Audio**",
+   "uri": "https://www.youtube.com/watch?v=SdGdWfTLAEk"
+  },
+  {
+   "duration": 318,
+   "title": "terence trent d'arby( sign your name) lee scratch perry remix 1987",
+   "uri": "https://www.youtube.com/watch?v=CDS7aADXcjg"
+  },
+  {
+   "duration": 175,
+   "title": "Terence Trent D'Arby - Rain (Lee \"Scratch\" Perry remix)",
+   "uri": "https://www.youtube.com/watch?v=Du0o7quLHNI"
+  }
+ ],
+ "year": 1987
+}

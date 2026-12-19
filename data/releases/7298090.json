@@ -1,0 +1,724 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 124506,
+   "join": "",
+   "name": "Genesis",
+   "resource_url": "https://api.discogs.com/artists/124506",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/z0zMUi4CK4C8YPEUOKKzzU0pEOcA0zmZ_9ZHQ-p3Vz4/rs:fit/g:sm/q:90/h:200/w:273/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNDUw/Ni0xNDk4NjYwNjM0/LTg4MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Repress"
+   ],
+   "name": "Vinyl",
+   "qty": "2",
+   "text": "Gatefold Sleeve"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 7298090,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/vVrQn9C6jsI9v4EDIU3m0yH0efFIml8w5GkQ7NN83To/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyOTgw/OTAtMTU1ODYxNDk0/Ni0xOTE0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/vVrQn9C6jsI9v4EDIU3m0yH0efFIml8w5GkQ7NN83To/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyOTgw/OTAtMTU1ODYxNDk0/Ni0xOTE0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/OqHdOERKyoDySWLWzzNfLDx_mAsBxR7bugkUH5_tNu8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyOTgw/OTAtMTU1ODYxNDk0/Ni0xOTE0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6641 697",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3109,
+   "name": "Charisma",
+   "resource_url": "https://api.discogs.com/labels/3109",
+   "thumbnail_url": "https://i.discogs.com/xdXicj-QfyH-4lFVjrsR2vmkUdyh03Zm8Z33V9ui65E/rs:fit/g:sm/q:90/h:477/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMDkt/MTM1NDY1MzA1My0z/NTk3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Recorded in Paris 76/77 with the Manor Mobile.\n\n(p) & (c) 1977\n\ncat# printed in lower right corner on inner sleeves:\n9199 263\n9199 264\n\nRepress from late 1978 / early 1979 with two price code on back sleeve, at the time when French price codes were changing from one system to the other.\n",
+ "released": "1978",
+ "styles": [
+  "Prog Rock"
+ ],
+ "title": "Seconds Out",
+ "tracklist": [
+  {
+   "duration": "6:27",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Squonk",
+   "type_": "track"
+  },
+  {
+   "duration": "5:10",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "The Carpet Crawl",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "extraartists": [
+    {
+     "anv": "Phil",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Drums [Keyboard Solo]",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Robbery Assault & Battery",
+   "type_": "track"
+  },
+  {
+   "duration": "4:18",
+   "extraartists": [
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Afterglow",
+   "type_": "track"
+  },
+  {
+   "duration": "8:37",
+   "extraartists": [
+    {
+     "anv": "Phil",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Firth Of Fifth",
+   "type_": "track"
+  },
+  {
+   "duration": "8:34",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "I Know What I Like",
+   "type_": "track"
+  },
+  {
+   "duration": "5:05",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "The Lamb Lies Down On Broadway",
+   "type_": "track"
+  },
+  {
+   "duration": "2:44",
+   "extraartists": [
+    {
+     "anv": "Phil",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "The Musical Box (Closing Section)",
+   "type_": "track"
+  },
+  {
+   "duration": "24:30",
+   "extraartists": [
+    {
+     "anv": "Phil",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Drums [Apocalypse In 9/8]",
+     "tracks": ""
+    },
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "C1",
+   "title": "Supper's Ready",
+   "type_": "track"
+  },
+  {
+   "duration": "11:00",
+   "extraartists": [
+    {
+     "anv": "Phil",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Drums [Keyboard Solo]",
+     "tracks": ""
+    },
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D1",
+   "title": "Cinema Show",
+   "type_": "track"
+  },
+  {
+   "duration": "4:22",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D2",
+   "title": "Dance On A Volcano",
+   "type_": "track"
+  },
+  {
+   "duration": "6:24",
+   "extraartists": [
+    {
+     "anv": "Phil",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gabriel",
+     "id": 11136,
+     "join": "",
+     "name": "Peter Gabriel",
+     "resource_url": "https://api.discogs.com/artists/11136",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hackett",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D3",
+   "title": "Los Endos",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7298090-Genesis-Seconds-Out",
+ "videos": [
+  {
+   "duration": 397,
+   "title": "Squonk (Live in Paris)",
+   "uri": "https://www.youtube.com/watch?v=tWF4OImjMbU"
+  },
+  {
+   "duration": 321,
+   "title": "The Carpet Crawl (Live in Paris)",
+   "uri": "https://www.youtube.com/watch?v=rpEyuenDAo4"
+  },
+  {
+   "duration": 364,
+   "title": "Robbery, Assault and Battery (Live in Paris)",
+   "uri": "https://www.youtube.com/watch?v=wYS19fiEaRI"
+  },
+  {
+   "duration": 265,
+   "title": "Afterglow (Live in Paris)",
+   "uri": "https://www.youtube.com/watch?v=LntSHETrE5s"
+  },
+  {
+   "duration": 536,
+   "title": "Firth of Fifth (Live in Paris)",
+   "uri": "https://www.youtube.com/watch?v=l7QwP2ApL2w"
+  },
+  {
+   "duration": 522,
+   "title": "I Know What I Like (In Your Wardrobe) [Live in Paris]",
+   "uri": "https://www.youtube.com/watch?v=88n0wUrT4lM"
+  },
+  {
+   "duration": 300,
+   "title": "The Lamb Lies Down on Broadway (Live in Paris)",
+   "uri": "https://www.youtube.com/watch?v=hNRwflCUlmY"
+  },
+  {
+   "duration": 200,
+   "title": "The Musical Box (Closing Section) [Live in Paris]",
+   "uri": "https://www.youtube.com/watch?v=CxE9G8OjoVM"
+  },
+  {
+   "duration": 0,
+   "title": "Supper's Ready (Live in Paris)",
+   "uri": "https://www.youtube.com/watch?v=8BO2_8Y9Rzk"
+  },
+  {
+   "duration": 0,
+   "title": "Cinema Show (Live in Paris)",
+   "uri": "https://www.youtube.com/watch?v=XYzmDwCkDBQ"
+  },
+  {
+   "duration": 263,
+   "title": "Dance on a Volcano (Live in Paris)",
+   "uri": "https://www.youtube.com/watch?v=K41t6u_kVMU"
+  },
+  {
+   "duration": 437,
+   "title": "Los Endos (Live in Paris)",
+   "uri": "https://www.youtube.com/watch?v=jkrLGIhoCaE"
+  }
+ ],
+ "year": 1978
+}

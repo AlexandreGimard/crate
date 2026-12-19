@@ -1,0 +1,171 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 228862,
+   "join": "",
+   "name": "Joan Armatrading",
+   "resource_url": "https://api.discogs.com/artists/228862",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/bts9bBV7lLZ1bVatPzI3pOAjIsdY2Rl16CEgn3mhdjY/rs:fit/g:sm/q:90/h:600/w:578/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyODg2/Mi0xNzk3NjYwNzg2/LTczOTYuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Santa Maria / Terre Haute"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 1228431,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/JDH7LHixPI4b6CoYWgrVSxBdTD5uxIjTBPyNyks4qAY/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjg0/MzEtMTI0MjAyNTcy/My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/JDH7LHixPI4b6CoYWgrVSxBdTD5uxIjTBPyNyks4qAY/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjg0/MzEtMTI0MjAyNTcy/My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Z0tqGREfKgDZFxpHoypfIGG29LdhMUOczHqbDwiPVD0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjg0/MzEtMTI0MjAyNTcy/My5qcGVn.jpeg",
+   "width": 592
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SP-4732",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": "This release contains both Columbia Records Pressing Plant, Santa Maria (side A) and Columbia Records Pressing Plant, Terre Haute (side B) details etched in runouts.\n\nRecorded at Olympic Studios, London\nMastered at the Mastering Lab, Los Angeles\n© 1978 A&M Records, Inc.\nCopyright © 1978 Rondor Music (London) Ltd.\nControlled in the U.S. and Canada by Irving Music, Inc. (BMI)\n℗ 1978 A&M Records, Inc.\nPrinted in U.S.A.\n\nPublished by Irving Music, Inc. (BMI)\n\nA = Side 1; B = Side 2\n\nPicture inner sleeve includes lyrics.\n\nRunout details are etched except for \"TML-S\" and \"TML-M\" are stamped.",
+ "released": "1978-10-00",
+ "styles": [
+  "Blues Rock",
+  "Pop Rock"
+ ],
+ "title": "To The Limit",
+ "tracklist": [
+  {
+   "duration": "3:40",
+   "position": "A1",
+   "title": "Barefoot And Pregnant",
+   "type_": "track"
+  },
+  {
+   "duration": "3:39",
+   "position": "A2",
+   "title": "Your Letter",
+   "type_": "track"
+  },
+  {
+   "duration": "4:24",
+   "position": "A3",
+   "title": "Am I Blue For You",
+   "type_": "track"
+  },
+  {
+   "duration": "4:09",
+   "position": "A4",
+   "title": "You Rope You Tie Me",
+   "type_": "track"
+  },
+  {
+   "duration": "4:50",
+   "position": "A5",
+   "title": "Baby I",
+   "type_": "track"
+  },
+  {
+   "duration": "3:55",
+   "position": "B1",
+   "title": "Bottom To The Top",
+   "type_": "track"
+  },
+  {
+   "duration": "3:25",
+   "position": "B2",
+   "title": "Taking My Baby Up Town",
+   "type_": "track"
+  },
+  {
+   "duration": "3:44",
+   "position": "B3",
+   "title": "What Do You Want",
+   "type_": "track"
+  },
+  {
+   "duration": "4:47",
+   "position": "B4",
+   "title": "Wishing",
+   "type_": "track"
+  },
+  {
+   "duration": "4:56",
+   "position": "B5",
+   "title": "Let It Last",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1228431-Joan-Armatrading-To-The-Limit",
+ "videos": [
+  {
+   "duration": 2499,
+   "title": "Armatrading Joan - To the Limit (full album)",
+   "uri": "https://www.youtube.com/watch?v=umUeI8kFMG4"
+  },
+  {
+   "duration": 228,
+   "title": "What Do You Want?",
+   "uri": "https://www.youtube.com/watch?v=Zxz8n996tOo"
+  },
+  {
+   "duration": 303,
+   "title": "Let It Last",
+   "uri": "https://www.youtube.com/watch?v=7AGDYrlaGF4"
+  },
+  {
+   "duration": 297,
+   "title": "Baby I",
+   "uri": "https://www.youtube.com/watch?v=sH6D5ofAYQ0"
+  },
+  {
+   "duration": 268,
+   "title": "Am I Blue For You",
+   "uri": "https://www.youtube.com/watch?v=gHxXhfg7R0U"
+  },
+  {
+   "duration": 207,
+   "title": "Taking My Baby Up Town",
+   "uri": "https://www.youtube.com/watch?v=MGLZDimtDw8"
+  },
+  {
+   "duration": 292,
+   "title": "Wishing",
+   "uri": "https://www.youtube.com/watch?v=JtOLIIlH0Eg"
+  },
+  {
+   "duration": 223,
+   "title": "Joan Armatrading - Barefoot And Pregnant",
+   "uri": "https://www.youtube.com/watch?v=lW1R50px8_0"
+  },
+  {
+   "duration": 222,
+   "title": "Your Letter",
+   "uri": "https://www.youtube.com/watch?v=jacg4JvB-DI"
+  }
+ ],
+ "year": 1978
+}

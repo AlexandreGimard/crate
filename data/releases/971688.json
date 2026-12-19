@@ -1,0 +1,100 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 249250,
+   "join": "",
+   "name": "Rocket (4)",
+   "resource_url": "https://api.discogs.com/artists/249250",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/HgvOXQqsBX3ZflgdpYjgmuy6j8qEwnMAOw4We5eAXp0/rs:fit/g:sm/q:90/h:298/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI0OTI1/MC0xMjcxMTg2MDc3/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "USA & Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 971688,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/8oG9GtaWe8RlrKTyx_1CGfinxOWyBLMCb7UM3UhtLNg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MTY4/OC0xNDExMjAxNDA4/LTQxNzIuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/8oG9GtaWe8RlrKTyx_1CGfinxOWyBLMCb7UM3UhtLNg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MTY4/OC0xNDExMjAxNDA4/LTQxNzIuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/g3NUYxibrbe8sIJIkOEXzKjSUnGh1_1LA2mvQPyHYXM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MTY4/OC0xNDExMjAxNDA4/LTQxNzIuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "QRFC-024",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 23316,
+   "name": "Quality",
+   "resource_url": "https://api.discogs.com/labels/23316",
+   "thumbnail_url": "https://i.discogs.com/7UjXSxjx5K4RO8vt-uRqdROKKWcbnKzBhjv18tlzNL8/rs:fit/g:sm/q:90/h:185/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMzE2/LTEzOTg3NzczMDQt/NTAxOC5qcGVn.jpeg"
+  },
+  {
+   "catno": "QRFC-024",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 17700,
+   "name": "RFC Records",
+   "resource_url": "https://api.discogs.com/labels/17700",
+   "thumbnail_url": "https://i.discogs.com/FHCbB2pH0vLwbCM7yUl1EQUHXr-Rn3Rvj9ZLSfRPZb0/rs:fit/g:sm/q:90/h:386/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NzAw/LTEyNzM0NDkwNTIu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Produced for Plateau Records, Inc.\nManufactured & Distributed in Canada and the United States\nPub.: S.T.M. Music, Inc., Crown Heights Pub. Co. \n© ℗ 1982 - Quality Records Limited",
+ "released": "1982",
+ "styles": [
+  "Boogie",
+  "Funk",
+  "Disco"
+ ],
+ "title": "Come Together",
+ "tracklist": [
+  {
+   "duration": "5:55",
+   "position": "A",
+   "title": "Come Together",
+   "type_": "track"
+  },
+  {
+   "duration": "3:45",
+   "position": "B",
+   "title": "Come Together",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/971688-Rocket-4-Come-Together",
+ "videos": [
+  {
+   "duration": 352,
+   "title": "Rocket  -- Come Together",
+   "uri": "https://www.youtube.com/watch?v=YT9M01M9XJQ"
+  },
+  {
+   "duration": 231,
+   "title": "Rocket - Come Together 1982 Rams Horn 7\"",
+   "uri": "https://www.youtube.com/watch?v=jwJ5T-8FUaM"
+  },
+  {
+   "duration": 257,
+   "title": "ROCKET   tonight is the night 1982 quality records canada",
+   "uri": "https://www.youtube.com/watch?v=lYQtosZM254"
+  }
+ ],
+ "year": 1982
+}

@@ -1,0 +1,164 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 39018,
+   "join": "",
+   "name": "Joe Thomas",
+   "resource_url": "https://api.discogs.com/artists/39018",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wZQpuOL4zzDrToCDtLmVkdlXsL7WHlW2tI9mlzZu2ao/rs:fit/g:sm/q:90/h:600/w:403/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM5MDE4/LTE0MDg0ODQxODct/NzM4OC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1154556,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/b1whKRX_SZj-psIfZ0xdsVk7g2e9IoaAr-TIpbW1CZY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTQ1/NTYtMTE5NjYxNjk3/MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/b1whKRX_SZj-psIfZ0xdsVk7g2e9IoaAr-TIpbW1CZY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTQ1/NTYtMTE5NjYxNjk3/MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/FwOOCvRmDEz0GzqIVChr2F1pOg018zm2bt25GoMOOKE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTQ1/NTYtMTE5NjYxNjk3/MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "146",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6310,
+   "name": "T.K. Disco",
+   "resource_url": "https://api.discogs.com/labels/6310",
+   "thumbnail_url": "https://i.discogs.com/IK5c1eE_HJ3tthgeF2o7ekwZDjI5DWN5FV4bgT253og/rs:fit/g:sm/q:90/h:121/w:368/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYzMTAt/MTM2OTc0MTgzMi01/OTIxLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "℗ 1979.\nFrom the LP [m=307530] LRC-9327.\n",
+ "released": "1979",
+ "styles": [
+  "Funk",
+  "Disco"
+ ],
+ "title": "Make Your Move / Get On Back",
+ "tracklist": [
+  {
+   "duration": "6:46",
+   "extraartists": [
+    {
+     "anv": "B. Baker",
+     "id": 366457,
+     "join": "",
+     "name": "Brad Baker",
+     "resource_url": "https://api.discogs.com/artists/366457",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "C. McKee",
+     "id": 743770,
+     "join": "",
+     "name": "Carlotta McKee",
+     "resource_url": "https://api.discogs.com/artists/743770",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "C. Morris",
+     "id": 439251,
+     "join": "",
+     "name": "Cliff Morris",
+     "resource_url": "https://api.discogs.com/artists/439251",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Grody",
+     "id": 178990,
+     "join": "",
+     "name": "Gordon Grody",
+     "resource_url": "https://api.discogs.com/artists/178990",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Quinn",
+     "id": 252394,
+     "join": "",
+     "name": "Lance Quinn",
+     "resource_url": "https://api.discogs.com/artists/252394",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Make Your Move",
+   "type_": "track"
+  },
+  {
+   "duration": "6:43",
+   "extraartists": [
+    {
+     "anv": "J. Friedman",
+     "id": 264556,
+     "join": "",
+     "name": "Jerry Friedman",
+     "resource_url": "https://api.discogs.com/artists/264556",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Get On Back",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1154556-Joe-Thomas-Make-Your-Move-Get-On-Back",
+ "videos": [
+  {
+   "duration": 412,
+   "title": "Joe Thomas   Get On Back (12\" Version) (1979)",
+   "uri": "https://www.youtube.com/watch?v=Xs27uVevVr0"
+  },
+  {
+   "duration": 421,
+   "title": "Joe Thomas - Make Your Move ( Disco Funk 1979 )",
+   "uri": "https://www.youtube.com/watch?v=iivcz8niIzU"
+  },
+  {
+   "duration": 279,
+   "title": "Sugar Smack - Joe Thomas",
+   "uri": "https://www.youtube.com/watch?v=WekVDq0x8-g"
+  },
+  {
+   "duration": 414,
+   "title": "Joe Thomas - Make Your Move",
+   "uri": "https://www.youtube.com/watch?v=5JN102wdo50"
+  },
+  {
+   "duration": 415,
+   "title": "Joe Thomas - Make Your Move (1979) [T.K. DISCO]",
+   "uri": "https://www.youtube.com/watch?v=0JfcTKMkT5Q"
+  },
+  {
+   "duration": 368,
+   "title": "Joe Thomas - Get On Back (1979)",
+   "uri": "https://www.youtube.com/watch?v=XaGAGlq31WA"
+  }
+ ],
+ "year": 1979
+}

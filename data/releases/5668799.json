@@ -1,0 +1,143 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2355949,
+   "join": "",
+   "name": "Corbu",
+   "resource_url": "https://api.discogs.com/artists/2355949",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Orange Transparent"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 5668799,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/-XJBn6JrPvm0g6k_qSa0aF6fV9BqzZDbFHl6ledH3UA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Njg3/OTktMTM5OTQ3NTAy/OS04MTA0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/-XJBn6JrPvm0g6k_qSa0aF6fV9BqzZDbFHl6ledH3UA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Njg3/OTktMTM5OTQ3NTAy/OS04MTA0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Ma-38RJKd4eXNkGK43XxLOii-Ud4F1_vsW09wylREkE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Njg3/OTktMTM5OTQ3NTAy/OS04MTA0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "3BEAT152R",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 235039,
+   "name": "3Beat",
+   "resource_url": "https://api.discogs.com/labels/235039",
+   "thumbnail_url": "https://i.discogs.com/WeRIy_XKuGRgdmI559JEVzeiNmM5Q4IGwzrNdozA9Go/rs:fit/g:sm/q:90/h:429/w:428/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzNTAz/OS0xNjM1MDAxOTg1/LTcxNDEuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Side A 33 ⅓ RPM, B 45 RPM",
+ "released": "2014-04-24",
+ "styles": [
+  "House",
+  "Tech House"
+ ],
+ "title": "We Are Sound Remixes",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "Day",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4858,
+     "join": "",
+     "name": "Charles Webster",
+     "resource_url": "https://api.discogs.com/artists/4858",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "We Are Sound (Charles Webster Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4858,
+     "join": "",
+     "name": "Charles Webster",
+     "resource_url": "https://api.discogs.com/artists/4858",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "We Are Sound (Charles Webster Deep Dub Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Night",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1493773,
+     "join": "",
+     "name": "Doorly",
+     "resource_url": "https://api.discogs.com/artists/1493773",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "We Are Sound (Doorly Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5668799-Corbu-We-Are-Sound-Remixes",
+ "videos": [
+  {
+   "duration": 419,
+   "title": "Corbu - We Are Sound (Charles Webster Deep Dub)",
+   "uri": "https://www.youtube.com/watch?v=zUMu8D5zV6k"
+  },
+  {
+   "duration": 304,
+   "title": "Corbu - We Are Sound (Charles Webster Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=u_xFkhC8VYg"
+  },
+  {
+   "duration": 379,
+   "title": "Corbu - We Are Sound (Doorly Remix)",
+   "uri": "https://www.youtube.com/watch?v=jRRbMI2tAXU"
+  }
+ ],
+ "year": 2014
+}

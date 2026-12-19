@@ -1,0 +1,218 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 5482,
+   "join": "",
+   "name": "DJ Disciple",
+   "resource_url": "https://api.discogs.com/artists/5482",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/bmag9MXaanHrGKL9UlBibQves34ZTHKeSrnBhAcTW5U/rs:fit/g:sm/q:90/h:337/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU0ODIt/MTc4NTU1MTI0NS01/ODM5LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 144311,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/u2iHmO9bOH6sdbfBDQ-EzHprIxJvkl9RVPlvF_4lySc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDMx/MS0xNjQwNzc2OTE5/LTYwMTguanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/u2iHmO9bOH6sdbfBDQ-EzHprIxJvkl9RVPlvF_4lySc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDMx/MS0xNjQwNzc2OTE5/LTYwMTguanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/NbK2b8XvIDaajpmxxhhr9RSMycGTStntonwn2PBfa7o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDMx/MS0xNjQwNzc2OTE5/LTYwMTguanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CG 01",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6251,
+   "name": "Catch 22 Recordings",
+   "resource_url": "https://api.discogs.com/labels/6251",
+   "thumbnail_url": "https://i.discogs.com/mfDg-9ZOeT9UMy-tqvwVXJfUwg0Md-n-88GSxtg3pP8/rs:fit/g:sm/q:90/h:100/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYyNTEt/MTEzOTE3NzI0NC5q/cGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1997",
+ "styles": [
+  "House",
+  "Garage House"
+ ],
+ "title": "The Sidebar EP",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 29207,
+     "join": "",
+     "name": "Dawn Tallman",
+     "resource_url": "https://api.discogs.com/artists/29207",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 37506,
+     "join": "",
+     "name": "Gerald Elms",
+     "resource_url": "https://api.discogs.com/artists/37506",
+     "role": "Keyboards, Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5482,
+     "join": "",
+     "name": "DJ Disciple",
+     "resource_url": "https://api.discogs.com/artists/5482",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Steal Away",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4003524,
+     "join": "",
+     "name": "One Cool Cuban",
+     "resource_url": "https://api.discogs.com/artists/4003524",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3565,
+     "join": "",
+     "name": "George T",
+     "resource_url": "https://api.discogs.com/artists/3565",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 8902,
+     "join": "",
+     "name": "DJ Dove",
+     "resource_url": "https://api.discogs.com/artists/8902",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Down Packed Evolution",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 111269,
+     "join": "",
+     "name": "Brown Girl",
+     "resource_url": "https://api.discogs.com/artists/111269",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 37506,
+     "join": "",
+     "name": "Gerald Elms",
+     "resource_url": "https://api.discogs.com/artists/37506",
+     "role": "Keyboards, Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5482,
+     "join": "",
+     "name": "DJ Disciple",
+     "resource_url": "https://api.discogs.com/artists/5482",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Burning Up",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5482,
+     "join": "",
+     "name": "DJ Disciple",
+     "resource_url": "https://api.discogs.com/artists/5482",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Warren Clark",
+     "id": 5840,
+     "join": "",
+     "name": "Warren Clarke",
+     "resource_url": "https://api.discogs.com/artists/5840",
+     "role": "Keyboards, Engineer",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Tribal Confusion",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/144311-DJ-Disciple-The-Sidebar-EP",
+ "videos": [
+  {
+   "duration": 450,
+   "title": "DJ Disciple – The Sidebar EP - (Dawn Tallman – Steal Away)",
+   "uri": "https://www.youtube.com/watch?v=lViH3jLf-I0"
+  },
+  {
+   "duration": 341,
+   "title": "One Cool Cuban - Down Packed Evolution",
+   "uri": "https://www.youtube.com/watch?v=vzs50ACq7xU"
+  },
+  {
+   "duration": 336,
+   "title": "Dj Disciple ft. Brown Girl - Burning Up",
+   "uri": "https://www.youtube.com/watch?v=-tFSHQqH3Wk"
+  }
+ ],
+ "year": 1997
+}

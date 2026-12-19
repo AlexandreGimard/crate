@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1043236,
+   "join": "",
+   "name": "Native (9)",
+   "resource_url": "https://api.discogs.com/artists/1043236",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/KVzxKRsfTqAGe6Kao46bZdDRs92N0fA9g9oA7t1sNgw/rs:fit/g:sm/q:90/h:394/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNDMy/MzYtMTQ2Nzg3ODI1/MS0yNTY0LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1636239,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/hR42WVIjucwmFO2DXT4TotZEWvCmcacK6N3XxLwlTwc/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzYy/MzktMTQ2MTY5MzYx/OS01ODM4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/hR42WVIjucwmFO2DXT4TotZEWvCmcacK6N3XxLwlTwc/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzYy/MzktMTQ2MTY5MzYx/OS01ODM4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/DxZFMVENj4GYe4qxZWyZeKhj5GvzNvO4u50fjhFrmmM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzYy/MzktMTQ2MTY5MzYx/OS01ODM4LmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "JR 9003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 14920,
+   "name": "Jamaica Records",
+   "resource_url": "https://api.discogs.com/labels/14920",
+   "thumbnail_url": "https://i.discogs.com/Z0zTqq58h_h5_U4Kxp-GPlX_ZjN9_oELRxuljmr3kgY/rs:fit/g:sm/q:90/h:78/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0OTIw/LTEwOTc0MDMwODMu/Z2lm.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1984",
+ "styles": [
+  "Downtempo"
+ ],
+ "title": "Love Ain't No Holiday",
+ "tracklist": [
+  {
+   "duration": "5:04",
+   "position": "A",
+   "title": "Love Ain't No Holiday (Extended Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:23",
+   "position": "B",
+   "title": "Love Ain't No Holiday (Edited Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1636239-Native-9-Love-Aint-No-Holiday",
+ "videos": [
+  {
+   "duration": 306,
+   "title": "Native - Love ain't no holiday (1984 Extended version)",
+   "uri": "https://www.youtube.com/watch?v=BdO3-iE-0iU"
+  },
+  {
+   "duration": 303,
+   "title": "Native - Love Ain't No Holiday",
+   "uri": "https://www.youtube.com/watch?v=fl2ZaEnd0Kk"
+  }
+ ],
+ "year": 1984
+}

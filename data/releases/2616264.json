@@ -1,0 +1,373 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 48865,
+   "join": "",
+   "name": "Kool & The Gang",
+   "resource_url": "https://api.discogs.com/artists/48865",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/yZlvJOjMa_2HcXwJcBqCug2rZRDsZs46PO95x3VHM0E/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ4ODY1/LTE2MjI5NjYxMTct/NTQ3Mi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "22 - Allied Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 2616264,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/xxsWWqXWL5qohjUaFE0as50O-3K9jTuOMtxpv57ZqSs/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTYy/NjQtMTY2MDUwNjkw/Ni03MzM5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/xxsWWqXWL5qohjUaFE0as50O-3K9jTuOMtxpv57ZqSs/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTYy/NjQtMTY2MDUwNjkw/Ni03MzM5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/RTsjgmSsWXNvYNRu4f45BnE-fUZ2m-1BwHCI5mWEnz4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTYy/NjQtMTY2MDUwNjkw/Ni03MzM5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "822 943-1 M-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 9892,
+   "name": "De-Lite Records",
+   "resource_url": "https://api.discogs.com/labels/9892",
+   "thumbnail_url": "https://i.discogs.com/bKpx1gF8jBBQMPb39vKmq0130FtjTkoOoOju8Nyg6G4/rs:fit/g:sm/q:90/h:218/w:552/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk4OTIt/MTQxMDQ2NDI4NS02/MTgyLmpwZWc.jpeg"
+  },
+  {
+   "catno": "422-822 943-1 M-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 9892,
+   "name": "De-Lite Records",
+   "resource_url": "https://api.discogs.com/labels/9892",
+   "thumbnail_url": "https://i.discogs.com/bKpx1gF8jBBQMPb39vKmq0130FtjTkoOoOju8Nyg6G4/rs:fit/g:sm/q:90/h:218/w:552/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk4OTIt/MTQxMDQ2NDI4NS02/MTgyLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "\"22\" plant code printed on labels denotes an [l=Allied Record Company] pressing. Issued with custom photo/credit inner sleeve.\n\nRecorded At: Compass Point Studios, Nassau, Bahamas & The House Of Music, West Orange, New Jersey\nFashions By: Matinique of In-Wear Matinique (N.Y.C.) \n",
+ "released": "1984",
+ "styles": [
+  "Disco",
+  "Soul"
+ ],
+ "title": "Emergency",
+ "tracklist": [
+  {
+   "duration": "5:17",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 261265,
+     "join": "",
+     "name": "George Brown",
+     "resource_url": "https://api.discogs.com/artists/261265",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Emergency",
+   "type_": "track"
+  },
+  {
+   "duration": "4:22",
+   "extraartists": [
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Lyrics By [Lyric Collaboration]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 153544,
+     "join": "",
+     "name": "Sandy Linzer",
+     "resource_url": "https://api.discogs.com/artists/153544",
+     "role": "Lyrics By [Lyric Collaboration]",
+     "tracks": ""
+    },
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Fresh",
+   "type_": "track"
+  },
+  {
+   "duration": "4:56",
+   "extraartists": [
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108893,
+     "join": "",
+     "name": "Ronald Bell",
+     "resource_url": "https://api.discogs.com/artists/108893",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Misled",
+   "type_": "track"
+  },
+  {
+   "duration": "4:45",
+   "extraartists": [
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108893,
+     "join": "",
+     "name": "Ronald Bell",
+     "resource_url": "https://api.discogs.com/artists/108893",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Cherish",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 151436,
+     "join": "",
+     "name": "Curtis Williams",
+     "resource_url": "https://api.discogs.com/artists/151436",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Surrender",
+   "type_": "track"
+  },
+  {
+   "duration": "5:35",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 261265,
+     "join": "",
+     "name": "George Brown",
+     "resource_url": "https://api.discogs.com/artists/261265",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Bad Woman",
+   "type_": "track"
+  },
+  {
+   "duration": "7:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 151436,
+     "join": "",
+     "name": "Curtis Williams",
+     "resource_url": "https://api.discogs.com/artists/151436",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "James Taylor",
+     "id": 111555,
+     "join": "",
+     "name": "J.T. Taylor",
+     "resource_url": "https://api.discogs.com/artists/111555",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48865,
+     "join": "",
+     "name": "Kool & The Gang",
+     "resource_url": "https://api.discogs.com/artists/48865",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "You Are The One",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2616264-Kool-The-Gang-Emergency",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Kool & The Gang - Emergency (1984) [Full Album]",
+   "uri": "https://www.youtube.com/watch?v=KF2iDvJA30U"
+  },
+  {
+   "duration": 305,
+   "title": "Kool & The Gang - Surrender (1984)",
+   "uri": "https://www.youtube.com/watch?v=9NBzgTbnIvc"
+  },
+  {
+   "duration": 250,
+   "title": "Kool & The Gang - Cherish",
+   "uri": "https://www.youtube.com/watch?v=s09LuDYX12g"
+  },
+  {
+   "duration": 231,
+   "title": "Kool & The Gang - Fresh",
+   "uri": "https://www.youtube.com/watch?v=sTJ1XwGDcA4"
+  },
+  {
+   "duration": 342,
+   "title": "Bad Woman",
+   "uri": "https://www.youtube.com/watch?v=GCVmhBOjpH4"
+  },
+  {
+   "duration": 267,
+   "title": "Fresh",
+   "uri": "https://www.youtube.com/watch?v=D5Bu8CkITtk"
+  },
+  {
+   "duration": 301,
+   "title": "Misled",
+   "uri": "https://www.youtube.com/watch?v=-o5R6LaQfa4"
+  },
+  {
+   "duration": 305,
+   "title": "Surrender",
+   "uri": "https://www.youtube.com/watch?v=RsblR5MLNuI"
+  },
+  {
+   "duration": 423,
+   "title": "You Are The One",
+   "uri": "https://www.youtube.com/watch?v=YSNK4qZjbMw"
+  }
+ ],
+ "year": 1984
+}

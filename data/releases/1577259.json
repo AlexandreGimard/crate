@@ -1,0 +1,167 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 113675,
+   "join": "",
+   "name": "Manhattans",
+   "resource_url": "https://api.discogs.com/artists/113675",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/MF1B4miBRXnlaTg0r1tOk3XjqZp6TlyLHAtrd4NxzF8/rs:fit/g:sm/q:90/h:246/w:237/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMzY3/NS0xNTQ3MTgyNDM2/LTU4NjIucG5n.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1577259,
+ "images": [
+  {
+   "height": 421,
+   "resource_url": "https://i.discogs.com/jcuYmDnLtgT_SVI0F4vE56XYkrf9qv0f6_C0mH7R8zA/rs:fit/g:sm/q:90/h:421/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Nzcy/NTktMTM2MDI4NTk2/My01Nzg0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/jcuYmDnLtgT_SVI0F4vE56XYkrf9qv0f6_C0mH7R8zA/rs:fit/g:sm/q:90/h:421/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Nzcy/NTktMTM2MDI4NTk2/My01Nzg0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/ZdonOU7HWhTOLIkPrxt_98QVsWPKbzcMIbvsuBHHiIk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Nzcy/NTktMTM2MDI4NTk2/My01Nzg0LmpwZWc.jpeg",
+   "width": 400
+  }
+ ],
+ "labels": [
+  {
+   "catno": "S CBS 81828",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  },
+  {
+   "catno": "81828",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Producer: The Manhattans Co.\r\n© 1977 CBS Inc. ℗ 1976, 1977 CBS Inc.\r\nMade in England\r\n",
+ "released": "1977",
+ "styles": [
+  "Soul"
+ ],
+ "title": "It Feels So Good",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "I Kinda Miss You",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Up On The Street (Where I Live)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Let's Start It All Over Again",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "It's You",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "I'll See You Tomorrow",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 107783,
+     "join": "",
+     "name": "Teddy Randazzo",
+     "resource_url": "https://api.discogs.com/artists/107783",
+     "role": "Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "It Feels So Good To Be Loved So Bad",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "It Just Can't Stay This Way",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "We Never Danced To A Love Song",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Mind Your Business",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Too Much For Me To Bear",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1577259-Manhattans-It-Feels-So-Good",
+ "videos": [
+  {
+   "duration": 194,
+   "title": "I'll See You Tomorrow",
+   "uri": "https://www.youtube.com/watch?v=Efc9DClEffc"
+  },
+  {
+   "duration": 243,
+   "title": "It Feels so Good to Be Loved so Bad",
+   "uri": "https://www.youtube.com/watch?v=odRC_rpkADo"
+  },
+  {
+   "duration": 220,
+   "title": "Up On The Street (Where I Live) by The Manhattans",
+   "uri": "https://www.youtube.com/watch?v=93zoBjz66lc"
+  },
+  {
+   "duration": 240,
+   "title": "The Manhattans - It's You",
+   "uri": "https://www.youtube.com/watch?v=GFZFNEw9Nno"
+  },
+  {
+   "duration": 221,
+   "title": "Up on the Street (Where I Live)",
+   "uri": "https://www.youtube.com/watch?v=Km5Pv7lG5-k"
+  }
+ ],
+ "year": 1977
+}

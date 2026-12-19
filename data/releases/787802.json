@@ -1,0 +1,185 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 334509,
+   "join": "",
+   "name": "Michel Sardou",
+   "resource_url": "https://api.discogs.com/artists/334509",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/b-N-o6qjIHVXyqYbhEll15Ja4OQxLzrjdblVz-WAkkA/rs:fit/g:sm/q:90/h:600/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzNDUw/OS0xNTE4NjE5Mzgz/LTYyMjcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 787802,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/tfzpmFWyli6gXZFx9uLnVpDiPWhbKHffwDHqko5RnLs/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4Nzgw/Mi0xMjUwMjg0ODk3/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/tfzpmFWyli6gXZFx9uLnVpDiPWhbKHffwDHqko5RnLs/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4Nzgw/Mi0xMjUwMjg0ODk3/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/uJUw0xfn07l4jKmP4mdQ7kAjSCWOhUSxnRMstadS3JE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4Nzgw/Mi0xMjUwMjg0ODk3/LmpwZWc.jpeg",
+   "width": 593
+  }
+ ],
+ "labels": [
+  {
+   "catno": "310 019",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 10081,
+   "name": "Trema",
+   "resource_url": "https://api.discogs.com/labels/10081",
+   "thumbnail_url": "https://i.discogs.com/0rkqpfrTdrALzAPGExZ6fH0VwDA2Y0dsNU-BcAAazmQ/rs:fit/g:sm/q:90/h:582/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDgx/LTE1MTg5NzAzNjct/NDU4OS5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1977",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Michel Sardou",
+ "tracklist": [
+  {
+   "duration": "3:20",
+   "position": "A1",
+   "title": "La Vieille",
+   "type_": "track"
+  },
+  {
+   "duration": "3:27",
+   "position": "A2",
+   "title": "Je Suis Pour",
+   "type_": "track"
+  },
+  {
+   "duration": "3:59",
+   "position": "A3",
+   "title": "Le France",
+   "type_": "track"
+  },
+  {
+   "duration": "4:02",
+   "position": "A4",
+   "title": "La Vallée Des Poupées",
+   "type_": "track"
+  },
+  {
+   "duration": "4:23",
+   "position": "A5",
+   "title": "Rien",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "position": "A6",
+   "title": "W. 454",
+   "type_": "track"
+  },
+  {
+   "duration": "3:57",
+   "position": "B1",
+   "title": "J'accuse",
+   "type_": "track"
+  },
+  {
+   "duration": "3:18",
+   "position": "B2",
+   "title": "Je Vous Ai Bien Eus",
+   "type_": "track"
+  },
+  {
+   "duration": "5:29",
+   "position": "B3",
+   "title": "Je Vais T'aimer",
+   "type_": "track"
+  },
+  {
+   "duration": "3:10",
+   "position": "B4",
+   "title": "Le Temps Des Colonies",
+   "type_": "track"
+  },
+  {
+   "duration": "5:55",
+   "position": "B5",
+   "title": "Un Roi Barbare",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/787802-Michel-Sardou-Michel-Sardou",
+ "videos": [
+  {
+   "duration": 202,
+   "title": "La vieille",
+   "uri": "https://www.youtube.com/watch?v=iYbWsQg1Re8"
+  },
+  {
+   "duration": 208,
+   "title": "Je suis pour",
+   "uri": "https://www.youtube.com/watch?v=eX04446tk_g"
+  },
+  {
+   "duration": 236,
+   "title": "Michel Sardou - Le France (Audio Officiel)",
+   "uri": "https://www.youtube.com/watch?v=F7AtMmPXWuQ"
+  },
+  {
+   "duration": 242,
+   "title": "La vallée des poupées",
+   "uri": "https://www.youtube.com/watch?v=qSVp-CYanZU"
+  },
+  {
+   "duration": 262,
+   "title": "Rien",
+   "uri": "https://www.youtube.com/watch?v=yh3nOQvi7s8"
+  },
+  {
+   "duration": 267,
+   "title": "W 454",
+   "uri": "https://www.youtube.com/watch?v=CoujExTcg-M"
+  },
+  {
+   "duration": 240,
+   "title": "J'accuse",
+   "uri": "https://www.youtube.com/watch?v=YfiCzKPXxgg"
+  },
+  {
+   "duration": 201,
+   "title": "Je vous ai bien eus",
+   "uri": "https://www.youtube.com/watch?v=gQHs1mGeopA"
+  },
+  {
+   "duration": 327,
+   "title": "Michel Sardou - Je vais t’aimer (Audio Officiel)",
+   "uri": "https://www.youtube.com/watch?v=DyvukrAgZ-g"
+  },
+  {
+   "duration": 186,
+   "title": "Le temps des colonies (Version 1er pressage du 45 tours)",
+   "uri": "https://www.youtube.com/watch?v=cFFST-az2qw"
+  },
+  {
+   "duration": 351,
+   "title": "Un roi barbare",
+   "uri": "https://www.youtube.com/watch?v=lOqZxhojW3s"
+  }
+ ],
+ "year": 1977
+}

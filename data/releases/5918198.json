@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2851784,
+   "join": "",
+   "name": "Tambien",
+   "resource_url": "https://api.discogs.com/artists/2851784",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/hQAP19pxRq36DhgPi2BXqAKV0nhg65LyZyy4HI4RKWU/rs:fit/g:sm/q:90/h:380/w:384/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI4NTE3/ODQtMTczNjAzMDM1/MS01NjE2LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 5918198,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/BuQ_KA9hALEQRHmYByv3IbZ2okdGqGe4jm6sO6ugHYA/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MTgx/OTgtMTQwOTgxOTI5/MS0zOTg3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/BuQ_KA9hALEQRHmYByv3IbZ2okdGqGe4jm6sO6ugHYA/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MTgx/OTgtMTQwOTgxOTI5/MS0zOTg3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/4TWH5B3pRaO8RjuBwtxCfGl1j6OoxnUNiE148LNJ4pQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MTgx/OTgtMTQwOTgxOTI5/MS0zOTg3LmpwZWc.jpeg",
+   "width": 596
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ESP-XXIII",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 184452,
+   "name": "ESP Institute",
+   "resource_url": "https://api.discogs.com/labels/184452",
+   "thumbnail_url": "https://i.discogs.com/RM4a5LrNdcOTolTqtgn_BL3DLv-P8qX2PxM7KKRPnCc/rs:fit/g:sm/q:90/h:499/w:501/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NDQ1/Mi0xNjEyMzc1OTcy/LTUyMTQucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2014-07-00",
+ "styles": [
+  "Techno"
+ ],
+ "title": "Der Elf",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Der Elf",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Are You In Touch w/ Varan?",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5918198-Tambien-Der-Elf",
+ "videos": [
+  {
+   "duration": 331,
+   "title": "Tambien - Der Elf [ESP Institute]",
+   "uri": "https://www.youtube.com/watch?v=KzMSxHRGTnI"
+  },
+  {
+   "duration": 558,
+   "title": "Tambien - Are You In Touch w/ Varan?",
+   "uri": "https://www.youtube.com/watch?v=lQhGchCRLag"
+  }
+ ],
+ "year": 2014
+}

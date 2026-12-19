@@ -1,0 +1,146 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 142755,
+   "join": "/",
+   "name": "Leroy Sibbles",
+   "resource_url": "https://api.discogs.com/artists/142755",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/r24BwX1lQsdGgxqDflg0NMH01fssOYePTeNjibgZHHM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0Mjc1/NS0xMzI4MDkzMjcy/LmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "Junior Mervin",
+   "id": 94501,
+   "join": "",
+   "name": "Junior Murvin",
+   "resource_url": "https://api.discogs.com/artists/94501",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/vxZz0sOvckSnfh0GGBirzbeOktuplAf75BET-kI-AUw/rs:fit/g:sm/q:90/h:600/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk0NTAx/LTE3OTE5NTkwMTUt/MTk4Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Reggae"
+ ],
+ "id": 1531242,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/_-eMFlMZKgfWcUTRoDjSKFYiOBPQB_84Oq_shYGQMD8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzEy/NDItMTUxNDgyMDkz/OC04MTY4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_-eMFlMZKgfWcUTRoDjSKFYiOBPQB_84Oq_shYGQMD8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzEy/NDItMTUxNDgyMDkz/OC04MTY4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/YB2NS-xZrmAyYrckjTXkunmNIm1ngOBj2hMGIfE5Bl0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzEy/NDItMTUxNDgyMDkz/OC04MTY4LmpwZWc.jpeg",
+   "width": 597
+  }
+ ],
+ "labels": [
+  {
+   "catno": "LLD 63",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 55286,
+   "name": "Live And Love",
+   "resource_url": "https://api.discogs.com/labels/55286",
+   "thumbnail_url": "https://i.discogs.com/DKREVWRGe0zGRAtdlnoVO0WIWqPJoCsePnK8ndWM434/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU1Mjg2/LTE1NjQ0MjI0MTgt/NjI3MC5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1988",
+ "styles": [],
+ "title": "Need You Beside Me / World Inflation",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 142755,
+     "join": "",
+     "name": "Leroy Sibbles",
+     "resource_url": "https://api.discogs.com/artists/142755",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "L. Sibbles",
+     "id": 142755,
+     "join": "",
+     "name": "Leroy Sibbles",
+     "resource_url": "https://api.discogs.com/artists/142755",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Need You Beside Me",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Junior Mervin",
+     "id": 94501,
+     "join": "",
+     "name": "Junior Murvin",
+     "resource_url": "https://api.discogs.com/artists/94501",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Jnr. Mervin",
+     "id": 94501,
+     "join": "",
+     "name": "Junior Murvin",
+     "resource_url": "https://api.discogs.com/artists/94501",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "AA",
+   "title": "World Inflation",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1531242-Leroy-Sibbles-Junior-Mervin-Need-You-Beside-Me-World-Inflation",
+ "videos": [
+  {
+   "duration": 212,
+   "title": "Leroy Sibbles - Need You Beside Me",
+   "uri": "https://www.youtube.com/watch?v=xly8BcT-CIE"
+  },
+  {
+   "duration": 442,
+   "title": "Junior Murvin - World Inflation - 12\" Extended Mix",
+   "uri": "https://www.youtube.com/watch?v=SrUWuSyd72s"
+  },
+  {
+   "duration": 214,
+   "title": "Leroy Sibbles - Need You Beside Me",
+   "uri": "https://www.youtube.com/watch?v=Tyv9ThU54XM"
+  },
+  {
+   "duration": 256,
+   "title": "World Inflation",
+   "uri": "https://www.youtube.com/watch?v=FM6lLHdN1zc"
+  }
+ ],
+ "year": 1988
+}

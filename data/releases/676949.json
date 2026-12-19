@@ -1,0 +1,87 @@
+{
+ "artists": [
+  {
+   "anv": "AsOne",
+   "id": 123257,
+   "join": "",
+   "name": "A One",
+   "resource_url": "https://api.discogs.com/artists/123257",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 676949,
+ "images": [
+  {
+   "height": 402,
+   "resource_url": "https://i.discogs.com/TQWAWB-7uUMGEt8BA9yL57Im4cCVmwP3IOklXqjKd70/rs:fit/g:sm/q:90/h:402/w:401/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3Njk0/OS0xMTc0ODI4NDEw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/TQWAWB-7uUMGEt8BA9yL57Im4cCVmwP3IOklXqjKd70/rs:fit/g:sm/q:90/h:402/w:401/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3Njk0/OS0xMTc0ODI4NDEw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/gVh-yALgN16I9hQGhpFPE2eE6odCC4Vb8_EiJzw-ThM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3Njk0/OS0xMTc0ODI4NDEw/LmpwZWc.jpeg",
+   "width": 401
+  }
+ ],
+ "labels": [
+  {
+   "catno": "W10 - 001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 62013,
+   "name": "Wow Recordings",
+   "resource_url": "https://api.discogs.com/labels/62013",
+   "thumbnail_url": "https://i.discogs.com/buw9DYT2Skppz48OeY8cdrUuD6-jE2gYe-xNn7_bUek/rs:fit/g:sm/q:90/h:162/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYyMDEz/LTEyODgyMjExMDAu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Discographical Illumination: Chris Checkley \"Respect\"\n\nAll tracks composed, performed and arranged at [l=The Chill Cabinet]\n\nDistributed by CT Records.\n\nRunouts are etched\n",
+ "released": "1993-10-00",
+ "styles": [
+  "Broken Beat",
+  "Deep House",
+  "Jazzdance"
+ ],
+ "title": "West By South West",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "West By South West",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Keys To The Kingdom",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Flute City",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/676949-AsOne-West-By-South-West",
+ "videos": [
+  {
+   "duration": 365,
+   "title": "A-One-West By South West",
+   "uri": "https://www.youtube.com/watch?v=mOEa_SMNOzA"
+  }
+ ],
+ "year": 1993
+}

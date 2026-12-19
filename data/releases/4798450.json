@@ -1,0 +1,153 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 4798450,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/J2nQzD4wZI1sSxkhbvFHxhrpv-dvGKRf25GbS3a_M3U/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTg0/NTAtMTM5MDMzODc5/NS0yNDA3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/J2nQzD4wZI1sSxkhbvFHxhrpv-dvGKRf25GbS3a_M3U/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTg0/NTAtMTM5MDMzODc5/NS0yNDA3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/TBlzYHl4dBWGGt1L_-C_QqAP5V1-eP0_OzAvQr6TtoA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTg0/NTAtMTM5MDMzODc5/NS0yNDA3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AA 002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 408925,
+   "name": "Autonomous Africa",
+   "resource_url": "https://api.discogs.com/labels/408925",
+   "thumbnail_url": "https://i.discogs.com/vvvgI1uxlEcBOKwaE2XSmF-W6ilbI6xaqEioVTbkQB4/rs:fit/g:sm/q:90/h:334/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwODky/NS0xNDI3ODIzODIz/LTUxOTkuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Comes with A4 info sheet",
+ "released": "2013-08-00",
+ "styles": [
+  "Tribal"
+ ],
+ "title": "Autonomous Africa II",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1202712,
+     "join": "",
+     "name": "Midland",
+     "resource_url": "https://api.discogs.com/artists/1202712",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Checkbob",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 315160,
+     "join": "",
+     "name": "JD Twitch",
+     "resource_url": "https://api.discogs.com/artists/315160",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A2",
+   "title": "Olaiya",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2195918,
+     "join": "",
+     "name": "Auntie Flo",
+     "resource_url": "https://api.discogs.com/artists/2195918",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "Water Of Life",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 315160,
+     "join": "",
+     "name": "JD Twitch",
+     "resource_url": "https://api.discogs.com/artists/315160",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "Juju",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4798450-Various-Autonomous-Africa-II",
+ "videos": [
+  {
+   "duration": 317,
+   "title": "Midland - Checkbob (Original Mix) (Autonomous Africa / AA002) OFFICIAL",
+   "uri": "https://www.youtube.com/watch?v=ULizBKI5F9A"
+  },
+  {
+   "duration": 332,
+   "title": "JD Twitch - Olaiya (Original Mix) (Autonomous Africa / AA002) OFFICIAL",
+   "uri": "https://www.youtube.com/watch?v=kdTx5TdI2p4"
+  },
+  {
+   "duration": 429,
+   "title": "Auntie Flo - Water of Life (Original Mix) (Autonomous Africa / AA002) OFFICIAL",
+   "uri": "https://www.youtube.com/watch?v=5k6OEsxMCLs"
+  },
+  {
+   "duration": 297,
+   "title": "JD Twitch - Juju (Original Mix) (Autonomous Africa / AA002) OFFICIAL",
+   "uri": "https://www.youtube.com/watch?v=WFpOqyTAr3I"
+  },
+  {
+   "duration": 331,
+   "title": "Olaiya",
+   "uri": "https://www.youtube.com/watch?v=VxX7A0FopKM"
+  }
+ ],
+ "year": 2013
+}

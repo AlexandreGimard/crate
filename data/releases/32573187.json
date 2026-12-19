@@ -1,0 +1,99 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3903650,
+   "join": "",
+   "name": "Milord",
+   "resource_url": "https://api.discogs.com/artists/3903650",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/2IdEbvPIWmg59HhK5CxhRo8ogZib3rNOOhuaBnNDis4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM5MDM2/NTAtMTcwOTExMTc3/Ni03NzY5LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Maxi-Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 32573187,
+ "images": [
+  {
+   "height": 587,
+   "resource_url": "https://i.discogs.com/JqI9hxhecEJJTpU8yQ1VZIElVqZPtuYgAZkrhNKrhJU/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTcz/MTg3LTE3NDE3OTc0/NzYtMzU1OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/JqI9hxhecEJJTpU8yQ1VZIElVqZPtuYgAZkrhNKrhJU/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTcz/MTg3LTE3NDE3OTc0/NzYtMzU1OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/fcOi7_9bReNWt8DRDh8uQTYwUcxrAvMg_wgx5B4b58g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTcz/MTg3LTE3NDE3OTc0/NzYtMzU1OS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PRD 1025",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 707781,
+   "name": "Periodica Records",
+   "resource_url": "https://api.discogs.com/labels/707781",
+   "thumbnail_url": "https://i.discogs.com/gCTKC1Z0rEHC9SVSmgr-f-7MeGBYQvVRdvSaKJdNpvc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwNzc4/MS0xNTg5NzM1MzY4/LTQyOTQuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2024-12-13",
+ "styles": [
+  "Synth-pop",
+  "Italo House"
+ ],
+ "title": "Party Line",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Party Club",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Party Line",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Party Dub",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Party Beats",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/32573187-Milord-Party-Line",
+ "videos": [
+  {
+   "duration": 170,
+   "title": "Milord - Party Beats",
+   "uri": "https://www.youtube.com/watch?v=9iIjYdpVZcs"
+  },
+  {
+   "duration": 344,
+   "title": "Milord - Party Dub (Periodica Records)",
+   "uri": "https://www.youtube.com/watch?v=WauXPoBhtWA"
+  }
+ ],
+ "year": 2024
+}

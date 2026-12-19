@@ -1,0 +1,124 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 476293,
+   "join": "",
+   "name": "Mike Collins",
+   "resource_url": "https://api.discogs.com/artists/476293",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/fzeTFRqkxs5jkvrb6X3CXNUSO8ei79sMfxThxAVTwqc/rs:fit/g:sm/q:90/h:375/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3NjI5/My0xNDgzMjE5Mzg0/LTE5MjMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 9746258,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/hNDY1a_HFcu217BI_ui_TE_lgPVsOG2h28nzn6tSAgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NDYy/NTgtMTY1NTYyMzk2/MS0yMzcxLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/hNDY1a_HFcu217BI_ui_TE_lgPVsOG2h28nzn6tSAgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NDYy/NTgtMTY1NTYyMzk2/MS0yMzcxLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/I-3qMdglkcdTPDEdDnsVJCKJDcASzRo3eoe3NhEjXpM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NDYy/NTgtMTY1NTYyMzk2/MS0yMzcxLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MIC001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1156760,
+   "name": "MIC (3)",
+   "resource_url": "https://api.discogs.com/labels/1156760",
+   "thumbnail_url": "https://i.discogs.com/eFfJdMSKNsVQCaCR3F5DDJrrnSOcD_9ekO4wyCMc260/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNTY3/NjAtMTUzNTc1MzYx/MS0zNDcwLnBuZw.jpeg"
+  }
+ ],
+ "notes": "Includes a A4 insert.",
+ "released": "2017-02-03",
+ "styles": [
+  "Electro",
+  "Funk",
+  "Boogie",
+  "House",
+  "Disco",
+  "Experimental"
+ ],
+ "title": "Lost Tapes 1983 -1989",
+ "tracklist": [
+  {
+   "duration": "3:49",
+   "position": "A1",
+   "title": "Phat Back Beats",
+   "type_": "track"
+  },
+  {
+   "duration": "2:28",
+   "position": "A2",
+   "title": "TR Beats",
+   "type_": "track"
+  },
+  {
+   "duration": "4:58",
+   "position": "A3",
+   "title": "Halfway House",
+   "type_": "track"
+  },
+  {
+   "duration": "3:33",
+   "position": "B1",
+   "title": "Latino Beats",
+   "type_": "track"
+  },
+  {
+   "duration": "5:39",
+   "position": "B2",
+   "title": "Steppin' Out",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9746258-Mike-Collins-Lost-Tapes-1983-1989",
+ "videos": [
+  {
+   "duration": 230,
+   "title": "Mike Collins - Phat Back Beats (MIC Records 2017)",
+   "uri": "https://www.youtube.com/watch?v=aJzxlVdLUEY"
+  },
+  {
+   "duration": 149,
+   "title": "TR Beats",
+   "uri": "https://www.youtube.com/watch?v=Oy55NbKReS0"
+  },
+  {
+   "duration": 299,
+   "title": "Mike Collins - Halfway House",
+   "uri": "https://www.youtube.com/watch?v=xahzK1GT5fk"
+  },
+  {
+   "duration": 214,
+   "title": "Latino Beats",
+   "uri": "https://www.youtube.com/watch?v=yy5CB9OwSqs"
+  },
+  {
+   "duration": 345,
+   "title": "Mike Collins - Steppin' Out",
+   "uri": "https://www.youtube.com/watch?v=2yzrKVZXUHk"
+  }
+ ],
+ "year": 2017
+}

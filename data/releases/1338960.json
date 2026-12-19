@@ -1,0 +1,226 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 262482,
+   "join": "",
+   "name": "Gary Toms Empire",
+   "resource_url": "https://api.discogs.com/artists/262482",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/q4NQW40GevT2TgNGX2HZO1qmkly_8LiKf640PQ21-g8/rs:fit/g:sm/q:90/h:455/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2MjQ4/Mi0xMTcxNzM0NjM3/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1338960,
+ "images": [
+  {
+   "height": 591,
+   "resource_url": "https://i.discogs.com/KBwlt29zLYAa3CFlWDp1IlaM2PdAE6kuqqbQZFlmVg0/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzg5/NjAtMTcyOTI0MjUx/MS00MDgxLnBuZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/KBwlt29zLYAa3CFlWDp1IlaM2PdAE6kuqqbQZFlmVg0/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzg5/NjAtMTcyOTI0MjUx/MS00MDgxLnBuZw.jpeg",
+   "uri150": "https://i.discogs.com/4qDTtIjwbUdE_wckuDyWRBwwe_vBHR6gof3A_tIZm1Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzg5/NjAtMTcyOTI0MjUx/MS00MDgxLnBuZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPC 80968",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1975",
+ "styles": [
+  "Funk",
+  "Disco"
+ ],
+ "title": "7-6-5-4-3-2-1 (Blow Your Whistle)",
+ "tracklist": [
+  {
+   "duration": "5:08",
+   "position": "A1",
+   "title": "7-6-5-4-3-2-1 Blow Your Whistle",
+   "type_": "track"
+  },
+  {
+   "duration": "4:17",
+   "position": "A2",
+   "title": "Slow & Funky",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "position": "A3",
+   "title": "Tell The People",
+   "type_": "track"
+  },
+  {
+   "duration": "2:52",
+   "position": "A4",
+   "title": "Do Your Thing",
+   "type_": "track"
+  },
+  {
+   "duration": "4:07",
+   "position": "A5",
+   "title": "Jubilation (Excitation)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:07",
+   "position": "B1",
+   "title": "Drive My Car",
+   "type_": "track"
+  },
+  {
+   "duration": "4:04",
+   "position": "B2",
+   "title": "This Crazy World",
+   "type_": "track"
+  },
+  {
+   "duration": "3:25",
+   "position": "B3",
+   "title": "You Are The One For Me",
+   "type_": "track"
+  },
+  {
+   "duration": "4:29",
+   "position": "B4",
+   "title": "Feel That Funky Groove",
+   "type_": "track"
+  },
+  {
+   "duration": "2:58",
+   "position": "B5",
+   "title": "Love Me Right",
+   "type_": "track"
+  },
+  {
+   "duration": "3:51",
+   "position": "B6",
+   "title": "The New Empire",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1338960-Gary-Toms-Empire-7-6-5-4-3-2-1-Blow-Your-Whistle",
+ "videos": [
+  {
+   "duration": 256,
+   "title": "Gary Toms Empire - Slow & Funky",
+   "uri": "https://www.youtube.com/watch?v=0QfhvQkmSsE"
+  },
+  {
+   "duration": 310,
+   "title": "Gary Toms Empire - Best Of - 7-6-5-4-3-2-1 Blow Your Whistle",
+   "uri": "https://www.youtube.com/watch?v=dPLw6G2jjaE"
+  },
+  {
+   "duration": 180,
+   "title": "Gary Toms Empire Do Your Thing",
+   "uri": "https://www.youtube.com/watch?v=-BV9no1zhRE"
+  },
+  {
+   "duration": 273,
+   "title": "Gary Toms Empire -  Feel That Funky Groove",
+   "uri": "https://www.youtube.com/watch?v=_BXAcZsC7eo"
+  },
+  {
+   "duration": 315,
+   "title": "Gary Toms Empire - Best Of - Tell The People",
+   "uri": "https://www.youtube.com/watch?v=PQ3oabRShFs"
+  },
+  {
+   "duration": 250,
+   "title": "Gary Toms Empire - Best Of - Jubilation",
+   "uri": "https://www.youtube.com/watch?v=xfEzq51kgjk"
+  },
+  {
+   "duration": 279,
+   "title": "Love Me Right",
+   "uri": "https://www.youtube.com/watch?v=fbsmCQPHroc"
+  },
+  {
+   "duration": 243,
+   "title": "This Crazy World",
+   "uri": "https://www.youtube.com/watch?v=pZs3rLZz7Qw"
+  },
+  {
+   "duration": 227,
+   "title": "Gary Toms Empire - The New Empire (1975)",
+   "uri": "https://www.youtube.com/watch?v=0TYH8T0vfSQ"
+  },
+  {
+   "duration": 351,
+   "title": "Gary Toms Empire - Best Of - Drive My Car",
+   "uri": "https://www.youtube.com/watch?v=YyXbbKOG29M"
+  },
+  {
+   "duration": 206,
+   "title": "Gary Toms Empire - Best Of - You Are The One For Me",
+   "uri": "https://www.youtube.com/watch?v=3TjPtN7shEY"
+  },
+  {
+   "duration": 225,
+   "title": "Gary Toms Empire - Walk On Bby.wmv",
+   "uri": "https://www.youtube.com/watch?v=maPshrGBXaQ"
+  },
+  {
+   "duration": 232,
+   "title": "Gary Toms Empire - Best Of - The New Empire",
+   "uri": "https://www.youtube.com/watch?v=6FBRJvX5Jeo"
+  },
+  {
+   "duration": 179,
+   "title": "GARY TOMS EMPIRE  Love me right",
+   "uri": "https://www.youtube.com/watch?v=4u_9rF75K50"
+  },
+  {
+   "duration": 308,
+   "title": "7-6-5-4-3-2-1 (Blow Your Whistle)",
+   "uri": "https://www.youtube.com/watch?v=-AIUkGanY1U"
+  },
+  {
+   "duration": 315,
+   "title": "Love Me Right (Disco Version)",
+   "uri": "https://www.youtube.com/watch?v=8aco6IvqhBc"
+  },
+  {
+   "duration": 311,
+   "title": "Gary Toms Empire  -  7-6-5-4-3-2-1 Blow Your Whistle!!",
+   "uri": "https://www.youtube.com/watch?v=ZR-uEBqWIUk"
+  },
+  {
+   "duration": 308,
+   "title": "Gary Toms Empire - 7-6-5-4-3-2-1 (Blow Your Whistle) (1975) ♫",
+   "uri": "https://www.youtube.com/watch?v=6FuSINwD_rs"
+  },
+  {
+   "duration": 312,
+   "title": "Tell the People",
+   "uri": "https://www.youtube.com/watch?v=NzN8F5kCimc"
+  }
+ ],
+ "year": 1975
+}

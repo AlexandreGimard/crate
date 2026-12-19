@@ -1,0 +1,162 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1060,
+   "join": "",
+   "name": "Dimitri From Paris",
+   "resource_url": "https://api.discogs.com/artists/1060",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/KFvhvKhhuzB2ABryEkJio9xPuxx9oDcXAGB2mR8k8QI/rs:fit/g:sm/q:90/h:495/w:494/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNjAt/MTYyMjE0NjEyOC03/MzAxLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Compilation"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 19151824,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/YSk8V7058Az6a_I6Y95IatsmAP307ZPpP6-GvZbXfnI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTUx/ODI0LTE2MjQzMTY4/ODMtNjUxNS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/YSk8V7058Az6a_I6Y95IatsmAP307ZPpP6-GvZbXfnI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTUx/ODI0LTE2MjQzMTY4/ODMtNjUxNS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/GaWkE4LvVFIvSOIAqkxf6rBUux7cm4KAQhVXMIf6wfQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTUx/ODI0LTE2MjQzMTY4/ODMtNjUxNS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FVR177",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 83572,
+   "name": "Favorite Recordings",
+   "resource_url": "https://api.discogs.com/labels/83572",
+   "thumbnail_url": "https://i.discogs.com/pVYhQBlsFfvoO7rkAgAUFiXVNa2uV94bUxOTlRPVgqI/rs:fit/g:sm/q:90/h:307/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzNTcy/LTE0NzY0NDU2MjYt/OTE0Mi5wbmc.jpeg"
+  },
+  {
+   "catno": "JC16",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 804105,
+   "name": "Jazzy Couscous",
+   "resource_url": "https://api.discogs.com/labels/804105",
+   "thumbnail_url": "https://i.discogs.com/ZQA2Patisl1g8iK-3d9AgA6DbFRdl_SAVEGrbMKu-2g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgwNDEw/NS0xNjcxOTg2ODY4/LTk0NDQucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2021-06-00",
+ "styles": [
+  "Disco",
+  "House"
+ ],
+ "title": "A La French The Balearic Sessions 1987-1992 - 3",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 563753,
+     "join": "",
+     "name": "Claudia Phillips",
+     "resource_url": "https://api.discogs.com/artists/563753",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Donne-Moi Du Feu (Summer Nights Disco Mix + Bonus Dub Extension)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 117777,
+     "join": "",
+     "name": "Roé",
+     "resource_url": "https://api.discogs.com/artists/117777",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A2",
+   "title": "Soledad (Philly Mix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 419554,
+     "join": "",
+     "name": "Atlantique (2)",
+     "resource_url": "https://api.discogs.com/artists/419554",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "Poussée Par Le Vent (Remix Maxi)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 324544,
+     "join": "",
+     "name": "Art Mengo",
+     "resource_url": "https://api.discogs.com/artists/324544",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "Où Trouver Les Violons (Mr Jazzy Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/19151824-Dimitri-From-Paris-A-La-French-The-Balearic-Sessions-1987-1992-3",
+ "videos": [
+  {
+   "duration": 574,
+   "title": "Claudia Phillips - Donne-Moi Du Feu (Summer Nights Disco Mix + Bonus Dub Extension)",
+   "uri": "https://www.youtube.com/watch?v=AxiUAFqwXlk"
+  },
+  {
+   "duration": 361,
+   "title": "Roé - Soledad (Philly Mix)",
+   "uri": "https://www.youtube.com/watch?v=vXswqrSypfg"
+  },
+  {
+   "duration": 456,
+   "title": "Atlantique - Poussée Par Le Vent (Remix Maxi)",
+   "uri": "https://www.youtube.com/watch?v=rEjo8OY4iR8"
+  },
+  {
+   "duration": 435,
+   "title": "Art Mengo - Où Trouver Les Violons (Mr Jazzy Mix)",
+   "uri": "https://www.youtube.com/watch?v=og6brOyqjrE"
+  }
+ ],
+ "year": 2021
+}

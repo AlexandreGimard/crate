@@ -1,0 +1,224 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6520,
+   "join": "",
+   "name": "U2",
+   "resource_url": "https://api.discogs.com/artists/6520",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/V6mWKpni7BfpUr3RhbtdBmQuhLmvW_i3Hg9jXgBOruQ/rs:fit/g:sm/q:90/h:368/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY1MjAt/MTc4MDc1MDA5MC01/Njc4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "German Democratic Republic (GDR)",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 12710943,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/slfe3n0nChlPsXPr6jD0lXW1hJl6R-Ri8T0RAPh-wzo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzEw/OTQzLTE1NDA2NjYz/NzItMzUwNC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/slfe3n0nChlPsXPr6jD0lXW1hJl6R-Ri8T0RAPh-wzo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzEw/OTQzLTE1NDA2NjYz/NzItMzUwNC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/NiMdsVSsjIZ4ZFiuRBiwwq3fJ737_Jm94c1W0Sp2GMs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzEw/OTQzLTE1NDA2NjYz/NzItMzUwNC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "208 219",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8377,
+   "name": "Island Records",
+   "resource_url": "https://api.discogs.com/labels/8377",
+   "thumbnail_url": "https://i.discogs.com/Fxrre24n1gnsNRrmjrwjMC79o2Sp-rGzcuYQ-yqUyUU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzNzct/MTYzNjU4Mjc0NC04/MDg5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Released in a gatefold sleeve printed in Germany without embossed bass clef symbol on the side two label.\nCatalog number on sleeve and on labels: 208 219.\n℗ 1987 Ariola Eurodisc GmbH\n\nPressing made by \"VEB Deutsche Schallplatten Berlin DDR\" for INTERSHOP in the GDR (due matrix runout H87 E C \n(= August 1987))\nSleeve is identical to version: [r11382402]",
+ "released": "1987",
+ "styles": [
+  "Alternative Rock",
+  "Pop Rock"
+ ],
+ "title": "The Joshua Tree",
+ "tracklist": [
+  {
+   "duration": "5:35",
+   "position": "A1",
+   "title": "Where The Streets Have No Name",
+   "type_": "track"
+  },
+  {
+   "duration": "4:38",
+   "position": "A2",
+   "title": "I Still Haven't Found What I'm Looking For",
+   "type_": "track"
+  },
+  {
+   "duration": "4:57",
+   "position": "A3",
+   "title": "With Or Without You",
+   "type_": "track"
+  },
+  {
+   "duration": "4:32",
+   "position": "A4",
+   "title": "Bullet The Blue Sky",
+   "type_": "track"
+  },
+  {
+   "duration": "4:20",
+   "position": "A5",
+   "title": "Running To Stand Still",
+   "type_": "track"
+  },
+  {
+   "duration": "4:51",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 71752,
+     "join": "",
+     "name": "Paul Barrett",
+     "resource_url": "https://api.discogs.com/artists/71752",
+     "role": "Arranged By [Brass], Conductor [Brass]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 633185,
+     "join": "",
+     "name": "The Arklow Silver Band",
+     "resource_url": "https://api.discogs.com/artists/633185",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Red Hill Mining Town",
+   "type_": "track"
+  },
+  {
+   "duration": "3:57",
+   "position": "B2",
+   "title": "In God's Country",
+   "type_": "track"
+  },
+  {
+   "duration": "3:32",
+   "position": "B3",
+   "title": "Trip Through Your Wires",
+   "type_": "track"
+  },
+  {
+   "duration": "5:24",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 349601,
+     "join": "",
+     "name": "Bob Doidge",
+     "resource_url": "https://api.discogs.com/artists/349601",
+     "role": "Recorded By [Radd Strings]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 633054,
+     "join": "",
+     "name": "The Armin Family",
+     "resource_url": "https://api.discogs.com/artists/633054",
+     "role": "Strings [Radd Strings]",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "One Tree Hill",
+   "type_": "track"
+  },
+  {
+   "duration": "4:14",
+   "position": "B5",
+   "title": "Exit",
+   "type_": "track"
+  },
+  {
+   "duration": "5:14",
+   "position": "B6",
+   "title": "Mothers Of The Disappeared",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/12710943-U2-The-Joshua-Tree",
+ "videos": [
+  {
+   "duration": 434,
+   "title": "U2 - Where The Streets Have No Name (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=GzZWSrr5wFI"
+  },
+  {
+   "duration": 276,
+   "title": "U2 - I Still Haven't Found What I'm Looking For (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=e3-5YC_oHjE"
+  },
+  {
+   "duration": 293,
+   "title": "U2 - With Or Without You (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=ujNeHIo7oTE"
+  },
+  {
+   "duration": 272,
+   "title": "Bullet The Blue Sky (Remastered 2007)",
+   "uri": "https://www.youtube.com/watch?v=HqwovrZKTm8"
+  },
+  {
+   "duration": 258,
+   "title": "Running To Stand Still (Remastered 2007)",
+   "uri": "https://www.youtube.com/watch?v=orfhLLo7XDs"
+  },
+  {
+   "duration": 296,
+   "title": "U2 - Red Hill Mining Town",
+   "uri": "https://www.youtube.com/watch?v=yLvpZwN9Oko"
+  },
+  {
+   "duration": 177,
+   "title": "U2 - In God's Country (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=sERtcG-TUCU"
+  },
+  {
+   "duration": 212,
+   "title": "Trip Through Your Wires (Remastered 2007)",
+   "uri": "https://www.youtube.com/watch?v=rD5He3U-te0"
+  },
+  {
+   "duration": 323,
+   "title": "One Tree Hill (Remastered 2007)",
+   "uri": "https://www.youtube.com/watch?v=7hgwOTK2xN4"
+  },
+  {
+   "duration": 254,
+   "title": "Exit (Remastered 2007)",
+   "uri": "https://www.youtube.com/watch?v=6zyxv499Ufc"
+  },
+  {
+   "duration": 315,
+   "title": "Mothers Of The Disappeared (Remastered 2007)",
+   "uri": "https://www.youtube.com/watch?v=FsDy8nbw-vk"
+  }
+ ],
+ "year": 1987
+}

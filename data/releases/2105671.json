@@ -1,0 +1,92 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 19584,
+   "join": "",
+   "name": "Katrina And The Waves",
+   "resource_url": "https://api.discogs.com/artists/19584",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RYiHzlZd7kSQe0GHpfTxX5MydoBItHrEC6bzkd_kbAI/rs:fit/g:sm/q:90/h:480/w:479/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE5NTg0/LTE1MDg5NTIxOTYt/NzM3OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 2105671,
+ "images": [
+  {
+   "height": 502,
+   "resource_url": "https://i.discogs.com/oc-xjt_y36_SjWsX11547CyqUvFXIZcV8UrP_R4JdH8/rs:fit/g:sm/q:90/h:502/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDU2/NzEtMTI2NDM0NzM5/OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/oc-xjt_y36_SjWsX11547CyqUvFXIZcV8UrP_R4JdH8/rs:fit/g:sm/q:90/h:502/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDU2/NzEtMTI2NDM0NzM5/OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/tkv1IUF5tdyv_gGFlh8iN8l2jzNciyc0QtP-yoT2ICc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDU2/NzEtMTI2NDM0NzM5/OS5qcGVn.jpeg",
+   "width": 498
+  }
+ ],
+ "labels": [
+  {
+   "catno": "STS 7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 52281,
+   "name": "Silvertown",
+   "resource_url": "https://api.discogs.com/labels/52281",
+   "thumbnail_url": "https://i.discogs.com/tbT9X5olU9tZtnaD3RNILxYfoEeVISSoi6zE6M8Ic1E/rs:fit/g:sm/q:90/h:205/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUyMjgx/LTEyNjQzMTc3NjMu/cG5n.jpeg"
+  }
+ ],
+ "notes": "Side B credited as 'Goin Down To Liverpool' on the label.\n\n(P) 1984 Silvertown Records on the labels,  (P) (C) 1984 Silvertown Records Ltd. on the sleeve.\nDistributed by IDS\nRecorded at Greenhouse & Alaska, London\n\nCounty of Origin U.K. on rear artwork",
+ "released": "1984-03-26",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Plastic Man",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Plastic Man",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Going Down To Liverpool",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2105671-Katrina-And-The-Waves-Plastic-Man",
+ "videos": [
+  {
+   "duration": 331,
+   "title": "Katrina And The Waves - Plastic Man 12\" Expanded Maxi Version",
+   "uri": "https://www.youtube.com/watch?v=yyofQ-L6Wjw"
+  },
+  {
+   "duration": 213,
+   "title": "Katrina and The Waves Plastic Man",
+   "uri": "https://www.youtube.com/watch?v=bZJ305NQK88"
+  },
+  {
+   "duration": 267,
+   "title": "Katrina and The Waves - Going Down To Liverpool",
+   "uri": "https://www.youtube.com/watch?v=MZGwY49TXWs"
+  }
+ ],
+ "year": 1984
+}

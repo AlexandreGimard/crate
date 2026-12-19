@@ -1,0 +1,106 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17641,
+   "join": "",
+   "name": "Wham!",
+   "resource_url": "https://api.discogs.com/artists/17641",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3SSDOQlEaCSdfYr8GQjyZTkyLE2KIwphK-qJEe33Pss/rs:fit/g:sm/q:90/h:469/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NjQx/LTE0MzM5ODQyMjct/Mjk5My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Maxi-Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 449402,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/P6iyCDYDVVwWsQ7X8x8U3cY-mUE8pW3UTP7v9JNC5sc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTQw/Mi0xNTAyNTQ0MjI3/LTIyNDYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/P6iyCDYDVVwWsQ7X8x8U3cY-mUE8pW3UTP7v9JNC5sc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTQw/Mi0xNTAyNTQ0MjI3/LTIyNDYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/SPATOLZDlaM1B9QRWzlQDu6ushhbpKobdX0n0RNouO4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTQw/Mi0xNTAyNTQ0MjI3/LTIyNDYuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPCA 12.4743",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "A 12.4743",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "[Labels]\n℗ 1984 CBS Records\nMorrison Leahy Music Ltd.\nMade in Holland\n\n[Cover rear]\nFreedom long version and Freedom Instrumental\nWritten, arranged and produced by George Michael\nPhotograph by Chris Craymer, design by P/S/A\n℗ 1984 CBS Records / © 1984 CBS Records / Epic & [Epic -logo] are trademarks of CBS Inc. Made in Holland. Distributed by CBS Records / CBS Disques S.A.\n\n1st cat# appears on spine & labels.\n2nd cat# appears on sleeve rear.",
+ "released": "1984-10-00",
+ "styles": [
+  "Pop Rock",
+  "Synth-pop"
+ ],
+ "title": "Freedom (Long Version)",
+ "tracklist": [
+  {
+   "duration": "7:14",
+   "position": "A",
+   "title": "Freedom (Long Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:10",
+   "position": "B",
+   "title": "Freedom (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/449402-Wham-Freedom-Long-Version",
+ "videos": [
+  {
+   "duration": 301,
+   "title": "Wham! - Freedom (Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=kZl0AzHMI_Q"
+  },
+  {
+   "duration": 285,
+   "title": "Wham! - Heartbeat (Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=FnyNwXepzSc"
+  },
+  {
+   "duration": 430,
+   "title": "Wham! - Freedom (Long Mix - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=u6-F0CP35X4"
+  },
+  {
+   "duration": 311,
+   "title": "Wham! - Freedom (Instrumental - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=_uKBPp7a2X0"
+  }
+ ],
+ "year": 1984
+}

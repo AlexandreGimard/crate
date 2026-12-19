@@ -1,0 +1,101 @@
+{
+ "artists": [
+  {
+   "anv": "Ho-Saï",
+   "id": 357173,
+   "join": "",
+   "name": "Ho Sai",
+   "resource_url": "https://api.discogs.com/artists/357173",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/e65hRhbyaFJlJD3C-2jKcEb06q8qk5w6UYhre7IKkY4/rs:fit/g:sm/q:90/h:521/w:384/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1NzE3/My0xNTkzNTA1OTY5/LTM1NDguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 3772742,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/FyMIfV-K89WGQYsfdgdE1Cu4Be-_RhVABs7LJPK-mHM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzI3/NDItMTM0OTU0ODc5/OS03MDg1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/FyMIfV-K89WGQYsfdgdE1Cu4Be-_RhVABs7LJPK-mHM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzI3/NDItMTM0OTU0ODc5/OS03MDg1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/LV8p3XLHIRnsCaPeaNdaLO3rabueCqpvPX_kd2GWRFk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzI3/NDItMTM0OTU0ODc5/OS03MDg1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "1016",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 19855,
+   "name": "Disc'Az",
+   "resource_url": "https://api.discogs.com/labels/19855",
+   "thumbnail_url": "https://i.discogs.com/IRbVIp7suiKWSyG7Y7mo50kJfuzCcaxkuw3ab2MAIA4/rs:fit/g:sm/q:90/h:259/w:502/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5ODU1/LTExODk3NjEwNDcu/anBlZw.jpeg"
+  },
+  {
+   "catno": "1016",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 947677,
+   "name": "Productions Et Editions Hibou",
+   "resource_url": "https://api.discogs.com/labels/947677",
+   "thumbnail_url": "https://i.discogs.com/S6USahZ2lGi0UtC2CO8vQFAAK-IRES9Qjd4n6xLCRIw/rs:fit/g:sm/q:90/h:156/w:168/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk0NzY3/Ny0xNDUyMDEzNjQw/LTg1NzkucG5n.jpeg"
+  }
+ ],
+ "notes": "Imprimé en France\nMade in France ",
+ "released": "1985",
+ "styles": [
+  "Ballad",
+  "Italo-Disco"
+ ],
+ "title": "Pouring Rain / Get Back",
+ "tracklist": [
+  {
+   "duration": "4:37",
+   "position": "A",
+   "title": "Pouring Rain",
+   "type_": "track"
+  },
+  {
+   "duration": "4:12",
+   "position": "B",
+   "title": "Get Back",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3772742-Ho-Saï-Pouring-Rain-Get-Back",
+ "videos": [
+  {
+   "duration": 303,
+   "title": "Ho-Saï -POURING RAIN",
+   "uri": "https://www.youtube.com/watch?v=Ff364JNFvXI"
+  },
+  {
+   "duration": 254,
+   "title": "Ho-Saï - Get Back (1985)",
+   "uri": "https://www.youtube.com/watch?v=M81yPNmewMg"
+  },
+  {
+   "duration": 246,
+   "title": "Ho-Saï-GET BACK",
+   "uri": "https://www.youtube.com/watch?v=zwdDJLzT1u8"
+  }
+ ],
+ "year": 1985
+}

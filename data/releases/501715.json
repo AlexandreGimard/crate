@@ -1,0 +1,144 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 296490,
+   "join": "",
+   "name": "Wallace Collection",
+   "resource_url": "https://api.discogs.com/artists/296490",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/WMCdpYFfCOAQ5TkAvSPMBo-sZb2xnaHoKCVKkLcglWU/rs:fit/g:sm/q:90/h:432/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5NjQ5/MC0xNTM1NDM1MjUz/LTMzMDkuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 501715,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/iv6NbnBOBajggJvgKdGErYUtHbKyKWGB7zPFkocouA8/rs:fit/g:sm/q:90/h:595/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTcx/NS0xMjUwNTMwNjUy/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/iv6NbnBOBajggJvgKdGErYUtHbKyKWGB7zPFkocouA8/rs:fit/g:sm/q:90/h:595/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTcx/NS0xMjUwNTMwNjUy/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/cqaTm3FdIs3GNxM6dWGRgOa4syR5i1KAE4qk38mejlU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTcx/NS0xMjUwNTMwNjUy/LmpwZWc.jpeg",
+   "width": 587
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2 M 046-96409",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 18512,
+   "name": "Music For Pleasure",
+   "resource_url": "https://api.discogs.com/labels/18512",
+   "thumbnail_url": "https://i.discogs.com/HJyt5D5op95kAT-m7VHnNs8Z5rAhslDGzL3Rqj9wT2E/rs:fit/g:sm/q:90/h:290/w:398/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NTEy/LTEyNTA3MDAyOTgu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Some durations missing on cover & labels.",
+ "released": "1975",
+ "styles": [
+  "Pop Rock"
+ ],
+ "title": "Wallace Collection",
+ "tracklist": [
+  {
+   "duration": "4:53",
+   "position": "A1",
+   "title": "Daydream",
+   "type_": "track"
+  },
+  {
+   "duration": "2:58",
+   "position": "A2",
+   "title": "Dear Beloved Secretary",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Phil",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Single Man (Instrumental)",
+   "type_": "track"
+  },
+  {
+   "duration": "2:56",
+   "position": "A5",
+   "title": "Fly Me To The Earth",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A6",
+   "title": "We Gotta Do Something New",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "position": "B1",
+   "title": "Serenade",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Let Me Love Her",
+   "type_": "track"
+  },
+  {
+   "duration": "2:03",
+   "position": "B3",
+   "title": "What's Goin' On",
+   "type_": "track"
+  },
+  {
+   "duration": "3:46",
+   "position": "B4",
+   "title": "Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:50",
+   "position": "B5",
+   "title": "Laughing Cavalier",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B6",
+   "title": "Adagio",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/501715-Wallace-Collection-Wallace-Collection",
+ "videos": [
+  {
+   "duration": 249,
+   "title": "Wallace Collection \"Daydream\" 1969 Scopitone",
+   "uri": "https://www.youtube.com/watch?v=Sj4YsuPqroQ"
+  },
+  {
+   "duration": 229,
+   "title": "wallace collection Dear Beloved Secretary",
+   "uri": "https://www.youtube.com/watch?v=dXVWjQPYbkQ"
+  }
+ ],
+ "year": 1975
+}

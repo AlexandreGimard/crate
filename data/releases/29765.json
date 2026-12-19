@@ -1,0 +1,143 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3561,
+   "join": "&",
+   "name": "Grant Nelson",
+   "resource_url": "https://api.discogs.com/artists/3561",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/cVLi4ctT3zmMB1CXzFoxSmsmqiZZ4CU6A-DPjz1lKdc/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1NjEt/MTYzMjA4MzEzNC05/NjA2LmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 17115,
+   "join": "Present",
+   "name": "Brian Tappert",
+   "resource_url": "https://api.discogs.com/artists/17115",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/P-MIxsIJn0DkrJWgCCPVc2EkB-N22mAlk5hY4zmnV3g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3MTE1/LTE0ODI2NDk0MjMt/NTUzNC5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 217779,
+   "join": "",
+   "name": "The Soul City Experience",
+   "resource_url": "https://api.discogs.com/artists/217779",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 29765,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/OpgaBQkh1B-k_HNUVwWCxOxPmdVcjjrpO18UGuwHTXE/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzY1/LTEyOTk5NDE4OTUu/anBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/OpgaBQkh1B-k_HNUVwWCxOxPmdVcjjrpO18UGuwHTXE/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzY1/LTEyOTk5NDE4OTUu/anBlZw.jpeg",
+   "uri150": "https://i.discogs.com/91O-MKkA28r5lnPzjk-GGKwBb6v-uQevgdX4QnVvSj8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzY1/LTEyOTk5NDE4OTUu/anBlZw.jpeg",
+   "width": 597
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CITY 1009",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3416,
+   "name": "Swing City Records",
+   "resource_url": "https://api.discogs.com/labels/3416",
+   "thumbnail_url": "https://i.discogs.com/upMA1dWmOmn5nSjvM4bKZidaCBbVjnVZLJb463iWgAU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0MTYt/MTM2NDM4Mjk4NC05/Mjg1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1997",
+ "styles": [
+  "UK Garage",
+  "Garage House"
+ ],
+ "title": "Let's Do It",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "This Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Let's Do It (Retroactive Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Let's Do It (Drumless Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "That Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "So Right",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Mars",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/29765-Grant-Nelson-Brian-Tappert-Present-The-Soul-City-Experience-Lets-Do-It",
+ "videos": [
+  {
+   "duration": 232,
+   "title": "Grant Nelson & Brian Tappert Present The Soul City Experience - Let's Do It (Drumless Mix)",
+   "uri": "https://www.youtube.com/watch?v=Zat2rpgUcjs"
+  },
+  {
+   "duration": 476,
+   "title": "Grant Nelson & Brian Tappert present The Soul City Experience - Let's Do It (Retroactive Mix)",
+   "uri": "https://www.youtube.com/watch?v=AtuTON62dNk"
+  },
+  {
+   "duration": 370,
+   "title": "Grant Nelson & Brian Tappert present The Soul City Experience - So Right",
+   "uri": "https://www.youtube.com/watch?v=CIgETvRTGXY"
+  },
+  {
+   "duration": 281,
+   "title": "Grant Nelson & Brian Tappert present The Soul City Experience - Mars",
+   "uri": "https://www.youtube.com/watch?v=UrPLxpbIEXg"
+  },
+  {
+   "duration": 217,
+   "title": "Grant Nelson & Brian Tappert present The Soul City Experience - Let’s Do It (Drumless Mix)",
+   "uri": "https://www.youtube.com/watch?v=84b_ffCq7q0"
+  }
+ ],
+ "year": 1997
+}

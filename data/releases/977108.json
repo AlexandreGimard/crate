@@ -1,0 +1,718 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation",
+    "Mixed"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 977108,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/W1xAqe4oBR8Z3YPF28xdkQRb5E2YDDalKm3wKj_1vtA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NzEw/OC0xNjcxOTkwMzgz/LTM0MjIuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/W1xAqe4oBR8Z3YPF28xdkQRb5E2YDDalKm3wKj_1vtA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NzEw/OC0xNjcxOTkwMzgz/LTM0MjIuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/q_hqMvpkOqnvSpLtdNNPqFWjqcqkuqY_R08rju61Vfw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NzEw/OC0xNjcxOTkwMzgz/LTM0MjIuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BR 56082",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6293,
+   "name": "Baby Records (2)",
+   "resource_url": "https://api.discogs.com/labels/6293",
+   "thumbnail_url": "https://i.discogs.com/8mBSdSxiRqVPyJOFY1Gv5sBVnsPiAIF4oLTLWWJ-R9A/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYyOTMt/MTM3NzI3NDYyNC03/NjM2LnBuZw.jpeg"
+  }
+ ],
+ "notes": "Tracks B1.2 and B1.6 mention D.A.R. (= Rights Reserved).\nTrack B1.7 mentions D.P. (= Public Domain).",
+ "released": "1985",
+ "styles": [
+  "Italo-Disco"
+ ],
+ "title": "Mixage",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 19768,
+     "join": "",
+     "name": "Den Harrow",
+     "resource_url": "https://api.discogs.com/artists/19768",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:31",
+   "extraartists": [
+    {
+     "anv": "H.T. Beecher",
+     "id": 4741498,
+     "join": "",
+     "name": "Hooker Thomas Beecher",
+     "resource_url": "https://api.discogs.com/artists/4741498",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Chieregato",
+     "id": 167100,
+     "join": "",
+     "name": "Miki Chieregato",
+     "resource_url": "https://api.discogs.com/artists/167100",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Turatti",
+     "id": 167099,
+     "join": "",
+     "name": "Roberto Turatti",
+     "resource_url": "https://api.discogs.com/artists/167099",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Bad Boy",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 26912,
+     "join": "",
+     "name": "Falco",
+     "resource_url": "https://api.discogs.com/artists/26912",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:18",
+   "extraartists": [
+    {
+     "anv": "R. e F. Bolland",
+     "id": 135531,
+     "join": "",
+     "name": "Bolland & Bolland",
+     "resource_url": "https://api.discogs.com/artists/135531",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 26912,
+     "join": "",
+     "name": "Falco",
+     "resource_url": "https://api.discogs.com/artists/26912",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Rock Me Amadeus",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 164237,
+     "join": "",
+     "name": "Monte Kristo",
+     "resource_url": "https://api.discogs.com/artists/164237",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:18",
+   "extraartists": [
+    {
+     "anv": "D. Regiacorte",
+     "id": 319710,
+     "join": "",
+     "name": "Dominique Regiacorte",
+     "resource_url": "https://api.discogs.com/artists/319710",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J.L. Drion",
+     "id": 319709,
+     "join": "",
+     "name": "Jean-Luc Drion",
+     "resource_url": "https://api.discogs.com/artists/319709",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "The Girl Of Lucifer",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 171123,
+     "join": "",
+     "name": "Finzy Kontini",
+     "resource_url": "https://api.discogs.com/artists/171123",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:15",
+   "extraartists": [
+    {
+     "anv": "B. Rosellini",
+     "id": 417623,
+     "join": "",
+     "name": "Bruno Rosellini",
+     "resource_url": "https://api.discogs.com/artists/417623",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Baldoni",
+     "id": 409193,
+     "join": "",
+     "name": "Fabrizio Baldoni",
+     "resource_url": "https://api.discogs.com/artists/409193",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Reitano",
+     "id": 1046398,
+     "join": "",
+     "name": "Franco Reitano",
+     "resource_url": "https://api.discogs.com/artists/1046398",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Boido",
+     "id": 836244,
+     "join": "",
+     "name": "Graziella Boido",
+     "resource_url": "https://api.discogs.com/artists/836244",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Reitano",
+     "id": 461384,
+     "join": "",
+     "name": "Mino Reitano",
+     "resource_url": "https://api.discogs.com/artists/461384",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Cha Cha Cha",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 47835,
+     "join": "",
+     "name": "Gazebo",
+     "resource_url": "https://api.discogs.com/artists/47835",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:11",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 47835,
+     "join": "",
+     "name": "Gazebo",
+     "resource_url": "https://api.discogs.com/artists/47835",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P.L. Giombini",
+     "id": 164519,
+     "join": "",
+     "name": "Pierluigi Giombini",
+     "resource_url": "https://api.discogs.com/artists/164519",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Masterpiece",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 344959,
+     "join": "",
+     "name": "Lune De Miel",
+     "resource_url": "https://api.discogs.com/artists/344959",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:29",
+   "extraartists": [
+    {
+     "anv": "J.A. Duperron",
+     "id": 3312999,
+     "join": "",
+     "name": "Jean-André Duperron",
+     "resource_url": "https://api.discogs.com/artists/3312999",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J.L. Rodriguez",
+     "id": 1542111,
+     "join": "",
+     "name": "Jean-Louis Rodriguez",
+     "resource_url": "https://api.discogs.com/artists/1542111",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Paradise Mi Amor",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Dato Shake",
+     "id": 213847,
+     "join": "",
+     "name": "Shake (4)",
+     "resource_url": "https://api.discogs.com/artists/213847",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:46",
+   "extraartists": [
+    {
+     "anv": "J. Moses",
+     "id": 253221,
+     "join": "",
+     "name": "Jamie Moses",
+     "resource_url": "https://api.discogs.com/artists/253221",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Brumark",
+     "id": 14687739,
+     "join": "",
+     "name": "Par Brumark",
+     "resource_url": "https://api.discogs.com/artists/14687739",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Shine",
+     "id": 309755,
+     "join": "",
+     "name": "Raine Shine",
+     "resource_url": "https://api.discogs.com/artists/309755",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Shake",
+     "id": 213847,
+     "join": "",
+     "name": "Shake (4)",
+     "resource_url": "https://api.discogs.com/artists/213847",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A7",
+   "title": "Let Me Be Your N. 1",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Los Joao",
+     "id": 1825440,
+     "join": "",
+     "name": "Los João",
+     "resource_url": "https://api.discogs.com/artists/1825440",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:18",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "0:19",
+     "position": "B1.1",
+     "title": "El Hombre Aparecido",
+     "type_": "track"
+    },
+    {
+     "duration": "0:17",
+     "position": "B1.2",
+     "title": "Cincha Mi Caballo",
+     "type_": "track"
+    },
+    {
+     "duration": "0:43",
+     "position": "B1.3",
+     "title": "No Se, No Se",
+     "type_": "track"
+    },
+    {
+     "duration": "0:45",
+     "position": "B1.4",
+     "title": "Quiero Amanecer",
+     "type_": "track"
+    },
+    {
+     "duration": "0:25",
+     "position": "B1.5",
+     "title": "Compasion",
+     "type_": "track"
+    },
+    {
+     "duration": "0:35",
+     "position": "B1.6",
+     "title": "Chio Chio",
+     "type_": "track"
+    },
+    {
+     "duration": "0:33",
+     "position": "B1.7",
+     "title": "Yo Vendo Unos Ojos Negros",
+     "type_": "track"
+    }
+   ],
+   "title": "Alegrando La Fiesta",
+   "type_": "index"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 816843,
+     "join": "",
+     "name": "On Air (2)",
+     "resource_url": "https://api.discogs.com/artists/816843",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:23",
+   "extraartists": [
+    {
+     "anv": "A & C La Bionda",
+     "id": 120913,
+     "join": "",
+     "name": "La Bionda",
+     "resource_url": "https://api.discogs.com/artists/120913",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Palmer James",
+     "id": 403072,
+     "join": "",
+     "name": "Richard Palmer-James",
+     "resource_url": "https://api.discogs.com/artists/403072",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Movies",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 41650,
+     "join": "",
+     "name": "Tom Hooker",
+     "resource_url": "https://api.discogs.com/artists/41650",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:39",
+   "extraartists": [
+    {
+     "anv": "T. Hooker",
+     "id": 4741498,
+     "join": "",
+     "name": "Hooker Thomas Beecher",
+     "resource_url": "https://api.discogs.com/artists/4741498",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Chieregato",
+     "id": 167100,
+     "join": "",
+     "name": "Miki Chieregato",
+     "resource_url": "https://api.discogs.com/artists/167100",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Turatti",
+     "id": 167099,
+     "join": "",
+     "name": "Roberto Turatti",
+     "resource_url": "https://api.discogs.com/artists/167099",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Real Men",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 187085,
+     "join": "",
+     "name": "Stefano Pulga",
+     "resource_url": "https://api.discogs.com/artists/187085",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:04",
+   "extraartists": [
+    {
+     "anv": "G. White",
+     "id": 307882,
+     "join": "",
+     "name": "Glen White",
+     "resource_url": "https://api.discogs.com/artists/307882",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Pulga",
+     "id": 187085,
+     "join": "",
+     "name": "Stefano Pulga",
+     "resource_url": "https://api.discogs.com/artists/187085",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Take Me Higher",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 180898,
+     "join": "",
+     "name": "Style (4)",
+     "resource_url": "https://api.discogs.com/artists/180898",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:51",
+   "extraartists": [
+    {
+     "anv": "Bard",
+     "id": 69128,
+     "join": "",
+     "name": "Alexander Bard",
+     "resource_url": "https://api.discogs.com/artists/69128",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Sandelin",
+     "id": 116267,
+     "join": "",
+     "name": "Christer Sandelin",
+     "resource_url": "https://api.discogs.com/artists/116267",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hagleitner",
+     "id": 916587,
+     "join": "",
+     "name": "Joakim Hagleitner",
+     "resource_url": "https://api.discogs.com/artists/916587",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Ekman",
+     "id": 123628,
+     "join": "",
+     "name": "Tommy Ekman",
+     "resource_url": "https://api.discogs.com/artists/123628",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Give Me A Night To Remember",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 6692,
+     "join": "",
+     "name": "Albert One",
+     "resource_url": "https://api.discogs.com/artists/6692",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:54",
+   "extraartists": [
+    {
+     "anv": "A. Carpani",
+     "id": 216161,
+     "join": "",
+     "name": "Alberto Carpani",
+     "resource_url": "https://api.discogs.com/artists/216161",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Hilleren",
+     "id": 70593,
+     "join": "",
+     "name": "Jane Hill",
+     "resource_url": "https://api.discogs.com/artists/70593",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Fiume",
+     "id": 264956,
+     "join": "",
+     "name": "Raffaele Fiume",
+     "resource_url": "https://api.discogs.com/artists/264956",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "Lady O'",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 264151,
+     "join": "",
+     "name": "Andrea (4)",
+     "resource_url": "https://api.discogs.com/artists/264151",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:21",
+   "extraartists": [
+    {
+     "anv": "C. Rolando",
+     "id": 300112,
+     "join": "",
+     "name": "Chuck Rolando",
+     "resource_url": "https://api.discogs.com/artists/300112",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Farina",
+     "id": 295113,
+     "join": "",
+     "name": "Dario Farina",
+     "resource_url": "https://api.discogs.com/artists/295113",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Hofmann",
+     "id": 524672,
+     "join": "",
+     "name": "Michael Hofmann",
+     "resource_url": "https://api.discogs.com/artists/524672",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B7",
+   "title": "I'm A Lover",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/977108-Various-Mixage",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Mixage Inverno 1985 - [HQ Remastered 2022] - #italodisco",
+   "uri": "https://www.youtube.com/watch?v=6o3e-64Q84Y"
+  },
+  {
+   "duration": 1096,
+   "title": "Mixage Inverno 1985 - Side A (Italo Disco Mix)",
+   "uri": "https://www.youtube.com/watch?v=9d8QO-P-684"
+  },
+  {
+   "duration": 1291,
+   "title": "Mixage Inverno 1985 - Side B (Italo Disco Mix)",
+   "uri": "https://www.youtube.com/watch?v=5qsJjsYUj4A"
+  }
+ ],
+ "year": 1985
+}

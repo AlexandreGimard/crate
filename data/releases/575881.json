@@ -1,0 +1,166 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 134515,
+   "join": "",
+   "name": "Greg Kihn Band",
+   "resource_url": "https://api.discogs.com/artists/134515",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/9NscC5wn_q0cj9YOJumSQd88kNb9fK2nR87qDFX0USE/rs:fit/g:sm/q:90/h:369/w:559/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNDUx/NS0xMTk1ODQ2OTE5/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 575881,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/b4bTJTWwuQed9TH-91eNs5pfu8KI09kKoJK1cuG6V6w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTg4/MS0xNDM1NjE2MTk4/LTcwNzAucG5n.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/b4bTJTWwuQed9TH-91eNs5pfu8KI09kKoJK1cuG6V6w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTg4/MS0xNDM1NjE2MTk4/LTcwNzAucG5n.jpeg",
+   "uri150": "https://i.discogs.com/K7GSqlQA5Q__oxtB68irGdFg4DnxN__rgW1D1DIAyeo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTg4/MS0xNDM1NjE2MTk4/LTcwNzAucG5n.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "96 9847-7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 28092,
+   "name": "Beserkley",
+   "resource_url": "https://api.discogs.com/labels/28092",
+   "thumbnail_url": "https://i.discogs.com/ZC0-Htz_YaJFjHqBjnWwZ-xpnvOwOkL_uNPpf4l0m4U/rs:fit/g:sm/q:90/h:324/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4MDky/LTE3Nzc3NjI2NTUt/NTAwMC5qcGVn.jpeg"
+  },
+  {
+   "catno": "969847-7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 28092,
+   "name": "Beserkley",
+   "resource_url": "https://api.discogs.com/labels/28092",
+   "thumbnail_url": "https://i.discogs.com/ZC0-Htz_YaJFjHqBjnWwZ-xpnvOwOkL_uNPpf4l0m4U/rs:fit/g:sm/q:90/h:324/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4MDky/LTE3Nzc3NjI2NTUt/NTAwMC5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1983",
+ "styles": [
+  "Pop Rock"
+ ],
+ "title": "Jeopardy",
+ "tracklist": [
+  {
+   "duration": "3:47",
+   "extraartists": [
+    {
+     "anv": "Kihn",
+     "id": 294830,
+     "join": "",
+     "name": "Greg Kihn",
+     "resource_url": "https://api.discogs.com/artists/294830",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Wright",
+     "id": 578599,
+     "join": "",
+     "name": "Steve Wright (3)",
+     "resource_url": "https://api.discogs.com/artists/578599",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Jeopardy",
+   "type_": "track"
+  },
+  {
+   "duration": "2:38",
+   "extraartists": [
+    {
+     "anv": "Kihn",
+     "id": 294830,
+     "join": "",
+     "name": "Greg Kihn",
+     "resource_url": "https://api.discogs.com/artists/294830",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Fascination",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/575881-Greg-Kihn-Band-Jeopardy",
+ "videos": [
+  {
+   "duration": 396,
+   "title": "Jeopardy (Instrumental Version) - Greg Kihn Band",
+   "uri": "https://www.youtube.com/watch?v=2oFstw-nEZk"
+  },
+  {
+   "duration": 267,
+   "title": "Greg Kihn Band - Jeopardy (official video)",
+   "uri": "https://www.youtube.com/watch?v=43_GqFW7iYc"
+  },
+  {
+   "duration": 265,
+   "title": "Greg Kihn Band - Jeopardy",
+   "uri": "https://www.youtube.com/watch?v=9_jBAdltB6w"
+  },
+  {
+   "duration": 155,
+   "title": "GREG KIHN  BAND - FASCINATION",
+   "uri": "https://www.youtube.com/watch?v=aKIYY5VqqUM"
+  },
+  {
+   "duration": 402,
+   "title": "Jeopardy (Extended Dance Remix)",
+   "uri": "https://www.youtube.com/watch?v=eF4FbHyFogw"
+  },
+  {
+   "duration": 231,
+   "title": "Jeopardy (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=l9DUtnVGYuY"
+  },
+  {
+   "duration": 163,
+   "title": "Fascination",
+   "uri": "https://www.youtube.com/watch?v=pZdZAAzqfSA"
+  },
+  {
+   "duration": 163,
+   "title": "Fascination",
+   "uri": "https://www.youtube.com/watch?v=bjM0gAPdrFk"
+  },
+  {
+   "duration": 407,
+   "title": "Greg Kihn Band - Jeopardy (maxi)",
+   "uri": "https://www.youtube.com/watch?v=vSoKWApnksk"
+  },
+  {
+   "duration": 160,
+   "title": "Greg Kihn Band - Fascination (1983)",
+   "uri": "https://www.youtube.com/watch?v=yt3-goQPXqM"
+  }
+ ],
+ "year": 1983
+}

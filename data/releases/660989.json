@@ -1,0 +1,175 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 334509,
+   "join": "",
+   "name": "Michel Sardou",
+   "resource_url": "https://api.discogs.com/artists/334509",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/b-N-o6qjIHVXyqYbhEll15Ja4OQxLzrjdblVz-WAkkA/rs:fit/g:sm/q:90/h:600/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzNDUw/OS0xNTE4NjE5Mzgz/LTYyMjcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 660989,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/k1rGQXA2iaYLPZr81o8pTl3byHtCBISp32jKZDHTVwQ/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDk4/OS0xNTQ5NDc0Mzcz/LTE5MDYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/k1rGQXA2iaYLPZr81o8pTl3byHtCBISp32jKZDHTVwQ/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDk4/OS0xNTQ5NDc0Mzcz/LTE5MDYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/2b9tRGsXjDfZTtDpvIR_VEM8vH0IgMCNkUAidG-4vlk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDk4/OS0xNTQ5NDc0Mzcz/LTE5MDYuanBlZw.jpeg",
+   "width": 586
+  }
+ ],
+ "labels": [
+  {
+   "catno": "410 032",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 10081,
+   "name": "Trema",
+   "resource_url": "https://api.discogs.com/labels/10081",
+   "thumbnail_url": "https://i.discogs.com/0rkqpfrTdrALzAPGExZ6fH0VwDA2Y0dsNU-BcAAazmQ/rs:fit/g:sm/q:90/h:582/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDgx/LTE1MTg5NzAzNjct/NDU4OS5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1976",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Je Vais T'aimer",
+ "tracklist": [
+  {
+   "duration": "4:05",
+   "extraartists": [
+    {
+     "anv": "R. Loubet",
+     "id": 399774,
+     "join": "",
+     "name": "Roger Loubet",
+     "resource_url": "https://api.discogs.com/artists/399774",
+     "role": "Arranged By, Conductor",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Souk",
+     "id": 349280,
+     "join": "",
+     "name": "José Souc",
+     "resource_url": "https://api.discogs.com/artists/349280",
+     "role": "Soloist",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Thibaut",
+     "id": 662752,
+     "join": "",
+     "name": "Gilles Thibaut",
+     "resource_url": "https://api.discogs.com/artists/662752",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Revaux",
+     "id": 475255,
+     "join": "",
+     "name": "Jacques Revaux",
+     "resource_url": "https://api.discogs.com/artists/475255",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Sardou",
+     "id": 334509,
+     "join": "",
+     "name": "Michel Sardou",
+     "resource_url": "https://api.discogs.com/artists/334509",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Je Vais T'aimer",
+   "type_": "track"
+  },
+  {
+   "duration": "3:55",
+   "extraartists": [
+    {
+     "anv": "R. Donnez",
+     "id": 394487,
+     "join": "",
+     "name": "Raymond Donnez",
+     "resource_url": "https://api.discogs.com/artists/394487",
+     "role": "Arranged By, Conductor",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Revaux",
+     "id": 475255,
+     "join": "",
+     "name": "Jacques Revaux",
+     "resource_url": "https://api.discogs.com/artists/475255",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Sardou",
+     "id": 334509,
+     "join": "",
+     "name": "Michel Sardou",
+     "resource_url": "https://api.discogs.com/artists/334509",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Delanoë",
+     "id": 587115,
+     "join": "",
+     "name": "Pierre Delanoë",
+     "resource_url": "https://api.discogs.com/artists/587115",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "La Manif",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/660989-Michel-Sardou-Je-Vais-Taimer",
+ "videos": [
+  {
+   "duration": 237,
+   "title": "Michel Sardou - Je Vais T'Aimer",
+   "uri": "https://www.youtube.com/watch?v=nqICiNkgyWo"
+  },
+  {
+   "duration": 234,
+   "title": "Michel Sardou - Je vais t'aimer Paroles/Lyrics",
+   "uri": "https://www.youtube.com/watch?v=EeUu0GxxAyA"
+  },
+  {
+   "duration": 327,
+   "title": "Michel Sardou - Je Vais T'aimer (maxi)",
+   "uri": "https://www.youtube.com/watch?v=JH1BCMoQzGY"
+  }
+ ],
+ "year": 1976
+}

@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 642094,
+   "join": "",
+   "name": "Sophy",
+   "resource_url": "https://api.discogs.com/artists/642094",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qZpug53J2Xnt-RPoc40H-d9BGxJqJE8NgDhGAO6xyc4/rs:fit/g:sm/q:90/h:600/w:397/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY0MjA5/NC0xNjkwNTU4NTU5/LTIwMDguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Panama",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Maxi-Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Latin"
+ ],
+ "id": 16601235,
+ "images": [
+  {
+   "height": 590,
+   "resource_url": "https://i.discogs.com/szygk-tWOm56H1XGhtlPBKFpwWeVili2GAD7OF6FnZw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjAx/MjM1LTE2MDg3NDAz/MjAtNTg5My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/szygk-tWOm56H1XGhtlPBKFpwWeVili2GAD7OF6FnZw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjAx/MjM1LTE2MDg3NDAz/MjAtNTg5My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/_9eJqEieTKJlMeO5O8Z13jFb-d54Na7_zYM9a7w3qjc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjAx/MjM1LTE2MDg3NDAz/MjAtNTg5My5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "I-110097",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 494986,
+   "name": "Discos de Centroamérica",
+   "resource_url": "https://api.discogs.com/labels/494986",
+   "thumbnail_url": "https://i.discogs.com/93rrqkb96iL_Zg5zLleQ7a3x--YEZRhB4pVTuOr-_Xo/rs:fit/g:sm/q:90/h:158/w:453/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ5NDk4/Ni0xNTI2Mjk3MDkz/LTE1MzEuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1987",
+ "styles": [
+  "Merengue"
+ ],
+ "title": "Tu Tienes La Culpa / Marinero ",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Tu Tienes La Culpa",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Marinero",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/16601235-Sophy-Tu-Tienes-La-Culpa-Marinero-",
+ "videos": [
+  {
+   "duration": 339,
+   "title": "TU TIENES LA CULPA - SOPHY (REMIX) VELVET 1986.wmv",
+   "uri": "https://www.youtube.com/watch?v=ZQHM8NXL3wk"
+  },
+  {
+   "duration": 359,
+   "title": "MARINERO - SOPHY  (REMIX) VELVET 1986.wmv",
+   "uri": "https://www.youtube.com/watch?v=Sl0jm9tCA8g"
+  }
+ ],
+ "year": 1987
+}

@@ -1,0 +1,91 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 242808,
+   "join": "",
+   "name": "Kopper (2)",
+   "resource_url": "https://api.discogs.com/artists/242808",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/JsYJ40fn5jhe1ouk8xaThu8hRx7rDQbHdl6VZKL5y8A/rs:fit/g:sm/q:90/h:178/w:161/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI0Mjgw/OC0xMTExNDA1NTYx/LmpwZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1088986,
+ "images": [
+  {
+   "height": 580,
+   "resource_url": "https://i.discogs.com/6xn8wh6e1_87_4GTn_2Hev9hRcC17Q8bKexmDxCPHuw/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODg5/ODYtMTU2NDA1NDgw/MC04NjcwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/6xn8wh6e1_87_4GTn_2Hev9hRcC17Q8bKexmDxCPHuw/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODg5/ODYtMTU2NDA1NDgw/MC04NjcwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/WTRtPNdGtMZ7t9tPwF3EF77w0uXsJZPzp8zjMMLwdR0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODg5/ODYtMTU2NDA1NDgw/MC04NjcwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "KMA-12-003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 17914,
+   "name": "KMA Records",
+   "resource_url": "https://api.discogs.com/labels/17914",
+   "thumbnail_url": "https://i.discogs.com/4a51fQRMjdaVkYjCkJXPvy_IMPzffBWJiIGn7VBDZDo/rs:fit/g:sm/q:90/h:205/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3OTE0/LTEzMTY5MDA3MDYu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Recorded in 1982 but not released until 1985.\r\n©℗ 1982 KMA Records\n",
+ "released": "1982",
+ "styles": [
+  "Funk"
+ ],
+ "title": "Time To Say Goodbye / Funky Bunch Of Characters",
+ "tracklist": [
+  {
+   "duration": "4:00",
+   "position": "A1",
+   "title": "Time To Say Goodbye (Short Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:04",
+   "position": "A2",
+   "title": "Time To Say Goodbye (Long Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:14",
+   "position": "B",
+   "title": "Funky Bunch Of Characters",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1088986-Kopper-2-Time-To-Say-Goodbye-Funky-Bunch-Of-Characters",
+ "videos": [
+  {
+   "duration": 372,
+   "title": "KOPPER * FUNKY BUNCH OF CHARACTERS",
+   "uri": "https://www.youtube.com/watch?v=WhzTmOkznYo"
+  },
+  {
+   "duration": 486,
+   "title": "Kopper - Time To Say Goodbye (long version)",
+   "uri": "https://www.youtube.com/watch?v=XqAQXTfQU5U"
+  }
+ ],
+ "year": 1982
+}

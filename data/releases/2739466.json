@@ -1,0 +1,306 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 465865,
+   "join": "",
+   "name": "Angélique Kidjo",
+   "resource_url": "https://api.discogs.com/artists/465865",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/l5qvTAJUoUSF44J3pOGcNIqBNOiBSUuQIBJ22l2uAKI/rs:fit/g:sm/q:90/h:337/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ2NTg2/NS0xNjEwODI2Njc2/LTM1ODYuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "Promo",
+    "12\"",
+    "White Label"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 2739466,
+ "images": [
+  {
+   "height": 572,
+   "resource_url": "https://i.discogs.com/_qljjakZ4wgRx_9Y0-AiSs7Kkh_wtGISEwocMXA1N9I/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mzk0/NjYtMTc5MDM2Mjk5/MC02NjAwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_qljjakZ4wgRx_9Y0-AiSs7Kkh_wtGISEwocMXA1N9I/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mzk0/NjYtMTc5MDM2Mjk5/MC02NjAwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/42kMjFBifxO0R3XkBWrIfWjDQaciEgQW_xzhl_hoeRE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mzk0/NjYtMTc5MDM2Mjk5/MC02NjAwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "202 DM614995",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1818,
+   "name": "Not On Label",
+   "resource_url": "https://api.discogs.com/labels/1818"
+  }
+ ],
+ "notes": "General black sleeve with yellow sticker with release infos and \"FOR DJ'S ONLY - NOT FOR SALE\".\r\n\r\nGeneric label \"Unverkäufliche Musterplatte hergestellt von der Schallplatten-Fabrik Sonopress\".\n",
+ "released": "1992",
+ "styles": [
+  "Freestyle",
+  "Progressive House"
+ ],
+ "title": "Wé-Wé",
+ "tracklist": [
+  {
+   "duration": "6:04",
+   "extraartists": [
+    {
+     "anv": "Paul Elsässer",
+     "id": 138664,
+     "join": "",
+     "name": "Paul Elsasser",
+     "resource_url": "https://api.discogs.com/artists/138664",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Wé-Wé (Paul Elsässer Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 9050,
+     "join": "",
+     "name": "Norman Cook",
+     "resource_url": "https://api.discogs.com/artists/9050",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Wé-Wé (Norman Cook Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:19",
+   "position": "A3",
+   "title": "Wé-Wé (Original Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 369297,
+     "join": "",
+     "name": "Andy Terrajacks",
+     "resource_url": "https://api.discogs.com/artists/369297",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 40041,
+     "join": "",
+     "name": "Nipper",
+     "resource_url": "https://api.discogs.com/artists/40041",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Wé-Wé (The Appolo Remix By Nipper And Andy Terrajacks)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:26",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 369297,
+     "join": "",
+     "name": "Andy Terrajacks",
+     "resource_url": "https://api.discogs.com/artists/369297",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 40041,
+     "join": "",
+     "name": "Nipper",
+     "resource_url": "https://api.discogs.com/artists/40041",
+     "role": "Mixed By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "The Appolo Instrumental",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2739466-Angélique-Kidjo-Wé-Wé",
+ "videos": [
+  {
+   "duration": 209,
+   "title": "Angelique Kidjo - \"We We\"",
+   "uri": "https://www.youtube.com/watch?v=x4NsRS3S1UY"
+  },
+  {
+   "duration": 302,
+   "title": "Angelique Kidjo \"Wé-Wé\" (Dub King's Dub)",
+   "uri": "https://www.youtube.com/watch?v=2rON_5L714A"
+  },
+  {
+   "duration": 209,
+   "title": "Angelique Kidjo    We We",
+   "uri": "https://www.youtube.com/watch?v=dEB-ID_3bfM"
+  },
+  {
+   "duration": 259,
+   "title": "Ewa Ka Djo",
+   "uri": "https://www.youtube.com/watch?v=m_FByptD9zc"
+  },
+  {
+   "duration": 403,
+   "title": "Angélique Kidjo – Wé Wé (Tribe Mix)",
+   "uri": "https://www.youtube.com/watch?v=BcknfeeWuAc"
+  },
+  {
+   "duration": 575,
+   "title": "Angélique Kidjo - Wé Wé (Disco Sensation Mix)",
+   "uri": "https://www.youtube.com/watch?v=rK34k6laPBI"
+  },
+  {
+   "duration": 343,
+   "title": "Angélique Kidjo ‎– Wé-Wé (Norman Cook Remix)",
+   "uri": "https://www.youtube.com/watch?v=30Q_nuzISV4"
+  },
+  {
+   "duration": 207,
+   "title": "Angelique Kidjo We We 1992",
+   "uri": "https://www.youtube.com/watch?v=7_3LF39uVk4"
+  },
+  {
+   "duration": 398,
+   "title": "Angélique Kidjo – Wé-Wé (Tribe Mix) (1992)",
+   "uri": "https://www.youtube.com/watch?v=CeoTLGEFzDw"
+  },
+  {
+   "duration": 482,
+   "title": "Angélique Kidjo - Wé Wé (Tribal Fever)",
+   "uri": "https://www.youtube.com/watch?v=QDKIvAe5iaA"
+  },
+  {
+   "duration": 248,
+   "title": "We We",
+   "uri": "https://www.youtube.com/watch?v=a0G0ueFFdnY"
+  },
+  {
+   "duration": 207,
+   "title": "Angélique kidjo  we we",
+   "uri": "https://www.youtube.com/watch?v=ZS1BK1PHsos"
+  },
+  {
+   "duration": 384,
+   "title": "Angelique Kidjo - Wé Wé (The Apollo Mix)",
+   "uri": "https://www.youtube.com/watch?v=rCV8k7u5Ohk"
+  },
+  {
+   "duration": 205,
+   "title": "ANGELIQUE KIDJO  Wè wè",
+   "uri": "https://www.youtube.com/watch?v=sG5MvXWe6PA"
+  },
+  {
+   "duration": 404,
+   "title": "Angélique Kidjo - Wé-Wé (Tribe Mix)",
+   "uri": "https://www.youtube.com/watch?v=nA0Zm4TsamE"
+  },
+  {
+   "duration": 252,
+   "title": "Angelique Kidjo-We We (LP Edit) 1992",
+   "uri": "https://www.youtube.com/watch?v=Jx4xyQXZwes"
+  },
+  {
+   "duration": 270,
+   "title": "Angelique Kidjo   We We   Live   1990",
+   "uri": "https://www.youtube.com/watch?v=qZs_UYIiLW0"
+  },
+  {
+   "duration": 200,
+   "title": "angélique kidjo : we we",
+   "uri": "https://www.youtube.com/watch?v=kxepoXavJSA"
+  },
+  {
+   "duration": 405,
+   "title": "Angelique Kidjo - We We (Tribe Mix)",
+   "uri": "https://www.youtube.com/watch?v=pG5Ww8A7IhI"
+  },
+  {
+   "duration": 270,
+   "title": "Angelique Kidjo - We We - Live  - 1992",
+   "uri": "https://www.youtube.com/watch?v=zOMnebkS69g"
+  },
+  {
+   "duration": 387,
+   "title": "Wewe - Angelique Kidjo",
+   "uri": "https://www.youtube.com/watch?v=7MO8ZU_vuB0"
+  },
+  {
+   "duration": 0,
+   "title": "Angélique Kidjo ~ Wé Wé / Interview ~ Ewa Ka Djo ~ Live (Studio) 1992",
+   "uri": "https://www.youtube.com/watch?v=Sr-k0uHjZGY"
+  },
+  {
+   "duration": 251,
+   "title": "ANGELIQUE KIDJO - Wè-Wè (1991)",
+   "uri": "https://www.youtube.com/watch?v=TeLRZOkdNnY"
+  },
+  {
+   "duration": 258,
+   "title": "Angélique Kidjo e Jorge Ben Jor - We We - Heineken Concerts 98",
+   "uri": "https://www.youtube.com/watch?v=Rs7EaeSj3mY"
+  },
+  {
+   "duration": 345,
+   "title": "Angélique Kidjo - Wé-Wé (Norman Cook Remix) [1991]",
+   "uri": "https://www.youtube.com/watch?v=TEb_qcXGZ8o"
+  },
+  {
+   "duration": 210,
+   "title": "Angelique Kidjo We We",
+   "uri": "https://www.youtube.com/watch?v=yEtHUr2u8S8"
+  },
+  {
+   "duration": 383,
+   "title": "Angelique Kidjo - We We (Nipper Apollo Remix) 1991",
+   "uri": "https://www.youtube.com/watch?v=TpzKttUFgNk"
+  },
+  {
+   "duration": 115,
+   "title": "Bussine - \"We we\" Angelique Kidjo | Epreuve ultime - The Voice Afrique francophone 2016",
+   "uri": "https://www.youtube.com/watch?v=FmyrcPj2BFQ"
+  },
+  {
+   "duration": 253,
+   "title": "Angélique kidjo - *Wé Wé* 1991",
+   "uri": "https://www.youtube.com/watch?v=-9lsXuduoaQ"
+  },
+  {
+   "duration": 332,
+   "title": "Angelique Kidjo-we we remix",
+   "uri": "https://www.youtube.com/watch?v=5IHHPB1QQhI"
+  }
+ ],
+ "year": 1992
+}

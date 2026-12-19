@@ -1,0 +1,175 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 902845,
+   "join": "Et",
+   "name": "Titi (2)",
+   "resource_url": "https://api.discogs.com/artists/902845",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/dzolHXEZE263R7E6FMh3VgKZUL_jLd4tdXpV_AobS_o/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTkwMjg0/NS0xNDMzNjAxMjkw/LTU4NjYuanBlZw.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 930055,
+   "join": "",
+   "name": "Grosminet",
+   "resource_url": "https://api.discogs.com/artists/930055",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/VNes84oC_qg0KHjAvyXUVmCbTFgOr2NwYE6Ils7_wzc/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTkzMDA1/NS0xNDIzOTA3NzU3/LTY5MDguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop",
+  "Children's"
+ ],
+ "id": 2927281,
+ "images": [
+  {
+   "height": 589,
+   "resource_url": "https://i.discogs.com/rA-Fl0OTy4PzmX5cZ8rwF4qnrL7bRJdDspGToXd3EAk/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjcy/ODEtMTU0NDAyMDAz/OC0yMTI2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/rA-Fl0OTy4PzmX5cZ8rwF4qnrL7bRJdDspGToXd3EAk/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjcy/ODEtMTU0NDAyMDAz/OC0yMTI2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/WZISyLpbtN0SpteG8_sDmG0v9H517FXiOqNhXnfj16M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjcy/ODEtMTU0NDAyMDAz/OC0yMTI2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "46 290",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Tweety and Friends is the English Translation of this Title. \nThough not mentionned on the cover it's a \"Titi Et Grosminet\" album.\n\nOn sleeve: Made and Printed in France",
+ "released": "1974",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Titi Et Ses Amis",
+ "tracklist": [
+  {
+   "duration": "3:10",
+   "position": "A1",
+   "title": "Titi Sur La Côte",
+   "type_": "track"
+  },
+  {
+   "duration": "1:48",
+   "position": "A2",
+   "title": "J'ai Cru Voir Un Gros Minet",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "position": "A3",
+   "title": "Titi En Famille",
+   "type_": "track"
+  },
+  {
+   "duration": "1:58",
+   "position": "A4",
+   "title": "Sylvestre Mécontent",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "position": "A5",
+   "title": "Titi Et Le Sirop Magique",
+   "type_": "track"
+  },
+  {
+   "duration": "2:10",
+   "position": "A6",
+   "title": "Titi À La Neige",
+   "type_": "track"
+  },
+  {
+   "duration": "2:50",
+   "position": "B1",
+   "title": "Bonjour Titi, Salut Sylvestre",
+   "type_": "track"
+  },
+  {
+   "duration": "3:47",
+   "position": "B2",
+   "title": "Titi Superstar",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "position": "B3",
+   "title": "Titi Au Supermarché",
+   "type_": "track"
+  },
+  {
+   "duration": "2:25",
+   "position": "B4",
+   "title": "Titi Au Mexique",
+   "type_": "track"
+  },
+  {
+   "duration": "2:47",
+   "position": "B5",
+   "title": "Titi Et Ses Amis",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2927281-Titi-2-Et-Grosminet-Titi-Et-Ses-Amis",
+ "videos": [
+  {
+   "duration": 197,
+   "title": "Titi sur la côte",
+   "uri": "https://www.youtube.com/watch?v=skrUbptYuME"
+  },
+  {
+   "duration": 120,
+   "title": "sylvestre (titi et gros minet) est mecontent",
+   "uri": "https://www.youtube.com/watch?v=E4E0DD11QPE"
+  },
+  {
+   "duration": 128,
+   "title": "Titi et Gros Minet à la neige",
+   "uri": "https://www.youtube.com/watch?v=_ZlLQBuSv7I"
+  },
+  {
+   "duration": 211,
+   "title": "Bonjour Titi salut Sylvestre",
+   "uri": "https://www.youtube.com/watch?v=G41aJkjbWiU"
+  },
+  {
+   "duration": 195,
+   "title": "titi superstar",
+   "uri": "https://www.youtube.com/watch?v=SNmJ--O0Qs0"
+  },
+  {
+   "duration": 151,
+   "title": "titi au mexique",
+   "uri": "https://www.youtube.com/watch?v=c3QyotJTH8s"
+  },
+  {
+   "duration": 230,
+   "title": "Titi et ses amis",
+   "uri": "https://www.youtube.com/watch?v=Ox91aqKeRe4"
+  }
+ ],
+ "year": 1974
+}

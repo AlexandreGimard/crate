@@ -1,0 +1,163 @@
+{
+ "artists": [
+  {
+   "anv": "Archie Bell And The Drells",
+   "id": 34552,
+   "join": "",
+   "name": "Archie Bell & The Drells",
+   "resource_url": "https://api.discogs.com/artists/34552",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/P9ZBEAe3yRvgB3cgQZuATNdguP7Ov3jJUL0wJZ9iUrg/rs:fit/g:sm/q:90/h:485/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0NTUy/LTE1MzEyNTYzNzct/NzE5MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 482267,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Xs_u3gvmDzd2wFJV9SgUm6Fu0nDQ7FuyGcRySDKc5NA/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MjI2/Ny0xMTYzMzM4Mzc0/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/Xs_u3gvmDzd2wFJV9SgUm6Fu0nDQ7FuyGcRySDKc5NA/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MjI2/Ny0xMTYzMzM4Mzc0/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/jzITGIsokNdibNg7pYchssBcpT0SxZk8EonrgtNimxs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MjI2/Ny0xMTYzMzM4Mzc0/LmpwZWc.jpeg",
+   "width": 583
+  }
+ ],
+ "labels": [
+  {
+   "catno": "4Z8 3701",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11910,
+   "name": "Philadelphia International Records",
+   "resource_url": "https://api.discogs.com/labels/11910",
+   "thumbnail_url": "https://i.discogs.com/Z63FRoCUgy4jHIs2PfG5l8FnMDZLw0-BYoCTFDv2m9o/rs:fit/g:sm/q:90/h:360/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExOTEw/LTE2NDAwNTU4NDIt/NjQzOC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Special Disco Versions From The PIR LP \"STRATEGY\" JZ 36096\r\nTSOP \"The Sound Of Philadelphia\" T.M.\r\nA-Side: Recorded at Sigma Sound Studios, Phila., Pa.\r\nB-Side: Recorded at Gilleys Sound Studio And Club, Houston, Texas",
+ "released": "1979",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "Strategy",
+ "tracklist": [
+  {
+   "duration": "6:56",
+   "extraartists": [
+    {
+     "anv": "John Usry, Jr.",
+     "id": 5211782,
+     "join": "",
+     "name": "John L. Usry, Jr.",
+     "resource_url": "https://api.discogs.com/artists/5211782",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gene McFadden And John Whitehead",
+     "id": 80129,
+     "join": "",
+     "name": "McFadden & Whitehead",
+     "resource_url": "https://api.discogs.com/artists/80129",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Cohen",
+     "id": 251129,
+     "join": "",
+     "name": "Jerry Cohen",
+     "resource_url": "https://api.discogs.com/artists/251129",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. McFadden - J. Whitehead",
+     "id": 80129,
+     "join": "",
+     "name": "McFadden & Whitehead",
+     "resource_url": "https://api.discogs.com/artists/80129",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Strategy",
+   "type_": "track"
+  },
+  {
+   "duration": "6:46",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 189433,
+     "join": "",
+     "name": "Archie Bell",
+     "resource_url": "https://api.discogs.com/artists/189433",
+     "role": "Arranged By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1630014,
+     "join": "",
+     "name": "Mark Mitchell (8)",
+     "resource_url": "https://api.discogs.com/artists/1630014",
+     "role": "Arranged By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "A. Bell",
+     "id": 189433,
+     "join": "",
+     "name": "Archie Bell",
+     "resource_url": "https://api.discogs.com/artists/189433",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "We Got 'Um Dancin'",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/482267-Archie-Bell-And-The-Drells-Strategy",
+ "videos": [
+  {
+   "duration": 215,
+   "title": "Archie Bell & The Drells - Strategy - Modern Soul Classics",
+   "uri": "https://www.youtube.com/watch?v=tNOxU_ThMAQ"
+  },
+  {
+   "duration": 417,
+   "title": "Archie Bell And The Drells - Strategy (1979)",
+   "uri": "https://www.youtube.com/watch?v=G2W3SrX5Bpo"
+  },
+  {
+   "duration": 406,
+   "title": "Archie Bell And The Drells - We Got 'Um Dancin' (1979)",
+   "uri": "https://www.youtube.com/watch?v=AKgd7AMsIxQ"
+  },
+  {
+   "duration": 362,
+   "title": "Strategy (Touchsoul Re-Edit)",
+   "uri": "https://www.youtube.com/watch?v=dq0V4cmhzPc"
+  }
+ ],
+ "year": 1979
+}

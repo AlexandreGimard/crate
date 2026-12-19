@@ -1,0 +1,298 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 30662,
+   "join": "",
+   "name": "Innocence",
+   "resource_url": "https://api.discogs.com/artists/30662",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/LdjVQZYPWoGnMTBZgwR7gvuo5dCrrQLGVC-OJym81FA/rs:fit/g:sm/q:90/h:600/w:568/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwNjYy/LTE0ODI0OTU0OTkt/MTYyMS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 39434,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/zq3aGu4y6CGvRn-d5gc0Y0RG8Fvngm3h3sgS2g-a-7U/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDM0/LTE3Nzk1MzE4NjUt/MTk0MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/zq3aGu4y6CGvRn-d5gc0Y0RG8Fvngm3h3sgS2g-a-7U/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDM0/LTE3Nzk1MzE4NjUt/MTk0MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/IFL64xUIsefXWUGLz8AJqDWaVAI5NgUnk3-HBz4QQdw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDM0/LTE3Nzk1MzE4NjUt/MTk0MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "1C 064-3 21797 1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3208,
+   "name": "Cooltempo",
+   "resource_url": "https://api.discogs.com/labels/3208",
+   "thumbnail_url": "https://i.discogs.com/eVVHWD1d_Kc86QOIJPMJkQxV1UqVklm4AvyC8uVKe8c/rs:fit/g:sm/q:90/h:154/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMyMDgt/MTIzMzIzNTkxOC5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "DMM (Direct Metal Mastering)\n\nRecorded at JHJ Studios.\nProduced for Reproduction Limited.\nB4, B5 produced for Hookline Productions.\nA Reproduction Record.\n\n℗ 1990 Chrysalis Records Ltd. Chrysalis, Bramley Road, London W10 6SP\n© 1990 Chrysalis Records Ltd.\nDistributed by EMI Deutschland: Electrola\n\nA1 MCA Music Ltd. / Repromusic (MCPS) / Copyright Control\nA2, A3, B1 to B3, B6 MCA Music Ltd. / Repromusic (MCPS)\nA4 MCA Music Ltd. / Repromusic (MCPS) / Pink Floyd Music Pubs. Ltd.\nB4, B5 EMI Music Pubs. Ltd.\n\nMade in EEC.\n\nPrinted inner sleeve with lyrics.\n",
+ "released": "1990",
+ "styles": [
+  "Downtempo",
+  "Trip Hop"
+ ],
+ "title": "Belief",
+ "tracklist": [
+  {
+   "duration": "5:49",
+   "extraartists": [
+    {
+     "anv": "Mangione",
+     "id": 92051,
+     "join": "",
+     "name": "Chuck Mangione",
+     "resource_url": "https://api.discogs.com/artists/92051",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Silent Voice",
+   "type_": "track"
+  },
+  {
+   "duration": "6:05",
+   "position": "A2",
+   "title": "Let's Push It",
+   "type_": "track"
+  },
+  {
+   "duration": "4:20",
+   "position": "A3",
+   "title": "Reflections",
+   "type_": "track"
+  },
+  {
+   "duration": "9:53",
+   "extraartists": [
+    {
+     "anv": "Gilmore",
+     "id": 110863,
+     "join": "",
+     "name": "David Gilmour",
+     "resource_url": "https://api.discogs.com/artists/110863",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Wright",
+     "id": 110861,
+     "join": "",
+     "name": "Richard Wright",
+     "resource_url": "https://api.discogs.com/artists/110861",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Waters",
+     "id": 110862,
+     "join": "",
+     "name": "Roger Waters",
+     "resource_url": "https://api.discogs.com/artists/110862",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Natural Thing",
+   "type_": "track"
+  },
+  {
+   "duration": "5:37",
+   "position": "B1",
+   "title": "A Matter Of Fact",
+   "type_": "track"
+  },
+  {
+   "duration": "4:22",
+   "position": "B2",
+   "title": "Higher Ground",
+   "type_": "track"
+  },
+  {
+   "duration": "6:16",
+   "position": "B3",
+   "title": "Remember The Day",
+   "type_": "track"
+  },
+  {
+   "duration": "3:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 79804,
+     "join": "",
+     "name": "Billy Osborne",
+     "resource_url": "https://api.discogs.com/artists/79804",
+     "role": "Drum Programming, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "B Osborne",
+     "id": 79804,
+     "join": "",
+     "name": "Billy Osborne",
+     "resource_url": "https://api.discogs.com/artists/79804",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 146335,
+     "join": "",
+     "name": "Mattie",
+     "resource_url": "https://api.discogs.com/artists/146335",
+     "role": "Producer [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "Dane",
+     "id": 51891,
+     "join": "",
+     "name": "Phil Dane",
+     "resource_url": "https://api.discogs.com/artists/51891",
+     "role": "Producer [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "G Morris",
+     "id": 117470,
+     "join": "",
+     "name": "Gee Morris",
+     "resource_url": "https://api.discogs.com/artists/117470",
+     "role": "Producer, Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Moving Upwards",
+   "type_": "track"
+  },
+  {
+   "duration": "3:12",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 79804,
+     "join": "",
+     "name": "Billy Osborne",
+     "resource_url": "https://api.discogs.com/artists/79804",
+     "role": "Bass, Drum Programming",
+     "tracks": ""
+    },
+    {
+     "anv": "B Osborne",
+     "id": 79804,
+     "join": "",
+     "name": "Billy Osborne",
+     "resource_url": "https://api.discogs.com/artists/79804",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 146335,
+     "join": "",
+     "name": "Mattie",
+     "resource_url": "https://api.discogs.com/artists/146335",
+     "role": "Producer [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "Dane",
+     "id": 51891,
+     "join": "",
+     "name": "Phil Dane",
+     "resource_url": "https://api.discogs.com/artists/51891",
+     "role": "Producer [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "G Morris",
+     "id": 117470,
+     "join": "",
+     "name": "Gee Morris",
+     "resource_url": "https://api.discogs.com/artists/117470",
+     "role": "Producer, Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Come Together",
+   "type_": "track"
+  },
+  {
+   "duration": "1:40",
+   "position": "B6",
+   "title": "Reprise",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/39434-Innocence-Belief",
+ "videos": [
+  {
+   "duration": 307,
+   "title": "Innocence - Silent Voice (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=0c-KJpPchEU"
+  },
+  {
+   "duration": 326,
+   "title": "Innocence - Riders On The Storm (1990)",
+   "uri": "https://www.youtube.com/watch?v=xArjEYmRMrU"
+  },
+  {
+   "duration": 252,
+   "title": "Innocence - Natural Thing (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=g_2n1fn-FcM"
+  },
+  {
+   "duration": 261,
+   "title": "Innocence - A Matter Of Fact (Original Video)",
+   "uri": "https://www.youtube.com/watch?v=pStojjMkJ8U"
+  },
+  {
+   "duration": 257,
+   "title": "Innocence - Remember the Day",
+   "uri": "https://www.youtube.com/watch?v=qCs7QHQNQuQ"
+  },
+  {
+   "duration": 264,
+   "title": "Innocence - Reflections",
+   "uri": "https://www.youtube.com/watch?v=OUzaZDSSN20"
+  },
+  {
+   "duration": 591,
+   "title": "Natural Thing",
+   "uri": "https://www.youtube.com/watch?v=1KCXSQ00RRc"
+  },
+  {
+   "duration": 373,
+   "title": "Let's Push It",
+   "uri": "https://www.youtube.com/watch?v=TYPYFdbLfM0"
+  }
+ ],
+ "year": 1990
+}

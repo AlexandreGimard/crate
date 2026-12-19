@@ -1,0 +1,277 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2948,
+   "join": "",
+   "name": "UBQ Project",
+   "resource_url": "https://api.discogs.com/artists/2948",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Album",
+    "Compilation",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "2",
+   "text": "Red, Transparent"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 27329,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Fat0zUsgt4WGPPw5VSJbIrkgSulPQkk2aKUVQDJ7Uc0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzI5/LTE1MDM4NTY5NzYt/NDU5Mi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Fat0zUsgt4WGPPw5VSJbIrkgSulPQkk2aKUVQDJ7Uc0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzI5/LTE1MDM4NTY5NzYt/NDU5Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/gi36kuvyzW02I4_mr46nNjh1trtVuOtcMCGpQSZdOow/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzI5/LTE1MDM4NTY5NzYt/NDU5Mi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "VIB 011",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4625,
+   "name": "Vibe Music",
+   "resource_url": "https://api.discogs.com/labels/4625",
+   "thumbnail_url": "https://i.discogs.com/RER2LcsS-o-rTtQ7uLaOjqtH0bdTJF1BfPdkzE2FCFY/rs:fit/g:sm/q:90/h:477/w:476/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ2MjUt/MDAxLmpwZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1994",
+ "styles": [
+  "House",
+  "Deep House",
+  "Garage House"
+ ],
+ "title": "All Their Best",
+ "tracklist": [
+  {
+   "duration": "5:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 36517,
+     "join": "",
+     "name": "Meechie",
+     "resource_url": "https://api.discogs.com/artists/36517",
+     "role": "Backing Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "V1",
+   "title": "Get On Down",
+   "type_": "track"
+  },
+  {
+   "duration": "6:06",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13094,
+     "join": "",
+     "name": "Aaron Smith",
+     "resource_url": "https://api.discogs.com/artists/13094",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "V2",
+   "title": "We Can Make It",
+   "type_": "track"
+  },
+  {
+   "duration": "4:35",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13094,
+     "join": "",
+     "name": "Aaron Smith",
+     "resource_url": "https://api.discogs.com/artists/13094",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "VV1",
+   "title": "When I Fell In Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "position": "VV2",
+   "title": "Now I Know I Love You",
+   "type_": "track"
+  },
+  {
+   "duration": "7:12",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 35126,
+     "join": "",
+     "name": "D'Bora",
+     "resource_url": "https://api.discogs.com/artists/35126",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 36517,
+     "join": "",
+     "name": "Meechie",
+     "resource_url": "https://api.discogs.com/artists/36517",
+     "role": "Lead Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "VVV1",
+   "title": "When I",
+   "type_": "track"
+  },
+  {
+   "duration": "4:58",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13094,
+     "join": "",
+     "name": "Aaron Smith",
+     "resource_url": "https://api.discogs.com/artists/13094",
+     "role": "Arranged By, Mixed By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "VVV3",
+   "title": "A Change Of Tempo",
+   "type_": "track"
+  },
+  {
+   "duration": "6:40",
+   "extraartists": [
+    {
+     "anv": "A. Smith",
+     "id": 13094,
+     "join": "",
+     "name": "Aaron Smith",
+     "resource_url": "https://api.discogs.com/artists/13094",
+     "role": "Arranged By, Mixed By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 12223,
+     "join": "",
+     "name": "Georgie Porgie",
+     "resource_url": "https://api.discogs.com/artists/12223",
+     "role": "Arranged By, Mixed By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 325298,
+     "join": "",
+     "name": "Joey Donatello",
+     "resource_url": "https://api.discogs.com/artists/325298",
+     "role": "Arranged By, Mixed By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Hunter",
+     "id": 701,
+     "join": "",
+     "name": "Terry Hunter",
+     "resource_url": "https://api.discogs.com/artists/701",
+     "role": "Arranged By, Mixed By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 36517,
+     "join": "",
+     "name": "Meechie",
+     "resource_url": "https://api.discogs.com/artists/36517",
+     "role": "Backing Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "VVVV1",
+   "title": "Sometimes I Wonder",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "extraartists": [
+    {
+     "anv": "A. Smith",
+     "id": 13094,
+     "join": "",
+     "name": "Aaron Smith",
+     "resource_url": "https://api.discogs.com/artists/13094",
+     "role": "Piano",
+     "tracks": ""
+    }
+   ],
+   "position": "VVVV2",
+   "title": "Symphony Of Love",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/27329-UBQ-Project-All-Their-Best",
+ "videos": [
+  {
+   "duration": 466,
+   "title": "UBQ Project - Now I Know I Love U (1993) Maurice's Club Mix",
+   "uri": "https://www.youtube.com/watch?v=t-zoX-myOko"
+  },
+  {
+   "duration": 295,
+   "title": "UBQ Project - A Change Of Tempo [Aaron Smith]",
+   "uri": "https://www.youtube.com/watch?v=k1uUUhTMZ34"
+  },
+  {
+   "duration": 345,
+   "title": "UBQ Project - When I Fell N Love",
+   "uri": "https://www.youtube.com/watch?v=BBxVtHkXrE0"
+  },
+  {
+   "duration": 362,
+   "title": "UBQ Project - We Can Make It [Aaron Smith RmX]",
+   "uri": "https://www.youtube.com/watch?v=WYYji4JSMBw"
+  },
+  {
+   "duration": 350,
+   "title": "UBQ Project - Get On Down",
+   "uri": "https://www.youtube.com/watch?v=axlyO_e8Ikk"
+  },
+  {
+   "duration": 430,
+   "title": "UBQ Project - When I",
+   "uri": "https://www.youtube.com/watch?v=lvzRLbjzZeA"
+  },
+  {
+   "duration": 316,
+   "title": "UBQ Project - Symphony Of Love",
+   "uri": "https://www.youtube.com/watch?v=xOZ2r6YiSZc"
+  },
+  {
+   "duration": 375,
+   "title": "Aaron Smith - Sometimes I Wonder",
+   "uri": "https://www.youtube.com/watch?v=dZdBbwlaha0"
+  }
+ ],
+ "year": 1994
+}

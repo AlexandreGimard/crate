@@ -1,0 +1,281 @@
+{
+ "artists": [
+  {
+   "anv": "Sinead O'Connor",
+   "id": 42895,
+   "join": "",
+   "name": "Sinéad O'Connor",
+   "resource_url": "https://api.discogs.com/artists/42895",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/cEt_5dkBdRhtXiXBJn2RVAIMIopWpKRVUAXhzy2Kox0/rs:fit/g:sm/q:90/h:512/w:503/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQyODk1/LTE2MDQwNTgwMDEt/NTY2OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 2304478,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/P7SxZRmoxB5oPH8AZJUTlf6rbxrTjON_1w2bwgMNV1g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDQ0/NzgtMTMxNDMzNTAw/Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/P7SxZRmoxB5oPH8AZJUTlf6rbxrTjON_1w2bwgMNV1g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDQ0/NzgtMTMxNDMzNTAw/Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/aXsJWmUbEWGSqtD3wBtkfLNDQyR40SC7Vt3yESwJS-E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDQ0/NzgtMTMxNDMzNTAw/Ny5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "14 3234886",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 106343,
+   "name": "Ensign",
+   "resource_url": "https://api.discogs.com/labels/106343",
+   "thumbnail_url": "https://i.discogs.com/VpA16_576r5Sh1GyMLp6DmlkOtKbQWEdkCcqnkIfua4/rs:fit/g:sm/q:90/h:296/w:308/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNjM0/My0xMzcyOTE4OTU4/LTEzMTMuanBlZw.jpeg"
+  },
+  {
+   "catno": "14 3234886",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3198,
+   "name": "Chrysalis",
+   "resource_url": "https://api.discogs.com/labels/3198",
+   "thumbnail_url": "https://i.discogs.com/4R9zV_8WYdi_hDTzFDEooGSsS0H_A0-g_2JpPMuInA0/rs:fit/g:sm/q:90/h:600/w:495/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxOTgt/MTYzOTI2NzA5NS0y/MTA1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "℗ 1990 Ensign Records Ltd.\n© 1990 Ensign Records Ltd.\n\nThis record is dedicated to Le Pack Of Fags\n\nTrack A \"Nothing Compares 2 U\" is a cover version of \"[url=http://www.discogs.com/master/23008]Nothing Compares 2 U[/url]\" by [url=https://www.discogs.com/artist/148601-The-Family-2]The Family[/url]\n",
+ "released": "1990",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Nothing Compares 2 U",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4970,
+     "join": "",
+     "name": "Soul II Soul",
+     "resource_url": "https://api.discogs.com/artists/4970",
+     "role": "Strings, Drums, Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 28795,
+     "join": "",
+     "name": "Prince",
+     "resource_url": "https://api.discogs.com/artists/28795",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Nothing Compares 2 U",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Pirroni",
+     "id": 261082,
+     "join": "",
+     "name": "Marco Pirroni",
+     "resource_url": "https://api.discogs.com/artists/261082",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "O'Connor",
+     "id": 42895,
+     "join": "",
+     "name": "Sinéad O'Connor",
+     "resource_url": "https://api.discogs.com/artists/42895",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Jump In The River",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Pirroni",
+     "id": 261082,
+     "join": "",
+     "name": "Marco Pirroni",
+     "resource_url": "https://api.discogs.com/artists/261082",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "O'Connor",
+     "id": 42895,
+     "join": "",
+     "name": "Sinéad O'Connor",
+     "resource_url": "https://api.discogs.com/artists/42895",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Jump In The River (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2304478-Sinead-OConnor-Nothing-Compares-2-U",
+ "videos": [
+  {
+   "duration": 309,
+   "title": "Sinéad O'Connor - Nothing Compares 2 U (Official Music Video) [HD]",
+   "uri": "https://www.youtube.com/watch?v=0-EF60neguk"
+  },
+  {
+   "duration": 313,
+   "title": "Sinead O'Connor - Nothing Compares 2 U [12'' maxi single]",
+   "uri": "https://www.youtube.com/watch?v=quOcox3HiSY"
+  },
+  {
+   "duration": 256,
+   "title": "Sinead O'Connor - Jump in the River [12'' maxi single]",
+   "uri": "https://www.youtube.com/watch?v=SGYIzeiR5Lk"
+  },
+  {
+   "duration": 254,
+   "title": "Sinead O'Connor - Jump in the River (Instrumental) [12'' maxi single]",
+   "uri": "https://www.youtube.com/watch?v=PyLk6Bl0Ejo"
+  },
+  {
+   "duration": 258,
+   "title": "Sinead O'Connor - Jump In The River (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=1ORbUdApLhk"
+  },
+  {
+   "duration": 311,
+   "title": "Nothing Compares 2 U (2009 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=Ouf9-bOqJVk"
+  },
+  {
+   "duration": 251,
+   "title": "Jump in the River (2009 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=p_DaBDdg1HA"
+  },
+  {
+   "duration": 333,
+   "title": "Sinead O'Connor - Nothing Compares 2 U (Live)",
+   "uri": "https://www.youtube.com/watch?v=NAOKzvL8dgk"
+  },
+  {
+   "duration": 309,
+   "title": "Nothing Compares 2 U - Sinéad O'Connor (Lyrics)",
+   "uri": "https://www.youtube.com/watch?v=3UnpdC0S5l0"
+  },
+  {
+   "duration": 366,
+   "title": "Sinéad O'Connor - Nothing Compares 2 U (Live in Europe 1990)",
+   "uri": "https://www.youtube.com/watch?v=G4yRUO5IR8o"
+  },
+  {
+   "duration": 185,
+   "title": "Sinéad O'Connor - Nothing Compares 2 U (Live at Top of the Pops in 1990)",
+   "uri": "https://www.youtube.com/watch?v=HpukP81tdOg"
+  },
+  {
+   "duration": 299,
+   "title": "Sinead O Connor   Nothing Compares To You Lyrics",
+   "uri": "https://www.youtube.com/watch?v=r6Q4Q5Hnr-E"
+  },
+  {
+   "duration": 309,
+   "title": "Sinéad O'Connor   Nothing Compares 2U Official Video",
+   "uri": "https://www.youtube.com/watch?v=TGRG_396vUI"
+  },
+  {
+   "duration": 308,
+   "title": "Sinead O'Connor - Nothing compares 2 U (1990)",
+   "uri": "https://www.youtube.com/watch?v=ebm0xXHxmVI"
+  },
+  {
+   "duration": 309,
+   "title": "Sinéad O'Connor - Nothing Compares 2U / Nada Se Compara A Ti (Spanish Subtitles)",
+   "uri": "https://www.youtube.com/watch?v=Nm3MWwJnEbw"
+  },
+  {
+   "duration": 309,
+   "title": "Sinead O'Connor Nothing Compares 2 U (Prince) lyrics Français English Traduction Translation",
+   "uri": "https://www.youtube.com/watch?v=_m0h3_a4cNk"
+  },
+  {
+   "duration": 307,
+   "title": "Sinead O'Connor - Nothing Compares 2 U (live)",
+   "uri": "https://www.youtube.com/watch?v=Q5hiPJ6ZmS0"
+  },
+  {
+   "duration": 297,
+   "title": "Sinéad O'Connor - Nothing Compares 2 U (Live at VMAs 1990) [HQ]",
+   "uri": "https://www.youtube.com/watch?v=Dz-o7rA8Gso"
+  },
+  {
+   "duration": 318,
+   "title": "Sinead O'Connor 'Nothing Compares 2 U' | The Late Late Show | RTÉ One",
+   "uri": "https://www.youtube.com/watch?v=5KuGUP-C9Ko"
+  },
+  {
+   "duration": 282,
+   "title": "Sinéad O'Connor - Nothing Compares 2 U (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=Mygw8tLodPI"
+  },
+  {
+   "duration": 321,
+   "title": "Nothing Compares 2 U - Sinéad O’Connor, 1990",
+   "uri": "https://www.youtube.com/watch?v=1xAMvadvTBo"
+  },
+  {
+   "duration": 499,
+   "title": "Nothing Compares 2U 🐬 Sinéad O'Connor ❤️ Extended 🌹 Love songs with lyrics",
+   "uri": "https://www.youtube.com/watch?v=NIhj_Di-GdU"
+  },
+  {
+   "duration": 313,
+   "title": "Nothing Compares to you by -Sinead O'Connor (Lyrics)",
+   "uri": "https://www.youtube.com/watch?v=XrnTTuqwIC0"
+  },
+  {
+   "duration": 309,
+   "title": "Sinéad O’Connor - Nothing Compares 2 U (lyrics)",
+   "uri": "https://www.youtube.com/watch?v=0TCWs_0uDW8"
+  },
+  {
+   "duration": 310,
+   "title": "Sinead O Connor - Nothing compares to you (traduction en français)",
+   "uri": "https://www.youtube.com/watch?v=XXFjucuHmiw"
+  },
+  {
+   "duration": 282,
+   "title": "Nothing Compares 2 U",
+   "uri": "https://www.youtube.com/watch?v=0wXxsH71YN8"
+  }
+ ],
+ "year": 1990
+}

@@ -1,0 +1,94 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 22950,
+   "join": "",
+   "name": "DJ Errik",
+   "resource_url": "https://api.discogs.com/artists/22950",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ZoG06FpXPS05xH0dOL-w60nHXwRlFIQDcJ4vIUjSRIw/rs:fit/g:sm/q:90/h:525/w:349/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyOTUw/LTAwMS5qcGc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 233938,
+ "images": [
+  {
+   "height": 293,
+   "resource_url": "https://i.discogs.com/VTKBrNEhZpV1nNsJThUhoobl1rurw_lycMjxcO1ZcfU/rs:fit/g:sm/q:90/h:293/w:293/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzkz/OC0xMDk5MzkxODI1/LmpwZw.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/VTKBrNEhZpV1nNsJThUhoobl1rurw_lycMjxcO1ZcfU/rs:fit/g:sm/q:90/h:293/w:293/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzkz/OC0xMDk5MzkxODI1/LmpwZw.jpeg",
+   "uri150": "https://i.discogs.com/AlfkZ-0knMeXtDthxWx4nbxjbCp7O3hwI7ZXEH4EU8w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzkz/OC0xMDk5MzkxODI1/LmpwZw.jpeg",
+   "width": 293
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EC 005",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 7122,
+   "name": "E-Cutz",
+   "resource_url": "https://api.discogs.com/labels/7122",
+   "thumbnail_url": "https://i.discogs.com/retfL4jctqk3i5eigJqwrXeyF3x62yl64QvLx9n4r0M/rs:fit/g:sm/q:90/h:315/w:315/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcxMjIt/MDAxLmpwZw.jpeg"
+  }
+ ],
+ "notes": "Limited edition upfront release of DJ Errik - We feel the same, later released on Superstar.",
+ "released": "2002",
+ "styles": [
+  "Hard House"
+ ],
+ "title": "We.Feel.The.Same",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "We.Feel.The.Same (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "We.Feel.The.Same (Alternative Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "We.Feel.The.Same (Dub Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/233938-DJ-Errik-WeFeelTheSame",
+ "videos": [
+  {
+   "duration": 536,
+   "title": "Dj Errik - We Feel The Same (Club Mix).wmv",
+   "uri": "https://www.youtube.com/watch?v=BldXLM1e63M"
+  },
+  {
+   "duration": 520,
+   "title": "DJ Errik - We.Feel.The.Same (Alternative Mix)",
+   "uri": "https://www.youtube.com/watch?v=CL1bmYhUZ9k"
+  },
+  {
+   "duration": 248,
+   "title": "05. DJ Errik - We Feel The Same (Girls Club Vol.6)",
+   "uri": "https://www.youtube.com/watch?v=7KRITSqFoUE"
+  }
+ ],
+ "year": 2002
+}

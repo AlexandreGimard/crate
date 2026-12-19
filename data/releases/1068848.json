@@ -1,0 +1,94 @@
+{
+ "artists": [
+  {
+   "anv": "Gladys Knight & The Pips",
+   "id": 30135,
+   "join": "",
+   "name": "Gladys Knight And The Pips",
+   "resource_url": "https://api.discogs.com/artists/30135",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/oxsRQcwyvBAqtIDYyqewqfSqZX0DhQQu0iCA3_EGKRg/rs:fit/g:sm/q:90/h:600/w:561/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwMTM1/LTE2NjUzNDk0MTYt/OTE0MS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1068848,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/ak9di231zZOGEMu68_BfjiIgC8xQskK4497M8YSnyB4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjg4/NDgtMTQwMzQ0NzYx/NS05NDQ3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ak9di231zZOGEMu68_BfjiIgC8xQskK4497M8YSnyB4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjg4/NDgtMTQwMzQ0NzYx/NS05NDQ3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/vX7GWRpani-ruuDZN69aym9TSAn2Wiou0y2GC7ug65M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjg4/NDgtMTQwMzQ0NzYx/NS05NDQ3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "44-04965",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Special Version From The Columbia LP: \"[r=1631543]\" FC 38205\n℗ 1983 CBS Inc.",
+ "released": "1983",
+ "styles": [
+  "Boogie",
+  "Funk",
+  "Soul",
+  "Disco"
+ ],
+ "title": "When You're Far Away",
+ "tracklist": [
+  {
+   "duration": "7:00",
+   "position": "A",
+   "title": "When You're Far Away",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "position": "B",
+   "title": "When You're Far Away (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1068848-Gladys-Knight-The-Pips-When-Youre-Far-Away",
+ "videos": [
+  {
+   "duration": 428,
+   "title": "Gladys Knight & The Pips - When You're Far Away 1983",
+   "uri": "https://www.youtube.com/watch?v=bg1VQOu_t3Y"
+  },
+  {
+   "duration": 278,
+   "title": "Seconds",
+   "uri": "https://www.youtube.com/watch?v=fAC27n0NNHY"
+  },
+  {
+   "duration": 351,
+   "title": "Gladys Knight & The Pips - When You're Far Away (Instrumental Version) 1983",
+   "uri": "https://www.youtube.com/watch?v=5b0FHTgrEAQ"
+  }
+ ],
+ "year": 1983
+}

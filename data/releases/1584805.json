@@ -1,0 +1,174 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 220594,
+   "join": "",
+   "name": "Jean-Luc Ponty",
+   "resource_url": "https://api.discogs.com/artists/220594",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/dEJEZ7qsBO-i3asl21EYrPSQnOuuErUrG-ug63EPbkA/rs:fit/g:sm/q:90/h:551/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyMDU5/NC0xNDEzMzg3NTA0/LTExNjQuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "SP - Specialty Pressing"
+  }
+ ],
+ "genres": [
+  "Jazz"
+ ],
+ "id": 1584805,
+ "images": [
+  {
+   "height": 588,
+   "resource_url": "https://i.discogs.com/4Gy0W74CmDNWt-m1MX3ViJirCfzKjtSfk41gYeW1xOE/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODQ4/MDUtMTU1NzA2NjEy/Mi0xNzcyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/4Gy0W74CmDNWt-m1MX3ViJirCfzKjtSfk41gYeW1xOE/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODQ4/MDUtMTU1NzA2NjEy/Mi0xNzcyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/gNN8c3ca5qpIGXr2snLiR0aiOBi62DJ1inm_QAxQORg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODQ4/MDUtMTU1NzA2NjEy/Mi0xNzcyLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SD 19253",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": "Recorded at Village Recorders\nMixed at Cherokee Studios, Los Angeles, CA - June & July 1979\nMastered at Sterling Sound, New York City\n\n\"SP\" suffix on label denotes a [l27576] pressing.",
+ "released": "1979",
+ "styles": [
+  "Jazz-Rock",
+  "Fusion"
+ ],
+ "title": "A Taste For Passion",
+ "tracklist": [
+  {
+   "duration": "5:35",
+   "position": "A1",
+   "title": "Stay With Me",
+   "type_": "track"
+  },
+  {
+   "duration": "5:45",
+   "position": "A2",
+   "title": "Sunset Drive",
+   "type_": "track"
+  },
+  {
+   "duration": "4:18",
+   "position": "A3",
+   "title": "Dreamy Eyes",
+   "type_": "track"
+  },
+  {
+   "duration": "4:56",
+   "position": "A4",
+   "title": "Beach Girl",
+   "type_": "track"
+  },
+  {
+   "duration": "5:22",
+   "position": "B1",
+   "title": "A Taste For Passion",
+   "type_": "track"
+  },
+  {
+   "duration": "5:45",
+   "position": "B2",
+   "title": "Life Cycles",
+   "type_": "track"
+  },
+  {
+   "duration": "1:26",
+   "position": "B3",
+   "title": "Reminiscence",
+   "type_": "track"
+  },
+  {
+   "duration": "3:20",
+   "position": "B4",
+   "title": "Give Us A Chance",
+   "type_": "track"
+  },
+  {
+   "duration": "0:40",
+   "position": "B5",
+   "title": "Obsession",
+   "type_": "track"
+  },
+  {
+   "duration": "3:06",
+   "position": "B6",
+   "title": "Farewell",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1584805-Jean-Luc-Ponty-A-Taste-For-Passion",
+ "videos": [
+  {
+   "duration": 338,
+   "title": "Stay with Me",
+   "uri": "https://www.youtube.com/watch?v=C8fwCi1Fd5I"
+  },
+  {
+   "duration": 345,
+   "title": "Sunset Drive",
+   "uri": "https://www.youtube.com/watch?v=Or8fKgOY2Ps"
+  },
+  {
+   "duration": 260,
+   "title": "Dreamy Eyes",
+   "uri": "https://www.youtube.com/watch?v=h-7Vo9vdfL4"
+  },
+  {
+   "duration": 297,
+   "title": "Beach Girl",
+   "uri": "https://www.youtube.com/watch?v=Lw_HfgoECjA"
+  },
+  {
+   "duration": 326,
+   "title": "A Taste for Passion",
+   "uri": "https://www.youtube.com/watch?v=jttEx4Kdp_w"
+  },
+  {
+   "duration": 347,
+   "title": "Life Cycles",
+   "uri": "https://www.youtube.com/watch?v=7E_0onwwHUs"
+  },
+  {
+   "duration": 88,
+   "title": "Reminiscence",
+   "uri": "https://www.youtube.com/watch?v=TSLyu2jBpsk"
+  },
+  {
+   "duration": 202,
+   "title": "Give Us a Chance",
+   "uri": "https://www.youtube.com/watch?v=FVFBZJ7VJfc"
+  },
+  {
+   "duration": 42,
+   "title": "Obsession",
+   "uri": "https://www.youtube.com/watch?v=t-bv3Coy_B8"
+  },
+  {
+   "duration": 181,
+   "title": "Farewell",
+   "uri": "https://www.youtube.com/watch?v=fH13hqPgBrg"
+  }
+ ],
+ "year": 1979
+}

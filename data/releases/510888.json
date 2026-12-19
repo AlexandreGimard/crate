@@ -1,0 +1,95 @@
+{
+ "artists": [
+  {
+   "anv": "\"D\" Train",
+   "id": 14185,
+   "join": "",
+   "name": "D-Train",
+   "resource_url": "https://api.discogs.com/artists/14185",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3tB9-H0swNFclPxygiKHkjOhVpr8-dNnGX8fFqS1CX4/rs:fit/g:sm/q:90/h:600/w:425/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0MTg1/LTE2MTcxMzc4OTgt/MjU1My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 510888,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/kvonN1DPZpHsokPPY_f69kDpH_aHVnMh0jXGzIOjhxY/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMDg4/OC0xMTUxMTczMjg0/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/kvonN1DPZpHsokPPY_f69kDpH_aHVnMh0jXGzIOjhxY/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMDg4/OC0xMTUxMTczMjg0/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/1iiAJ9aIsp2M8yrS-dJX7BRhzMbvtk6R620GDsGqSw0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMDg4/OC0xMTUxMTczMjg0/LmpwZWc.jpeg",
+   "width": 596
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PRL D670",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4081,
+   "name": "Prelude Records",
+   "resource_url": "https://api.discogs.com/labels/4081",
+   "thumbnail_url": "https://i.discogs.com/2f9P6ENEFTRZp6Y0kHev8iG0DXjxXIzsFv2izoWKC9A/rs:fit/g:sm/q:90/h:358/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwODEt/MTI4MDAzNjQ2Ni5q/cGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1983",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Something's On Your Mind",
+ "tracklist": [
+  {
+   "duration": "6:38",
+   "position": "A",
+   "title": "Something's On Your Mind (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:53",
+   "position": "B",
+   "title": "Something's On Your Mind (Instr.)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/510888-D-Train-Somethings-On-Your-Mind",
+ "videos": [
+  {
+   "duration": 389,
+   "title": "D'Train - Something's on your mind [1984]",
+   "uri": "https://www.youtube.com/watch?v=UeX4yPRryU8"
+  },
+  {
+   "duration": 398,
+   "title": "D-Train - Something's On Your Mind (1983)",
+   "uri": "https://www.youtube.com/watch?v=JugchXFnXKw"
+  },
+  {
+   "duration": 367,
+   "title": "D Train - Something's On Your Mind (Dub Remix)",
+   "uri": "https://www.youtube.com/watch?v=hoTXybS4Ne4"
+  },
+  {
+   "duration": 397,
+   "title": "D Train - Something's On Your Mind",
+   "uri": "https://www.youtube.com/watch?v=jHXSowK9plU"
+  }
+ ],
+ "year": 1983
+}

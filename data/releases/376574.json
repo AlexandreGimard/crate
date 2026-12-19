@@ -1,0 +1,101 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 88595,
+   "join": "",
+   "name": "Terri Wells",
+   "resource_url": "https://api.discogs.com/artists/88595",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Bvri6Z_anJNCKEUGOnr4oGMVVnFQylZTVDIalliMbQY/rs:fit/g:sm/q:90/h:487/w:182/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg4NTk1/LTEyOTc3Nzc4ODUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 376574,
+ "images": [
+  {
+   "height": 388,
+   "resource_url": "https://i.discogs.com/XA-ctMzK1MfyDBgrBXJNn7RgvqXJCfH39cppUaYF49s/rs:fit/g:sm/q:90/h:388/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjU3/NC0xMTA1NDk4MzUz/LmpwZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/XA-ctMzK1MfyDBgrBXJNn7RgvqXJCfH39cppUaYF49s/rs:fit/g:sm/q:90/h:388/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjU3/NC0xMTA1NDk4MzUz/LmpwZw.jpeg",
+   "uri150": "https://i.discogs.com/p0LyslI2_q5m0g9hR59mRw8b6wE6kJoNz7lFYpGTQYw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjU3/NC0xMTA1NDk4MzUz/LmpwZw.jpeg",
+   "width": 400
+  }
+ ],
+ "labels": [
+  {
+   "catno": "0-96944",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5013,
+   "name": "Philly World Records",
+   "resource_url": "https://api.discogs.com/labels/5013",
+   "thumbnail_url": "https://i.discogs.com/o_2v-a8y26cga5JW09uxLJ8PaRgjImJo9bguMF5x5AQ/rs:fit/g:sm/q:90/h:288/w:307/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUwMTMt/MTYzNzY2MDE0Ny05/MTUzLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Recorded and mixed for Greater Sound Reproduction.\n℗ 1984 Philly World Records, Inc.",
+ "released": "1984",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "I'll Be Around",
+ "tracklist": [
+  {
+   "duration": "6:05",
+   "position": "A",
+   "title": "I'll Be Around (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:16",
+   "position": "B",
+   "title": "I'll Be Around (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/376574-Terri-Wells-Ill-Be-Around",
+ "videos": [
+  {
+   "duration": 362,
+   "title": "TERRI WELLS - I'll Be Around [HQ]",
+   "uri": "https://www.youtube.com/watch?v=Rc58SMe1moE"
+  },
+  {
+   "duration": 211,
+   "title": "Terry Wells - I'll be around (1984) remastered",
+   "uri": "https://www.youtube.com/watch?v=QC2PpoPdR1Y"
+  },
+  {
+   "duration": 528,
+   "title": "Terri Wells - I'll Be Around - Vocal & Instr",
+   "uri": "https://www.youtube.com/watch?v=30li_7seDtw"
+  },
+  {
+   "duration": 369,
+   "title": "Terri Wells  - I`ll be around. 1984",
+   "uri": "https://www.youtube.com/watch?v=y_iis_dq8JM"
+  },
+  {
+   "duration": 321,
+   "title": "Terri Wells - I'll Be Around (Instrumental) (1984)",
+   "uri": "https://www.youtube.com/watch?v=ebTkt5uHRKM"
+  }
+ ],
+ "year": 1984
+}

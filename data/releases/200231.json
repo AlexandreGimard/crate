@@ -1,0 +1,87 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 97664,
+   "join": "",
+   "name": "Bee Gees",
+   "resource_url": "https://api.discogs.com/artists/97664",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/xvyoCUTm_iLzUa3SbgWIWBvKFuT2Amywgd0ssRaf6LU/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk3NjY0/LTE2NjUxNjMyMTkt/NDk2NC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Solid Centre"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 200231,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/2ZRtMyAwsWqzay5_ec6Fexf-52sZaL4cAEk5lnC4BpU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDIz/MS0xNTE5MDc4OTYx/LTEzNjYucG5n.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/2ZRtMyAwsWqzay5_ec6Fexf-52sZaL4cAEk5lnC4BpU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDIz/MS0xNTE5MDc4OTYx/LTEzNjYucG5n.jpeg",
+   "uri150": "https://i.discogs.com/lkYSUq53YG3fxnVIaYy4Z0leMy6VQeYDbakWH5zwv8E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDIz/MS0xNTE5MDc4OTYx/LTEzNjYucG5n.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2090 267",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5811,
+   "name": "RSO",
+   "resource_url": "https://api.discogs.com/labels/5811",
+   "thumbnail_url": "https://i.discogs.com/emEe66Gp2XvOoHl6oPc_oLLCfpaBG0sJj0YfBdpXZgM/rs:fit/g:sm/q:90/h:357/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU4MTEt/MTQ3NzA0Njg2OC0y/MTU0LnBuZw.jpeg"
+  }
+ ],
+ "notes": "From the RSO LP [url=http://www.discogs.com/release/1484410]\"Original Movie Soundtrack:Saturday Night Fever\".2658123[/url]\nProduced for Karlbhy Productions by arrangement with The Robert Stigwood Organisation.\n\nMade in England\n\n℗ 1977\n\nRunouts Are Stamped, except RC Etched.",
+ "released": "1977",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Stayin' Alive",
+ "tracklist": [
+  {
+   "duration": "3:29",
+   "position": "A",
+   "title": "Stayin' Alive",
+   "type_": "track"
+  },
+  {
+   "duration": "3:25",
+   "position": "B",
+   "title": "If I Can't Have You",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/200231-Bee-Gees-Stayin-Alive",
+ "videos": [
+  {
+   "duration": 250,
+   "title": "Bee Gees - Stayin' Alive (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=fNFzfwLM72c"
+  },
+  {
+   "duration": 250,
+   "title": "Bee Gees - Stayin' Alive (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=I_izvAbhExY"
+  }
+ ],
+ "year": 1977
+}

@@ -1,0 +1,203 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 94069,
+   "join": "",
+   "name": "Le Club",
+   "resource_url": "https://api.discogs.com/artists/94069",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/abggZX6eENqWoTuKkW_i7UAVFy607lenhzt6XirYk4E/rs:fit/g:sm/q:90/h:268/w:328/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk0MDY5/LTE1NjE2MzczMjMt/MTA4MS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Maxi-Single",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 192478,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/yvdpcePuFyYVyQtv75bZ5dt0cbrl3G6M65GREHwjllQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjQ3/OC0xMjc1NTcxODI4/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/yvdpcePuFyYVyQtv75bZ5dt0cbrl3G6M65GREHwjllQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjQ3/OC0xMjc1NTcxODI4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/XspSRB_xzlP9ZZXyPqiX1Q4XVLveT7RYBydzMRUZbL8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjQ3/OC0xMjc1NTcxODI4/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "310968",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8708,
+   "name": "Vogue",
+   "resource_url": "https://api.discogs.com/labels/8708",
+   "thumbnail_url": "https://i.discogs.com/nAbQdDDUtB673t_MPWlDZdZG0BX_xp3ZHDEq6uueG7k/rs:fit/g:sm/q:90/h:436/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3MDgt/MTY0MTkxNzA1Ni03/NzMzLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Mentioned on back sleeve: ℗ © 1982 Vogue P.I.P.\non labels: ℗ 1983\n\nGravé et imprimé en France. Made in France\n\nTirage Limité - Limited Edition",
+ "released": "1983",
+ "styles": [
+  "Synth-pop",
+  "Disco"
+ ],
+ "title": "... Un Fait Divers Et Rien De Plus ...",
+ "tracklist": [
+  {
+   "duration": "7:25",
+   "position": "A",
+   "title": "Un Fait Divers Et Rien De Plus (Re-Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:43",
+   "position": "B",
+   "title": "Un Fait Divers Et Rien De Plus (Re-Re-Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/192478-Le-Club--Un-Fait-Divers-Et-Rien-De-Plus-",
+ "videos": [
+  {
+   "duration": 278,
+   "title": "TOPPOP: Le Club - Un Fait Divers Et Rien De Plus",
+   "uri": "https://www.youtube.com/watch?v=sIwoEnmnBXM"
+  },
+  {
+   "duration": 277,
+   "title": "Le Club - Un fait divers et rien de plus (1983)",
+   "uri": "https://www.youtube.com/watch?v=DPDHAoN1FTo"
+  },
+  {
+   "duration": 437,
+   "title": "Le Club - Un Fait Divers Et Rien De Plus ( Re-MIx ) 1983",
+   "uri": "https://www.youtube.com/watch?v=W8uvuHvlL64"
+  },
+  {
+   "duration": 282,
+   "title": "🎶 Le Club \"Un fait divers et rien de plus\" | INA Chansons années 80",
+   "uri": "https://www.youtube.com/watch?v=lG8-XgveZ1A"
+  },
+  {
+   "duration": 238,
+   "title": "Le Club - Un Fait divers et rien de plus - 1983",
+   "uri": "https://www.youtube.com/watch?v=Tp3b7Jg1vu0"
+  },
+  {
+   "duration": 339,
+   "title": "Le Club - Un fait divers et rien de plus (Re-Re-Mix)",
+   "uri": "https://www.youtube.com/watch?v=cgKLkxerjeA"
+  },
+  {
+   "duration": 457,
+   "title": "Le Club  – Un Fait Divers Et Rien De Plus (1983) (Maxi 45T)",
+   "uri": "https://www.youtube.com/watch?v=skoyIpdPEd4"
+  },
+  {
+   "duration": 444,
+   "title": "Le Club - Un fait divers et rien de plus",
+   "uri": "https://www.youtube.com/watch?v=iQcAGi3HFy8"
+  },
+  {
+   "duration": 357,
+   "title": "Le Club ‎- Un Fait Divers Et Rien De Plus (Instrumental RE MIX)",
+   "uri": "https://www.youtube.com/watch?v=OhMuP70n_XU"
+  },
+  {
+   "duration": 341,
+   "title": "Le Club - Un fait divers et rien de plus (Re-Re-Mix)",
+   "uri": "https://www.youtube.com/watch?v=UyPMw4gsHe0"
+  },
+  {
+   "duration": 441,
+   "title": "Le Club - Un Fait Divers Et Rien de Plus (Re-mix) (1983)",
+   "uri": "https://www.youtube.com/watch?v=RCa3O21tJoI"
+  },
+  {
+   "duration": 439,
+   "title": "Le Club - Un fait divers et rien de plus (extended) (1983)",
+   "uri": "https://www.youtube.com/watch?v=Bp5DSYYjbLg"
+  },
+  {
+   "duration": 275,
+   "title": "Le Club - Un fait divers et rien de plus (1982)",
+   "uri": "https://www.youtube.com/watch?v=7m10NZp1ppU"
+  },
+  {
+   "duration": 276,
+   "title": "Le Club - Un fait divers et rien de plus [1983]",
+   "uri": "https://www.youtube.com/watch?v=eBcnkKvHHPE"
+  },
+  {
+   "duration": 279,
+   "title": "LE CLUB Un fait divers et rien de plus 1983",
+   "uri": "https://www.youtube.com/watch?v=D4bKa9lVvbE"
+  },
+  {
+   "duration": 241,
+   "title": "Le Club – Un Fait Divers Et Rien De Plus...( Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=HV-y9Noeew0"
+  },
+  {
+   "duration": 282,
+   "title": "Le CLUB - Un Fait Divers Et Rien de plus 1982 VOGUE Records",
+   "uri": "https://www.youtube.com/watch?v=zNkG5hrwjH8"
+  },
+  {
+   "duration": 441,
+   "title": "Le Club-Un Fait Divers Et Rien De Plus (Remix)",
+   "uri": "https://www.youtube.com/watch?v=Fbm0hBM3taQ"
+  },
+  {
+   "duration": 0,
+   "title": "Le Club – Un Fait Divers Et Rien De Plus (Version Très Longue 1982)",
+   "uri": "https://www.youtube.com/watch?v=rToVg5bYbxQ"
+  },
+  {
+   "duration": 275,
+   "title": "Le Club- Un fait divers et rien de plus 1983 (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=01mRi6RBns8"
+  },
+  {
+   "duration": 436,
+   "title": "Le Club - Un fait divers et rien de plus (Maxi single - 1983)",
+   "uri": "https://www.youtube.com/watch?v=eT4lnCXxdZk"
+  },
+  {
+   "duration": 521,
+   "title": "Le Club - Un Fait Divers Et Rien De Plus - Extended Fabmix - 1982",
+   "uri": "https://www.youtube.com/watch?v=0C_PWBEqwFw"
+  },
+  {
+   "duration": 432,
+   "title": "Le club - un fait divers et rien de plus (maxi )",
+   "uri": "https://www.youtube.com/watch?v=KPiP-YrSyYY"
+  },
+  {
+   "duration": 281,
+   "title": "Le Club - Un Fait Divers Et Rien De Plus",
+   "uri": "https://www.youtube.com/watch?v=zKkryKd3vvw"
+  },
+  {
+   "duration": 275,
+   "title": "Le club - Un fait divers et rien de plus",
+   "uri": "https://www.youtube.com/watch?v=osnHBEEn-P4"
+  }
+ ],
+ "year": 1983
+}

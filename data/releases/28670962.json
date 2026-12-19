@@ -1,0 +1,202 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 733130,
+   "join": ",",
+   "name": "Henri Debs",
+   "resource_url": "https://api.discogs.com/artists/733130",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/R4o7EFtOZrcDcE6k2QLMLhNiyUZlLTyvPRflYbJBNO8/rs:fit/g:sm/q:90/h:600/w:540/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTczMzEz/MC0xNjI2MTM1NDM5/LTgzNDAuanBlZw.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 1382810,
+   "join": ",",
+   "name": "Guy Alcindor",
+   "resource_url": "https://api.discogs.com/artists/1382810",
+   "role": "",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 1382809,
+   "join": "",
+   "name": "Paul Blamar",
+   "resource_url": "https://api.discogs.com/artists/1382809",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/eS3nm7jzyHoga44535jOHtz6AckJKFhk4ulm4kenCNY/rs:fit/g:sm/q:90/h:341/w:283/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzODI4/MDktMTcxODY5NzIz/OS01OTMzLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Latin",
+  "Folk, World, & Country"
+ ],
+ "id": 28670962,
+ "images": [
+  {
+   "height": 450,
+   "resource_url": "https://i.discogs.com/ke1ARRIvEcwnPONXV13t4zEbfvfYK5KOcKJ2Ms2hTUY/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Njcw/OTYyLTE2OTc5ODIz/NzgtOTEyNS5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/ke1ARRIvEcwnPONXV13t4zEbfvfYK5KOcKJ2Ms2hTUY/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Njcw/OTYyLTE2OTc5ODIz/NzgtOTEyNS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/1uLuonaVgxTYYPIgGlCwPlZ_2CrdG_fJmjJCfucG-B8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Njcw/OTYyLTE2OTc5ODIz/NzgtOTEyNS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "HDD 515",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 142188,
+   "name": "Disques Debs International",
+   "resource_url": "https://api.discogs.com/labels/142188",
+   "thumbnail_url": "https://i.discogs.com/PtqUu12frxx0kmpVsUikd-UB2yyS-DSOYjd4dB3mc_4/rs:fit/g:sm/q:90/h:308/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0MjE4/OC0xNjEzODkwMjY4/LTQ3ODcuanBlZw.jpeg"
+  },
+  {
+   "catno": "HDD 515",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 57882,
+   "name": "Disques Debs",
+   "resource_url": "https://api.discogs.com/labels/57882",
+   "thumbnail_url": "https://i.discogs.com/7i8SVMGgVUP60tjtGJk3tTkgcecd0GkBFEoJU1IzVFA/rs:fit/g:sm/q:90/h:371/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3ODgy/LTEzODI4NzI4MzUt/MjIwOC5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": null,
+ "styles": [
+  "Beguine"
+ ],
+ "title": "Les Immortelles Chansons Antillaises",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Ban Moin On Ti Bo (Biguine) Folklore",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Eulalie (Biguine) Folklore",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Marie Clémence (Biguine) Folklore",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Ah! Mi Ro Ro (Biguine) Folklore",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Z'afe Co Ida (Biguine) Folklore",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Ninon (Biguine) Folklore",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Man Balico (Biguine) Folklore",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Sa Belle Sa Belle (Biguine) Folklore",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Venn' Mat'las La (Biguine) Folklore",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Mode La River En Pays La (Biguine) Folklore",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/28670962-Henri-Debs-Guy-Alcindor-Paul-Blamar-Les-Immortelles-Chansons-Antillaises",
+ "videos": [
+  {
+   "duration": 156,
+   "title": "Ban Moin En Ti Bo",
+   "uri": "https://www.youtube.com/watch?v=DrzYF0SryDQ"
+  },
+  {
+   "duration": 182,
+   "title": "Eulalie",
+   "uri": "https://www.youtube.com/watch?v=nk4KhLwd54I"
+  },
+  {
+   "duration": 160,
+   "title": "Man Balico",
+   "uri": "https://www.youtube.com/watch?v=xpJudMwCDao"
+  },
+  {
+   "duration": 182,
+   "title": "Marie Clemence",
+   "uri": "https://www.youtube.com/watch?v=BaLEgY3XR7o"
+  },
+  {
+   "duration": 166,
+   "title": "Ah! Mi Roro",
+   "uri": "https://www.youtube.com/watch?v=4B0t2SC1DKM"
+  },
+  {
+   "duration": 256,
+   "title": "Z'afe Co Ida",
+   "uri": "https://www.youtube.com/watch?v=nvkxTpgnq9w"
+  },
+  {
+   "duration": 186,
+   "title": "Ninon",
+   "uri": "https://www.youtube.com/watch?v=n6zRN4Gnyh8"
+  },
+  {
+   "duration": 274,
+   "title": "Sa Belle Sa Belle",
+   "uri": "https://www.youtube.com/watch?v=sTsF8XRsZe4"
+  },
+  {
+   "duration": 208,
+   "title": "Venn' Mat'las La",
+   "uri": "https://www.youtube.com/watch?v=uzDjKCs1YZU"
+  },
+  {
+   "duration": 213,
+   "title": "Mode La River En Pays La",
+   "uri": "https://www.youtube.com/watch?v=XhkpYQz5V4g"
+  }
+ ],
+ "year": 0
+}

@@ -1,0 +1,107 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 126954,
+   "join": "",
+   "name": "Manuel Tur",
+   "resource_url": "https://api.discogs.com/artists/126954",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/M_0V96aj0-QqCq19wLNKOB2lKfnR1kkML-eo9r0eRmM/rs:fit/g:sm/q:90/h:207/w:301/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNjk1/NC0xMzU4OTYwNTI0/LTUyNzQuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 944843,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/TZlZRQ7v8UebwZccZDb2onpLE6lQTQtkjtD5jmuqixI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NDg0/My0xNjMxODk2MTI3/LTY5NjYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/TZlZRQ7v8UebwZccZDb2onpLE6lQTQtkjtD5jmuqixI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NDg0/My0xNjMxODk2MTI3/LTY5NjYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/f3bjy4JfntheWRc-rnTRrv1C_MOLsTbm17EthkDznKk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NDg0/My0xNjMxODk2MTI3/LTY5NjYuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FR088",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 87,
+   "name": "Freerange Records",
+   "resource_url": "https://api.discogs.com/labels/87",
+   "thumbnail_url": "https://i.discogs.com/TNYtQyrQNa3eACRyedGxZIVS3kOVE6Ucg_zKfY5iCFw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3LTE1/MDUyOTkyMTctMzg3/My5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Recorded in Essen / Germany.",
+ "released": "2007-04-00",
+ "styles": [
+  "House",
+  "Deep House",
+  "Minimal"
+ ],
+ "title": "Acorado",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Acorado",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1084770,
+     "join": "",
+     "name": "Will Saul & Tam Cooper",
+     "resource_url": "https://api.discogs.com/artists/1084770",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "AA1",
+   "title": "Acorado (Will Saul & Tam Cooper Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "AA2",
+   "title": "Dreadnought",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/944843-Manuel-Tur-Acorado",
+ "videos": [
+  {
+   "duration": 457,
+   "title": "Acorado",
+   "uri": "https://www.youtube.com/watch?v=hIQ25B5cdFM"
+  },
+  {
+   "duration": 450,
+   "title": "Acorado (Will Saul Remix)",
+   "uri": "https://www.youtube.com/watch?v=uuqNYIL9N6I"
+  },
+  {
+   "duration": 373,
+   "title": "Dreadnought",
+   "uri": "https://www.youtube.com/watch?v=bsYUZQiY_Ws"
+  }
+ ],
+ "year": 2007
+}

@@ -1,0 +1,159 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 100039,
+   "join": "",
+   "name": "Le Pamplemousse",
+   "resource_url": "https://api.discogs.com/artists/100039",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/4JjNspTalPoF8-ke1w29LzUlKT0h2OPNwTyub3o08EU/rs:fit/g:sm/q:90/h:343/w:315/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMDAz/OS0xMzUzNzYwNDgw/LTcxMDguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "NAMI Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 215392,
+ "images": [
+  {
+   "height": 589,
+   "resource_url": "https://i.discogs.com/qkAm3lpW5mEp7G6eDPRsuyYQKsyoCs8uWLKgU_ubhuI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTM5/Mi0xNTUwOTUxNDU5/LTM2ODEuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/qkAm3lpW5mEp7G6eDPRsuyYQKsyoCs8uWLKgU_ubhuI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTM5/Mi0xNTUwOTUxNDU5/LTM2ODEuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/PwKVN0P6Qzf48HmYfC_dOeCa0O4p-_mBsFalK6VrBVE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTM5/Mi0xNTUwOTUxNDU5/LTM2ODEuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AVI-12-154",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12221,
+   "name": "AVI Records",
+   "resource_url": "https://api.discogs.com/labels/12221",
+   "thumbnail_url": "https://i.discogs.com/xWJsxIcFK-xWF0-UI1lqOsR1hsfRdkC6Ajuey5wp1cY/rs:fit/g:sm/q:90/h:506/w:495/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMjIx/LTE0MzUzNjUwNDgt/Nzk4MC5qcGVn.jpeg"
+  },
+  {
+   "catno": "AVID 12-154",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12221,
+   "name": "AVI Records",
+   "resource_url": "https://api.discogs.com/labels/12221",
+   "thumbnail_url": "https://i.discogs.com/xWJsxIcFK-xWF0-UI1lqOsR1hsfRdkC6Ajuey5wp1cY/rs:fit/g:sm/q:90/h:506/w:495/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMjIx/LTE0MzUzNjUwNDgt/Nzk4MC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Giant 45\nEnregistement Spécial Pour Disco \nVersión Especial de Disco\n\nA Rinlew Production\n\nLĕ-Pamṕ-play-moose\n\n℗ 1977 \n© 1977\nMade in U.S.A.\n\nAlso exists with a [url=http://www.discogs.com/release/3166274]different label design[/url].\n",
+ "released": "1977",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Le Spank / Monkey See, Monkey Do",
+ "tracklist": [
+  {
+   "duration": "10:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 305155,
+     "join": "",
+     "name": "W. Michael Lewis",
+     "resource_url": "https://api.discogs.com/artists/305155",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Williams",
+     "id": 273883,
+     "join": "",
+     "name": "David Williams (2)",
+     "resource_url": "https://api.discogs.com/artists/273883",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Karson",
+     "id": 458120,
+     "join": "",
+     "name": "Gil Karson",
+     "resource_url": "https://api.discogs.com/artists/458120",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "W. M. Lewis, L. Rinder",
+     "id": 126919,
+     "join": "",
+     "name": "Rinder & Lewis",
+     "resource_url": "https://api.discogs.com/artists/126919",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Le Spank",
+   "type_": "track"
+  },
+  {
+   "duration": "6:55",
+   "extraartists": [
+    {
+     "anv": "G. Karson",
+     "id": 458120,
+     "join": "",
+     "name": "Gil Karson",
+     "resource_url": "https://api.discogs.com/artists/458120",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Monkey See, Monkey Do",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/215392-Le-Pamplemousse-Le-Spank-Monkey-See-Monkey-Do",
+ "videos": [
+  {
+   "duration": 326,
+   "title": "LE PAMPLEMOUSSE  Le Spank",
+   "uri": "https://www.youtube.com/watch?v=SId3Z4OK44U"
+  },
+  {
+   "duration": 418,
+   "title": "Le Pamplemousse●Monkey See, Monkey Do (12' Mix Version)●1977",
+   "uri": "https://www.youtube.com/watch?v=e0TGts77ZNk"
+  },
+  {
+   "duration": 279,
+   "title": "LE PAMPLEMOUSSE  Monkey see, Monkey do",
+   "uri": "https://www.youtube.com/watch?v=nRHvr5s271g"
+  },
+  {
+   "duration": 0,
+   "title": "Le Spank",
+   "uri": "https://www.youtube.com/watch?v=8Ojif32UgC0"
+  },
+  {
+   "duration": 297,
+   "title": "Le Pamplemousse Le Spank 45 rpm short mix",
+   "uri": "https://www.youtube.com/watch?v=pkauPJMRbhw"
+  }
+ ],
+ "year": 1977
+}

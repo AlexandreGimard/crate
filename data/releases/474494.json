@@ -1,0 +1,326 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8401,
+   "join": "",
+   "name": "Lemon",
+   "resource_url": "https://api.discogs.com/artists/8401",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/lxZ1_lCW9Y_QN-F6tID03uVHmwk-rMaLAcvuSdJy3U4/rs:fit/g:sm/q:90/h:134/w:180/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg0MDEt/MTMxNjU5NTA2OC5q/cGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 474494,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/XjvfHCpQDZYF5xYcNTSOgw2cZzgd_hDOmnZkJQ-uHIw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NDQ5/NC0xMTcyMTM3OTY4/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/XjvfHCpQDZYF5xYcNTSOgw2cZzgd_hDOmnZkJQ-uHIw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NDQ5/NC0xMTcyMTM3OTY4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/FIF5sKv_ae3ArDeTA9eTzFqo3Z-frKwdGhaUhJvIRFQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NDQ5/NC0xMTcyMTM3OTY4/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PRL 12162",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4081,
+   "name": "Prelude Records",
+   "resource_url": "https://api.discogs.com/labels/4081",
+   "thumbnail_url": "https://i.discogs.com/2f9P6ENEFTRZp6Y0kHev8iG0DXjxXIzsFv2izoWKC9A/rs:fit/g:sm/q:90/h:358/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwODEt/MTI4MDAzNjQ2Ni5q/cGVn.jpeg"
+  },
+  {
+   "catno": "PRL12162",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4081,
+   "name": "Prelude Records",
+   "resource_url": "https://api.discogs.com/labels/4081",
+   "thumbnail_url": "https://i.discogs.com/2f9P6ENEFTRZp6Y0kHev8iG0DXjxXIzsFv2izoWKC9A/rs:fit/g:sm/q:90/h:358/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwODEt/MTI4MDAzNjQ2Ni5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Catalog number on inner label: PRL 12162\nCatalog number on back and front of sleeve & spine: PRL12162\n\nProduced for Aria Productions, Inc.\n\nRecorded at House Of Music, W. Orange, N.J.\nA1 recorded at Power Station, N.Y.\n\n℗ 1978 Prelude Records\n© 1978 Prelude Records\n\nRunouts are etched.\n",
+ "released": "1978",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Lemon",
+ "tracklist": [
+  {
+   "duration": "6:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 99515,
+     "join": "",
+     "name": "Kenny Lehman",
+     "resource_url": "https://api.discogs.com/artists/99515",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 28658,
+     "join": "",
+     "name": "Steve Boston",
+     "resource_url": "https://api.discogs.com/artists/28658",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "A-Freak-A",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1137567,
+     "join": "",
+     "name": "Joel Mofsenson",
+     "resource_url": "https://api.discogs.com/artists/1137567",
+     "role": "Arranged By [Associate Arrangers]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1334395,
+     "join": "",
+     "name": "Mike Sergio",
+     "resource_url": "https://api.discogs.com/artists/1334395",
+     "role": "Arranged By [Associate Arrangers]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 619375,
+     "join": "",
+     "name": "Warren Benbow",
+     "resource_url": "https://api.discogs.com/artists/619375",
+     "role": "Arranged By [Associate Arrangers]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1137567,
+     "join": "",
+     "name": "Joel Mofsenson",
+     "resource_url": "https://api.discogs.com/artists/1137567",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 99515,
+     "join": "",
+     "name": "Kenny Lehman",
+     "resource_url": "https://api.discogs.com/artists/99515",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1334395,
+     "join": "",
+     "name": "Mike Sergio",
+     "resource_url": "https://api.discogs.com/artists/1334395",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 619375,
+     "join": "",
+     "name": "Warren Benbow",
+     "resource_url": "https://api.discogs.com/artists/619375",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Hot Bodies",
+   "type_": "track"
+  },
+  {
+   "duration": "4:03",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 754306,
+     "join": "",
+     "name": "Gloria Covington",
+     "resource_url": "https://api.discogs.com/artists/754306",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 99515,
+     "join": "",
+     "name": "Kenny Lehman",
+     "resource_url": "https://api.discogs.com/artists/99515",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 28658,
+     "join": "",
+     "name": "Steve Boston",
+     "resource_url": "https://api.discogs.com/artists/28658",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Freak-On",
+   "type_": "track"
+  },
+  {
+   "duration": "6:12",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 99515,
+     "join": "",
+     "name": "Kenny Lehman",
+     "resource_url": "https://api.discogs.com/artists/99515",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 28658,
+     "join": "",
+     "name": "Steve Boston",
+     "resource_url": "https://api.discogs.com/artists/28658",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Chance To Dance",
+   "type_": "track"
+  },
+  {
+   "duration": "5:22",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 99515,
+     "join": "",
+     "name": "Kenny Lehman",
+     "resource_url": "https://api.discogs.com/artists/99515",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 28658,
+     "join": "",
+     "name": "Steve Boston",
+     "resource_url": "https://api.discogs.com/artists/28658",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Inside My Heart",
+   "type_": "track"
+  },
+  {
+   "duration": "4:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 99515,
+     "join": "",
+     "name": "Kenny Lehman",
+     "resource_url": "https://api.discogs.com/artists/99515",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 28658,
+     "join": "",
+     "name": "Steve Boston",
+     "resource_url": "https://api.discogs.com/artists/28658",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Hot Hands",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/474494-Lemon-Lemon",
+ "videos": [
+  {
+   "duration": 454,
+   "title": "Lemon - A-Freak-A (12\") (1978)",
+   "uri": "https://www.youtube.com/watch?v=tGgv418hBfs"
+  },
+  {
+   "duration": 372,
+   "title": "Lemon - A-Freak-A",
+   "uri": "https://www.youtube.com/watch?v=oOC7OhjQPyA"
+  },
+  {
+   "duration": 267,
+   "title": "Lemon - Hot Bodies",
+   "uri": "https://www.youtube.com/watch?v=_kz5LDWb1Mg"
+  },
+  {
+   "duration": 243,
+   "title": "Lemon - Freak On",
+   "uri": "https://www.youtube.com/watch?v=c1sjMWhVIRc"
+  },
+  {
+   "duration": 376,
+   "title": "Lemon - Chance to Dance",
+   "uri": "https://www.youtube.com/watch?v=S6wuFgkVVWs"
+  },
+  {
+   "duration": 324,
+   "title": "Lemon - Inside My Heart",
+   "uri": "https://www.youtube.com/watch?v=JwNzf-csYHM"
+  },
+  {
+   "duration": 282,
+   "title": "Lemon - Hot Hands",
+   "uri": "https://www.youtube.com/watch?v=l6OXWr5eQkg"
+  },
+  {
+   "duration": 462,
+   "title": "Lemon - Chance to Dance (Remix)",
+   "uri": "https://www.youtube.com/watch?v=iqZm941a1m0"
+  },
+  {
+   "duration": 455,
+   "title": "Lemon - A-Freak-A (Remix)",
+   "uri": "https://www.youtube.com/watch?v=3nIziUbOWnw"
+  }
+ ],
+ "year": 1978
+}

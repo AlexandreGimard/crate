@@ -1,0 +1,163 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3370013,
+   "join": "",
+   "name": "Jex Opolis",
+   "resource_url": "https://api.discogs.com/artists/3370013",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/UwPCEAO26ZCVmrN1rqMEnYeGRLsBmZu9YoKXb_sUWDE/rs:fit/g:sm/q:90/h:600/w:402/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzNzAw/MTMtMTM5NDQ5MjY3/Ny01MzU3LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 9835314,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/MmbIUsWn1s5NNi3A_wgQzjZVaRAhoqGqFxM5aGPgdR4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MzUz/MTQtMTQ4NzA4ODkw/NS02MzE1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/MmbIUsWn1s5NNi3A_wgQzjZVaRAhoqGqFxM5aGPgdR4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MzUz/MTQtMTQ4NzA4ODkw/NS02MzE1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/ftA9YIwGTfEIVGJhXMktKRkUqCdILI47a23WNxgmQcM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MzUz/MTQtMTQ4NzA4ODkw/NS02MzE1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GDTIMIN009",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 565049,
+   "name": "Good Timin'",
+   "resource_url": "https://api.discogs.com/labels/565049",
+   "thumbnail_url": "https://i.discogs.com/LIPiCFWtMX1s6ygCydFZpoZPD0AQOQMKwbAjSmnN5t4/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2NTA0/OS0xNTg4OTE3NjUw/LTc1NDEuanBlZw.jpeg"
+  }
+ ],
+ "notes": "All songs composed, produced and mixed by Jex Opolis (SOCAN) at Good Timin’ HQ in NYC. \nLive drums on A1, A2, A3, B1, B2, B3 and B4 recorded at Oscilloscope Labs in NYC by Andre Kelman and CZ Wang. \nAdditional mixing and processing by Andre Kelman and CZ Wang at Oscilloscope Labs. \nAdditional digital editing completed by Jex at Whole Foods on East Houston. \nMastered and cut by Matt Coulton at Alchemy. \n\nWith thanks to the Stuffco family, Ivan Berko and Apiento. ",
+ "released": "2017-04-14",
+ "styles": [
+  "Synth-pop",
+  "Nu-Disco",
+  "Leftfield"
+ ],
+ "title": "Ravines",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Wild Conceits",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "La Bellaca",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Ravines",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Wake Up",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "First Stomp",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Cave Dancer",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Mt. Belzoni",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Après-MIDI ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Snow On Tompkins",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9835314-Jex-Opolis-Ravines",
+ "videos": [
+  {
+   "duration": 270,
+   "title": "Jex Opolis - Wild Conceits",
+   "uri": "https://www.youtube.com/watch?v=ZT27SDkZ9jU"
+  },
+  {
+   "duration": 266,
+   "title": "Jex Opolis - La Bellaca",
+   "uri": "https://www.youtube.com/watch?v=VSzfFr5Pel8"
+  },
+  {
+   "duration": 264,
+   "title": "Jex Opolis - Ravines",
+   "uri": "https://www.youtube.com/watch?v=a6vnjPl-3_A"
+  },
+  {
+   "duration": 178,
+   "title": "Jex Opolis - Wake Up",
+   "uri": "https://www.youtube.com/watch?v=PkCybZy8bkA"
+  },
+  {
+   "duration": 265,
+   "title": "First Stomp",
+   "uri": "https://www.youtube.com/watch?v=fIqEBkGc26k"
+  },
+  {
+   "duration": 237,
+   "title": "Jex Opolis - Cave Dancer",
+   "uri": "https://www.youtube.com/watch?v=SUY3Y1Ycb9o"
+  },
+  {
+   "duration": 268,
+   "title": "Jex Opolis - Mt. Belzoni",
+   "uri": "https://www.youtube.com/watch?v=LCLMP7Dx0dM"
+  },
+  {
+   "duration": 262,
+   "title": "Jex Opolis - Après-MIDI",
+   "uri": "https://www.youtube.com/watch?v=Mdd9Nb4pxyE"
+  },
+  {
+   "duration": 152,
+   "title": "Snow On Tompkins",
+   "uri": "https://www.youtube.com/watch?v=nAeJt53XSDo"
+  }
+ ],
+ "year": 2017
+}

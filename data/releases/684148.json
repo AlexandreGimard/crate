@@ -1,0 +1,133 @@
+{
+ "artists": [
+  {
+   "anv": "Rolling Stones",
+   "id": 20991,
+   "join": "",
+   "name": "The Rolling Stones",
+   "resource_url": "https://api.discogs.com/artists/20991",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/SKVv6IV3G9qYXZwYk6lAao1OnVbogks50GvVk6eISqk/rs:fit/g:sm/q:90/h:600/w:521/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwOTkx/LTE2NTY5NjI2MTUt/OTA3Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 684148,
+ "images": [
+  {
+   "height": 563,
+   "resource_url": "https://i.discogs.com/dHtm4tlC5iT9SV3UAPgIKAVWKuuDeKRvju5bBCtKlEI/rs:fit/g:sm/q:90/h:563/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDE0/OC0xMTU2MTEwMTQx/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/dHtm4tlC5iT9SV3UAPgIKAVWKuuDeKRvju5bBCtKlEI/rs:fit/g:sm/q:90/h:563/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDE0/OC0xMTU2MTEwMTQx/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/tzeFXgfvisNDb8oPOOuAyOCK7NqCxpfXPRQHk5hW_4E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDE0/OC0xMTU2MTEwMTQx/LmpwZWc.jpeg",
+   "width": 580
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RS 19 105",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 33962,
+   "name": "Rolling Stones Records",
+   "resource_url": "https://api.discogs.com/labels/33962",
+   "thumbnail_url": "https://i.discogs.com/quOCHnuCamP6CtR7lrq9EkaU46OPf0CETLhZOz6CTDA/rs:fit/g:sm/q:90/h:562/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzOTYy/LTE3OTIzMTcxNTUt/MTc1NS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "extrait de l’album [m=38643] N° COC 59101 Y\nLes Rolling Stones En Europe\nle 15 octobre à Anvers\nle 17 octobre à Bruxelles\ndistribution WEA filipacchi music (logo)\nGraphicolor\n\nProd. Jimmy Miller\n℗ 1973 Rolling Stones Records\nA Promotone B.V. Recording 1973\nMade In France (rim text on labels)\n\nThe release was originally issued in a thin matte sleeve open on the top. The rights are printed in english as rim text on the labels. Anti-slip rings can be found embossed on the record, around the both labels. On the run-out grooves, ‘MPO’ was stamped, the rest was etched.\nThere is a version with the logo after \"the Rolling Stones\" on the label",
+ "released": "1973",
+ "styles": [
+  "Ballad",
+  "Blues Rock"
+ ],
+ "title": "Angie",
+ "tracklist": [
+  {
+   "duration": "4:31",
+   "position": "A",
+   "title": "Angie",
+   "type_": "track"
+  },
+  {
+   "duration": "4:25",
+   "position": "B",
+   "title": "Silver Train",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/684148-Rolling-Stones-Angie",
+ "videos": [
+  {
+   "duration": 280,
+   "title": "The Rolling Stones - Angie - OFFICIAL PROMO (Version 1)",
+   "uri": "https://www.youtube.com/watch?v=RcZn2-bGXqQ"
+  },
+  {
+   "duration": 281,
+   "title": "The Rolling Stones - Angie - vinyl",
+   "uri": "https://www.youtube.com/watch?v=L0COIoJxXio"
+  },
+  {
+   "duration": 297,
+   "title": "THE ROLLING STONES - ANGIE - VINYL 45 RPM - 1973",
+   "uri": "https://www.youtube.com/watch?v=sqEgqA2A9xU"
+  },
+  {
+   "duration": 282,
+   "title": "The Rolling Stones - Angie ( Vinyl 45 ) From 1973 .",
+   "uri": "https://www.youtube.com/watch?v=V0dvP7XudN0"
+  },
+  {
+   "duration": 280,
+   "title": "The Rolling Stones - Angie (Vinyl Rip)",
+   "uri": "https://www.youtube.com/watch?v=T09LbSPaQI4"
+  },
+  {
+   "duration": 285,
+   "title": "The Rolling Stones: Angie, 1973 (Rolling Stones Records RS-19105, 1978)",
+   "uri": "https://www.youtube.com/watch?v=4d2fLL2WEfE"
+  },
+  {
+   "duration": 273,
+   "title": "The Rolling Stones - Angie (Single Version) - Vinyl recording HD",
+   "uri": "https://www.youtube.com/watch?v=MzTePx-aJZ0"
+  },
+  {
+   "duration": 274,
+   "title": "1973 HITS ARCHIVE: Angie - Rolling Stones (a #1 record--stereo 45)",
+   "uri": "https://www.youtube.com/watch?v=qGfjy4gvy-M"
+  },
+  {
+   "duration": 272,
+   "title": "The Rolling Stones - Silver Train - UK Rolling Stone Records released 1973",
+   "uri": "https://www.youtube.com/watch?v=roQ0SMzVMP0"
+  },
+  {
+   "duration": 61,
+   "title": "The Rolling Stones - Silver Train - UK Rolling Stone Records released 1973",
+   "uri": "https://www.youtube.com/watch?v=PtUURYjp9J8"
+  },
+  {
+   "duration": 61,
+   "title": "The Rolling Stones - Silver Train - UK Rolling Stone Records released 1973",
+   "uri": "https://www.youtube.com/watch?v=0NF4m3kLf3k"
+  }
+ ],
+ "year": 1973
+}

@@ -1,0 +1,361 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 133212,
+   "join": "",
+   "name": "Azul Y Negro",
+   "resource_url": "https://api.discogs.com/artists/133212",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/YtotBw3kynV0946c2qwSgCUaGdw2FgiO8IzpkfhnNrg/rs:fit/g:sm/q:90/h:567/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzMzIx/Mi0xNDQ2MDI1OTE2/LTg0NzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Spain",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 296355,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/-dBLBTel5m9OY0BgSsnF8HVEKYh6srn7tnkXqXmx_TQ/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NjM1/NS0xNDg1MTg2MDA0/LTk3MjEuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/-dBLBTel5m9OY0BgSsnF8HVEKYh6srn7tnkXqXmx_TQ/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NjM1/NS0xNDg1MTg2MDA0/LTk3MjEuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/lfhMDvDR65wByvK-617dV92rzs6WNoew4002sBMEFyc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NjM1/NS0xNDg1MTg2MDA0/LTk3MjEuanBlZw.jpeg",
+   "width": 586
+  }
+ ],
+ "labels": [
+  {
+   "catno": "814 850-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "[A5 called just \"Infarto\" on inner label.]\n\nGrabacion digital.\nUna producción de Julián Ruiz para Fonogram, S.A.\n℗ & © 1984 Fonogram S.A. Madrid.\nMade in Spain.\n\nRunoutes are stamped except POUNDA T1PE LONDON. etched\n",
+ "released": "1984",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Suspense",
+ "tracklist": [
+  {
+   "duration": "4:33",
+   "extraartists": [
+    {
+     "anv": "C. Gª Vaso",
+     "id": 745630,
+     "join": "",
+     "name": "Carlos García Vaso",
+     "resource_url": "https://api.discogs.com/artists/745630",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Montoya",
+     "id": 661354,
+     "join": "",
+     "name": "Joaquin Montoya",
+     "resource_url": "https://api.discogs.com/artists/661354",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Suspense",
+   "type_": "track"
+  },
+  {
+   "duration": "4:16",
+   "extraartists": [
+    {
+     "anv": "C. Gª Vaso",
+     "id": 745630,
+     "join": "",
+     "name": "Carlos García Vaso",
+     "resource_url": "https://api.discogs.com/artists/745630",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Forrest",
+     "id": 1001702,
+     "join": "",
+     "name": "Marianne Forrest",
+     "resource_url": "https://api.discogs.com/artists/1001702",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Funky Punky Girl",
+   "type_": "track"
+  },
+  {
+   "duration": "4:48",
+   "extraartists": [
+    {
+     "anv": "J. Montoya",
+     "id": 661354,
+     "join": "",
+     "name": "Joaquin Montoya",
+     "resource_url": "https://api.discogs.com/artists/661354",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Ruiz",
+     "id": 147675,
+     "join": "",
+     "name": "Julian Ruiz",
+     "resource_url": "https://api.discogs.com/artists/147675",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Forrest",
+     "id": 1001702,
+     "join": "",
+     "name": "Marianne Forrest",
+     "resource_url": "https://api.discogs.com/artists/1001702",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Sunny Day",
+   "type_": "track"
+  },
+  {
+   "duration": "3:25",
+   "extraartists": [
+    {
+     "anv": "C. Gª Vaso",
+     "id": 745630,
+     "join": "",
+     "name": "Carlos García Vaso",
+     "resource_url": "https://api.discogs.com/artists/745630",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Jibaro",
+   "type_": "track"
+  },
+  {
+   "duration": "3:24",
+   "extraartists": [
+    {
+     "anv": "J. Montoya",
+     "id": 661354,
+     "join": "",
+     "name": "Joaquin Montoya",
+     "resource_url": "https://api.discogs.com/artists/661354",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Ruiz",
+     "id": 147675,
+     "join": "",
+     "name": "Julian Ruiz",
+     "resource_url": "https://api.discogs.com/artists/147675",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Forrest",
+     "id": 1001702,
+     "join": "",
+     "name": "Marianne Forrest",
+     "resource_url": "https://api.discogs.com/artists/1001702",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Herzanfall (Infarto)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:20",
+   "extraartists": [
+    {
+     "anv": "J. Montoya",
+     "id": 661354,
+     "join": "",
+     "name": "Joaquin Montoya",
+     "resource_url": "https://api.discogs.com/artists/661354",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Ruiz",
+     "id": 147675,
+     "join": "",
+     "name": "Julian Ruiz",
+     "resource_url": "https://api.discogs.com/artists/147675",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Forrest",
+     "id": 1001702,
+     "join": "",
+     "name": "Marianne Forrest",
+     "resource_url": "https://api.discogs.com/artists/1001702",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Hitchcock Makes Me Happy",
+   "type_": "track"
+  },
+  {
+   "duration": "5:01",
+   "extraartists": [
+    {
+     "anv": "C. Gª Vaso",
+     "id": 745630,
+     "join": "",
+     "name": "Carlos García Vaso",
+     "resource_url": "https://api.discogs.com/artists/745630",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Forrest",
+     "id": 1001702,
+     "join": "",
+     "name": "Marianne Forrest",
+     "resource_url": "https://api.discogs.com/artists/1001702",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Es Hora De Bailar",
+   "type_": "track"
+  },
+  {
+   "duration": "3:40",
+   "extraartists": [
+    {
+     "anv": "J. Montoya",
+     "id": 661354,
+     "join": "",
+     "name": "Joaquin Montoya",
+     "resource_url": "https://api.discogs.com/artists/661354",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Ruiz",
+     "id": 147675,
+     "join": "",
+     "name": "Julian Ruiz",
+     "resource_url": "https://api.discogs.com/artists/147675",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Forrest",
+     "id": 1001702,
+     "join": "",
+     "name": "Marianne Forrest",
+     "resource_url": "https://api.discogs.com/artists/1001702",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "El Hombre Lobo",
+   "type_": "track"
+  },
+  {
+   "duration": "4:28",
+   "extraartists": [
+    {
+     "anv": "C. Gª Vaso",
+     "id": 745630,
+     "join": "",
+     "name": "Carlos García Vaso",
+     "resource_url": "https://api.discogs.com/artists/745630",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Agua De Luna",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/296355-Azul-Y-Negro-Suspense",
+ "videos": [
+  {
+   "duration": 273,
+   "title": "Suspense (Remastered 2016)",
+   "uri": "https://www.youtube.com/watch?v=OeosYfM5Qr0"
+  },
+  {
+   "duration": 259,
+   "title": "Funky Punky Girl (Remastered 2016)",
+   "uri": "https://www.youtube.com/watch?v=2KAR-cK13hY"
+  },
+  {
+   "duration": 288,
+   "title": "Sunny Day (Remastered 2016)",
+   "uri": "https://www.youtube.com/watch?v=8bh289Go40A"
+  },
+  {
+   "duration": 206,
+   "title": "Jíbaro (Remastered 2016)",
+   "uri": "https://www.youtube.com/watch?v=BFkbR63xmZ0"
+  },
+  {
+   "duration": 204,
+   "title": "Herzanfall (Infarto)",
+   "uri": "https://www.youtube.com/watch?v=2_63VekU8WY"
+  },
+  {
+   "duration": 440,
+   "title": "Hitchcock Makes Me Happy (Remastered 2016)",
+   "uri": "https://www.youtube.com/watch?v=pHaKSX2cgkk"
+  },
+  {
+   "duration": 300,
+   "title": "Es Hora De Bailar (Remastered 2016)",
+   "uri": "https://www.youtube.com/watch?v=_M27WHORAjQ"
+  },
+  {
+   "duration": 219,
+   "title": "El Hombre Lobo (Remastered 2016)",
+   "uri": "https://www.youtube.com/watch?v=MVpM2D6Dq3w"
+  },
+  {
+   "duration": 267,
+   "title": "Agua De Luna (Remastered 2016)",
+   "uri": "https://www.youtube.com/watch?v=kI12ZswYvJU"
+  }
+ ],
+ "year": 1984
+}

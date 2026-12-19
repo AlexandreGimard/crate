@@ -1,0 +1,85 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 299102,
+   "join": "",
+   "name": "Busta Jones",
+   "resource_url": "https://api.discogs.com/artists/299102",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3zS6N-Rt4yEqT968GFeKXRBB4bdRauoSqVVDqjNieDo/rs:fit/g:sm/q:90/h:524/w:417/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5OTEw/Mi0xNTg0Mjk4NDUz/LTY1MDQuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 2726282,
+ "images": [
+  {
+   "height": 372,
+   "resource_url": "https://i.discogs.com/bQGMQUS7gUZYjb1RYT9-aD5cF9-7GUMrR7lnbrfgKZ8/rs:fit/g:sm/q:90/h:372/w:373/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjYy/ODItMTI5ODI0MjA5/NC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/bQGMQUS7gUZYjb1RYT9-aD5cF9-7GUMrR7lnbrfgKZ8/rs:fit/g:sm/q:90/h:372/w:373/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjYy/ODItMTI5ODI0MjA5/NC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/KFU6EItiNrrVO0f7ZXSUHJPjgQbm2MygvTZgtrEo_A8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjYy/ODItMTI5ODI0MjA5/NC5qcGVn.jpeg",
+   "width": 373
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SP 3001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 14232,
+   "name": "Spring Records",
+   "resource_url": "https://api.discogs.com/labels/14232",
+   "thumbnail_url": "https://i.discogs.com/uDfhbFbdkamb984VGrP6_VNx7WBmXMAvDgmiqbfzK1o/rs:fit/g:sm/q:90/h:580/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0MjMy/LTE3MzE4MTE5OTQt/OTQyMi5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Produced by Busta Jones and Gino Soccio",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "(You) Keep On Making Me Hot",
+ "tracklist": [
+  {
+   "duration": "3:59",
+   "position": "A",
+   "title": "(You) Keep On Making Me Hot",
+   "type_": "track"
+  },
+  {
+   "duration": "3:23",
+   "position": "B",
+   "title": "(Everybody's) Dancing All Over The World",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2726282-Busta-Jones-You-Keep-On-Making-Me-Hot",
+ "videos": [
+  {
+   "duration": 479,
+   "title": "Busta Jones - Everybody's Dancing All Over The World",
+   "uri": "https://www.youtube.com/watch?v=35JyMN5qT40"
+  },
+  {
+   "duration": 265,
+   "title": "BUSTA JONES * YOU KEEP ON MAKING ME HOT",
+   "uri": "https://www.youtube.com/watch?v=_btRLTFuWxI"
+  }
+ ],
+ "year": 1979
+}

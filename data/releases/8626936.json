@@ -1,0 +1,706 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 254201,
+   "join": "",
+   "name": "Crosby, Stills & Nash",
+   "resource_url": "https://api.discogs.com/artists/254201",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/fIXCEBVptkYJVr0dWkZeI16_2YTwVVM-Q6WKIwa1F3o/rs:fit/g:sm/q:90/h:337/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1NDIw/MS0xNjYyMDQwODYw/LTY4MjguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 8626936,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/2MYshfsjxzy_XdXHffxqjAMtirP2mcU2EsWa9e_jWNE/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MjY5/MzYtMTQ2NTQyNDI4/OC0xMTQ0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/2MYshfsjxzy_XdXHffxqjAMtirP2mcU2EsWa9e_jWNE/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MjY5/MzYtMTQ2NTQyNDI4/OC0xMTQ0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/8jVgbNsAh4U_U78VbYKd8CnR2eAfHla972n_KlHlX5Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MjY5/MzYtMTQ2NTQyNDI4/OC0xMTQ0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SD 19104",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": "The picture on this cover is the initial photo that was used for this album: \nJoel Bernstein photographed the trio in serious poses aboard a boat, and initial copies of CSN bore that picture on the cover. The next picture Bernstein took of Crosby, Stills and Nash was a shot of them breaking into laughter at the thought of just having posed as \"serious artists.\" The trio later decided that they liked the second photo better, and it was decided that all future pressings of CSN should bear the \"laughter\" photo.\n\nProduced for Fat Albert Productions.\n\n[sleeve] ℗©1977 Atlantic Recording Corporation\n[labels] ℗ 1977 Atlantic\n\nA1: © 1977 Staysail Music (BMI) / Fair Star Music Inc. (ASCAP)\nA2, A4, B1, B3, B6: © 1977 Gold Hill Music, Inc. (ASCAP)\nA3, A6, B4: © 1977 Thin Ice Music (ASCAP)\nA5, B5: © 1977 Staysail Music (BMI)\nB2: © 1976 Thin Ice Music (ASCAP)\n\nSpecial thanks to Harper Dance, Guillermo Giachetti, Armando Hurley, Joel Bernstein, Jerry Tolman, Mac Holbert, Glenn Goodwin, and Home at Last.\n\nPrinted in U.S.A.\n\nInner sleeve includes lyrics.\n",
+ "released": "1977",
+ "styles": [
+  "Folk Rock",
+  "Soft Rock",
+  "Psychedelic Rock"
+ ],
+ "title": "CSN",
+ "tracklist": [
+  {
+   "duration": "4:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 274132,
+     "join": "",
+     "name": "Russ Kunkel",
+     "resource_url": "https://api.discogs.com/artists/274132",
+     "role": "Congas",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308188,
+     "join": "",
+     "name": "Joe Vitale",
+     "resource_url": "https://api.discogs.com/artists/308188",
+     "role": "Flute",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308196,
+     "join": "",
+     "name": "Craig Doerge",
+     "resource_url": "https://api.discogs.com/artists/308196",
+     "role": "Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308196,
+     "join": "",
+     "name": "Craig Doerge",
+     "resource_url": "https://api.discogs.com/artists/308196",
+     "role": "Piano [Acoustic], Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Slide Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253966,
+     "join": "",
+     "name": "David Crosby",
+     "resource_url": "https://api.discogs.com/artists/253966",
+     "role": "Words By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Shadow Captain",
+   "type_": "track"
+  },
+  {
+   "duration": "2:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "See The Changes",
+   "type_": "track"
+  },
+  {
+   "duration": "2:29",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 394295,
+     "join": "",
+     "name": "Jimmy Haslip",
+     "resource_url": "https://api.discogs.com/artists/394295",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308188,
+     "join": "",
+     "name": "Joe Vitale",
+     "resource_url": "https://api.discogs.com/artists/308188",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 262945,
+     "join": "",
+     "name": "Graham Nash",
+     "resource_url": "https://api.discogs.com/artists/262945",
+     "role": "Piano [Acoustic Piano], Harmonica",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 262945,
+     "join": "",
+     "name": "Graham Nash",
+     "resource_url": "https://api.discogs.com/artists/262945",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Carried Away",
+   "type_": "track"
+  },
+  {
+   "duration": "3:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 253966,
+     "join": "",
+     "name": "David Crosby",
+     "resource_url": "https://api.discogs.com/artists/253966",
+     "role": "Acoustic Guitar [Rhythm Acoustic Guitar]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 19599,
+     "join": "",
+     "name": "Ray Barretto",
+     "resource_url": "https://api.discogs.com/artists/19599",
+     "role": "Congas",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Lead Guitar [Acoustic Lead Guitar], Timbales",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Fair Game",
+   "type_": "track"
+  },
+  {
+   "duration": "3:01",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308196,
+     "join": "",
+     "name": "Craig Doerge",
+     "resource_url": "https://api.discogs.com/artists/308196",
+     "role": "Piano [Acoustic Piano]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253966,
+     "join": "",
+     "name": "David Crosby",
+     "resource_url": "https://api.discogs.com/artists/253966",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Anything At All",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 253966,
+     "join": "",
+     "name": "David Crosby",
+     "resource_url": "https://api.discogs.com/artists/253966",
+     "role": "Arranged By [String Arrangements]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 262945,
+     "join": "",
+     "name": "Graham Nash",
+     "resource_url": "https://api.discogs.com/artists/262945",
+     "role": "Arranged By [String Arrangements]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308198,
+     "join": "",
+     "name": "Joel Bernstein",
+     "resource_url": "https://api.discogs.com/artists/308198",
+     "role": "Arranged By [String Arrangements]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 452768,
+     "join": "",
+     "name": "Mike Lewis (7)",
+     "resource_url": "https://api.discogs.com/artists/452768",
+     "role": "Arranged By [String Arrangements]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 262945,
+     "join": "",
+     "name": "Graham Nash",
+     "resource_url": "https://api.discogs.com/artists/262945",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308188,
+     "join": "",
+     "name": "Joe Vitale",
+     "resource_url": "https://api.discogs.com/artists/308188",
+     "role": "Timpani [Tympani], Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 262945,
+     "join": "",
+     "name": "Graham Nash",
+     "resource_url": "https://api.discogs.com/artists/262945",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Cathedral",
+   "type_": "track"
+  },
+  {
+   "duration": "4:43",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 253966,
+     "join": "",
+     "name": "David Crosby",
+     "resource_url": "https://api.discogs.com/artists/253966",
+     "role": "Acoustic Guitar [Acoustic Rhythm Guitar]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 274132,
+     "join": "",
+     "name": "Russ Kunkel",
+     "resource_url": "https://api.discogs.com/artists/274132",
+     "role": "Congas",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308196,
+     "join": "",
+     "name": "Craig Doerge",
+     "resource_url": "https://api.discogs.com/artists/308196",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Lead Guitar [Acoustic Lead Guitar]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Dark Star",
+   "type_": "track"
+  },
+  {
+   "duration": "2:12",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 253966,
+     "join": "",
+     "name": "David Crosby",
+     "resource_url": "https://api.discogs.com/artists/253966",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308194,
+     "join": "",
+     "name": "Tim Drummond",
+     "resource_url": "https://api.discogs.com/artists/308194",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308188,
+     "join": "",
+     "name": "Joe Vitale",
+     "resource_url": "https://api.discogs.com/artists/308188",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 274132,
+     "join": "",
+     "name": "Russ Kunkel",
+     "resource_url": "https://api.discogs.com/artists/274132",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 262945,
+     "join": "",
+     "name": "Graham Nash",
+     "resource_url": "https://api.discogs.com/artists/262945",
+     "role": "Piano [Acoustic Piano]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 262945,
+     "join": "",
+     "name": "Graham Nash",
+     "resource_url": "https://api.discogs.com/artists/262945",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Just A Song Before I Go",
+   "type_": "track"
+  },
+  {
+   "duration": "4:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 414824,
+     "join": "",
+     "name": "Gerald Johnson",
+     "resource_url": "https://api.discogs.com/artists/414824",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 274060,
+     "join": "",
+     "name": "Mike Finnigan",
+     "resource_url": "https://api.discogs.com/artists/274060",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Run From Tears",
+   "type_": "track"
+  },
+  {
+   "duration": "2:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 253966,
+     "join": "",
+     "name": "David Crosby",
+     "resource_url": "https://api.discogs.com/artists/253966",
+     "role": "Arranged By [String Arrangements]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 262945,
+     "join": "",
+     "name": "Graham Nash",
+     "resource_url": "https://api.discogs.com/artists/262945",
+     "role": "Arranged By [String Arrangements]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 452768,
+     "join": "",
+     "name": "Mike Lewis (7)",
+     "resource_url": "https://api.discogs.com/artists/452768",
+     "role": "Arranged By [String Arrangements]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 262945,
+     "join": "",
+     "name": "Graham Nash",
+     "resource_url": "https://api.discogs.com/artists/262945",
+     "role": "Piano [Acoustic Piano]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 262945,
+     "join": "",
+     "name": "Graham Nash",
+     "resource_url": "https://api.discogs.com/artists/262945",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Cold Rain",
+   "type_": "track"
+  },
+  {
+   "duration": "5:10",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 253966,
+     "join": "",
+     "name": "David Crosby",
+     "resource_url": "https://api.discogs.com/artists/253966",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308188,
+     "join": "",
+     "name": "Joe Vitale",
+     "resource_url": "https://api.discogs.com/artists/308188",
+     "role": "Vibraphone [Vibes]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253966,
+     "join": "",
+     "name": "David Crosby",
+     "resource_url": "https://api.discogs.com/artists/253966",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "In My Dreams",
+   "type_": "track"
+  },
+  {
+   "duration": "3:21",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 452768,
+     "join": "",
+     "name": "Mike Lewis (7)",
+     "resource_url": "https://api.discogs.com/artists/452768",
+     "role": "Arranged By [String Arrangements]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Arranged By [String Arrangements]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 308188,
+     "join": "",
+     "name": "Joe Vitale",
+     "resource_url": "https://api.discogs.com/artists/308188",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Piano [Acoustic Piano]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "I Give You Give Blind",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8626936-Crosby-Stills-Nash-CSN",
+ "videos": [
+  {
+   "duration": 275,
+   "title": "Shadow Captain",
+   "uri": "https://www.youtube.com/watch?v=qghrZ0AMIPs"
+  },
+  {
+   "duration": 178,
+   "title": "See the Changes",
+   "uri": "https://www.youtube.com/watch?v=QXoWmM1oEp8"
+  },
+  {
+   "duration": 154,
+   "title": "Carried Away",
+   "uri": "https://www.youtube.com/watch?v=q3RAEu0OTcE"
+  },
+  {
+   "duration": 213,
+   "title": "Fair Game",
+   "uri": "https://www.youtube.com/watch?v=_lLSeMF7fTQ"
+  },
+  {
+   "duration": 187,
+   "title": "Anything at All",
+   "uri": "https://www.youtube.com/watch?v=NBJGedWQr_M"
+  },
+  {
+   "duration": 318,
+   "title": "Cathedral",
+   "uri": "https://www.youtube.com/watch?v=2Q7ZBHuDdn4"
+  },
+  {
+   "duration": 286,
+   "title": "Dark Star",
+   "uri": "https://www.youtube.com/watch?v=gUUsYurcCZw"
+  },
+  {
+   "duration": 135,
+   "title": "Just A Song Before I Go",
+   "uri": "https://www.youtube.com/watch?v=nuko5fhd4mA"
+  },
+  {
+   "duration": 243,
+   "title": "Run from Tears",
+   "uri": "https://www.youtube.com/watch?v=UO7aKu9qqOQ"
+  },
+  {
+   "duration": 155,
+   "title": "Cold Rain",
+   "uri": "https://www.youtube.com/watch?v=vEc3AduDP6w"
+  },
+  {
+   "duration": 312,
+   "title": "In My Dreams",
+   "uri": "https://www.youtube.com/watch?v=z5EvWBj5SAQ"
+  },
+  {
+   "duration": 202,
+   "title": "I Give You Give Blind",
+   "uri": "https://www.youtube.com/watch?v=Twa3t_mawF4"
+  }
+ ],
+ "year": 1977
+}

@@ -1,0 +1,130 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 13181631,
+   "join": "",
+   "name": "Trinity Various",
+   "resource_url": "https://api.discogs.com/artists/13181631",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 27196719,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/DvQWsGCdE9B_hgK_iQf57X8-NmcEhuqLskgY70sIQr8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTk2/NzE5LTE2ODUxMTE3/MTEtODg3NC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/DvQWsGCdE9B_hgK_iQf57X8-NmcEhuqLskgY70sIQr8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTk2/NzE5LTE2ODUxMTE3/MTEtODg3NC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/XtgP9I5K_7xcUozSv-XxFYAr6K7WuKKD_-XoO8v8bd8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTk2/NzE5LTE2ODUxMTE3/MTEtODg3NC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FLR003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3159635,
+   "name": "Floors Records",
+   "resource_url": "https://api.discogs.com/labels/3159635",
+   "thumbnail_url": "https://i.discogs.com/lCKZxm9EqAZ10HIO4YyEdCyCQNvFd4a7YzOg5KLaNt8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxNTk2/MzUtMTY3ODExMzg2/Ny0xNDQ2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Side A: 33 ⅓ RPM.\nSide B: 45 RPM.",
+ "released": "2023-06-02",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "Nuits Sonores EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4615587,
+     "join": "",
+     "name": "Kaffe Crème",
+     "resource_url": "https://api.discogs.com/artists/4615587",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Nuits Sonores (Kaffe Crème Original Raw Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 693,
+     "join": "",
+     "name": "Ron Trent",
+     "resource_url": "https://api.discogs.com/artists/693",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Nuits Sonores (Ron Trent Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 7376385,
+     "join": "",
+     "name": "Gin Tonic Orchestra",
+     "resource_url": "https://api.discogs.com/artists/7376385",
+     "role": "Remix [Rework]",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Nuits Sonores (Gin Tonic Orchestra Rework)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/27196719-Trinity-Various-Nuits-Sonores-EP",
+ "videos": [
+  {
+   "duration": 405,
+   "title": "Kaffe Crème - Nuits Sonores (Original Raw Mix)",
+   "uri": "https://www.youtube.com/watch?v=56a2FZeXZMw"
+  },
+  {
+   "duration": 457,
+   "title": "Ron Trent - Nuits Sonores (Remix)",
+   "uri": "https://www.youtube.com/watch?v=CaPPPvR6uvk"
+  },
+  {
+   "duration": 578,
+   "title": "Gin Tonic Orchestra - Nuits Sonores (Rework)",
+   "uri": "https://www.youtube.com/watch?v=0HqOJNKlyDs"
+  }
+ ],
+ "year": 2023
+}

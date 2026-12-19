@@ -1,0 +1,131 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 466792,
+   "join": "",
+   "name": "Loren Steele",
+   "resource_url": "https://api.discogs.com/artists/466792",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/MZKWLdkaSwD-HzBZyCbIW0ht_joqikTD1Mbo9GjdyeQ/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ2Njc5/Mi0xNTkxODIxMTQ4/LTkxNTAubXBv.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 9751299,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Jo6HDbGH-4l-1H1myIf_mOY4-sdA0uZkh50ZLettoyI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NTEy/OTktMTQ4NTc5MTg5/NC04NzE1LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/Jo6HDbGH-4l-1H1myIf_mOY4-sdA0uZkh50ZLettoyI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NTEy/OTktMTQ4NTc5MTg5/NC04NzE1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/nBDEGZg2gViWoGedFvdquaWtV9_n5HUvSDbvNu2Suwo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NTEy/OTktMTQ4NTc5MTg5/NC04NzE1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "JKTN028",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 499444,
+   "name": "Jacktone",
+   "resource_url": "https://api.discogs.com/labels/499444",
+   "thumbnail_url": "https://i.discogs.com/WNCQQAzEhZX2Rjy767AQ4UoyJSgckoEjfwSl7efyKvk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ5OTQ0/NC0xNDM4OTczNDE3/LTIwNTIucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2017-02-08",
+ "styles": [
+  "Techno",
+  "House"
+ ],
+ "title": "Channel",
+ "tracklist": [
+  {
+   "duration": "8:37",
+   "position": "A1",
+   "title": "Stingray",
+   "type_": "track"
+  },
+  {
+   "duration": "6:51",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 185359,
+     "join": "",
+     "name": "Roche",
+     "resource_url": "https://api.discogs.com/artists/185359",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Swimma (Roche Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:17",
+   "position": "B1",
+   "title": "Swimma",
+   "type_": "track"
+  },
+  {
+   "duration": "3:40",
+   "position": "B2",
+   "title": "As One",
+   "type_": "track"
+  },
+  {
+   "duration": "4:42",
+   "position": "B3",
+   "title": "Syn",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9751299-Loren-Steele-Channel",
+ "videos": [
+  {
+   "duration": 527,
+   "title": "Stingray",
+   "uri": "https://www.youtube.com/watch?v=lRAsn8oFYVM"
+  },
+  {
+   "duration": 283,
+   "title": "Syn",
+   "uri": "https://www.youtube.com/watch?v=9xwXeFK5FJo"
+  },
+  {
+   "duration": 221,
+   "title": "As One",
+   "uri": "https://www.youtube.com/watch?v=IAEeMLMB1wc"
+  },
+  {
+   "duration": 318,
+   "title": "Swimma",
+   "uri": "https://www.youtube.com/watch?v=0hbfPx5lGXA"
+  },
+  {
+   "duration": 412,
+   "title": "Swimma",
+   "uri": "https://www.youtube.com/watch?v=aHsobP452Ek"
+  }
+ ],
+ "year": 2017
+}

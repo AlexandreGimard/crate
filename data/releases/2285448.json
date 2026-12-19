@@ -1,0 +1,97 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 963610,
+   "join": "",
+   "name": "Soul Clap",
+   "resource_url": "https://api.discogs.com/artists/963610",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wLUhaoLq7629CDEgmEsfbqTAKtOkJ375yNdi0PBj63M/rs:fit/g:sm/q:90/h:394/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk2MzYx/MC0xNDU0NTg0MjQw/LTEzOTMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Unofficial Release",
+    "45 RPM",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 2285448,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/WRXhrAmAAd2QcApIeitGNpaY1g-m3uXlc-f4O_mzktw/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODU0/NDgtMTYzMzA5NzUz/My04NzYzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/WRXhrAmAAd2QcApIeitGNpaY1g-m3uXlc-f4O_mzktw/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODU0/NDgtMTYzMzA5NzUz/My04NzYzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/E5sLbUUXA36y1xcqb_qVf9jluo60ZOXMbCoyq-EpDv8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODU0/NDgtMTYzMzA5NzUz/My04NzYzLmpwZWc.jpeg",
+   "width": 591
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WLB05",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 162982,
+   "name": "W+L Black",
+   "resource_url": "https://api.discogs.com/labels/162982",
+   "thumbnail_url": "https://i.discogs.com/sdEwy0GeNH7B2it3BIuaryqjHTVxjjSuKxLkgiI-NV4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2Mjk4/Mi0xNDA4OTEwNDAx/LTgxNjIuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Side A : Re-edit of Jamie Foxx \"Extravaganza\"\r\nSide B1: Re-edit of R. Kelly \"Sex in the kitchen\" \r\nSide B2: Re-edit of Lonnie Liston Smith \"Dreams Of Tomorrow\"\r\n\r\nSide A plays at 45 RPM\r\nSide B plays at 33 ⅓ RPM\r\n",
+ "released": "2010-05-00",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "R&B Edits",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Extravaganza",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Sex In The Kitchen",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Dreams Of Tomorrow",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2285448-Soul-Clap-RB-Edits",
+ "videos": [
+  {
+   "duration": 399,
+   "title": "Soul Clap - Extravaganza (feat Jamie Foxx)",
+   "uri": "https://www.youtube.com/watch?v=93v7N5l7Kqs"
+  },
+  {
+   "duration": 423,
+   "title": "Soul Clap - Sex In The Kitchen",
+   "uri": "https://www.youtube.com/watch?v=8gbXvJKlZ2s"
+  },
+  {
+   "duration": 386,
+   "title": "Soul Clap - Dreams of Tomorrow",
+   "uri": "https://www.youtube.com/watch?v=NryScZ24lRc"
+  }
+ ],
+ "year": 2010
+}

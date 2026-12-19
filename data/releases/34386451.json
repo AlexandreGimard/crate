@@ -1,0 +1,92 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8254008,
+   "join": "",
+   "name": "Margee (2)",
+   "resource_url": "https://api.discogs.com/artists/8254008",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/jebB6Tno2Qy_AtgWiGIGHPuSyjn-KWwCCkPTeslhxgg/rs:fit/g:sm/q:90/h:600/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgyNTQw/MDgtMTc0NzAzNDI3/Ni05MTIyLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 34386451,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/rmwLbjaHiN6jk1629tDPUl442gGDAbo-5dtACDIzsVs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mzg2/NDUxLTE3NTEwMjcy/NzgtMTkzNC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/rmwLbjaHiN6jk1629tDPUl442gGDAbo-5dtACDIzsVs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mzg2/NDUxLTE3NTEwMjcy/NzgtMTkzNC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/4QeZz9so8XElOOKq1CXxagSZfgl4Ui_P-cqB8GVXpiM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mzg2/NDUxLTE3NTEwMjcy/NzgtMTkzNC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "chomp003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2033340,
+   "name": "Chomp! Chomp!",
+   "resource_url": "https://api.discogs.com/labels/2033340",
+   "thumbnail_url": "https://i.discogs.com/IPFOFcm2nVSqAk648f-GottEOx7YilZkhotYajkdslQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIwMzMz/NDAtMTY5ODE3NTM1/NC02MzA5LnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2025-04-29",
+ "styles": [
+  "Downtempo",
+  "Acid",
+  "Balearic"
+ ],
+ "title": "Tartiflux",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Tartiflux",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Tartiflux (Justin Strauss Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Help Myself",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Maanside (Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Poomee",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/34386451-Margee-2-Tartiflux",
+ "videos": [],
+ "year": 2025
+}

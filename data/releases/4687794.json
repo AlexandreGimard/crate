@@ -1,0 +1,98 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1817559,
+   "join": "",
+   "name": "Dürerstuben",
+   "resource_url": "https://api.discogs.com/artists/1817559",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/SkOrHLYQlcF8eqy1PqDTG1mi1L473wjrSLs1_vBvxCs/rs:fit/g:sm/q:90/h:354/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4MTc1/NTktMTMxMzE0Nzg2/OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 4687794,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/CIovc_jmzNid8vLPtMwMtLIF43vxwYtCYshz6lff5x8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2ODc3/OTQtMTM5NDYyMDAx/MC01MDk1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/CIovc_jmzNid8vLPtMwMtLIF43vxwYtCYshz6lff5x8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2ODc3/OTQtMTM5NDYyMDAx/MC01MDk1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/nckrKrTIrrYIpAB0gJDOhqK72NAhPI8AJ2Hp5D1KD0U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2ODc3/OTQtMTM5NDYyMDAx/MC01MDk1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PAMPA 016",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 169006,
+   "name": "Pampa Records",
+   "resource_url": "https://api.discogs.com/labels/169006",
+   "thumbnail_url": "https://i.discogs.com/p4vrkHV3_bskYPVdiNTySN_P2fQMMIEeBjAqHA1jEvg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTAw/Ni0xNDk2NTgwMTgy/LTE3MzMucG5n.jpeg"
+  }
+ ],
+ "notes": "Side A plays at 33 ⅓ RPM\r\nSide B plays at 45 RPM",
+ "released": "2013-06-26",
+ "styles": [
+  "House",
+  "Disco"
+ ],
+ "title": "Sheets Of Rane",
+ "tracklist": [
+  {
+   "duration": "8:24",
+   "position": "A1",
+   "title": "Gscheids Planet",
+   "type_": "track"
+  },
+  {
+   "duration": "6:14",
+   "position": "A2",
+   "title": "Haeckls Kosmos",
+   "type_": "track"
+  },
+  {
+   "duration": "4:48",
+   "position": "B1",
+   "title": "Freiherr In Der Wall",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4687794-Dürerstuben-Sheets-Of-Rane",
+ "videos": [
+  {
+   "duration": 505,
+   "title": "Dürerstuben - Gscheids Planet (PAMPA016)",
+   "uri": "https://www.youtube.com/watch?v=dM5PuflYBOo"
+  },
+  {
+   "duration": 375,
+   "title": "Dürerstuben - Haeckls Kosmos (PAMPA016)",
+   "uri": "https://www.youtube.com/watch?v=afbSfWonDtM"
+  },
+  {
+   "duration": 289,
+   "title": "Dürerstuben - Freiherr in da Wall (PAMPA016)",
+   "uri": "https://www.youtube.com/watch?v=tusiYM8h3KE"
+  }
+ ],
+ "year": 2013
+}

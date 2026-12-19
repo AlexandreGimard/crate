@@ -1,0 +1,290 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 66261,
+   "join": "",
+   "name": "Colonel Abrams",
+   "resource_url": "https://api.discogs.com/artists/66261",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/skuJ-Nikpi087iphALSMTWoVvTzR8O9RYFHorPv8mO8/rs:fit/g:sm/q:90/h:170/w:227/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY2MjYx/LTEzMjE1Mjk1NTMu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 5525400,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/haPFLUNAwtCQf8Tvxflt8ndv_YC2MannNsENHoSyvBs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MjU0/MDAtMTM5NTYxNjIz/NS04MDc4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/haPFLUNAwtCQf8Tvxflt8ndv_YC2MannNsENHoSyvBs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MjU0/MDAtMTM5NTYxNjIz/NS04MDc4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/_R80dy9rE6m9fBgbPIO7nxloVTApvJeqR66ERHdZfEE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MjU0/MDAtMTM5NTYxNjIz/NS04MDc4LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCA-23636",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  }
+ ],
+ "notes": "Original Version appears on the MCA LP, MCA-5682, \"[r=10234998]\"",
+ "released": "1986",
+ "styles": [
+  "Soul",
+  "Funk",
+  "Disco"
+ ],
+ "title": "Over And Over",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "WEST COAST",
+   "type_": "heading"
+  },
+  {
+   "duration": "8:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 50698,
+     "join": "",
+     "name": "Taavi Mote",
+     "resource_url": "https://api.discogs.com/artists/50698",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 63623,
+     "join": "",
+     "name": "Louil Silas Jr.",
+     "resource_url": "https://api.discogs.com/artists/63623",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Over And Over (Extended Dance Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:34",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 50698,
+     "join": "",
+     "name": "Taavi Mote",
+     "resource_url": "https://api.discogs.com/artists/50698",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 63623,
+     "join": "",
+     "name": "Louil Silas Jr.",
+     "resource_url": "https://api.discogs.com/artists/63623",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Over And Over (Radio Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:31",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 50698,
+     "join": "",
+     "name": "Taavi Mote",
+     "resource_url": "https://api.discogs.com/artists/50698",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 63623,
+     "join": "",
+     "name": "Louil Silas Jr.",
+     "resource_url": "https://api.discogs.com/artists/63623",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Over And Over (Bonus Beats)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "EAST COAST",
+   "type_": "heading"
+  },
+  {
+   "duration": "8:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13476799,
+     "join": "",
+     "name": "C.B. Compound",
+     "resource_url": "https://api.discogs.com/artists/13476799",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 43665,
+     "join": "",
+     "name": "Larry Patterson",
+     "resource_url": "https://api.discogs.com/artists/43665",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 398293,
+     "join": "",
+     "name": "Merle McDonald",
+     "resource_url": "https://api.discogs.com/artists/398293",
+     "role": "Mixed By [Assisted by]",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Over And Over (Club Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:38",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13476799,
+     "join": "",
+     "name": "C.B. Compound",
+     "resource_url": "https://api.discogs.com/artists/13476799",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 43665,
+     "join": "",
+     "name": "Larry Patterson",
+     "resource_url": "https://api.discogs.com/artists/43665",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 398293,
+     "join": "",
+     "name": "Merle McDonald",
+     "resource_url": "https://api.discogs.com/artists/398293",
+     "role": "Mixed By [Assisted by]",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Over And Over (Dub Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:22",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13476799,
+     "join": "",
+     "name": "C.B. Compound",
+     "resource_url": "https://api.discogs.com/artists/13476799",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 43665,
+     "join": "",
+     "name": "Larry Patterson",
+     "resource_url": "https://api.discogs.com/artists/43665",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 398293,
+     "join": "",
+     "name": "Merle McDonald",
+     "resource_url": "https://api.discogs.com/artists/398293",
+     "role": "Mixed By [Assisted by]",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Over And Over (Vocal Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5525400-Colonel-Abrams-Over-And-Over",
+ "videos": [
+  {
+   "duration": 302,
+   "title": "Speculation",
+   "uri": "https://www.youtube.com/watch?v=7MEIqPx8av4"
+  },
+  {
+   "duration": 488,
+   "title": "Colonel Abrams - Over And Over (12\" Extended Dance Version)",
+   "uri": "https://www.youtube.com/watch?v=Es4oI0AynK4"
+  },
+  {
+   "duration": 262,
+   "title": "Over And Over",
+   "uri": "https://www.youtube.com/watch?v=MfEU8wmkOFs"
+  },
+  {
+   "duration": 348,
+   "title": "Margaux",
+   "uri": "https://www.youtube.com/watch?v=oOaEwPy86JI"
+  },
+  {
+   "duration": 253,
+   "title": "[dfm presents] colonel abrams - over and over © 1985 mca records (usa)",
+   "uri": "https://www.youtube.com/watch?v=EmsM3rmagys"
+  },
+  {
+   "duration": 438,
+   "title": "COLONEL ABRAMS: \"OVER & OVER\" [Larry Patterson Mix]",
+   "uri": "https://www.youtube.com/watch?v=SnEqz8r7dVU"
+  }
+ ],
+ "year": 1986
+}

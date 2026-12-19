@@ -1,0 +1,95 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 11649,
+   "join": "",
+   "name": "Inner Life",
+   "resource_url": "https://api.discogs.com/artists/11649",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 234189,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/sbmw3G9tewgQUfPNZZ0e4VHZ05veyrRLo0cIc84zt4k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDE4/OS0xNjk0MDIwMTUz/LTIxOTAuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/sbmw3G9tewgQUfPNZZ0e4VHZ05veyrRLo0cIc84zt4k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDE4/OS0xNjk0MDIwMTUz/LTIxOTAuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/GtrABnFfWXY0fTXmz4S6K18k7tLn_0jnhga7lhreAvQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDE4/OS0xNjk0MDIwMTUz/LTIxOTAuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SG 350",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 751,
+   "name": "Salsoul Records",
+   "resource_url": "https://api.discogs.com/labels/751",
+   "thumbnail_url": "https://i.discogs.com/LXIbRCtMsT-z69KTlwBUzmGrJnR_ps9vbXglZTVC_sc/rs:fit/g:sm/q:90/h:210/w:346/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1MS0x/NjQ2MjM1MTc2LTcz/NTIuanBlZw.jpeg"
+  }
+ ],
+ "notes": "From The Salsoul L.P. SA 8643 \"Inner Life\"",
+ "released": "1981",
+ "styles": [
+  "Disco",
+  "Soul"
+ ],
+ "title": "Ain't No Mountain High Enough",
+ "tracklist": [
+  {
+   "duration": "7:32",
+   "position": "A",
+   "title": "Ain't No Mountain High Enough",
+   "type_": "track"
+  },
+  {
+   "duration": "10:28",
+   "position": "B",
+   "title": "Ain't No Mountain High Enough (The Garage Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/234189-Inner-Life-Aint-No-Mountain-High-Enough",
+ "videos": [
+  {
+   "duration": 478,
+   "title": "Inner Life – Ain't No Mountain High Enough 1981",
+   "uri": "https://www.youtube.com/watch?v=-8iI69GFKjE"
+  },
+  {
+   "duration": 0,
+   "title": "Inner Life – Ain't No Mountain High Enough (The Garage Version) 1981",
+   "uri": "https://www.youtube.com/watch?v=qRicUgxNrac"
+  },
+  {
+   "duration": 640,
+   "title": "Inner Life~Ain't No Mountain High Enough [Larry Levan's 'The Garage Version' Mix]",
+   "uri": "https://www.youtube.com/watch?v=JWDulyGDe4Y"
+  },
+  {
+   "duration": 480,
+   "title": "Ain't No Mountain High Enough",
+   "uri": "https://www.youtube.com/watch?v=wyDx9nk_wWQ"
+  }
+ ],
+ "year": 1981
+}

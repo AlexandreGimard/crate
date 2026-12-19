@@ -1,0 +1,124 @@
+{
+ "artists": [
+  {
+   "anv": "Ruf Dug",
+   "id": 1530852,
+   "join": "x",
+   "name": "RüF Dug",
+   "resource_url": "https://api.discogs.com/artists/1530852",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ltoEVYvLlRJY4It_ASgQNOsZR2OBIptjPUg5J3Nekn0/rs:fit/g:sm/q:90/h:336/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1MzA4/NTItMTU2MDI2MDU3/NC00NTA2LmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 11561192,
+   "join": "",
+   "name": "Private Joy (3)",
+   "resource_url": "https://api.discogs.com/artists/11561192",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Wrq2VUdFNB9nH-tDUNZgr6cXA6lH04UR3ECfuSV8UlI/rs:fit/g:sm/q:90/h:600/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExNTYx/MTkyLTE3MjY2Njcz/NjAtMTc5Mi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Reggae",
+  "Funk / Soul"
+ ],
+ "id": 24022787,
+ "images": [
+  {
+   "height": 575,
+   "resource_url": "https://i.discogs.com/jssWhueXkrRprQByWsCMsxVjFuN4rpkmthUXxmqpyO4/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDIy/Nzg3LTE2NTkwMDI2/OTUtNDgxOC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/jssWhueXkrRprQByWsCMsxVjFuN4rpkmthUXxmqpyO4/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDIy/Nzg3LTE2NTkwMDI2/OTUtNDgxOC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/9qxOAomTrF5MalqW0qZDYF8Op-_wEqG5tgMCQ7g39y8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDIy/Nzg3LTE2NTkwMDI2/OTUtNDgxOC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "IFEEL079",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 167008,
+   "name": "International Feel Recordings",
+   "resource_url": "https://api.discogs.com/labels/167008",
+   "thumbnail_url": "https://i.discogs.com/-dg8toMnLXPqxYcxWHZgTSQYHChXS9ISyb4gb8v5H0M/rs:fit/g:sm/q:90/h:522/w:522/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2NzAw/OC0xNTUzMjk5ODkw/LTM2MDUuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2022-07-29",
+ "styles": [
+  "Balearic",
+  "UK Street Soul",
+  "Reggae"
+ ],
+ "title": "Don't Give In",
+ "tracklist": [
+  {
+   "duration": "4:58",
+   "position": "A1",
+   "title": "Don't Give In (Street Soul Vocal) ",
+   "type_": "track"
+  },
+  {
+   "duration": "4:58",
+   "position": "A2",
+   "title": "Don't Give In (Street Soul Instrumental)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:58",
+   "position": "B1",
+   "title": "Don't Give In (Reggae Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:58",
+   "position": "B2",
+   "title": "Don't Give In (Reggae Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/24022787-Ruf-Dug-x-Private-Joy-3-Dont-Give-In",
+ "videos": [
+  {
+   "duration": 299,
+   "title": "Don't Give In (Street Soul Vocal)",
+   "uri": "https://www.youtube.com/watch?v=sY7_KUJczc4"
+  },
+  {
+   "duration": 227,
+   "title": "Don't Give In (Street Soul Vocal Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=r23U4O1uA44"
+  },
+  {
+   "duration": 299,
+   "title": "Don't Give In (Street Soul Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=N--QlBWRDII"
+  },
+  {
+   "duration": 299,
+   "title": "Don't Give In (Reggae Version)",
+   "uri": "https://www.youtube.com/watch?v=pSiJQ2meBmc"
+  },
+  {
+   "duration": 299,
+   "title": "Don't Give In (Reggae Instrumental Version)",
+   "uri": "https://www.youtube.com/watch?v=y74ajjAAwbI"
+  }
+ ],
+ "year": 2022
+}

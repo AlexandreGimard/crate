@@ -1,0 +1,144 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 70828,
+   "join": "",
+   "name": "King Crimson",
+   "resource_url": "https://api.discogs.com/artists/70828",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/v3MaD3V7IrdpdHpqUU2bqQV_y8Ow9sPOPzxfCGmhOBI/rs:fit/g:sm/q:90/h:600/w:438/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcwODI4/LTE0NTE2MTA2Mjct/NzI2OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Pink Labels"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 369097,
+ "images": [
+  {
+   "height": 567,
+   "resource_url": "https://i.discogs.com/pY5il5CU62mzo4uLT5h8Rv3vxEXnkqqCAZTs3PN7I-w/rs:fit/g:sm/q:90/h:567/w:571/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTA5/Ny0xNDA0MzE0OTQy/LTUzODUuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/pY5il5CU62mzo4uLT5h8Rv3vxEXnkqqCAZTs3PN7I-w/rs:fit/g:sm/q:90/h:567/w:571/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTA5/Ny0xNDA0MzE0OTQy/LTUzODUuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/welMJyv8FJU583EIySiKCycMODN0YUZllmCrTBZFOlA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTA5/Ny0xNDA0MzE0OTQy/LTUzODUuanBlZw.jpeg",
+   "width": 571
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6405 012",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8377,
+   "name": "Island Records",
+   "resource_url": "https://api.discogs.com/labels/8377",
+   "thumbnail_url": "https://i.discogs.com/Fxrre24n1gnsNRrmjrwjMC79o2Sp-rGzcuYQ-yqUyUU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzNzct/MTYzNjU4Mjc0NC04/MDg5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Gatefold Cover\n\nAll songs published by E.G. Music Ltd. © 1970.",
+ "released": "1970",
+ "styles": [
+  "Prog Rock"
+ ],
+ "title": "Lizard",
+ "tracklist": [
+  {
+   "duration": "6:28",
+   "position": "A1",
+   "title": "Cirkus (Including: Entry Of The Chameleons)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:38",
+   "position": "A2",
+   "title": "Indoor Games",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "position": "A3",
+   "title": "Happy Family",
+   "type_": "track"
+  },
+  {
+   "duration": "2:43",
+   "position": "A4",
+   "title": "Lady Of The Dancing Water",
+   "type_": "track"
+  },
+  {
+   "duration": "22:24",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "",
+     "position": "B1.1",
+     "title": "Prince Rupert Awakes",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1.2",
+     "title": "Bolero - The Peacocks Tale",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1.3",
+     "title": "The Battle Of Glass Tears (Including: Dawn Song / Last Skirmish / Prince Rupert's Lament)",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1.4",
+     "title": "Big Top",
+     "type_": "track"
+    }
+   ],
+   "title": "Lizard",
+   "type_": "index"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/369097-King-Crimson-Lizard",
+ "videos": [
+  {
+   "duration": 387,
+   "title": "King Crimson - Cirkus (Including \"Entry Of The Chameleons\")",
+   "uri": "https://www.youtube.com/watch?v=_Ak396FpNYw"
+  },
+  {
+   "duration": 338,
+   "title": "King Crimson - Indoor Games",
+   "uri": "https://www.youtube.com/watch?v=HmH17a1aiHI"
+  },
+  {
+   "duration": 263,
+   "title": "King Crimson - Happy Family",
+   "uri": "https://www.youtube.com/watch?v=Y6aZM9QMKBQ"
+  },
+  {
+   "duration": 168,
+   "title": "King Crimson - Lady Of The Dancing Water",
+   "uri": "https://www.youtube.com/watch?v=Z3RtZ2uXkd8"
+  },
+  {
+   "duration": 0,
+   "title": "King Crimson - Lizard (Prince Rupert Awakes / Bolero / The Battle Of Glass Tears / Big Top)",
+   "uri": "https://www.youtube.com/watch?v=SUc8luH-I6c"
+  }
+ ],
+ "year": 1970
+}

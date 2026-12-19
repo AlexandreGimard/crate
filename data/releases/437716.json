@@ -1,0 +1,234 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 60451,
+   "join": "",
+   "name": "Joe Sample",
+   "resource_url": "https://api.discogs.com/artists/60451",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/8zDsEqqFUfJ3PtcsUSgnTTvUiT-aniwBM67j0wylwCk/rs:fit/g:sm/q:90/h:321/w:428/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYwNDUx/LTE2NTQ3OTk1Mjkt/MTU4MS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Santa Maria Pressing"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Funk / Soul"
+ ],
+ "id": 437716,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/g0_M1NmWR2Ei3Qiz8Y5RrbKFFgwHTAeWabKHDhbPWCI/rs:fit/g:sm/q:90/h:598/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNzcx/Ni0xMTk5NTQzMTI4/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/g0_M1NmWR2Ei3Qiz8Y5RrbKFFgwHTAeWabKHDhbPWCI/rs:fit/g:sm/q:90/h:598/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNzcx/Ni0xMTk5NTQzMTI4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/VIymFGU6-BXUX_RT0XtUutlDb6W2oyYSAhl-AWoVtfg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNzcx/Ni0xMTk5NTQzMTI4/LmpwZWc.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AA-1126",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12220,
+   "name": "ABC Records",
+   "resource_url": "https://api.discogs.com/labels/12220",
+   "thumbnail_url": "https://i.discogs.com/udS_QH1qWMk-d_ifklYNWBf1pTBet6PaHR9RcSI2Yco/rs:fit/g:sm/q:90/h:334/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMjIw/LTEyOTk5MDY0MzIu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "\"1S\" in the runout denotes this is a [l=Columbia Records Pressing Plant, Santa Maria] pressing.\n\nProduced for Crusaders Productions, Inc.\nRecorded at Hollywood Sound Recorders, Inc.\n℗ 1979 ABC Records, Inc. © 1979 ABC Records, Inc.\nPrinted in U.S.A.\n\nPaulinho Da Costa, Pablo Recording Artist\nHubert Laws appears courtesy of Columbia Records\nDean Parks appears courtesy of Horizon Records\nRobert Wilson appears courtesy of Horizon Records\n",
+ "released": "1979",
+ "styles": [
+  "Jazz-Funk",
+  "Contemporary Jazz",
+  "Fusion"
+ ],
+ "title": "Carmel",
+ "tracklist": [
+  {
+   "duration": "5:36",
+   "position": "A1",
+   "title": "Carmel",
+   "type_": "track"
+  },
+  {
+   "duration": "5:24",
+   "position": "A2",
+   "title": "Paintings",
+   "type_": "track"
+  },
+  {
+   "duration": "4:02",
+   "extraartists": [
+    {
+     "anv": "Robert Wilson",
+     "id": 645662,
+     "join": "",
+     "name": "Bob Wilson (3)",
+     "resource_url": "https://api.discogs.com/artists/645662",
+     "role": "Drums",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Cannery Row",
+   "type_": "track"
+  },
+  {
+   "duration": "5:45",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 253490,
+     "join": "",
+     "name": "Dean Parks",
+     "resource_url": "https://api.discogs.com/artists/253490",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Paul Milton Jackson Jr.",
+     "id": 266403,
+     "join": "",
+     "name": "Paul Jackson Jr.",
+     "resource_url": "https://api.discogs.com/artists/266403",
+     "role": "Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Electric Piano [Fender Rhodes]",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "A Rainy Day In Monterey",
+   "type_": "track"
+  },
+  {
+   "duration": "5:23",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 304759,
+     "join": "",
+     "name": "Byron Miller",
+     "resource_url": "https://api.discogs.com/artists/304759",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "Paul Milton Jackson Jr.",
+     "id": 266403,
+     "join": "",
+     "name": "Paul Jackson Jr.",
+     "resource_url": "https://api.discogs.com/artists/266403",
+     "role": "Electric Guitar",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Sunrise",
+   "type_": "track"
+  },
+  {
+   "duration": "6:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 40235,
+     "join": "",
+     "name": "Hubert Laws",
+     "resource_url": "https://api.discogs.com/artists/40235",
+     "role": "Soloist, Flute",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Midnight And Mist",
+   "type_": "track"
+  },
+  {
+   "duration": "6:28",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 253490,
+     "join": "",
+     "name": "Dean Parks",
+     "resource_url": "https://api.discogs.com/artists/253490",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Paul Milton Jackson Jr.",
+     "id": 266403,
+     "join": "",
+     "name": "Paul Jackson Jr.",
+     "resource_url": "https://api.discogs.com/artists/266403",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "More Beautiful Each Day",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/437716-Joe-Sample-Carmel",
+ "videos": [
+  {
+   "duration": 340,
+   "title": "Carmel",
+   "uri": "https://www.youtube.com/watch?v=jom-lQ3xAO4"
+  },
+  {
+   "duration": 325,
+   "title": "Paintings",
+   "uri": "https://www.youtube.com/watch?v=IKRghUalc2M"
+  },
+  {
+   "duration": 246,
+   "title": "Cannery Row",
+   "uri": "https://www.youtube.com/watch?v=Gwh1sgQAZgA"
+  },
+  {
+   "duration": 344,
+   "title": "A Rainy Day In Monterey",
+   "uri": "https://www.youtube.com/watch?v=hNHCL9HDH8M"
+  },
+  {
+   "duration": 414,
+   "title": "Midnight And Mist",
+   "uri": "https://www.youtube.com/watch?v=3hLiA2zXcpU"
+  },
+  {
+   "duration": 324,
+   "title": "Sunrise",
+   "uri": "https://www.youtube.com/watch?v=4jn1mYA6Bnk"
+  },
+  {
+   "duration": 391,
+   "title": "More Beautiful Each Day",
+   "uri": "https://www.youtube.com/watch?v=dFZAf7NleOE"
+  }
+ ],
+ "year": 1979
+}

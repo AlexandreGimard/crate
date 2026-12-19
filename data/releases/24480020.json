@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8265969,
+   "join": "",
+   "name": "Mad Honey",
+   "resource_url": "https://api.discogs.com/artists/8265969",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 24480020,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/nbHfWDpuldoa7k0CsYyKJgmbLu6Gg3s0VwFxoq4TPtQ/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDgw/MDIwLTE2NzYyMjUz/NjYtMjI2NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/nbHfWDpuldoa7k0CsYyKJgmbLu6Gg3s0VwFxoq4TPtQ/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDgw/MDIwLTE2NzYyMjUz/NjYtMjI2NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/yD_9vOrZpdjJoWg9QkM8lW5KgC3K3R9NHQ1evbxy8Zw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDgw/MDIwLTE2NzYyMjUz/NjYtMjI2NS5qcGVn.jpeg",
+   "width": 597
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SGP004",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1934211,
+   "name": "Space Grapes",
+   "resource_url": "https://api.discogs.com/labels/1934211",
+   "thumbnail_url": "https://i.discogs.com/euUBcUj0v1nqNG-1vYx1ziqqvnXmd4Jwr_brTPk5ss4/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MzQy/MTEtMTY4MzgzMjky/My04NTIyLnBuZw.jpeg"
+  }
+ ],
+ "notes": "Repressed in April 2023.",
+ "released": "2022-09-00",
+ "styles": [
+  "Disco",
+  "Boogie"
+ ],
+ "title": "Setback",
+ "tracklist": [
+  {
+   "duration": "7:19",
+   "position": "A",
+   "title": "Setback",
+   "type_": "track"
+  },
+  {
+   "duration": "6:52",
+   "position": "B",
+   "title": "Time Is On Our Side",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/24480020-Mad-Honey-Setback",
+ "videos": [
+  {
+   "duration": 446,
+   "title": "Mad Honey - Setback (Space Grapes)",
+   "uri": "https://www.youtube.com/watch?v=hzbSxqcrcJA"
+  },
+  {
+   "duration": 416,
+   "title": "Mad Honey - Time Is On Our Side (Space Grapes)",
+   "uri": "https://www.youtube.com/watch?v=baQrLXhigOQ"
+  }
+ ],
+ "year": 2022
+}

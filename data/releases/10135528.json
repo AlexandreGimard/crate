@@ -1,0 +1,226 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 138556,
+   "join": "",
+   "name": "Neil Young",
+   "resource_url": "https://api.discogs.com/artists/138556",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/4fShfI2D9XJC6c5hM6gyq6-MXS_XNh-YnKKaPLwsilM/rs:fit/g:sm/q:90/h:600/w:420/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzODU1/Ni0xMjc3NTQ3NjU3/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Repress"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 10135528,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/0NAlWnDnRxYlpjZmtXKmx5F0jHa4RXIu6dki6Hs7sLQ/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM1/NTI4LTE0OTIyNTQ2/NDUtNDE3NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/0NAlWnDnRxYlpjZmtXKmx5F0jHa4RXIu6dki6Hs7sLQ/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM1/NTI4LTE0OTIyNTQ2/NDUtNDE3NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/SghrNuhXnlDn6d1xRAImMwnGnhtXQcj8AaanIJJuwFI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTM1/NTI4LTE0OTIyNTQ2/NDUtNDE3NS5qcGVn.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "54 099",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 157,
+   "name": "Reprise Records",
+   "resource_url": "https://api.discogs.com/labels/157",
+   "thumbnail_url": "https://i.discogs.com/iKBCqc_nPLAGiCS4_2RshoKpj-ZuUJo7Z1qzYmFuJrc/rs:fit/g:sm/q:90/h:600/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1Ny0x/NTIxMTk1ODk5LTE1/NzgucG5n.jpeg"
+  },
+  {
+   "catno": "MKS 2266",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 157,
+   "name": "Reprise Records",
+   "resource_url": "https://api.discogs.com/labels/157",
+   "thumbnail_url": "https://i.discogs.com/iKBCqc_nPLAGiCS4_2RshoKpj-ZuUJo7Z1qzYmFuJrc/rs:fit/g:sm/q:90/h:600/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1Ny0x/NTIxMTk1ODk5LTE1/NzgucG5n.jpeg"
+  }
+ ],
+ "notes": "On this version the presence of a frame appears under the sticker price code. Visible on the detail photo.\n[r21470506] seems identical except for the absence of sticker.\n\nVariant back cover - [r7874370]\nVariant back cover - [r1764165]\nVariant ref - [r9714738]\n\n\nOn label : Made In France \nOn back cover : Printed in France\n\nSee this release for slightly different labels : [r7874370]",
+ "released": null,
+ "styles": [
+  "Folk Rock",
+  "Country Rock"
+ ],
+ "title": "Comes A Time",
+ "tracklist": [
+  {
+   "duration": "4:42",
+   "position": "A1",
+   "title": "Goin' Back",
+   "type_": "track"
+  },
+  {
+   "duration": "3:04",
+   "position": "A2",
+   "title": "Comes A Time",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 268789,
+     "join": "",
+     "name": "Crazy Horse",
+     "resource_url": "https://api.discogs.com/artists/268789",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Look Out For My Love",
+   "type_": "track"
+  },
+  {
+   "duration": "2:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 268789,
+     "join": "",
+     "name": "Crazy Horse",
+     "resource_url": "https://api.discogs.com/artists/268789",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Lotta Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "position": "A5",
+   "title": "Peace Of Mind",
+   "type_": "track"
+  },
+  {
+   "duration": "3:09",
+   "position": "B1",
+   "title": "Human Highway",
+   "type_": "track"
+  },
+  {
+   "duration": "4:53",
+   "position": "B2",
+   "title": "Already One",
+   "type_": "track"
+  },
+  {
+   "duration": "3:08",
+   "position": "B3",
+   "title": "Field Of Opportunity",
+   "type_": "track"
+  },
+  {
+   "duration": "3:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 249839,
+     "join": "",
+     "name": "Nicolette Larson",
+     "resource_url": "https://api.discogs.com/artists/249839",
+     "role": "Backing Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Motorcycle Mama",
+   "type_": "track"
+  },
+  {
+   "duration": "4:07",
+   "position": "B5",
+   "title": "Four Strong Winds",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/10135528-Neil-Young-Comes-A-Time",
+ "videos": [
+  {
+   "duration": 191,
+   "title": "Motorcycle Mama (2016 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=q_W9MC1w2_4"
+  },
+  {
+   "duration": 186,
+   "title": "Comes a Time (2016 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=qxH_4e7W7hc"
+  },
+  {
+   "duration": 246,
+   "title": "Neil Young - Four Strong Winds",
+   "uri": "https://www.youtube.com/watch?v=WS1uYgUpsC8"
+  },
+  {
+   "duration": 282,
+   "title": "Goin' Back (2016 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=cccsU12U8bU"
+  },
+  {
+   "duration": 139,
+   "title": "HUMAN HIGHWAY (Director's Cut) Trailer | Festival 2014",
+   "uri": "https://www.youtube.com/watch?v=KZWiV9wY_R4"
+  },
+  {
+   "duration": 357,
+   "title": "Neil Young - Comes A Time (Live at Farm Aid 1995)",
+   "uri": "https://www.youtube.com/watch?v=dntzayUvKho"
+  },
+  {
+   "duration": 191,
+   "title": "Neil Young - Human Highway (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=ebu-5lQ2lwU"
+  },
+  {
+   "duration": 246,
+   "title": "Neil Young   Look Out for My Love with Lyrics in Description",
+   "uri": "https://www.youtube.com/watch?v=j4nrHDG8UEI"
+  },
+  {
+   "duration": 250,
+   "title": "Peace of Mind (2016 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=lY-amK8wdhg"
+  },
+  {
+   "duration": 158,
+   "title": "Lotta Love (2016 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=x5mLgLI4814"
+  },
+  {
+   "duration": 294,
+   "title": "Already One (2016 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=d0iyypR8EiA"
+  },
+  {
+   "duration": 189,
+   "title": "Neil Young   Field of Opportunity with Lyrics in Description",
+   "uri": "https://www.youtube.com/watch?v=3iDZCSm4cXQ"
+  }
+ ],
+ "year": 0
+}

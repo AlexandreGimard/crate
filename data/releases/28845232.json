@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8265969,
+   "join": "",
+   "name": "Mad Honey",
+   "resource_url": "https://api.discogs.com/artists/8265969",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 28845232,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/WMs8ao1w1nid8zZvuBujVDK2TuzSqMadavka6AFrmmU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODQ1/MjMyLTE2OTk1MjQ5/OTUtNDM5Ni5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/WMs8ao1w1nid8zZvuBujVDK2TuzSqMadavka6AFrmmU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODQ1/MjMyLTE2OTk1MjQ5/OTUtNDM5Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/9hJLA-5LZ9Nz3MybacGYMJbiRcknmk2yZZmRq7nmNpo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODQ1/MjMyLTE2OTk1MjQ5/OTUtNDM5Ni5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SGP001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1934211,
+   "name": "Space Grapes",
+   "resource_url": "https://api.discogs.com/labels/1934211",
+   "thumbnail_url": "https://i.discogs.com/euUBcUj0v1nqNG-1vYx1ziqqvnXmd4Jwr_brTPk5ss4/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MzQy/MTEtMTY4MzgzMjky/My04NTIyLnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2023-11-00",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Upward Bound",
+ "tracklist": [
+  {
+   "duration": "7:40",
+   "position": "A",
+   "title": "Upward Bound",
+   "type_": "track"
+  },
+  {
+   "duration": "6:35",
+   "position": "B",
+   "title": "Treasure Every Sunset",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/28845232-Mad-Honey-Upward-Bound",
+ "videos": [
+  {
+   "duration": 466,
+   "title": "Mad Honey - Upward Bound",
+   "uri": "https://www.youtube.com/watch?v=PmwNa0Tvtgo"
+  },
+  {
+   "duration": 401,
+   "title": "Mad Honey - Treasure Every Sunset",
+   "uri": "https://www.youtube.com/watch?v=85dxMWG_lJ4"
+  }
+ ],
+ "year": 2023
+}

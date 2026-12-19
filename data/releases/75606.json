@@ -1,0 +1,101 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3470,
+   "join": "",
+   "name": "The Salsoul Orchestra",
+   "resource_url": "https://api.discogs.com/artists/3470",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/tr2GojyKdYNPVxXkmM55Y6g-hVfoER6X1YTGX8cgpMY/rs:fit/g:sm/q:90/h:409/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0NzAt/MTU1Mjk5MzczMC0y/NjQ1LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Pitman Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 75606,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/y7EQfFLNnavOm_c8ppYKRbf_muf4AIit9oL7LSevH-c/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NjA2/LTE1MzQ5MDg4NDUt/NTQ3MC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/y7EQfFLNnavOm_c8ppYKRbf_muf4AIit9oL7LSevH-c/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NjA2/LTE1MzQ5MDg4NDUt/NTQ3MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/4pKv3-CL7PMIcS3-Gr2wsOp7ScpZ2swEoTd727exi58/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NjA2/LTE1MzQ5MDg4NDUt/NTQ3MC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "12D-2011",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 751,
+   "name": "Salsoul Records",
+   "resource_url": "https://api.discogs.com/labels/751",
+   "thumbnail_url": "https://i.discogs.com/LXIbRCtMsT-z69KTlwBUzmGrJnR_ps9vbXglZTVC_sc/rs:fit/g:sm/q:90/h:210/w:346/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1MS0x/NjQ2MjM1MTc2LTcz/NTIuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Disco Blending By Walter Gibbons\n℗ 1976 Salsoul Record Corp.\nSide B- Warning: This song could blow your speakers. Play at your own risk.\n\nTimes shown on the label are not correct:\nSide A shows 5:49, runtime is actually 5:23.\nSide B shows 7:44, runtime is actually 6:00, with an additional 0:46 sound effect, so 6:46 total.",
+ "released": "1976",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Nice 'N' Naasty",
+ "tracklist": [
+  {
+   "duration": "5:23",
+   "position": "A",
+   "title": "Nice 'N' Naasty",
+   "type_": "track"
+  },
+  {
+   "duration": "6:46",
+   "position": "B",
+   "title": "Salsoul 3001",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/75606-The-Salsoul-Orchestra-Nice-N-Naasty",
+ "videos": [
+  {
+   "duration": 323,
+   "title": "The Salsoul Orchestra - \"Nice 'N' Naasty\" (A Walter Gibbons 12'' Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=n0s8V50AYog"
+  },
+  {
+   "duration": 223,
+   "title": "SALSOUL ORCHESTRA - Nightcrawler",
+   "uri": "https://www.youtube.com/watch?v=RGB7Oestbh4"
+  },
+  {
+   "duration": 292,
+   "title": "The Salsoul Orchestra - Salsoul 3001 .",
+   "uri": "https://www.youtube.com/watch?v=Q_0ykuVxU5E"
+  },
+  {
+   "duration": 228,
+   "title": "The Salsoul Orchestra - Nightcrawler (1976 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=2DYEArH9sTE"
+  },
+  {
+   "duration": 226,
+   "title": "Nice 'N' Naasty",
+   "uri": "https://www.youtube.com/watch?v=qzihBkzKGAc"
+  }
+ ],
+ "year": 1976
+}

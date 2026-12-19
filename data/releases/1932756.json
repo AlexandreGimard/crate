@@ -1,0 +1,79 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 16794,
+   "join": "",
+   "name": "Sylvester",
+   "resource_url": "https://api.discogs.com/artists/16794",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/tuOBESVuw1XAO5P-rD4wz8WmDqs55jzWbQBdUco6guw/rs:fit/g:sm/q:90/h:486/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2Nzk0/LTE1OTgyMTUxODct/ODc3Mi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Maxi-Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1932756,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/0rARdZSImgSbBxRgz-uvEi2yDvooZP-ASXjF-UWsTSA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzI3/NTYtMTM2MzE4NTky/My0zMTQ0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/0rARdZSImgSbBxRgz-uvEi2yDvooZP-ASXjF-UWsTSA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzI3/NTYtMTM2MzE4NTky/My0zMTQ0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/TIiasxAARI0MfmG0knAedQE6W5c30cRdyBaHS7Q6KtI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzI3/NTYtMTM2MzE4NTky/My0zMTQ0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "817 355-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "SACEM",
+ "released": "1983",
+ "styles": [
+  "Hi NRG"
+ ],
+ "title": "Trouble In Paradise",
+ "tracklist": [
+  {
+   "duration": "6:33",
+   "position": "A",
+   "title": "Trouble In Paradise",
+   "type_": "track"
+  },
+  {
+   "duration": "3:43",
+   "position": "B",
+   "title": "Too Late",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1932756-Sylvester-Trouble-In-Paradise",
+ "videos": [
+  {
+   "duration": 394,
+   "title": "Sylvester - Trouble In Paradise",
+   "uri": "https://www.youtube.com/watch?v=OMJGcctRTJI"
+  }
+ ],
+ "year": 1983
+}

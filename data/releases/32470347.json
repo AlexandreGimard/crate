@@ -1,0 +1,119 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 5714959,
+   "join": "",
+   "name": "Tiago Caetano",
+   "resource_url": "https://api.discogs.com/artists/5714959",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Latin"
+ ],
+ "id": 32470347,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/-geqRgBLYKEKs385nCSD0nDEAp1LVyB0W_6AA3QNfUw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDcw/MzQ3LTE3MzMyOTYw/NzQtNTgyOS5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/-geqRgBLYKEKs385nCSD0nDEAp1LVyB0W_6AA3QNfUw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDcw/MzQ3LTE3MzMyOTYw/NzQtNTgyOS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/SMX4jTdtqu6tkHBxBMxp6gP4K3LWdg26sHxPaTzOHf0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDcw/MzQ3LTE3MzMyOTYw/NzQtNTgyOS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "YO164LP",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1408157,
+   "name": "Yotanka Records",
+   "resource_url": "https://api.discogs.com/labels/1408157",
+   "thumbnail_url": "https://i.discogs.com/n4uyUvkfcOZzVl6Zauuw1g54bu1hF-6SauZ4TXrpNdY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0MDgx/NTctMTY4NDkxODc3/NC02OTE2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2024-11-15",
+ "styles": [
+  "MPB"
+ ],
+ "title": "Eco da Baía",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Flor do Pati",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "So Quero Viver",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Constelaçao",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Na Poesia",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Na Casa da Verusca",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Salvo",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Percepçao",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "No Auge",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "A Brisa",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/32470347-Tiago-Caetano-Eco-da-Baía",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Tiago Caetano  -  Eco da Baía (Full Album)",
+   "uri": "https://www.youtube.com/watch?v=KHOzho2r0Bs"
+  }
+ ],
+ "year": 2024
+}

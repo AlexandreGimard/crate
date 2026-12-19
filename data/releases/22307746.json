@@ -1,0 +1,89 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6242732,
+   "join": "",
+   "name": "Mestizo Beat",
+   "resource_url": "https://api.discogs.com/artists/6242732",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/71dokMvcWrpw3ap1CrNEN_RdbApQs7paSSnN6uMqhtc/rs:fit/g:sm/q:90/h:428/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYyNDI3/MzItMTYzNjY2ODg0/MC03NTEwLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "USA & Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Latin",
+  "Funk / Soul"
+ ],
+ "id": 22307746,
+ "images": [
+  {
+   "height": 400,
+   "resource_url": "https://i.discogs.com/oo7uyEixpgd_5eN_XnJ96Y53RJoMCdy4LSstPQPWsC4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzA3/NzQ2LTE2NTIxMTkw/NTItODQyNy5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/oo7uyEixpgd_5eN_XnJ96Y53RJoMCdy4LSstPQPWsC4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzA3/NzQ2LTE2NTIxMTkw/NTItODQyNy5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/5c2uM9IcGlQ2sfLXNh1FEGRW8RLb-kBcOHaw6V2QkaE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzA3/NzQ2LTE2NTIxMTkw/NTItODQyNy5qcGVn.jpeg",
+   "width": 400
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ATS-03",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2328640,
+   "name": "All-Town Sound",
+   "resource_url": "https://api.discogs.com/labels/2328640",
+   "thumbnail_url": "https://i.discogs.com/X5fiuoFdNmwddtjDCIafZy_77v_VSHQlMoZezoHN8Vk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMjg2/NDAtMTY2NjY2ODkw/OC0xOTExLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Two versions exist, a black vinyl version (this) and a butterscotch vinyl edition limited to 500 copies",
+ "released": "2022-03-11",
+ "styles": [],
+ "title": "Poppin' Off",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Poppin' Off",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "City Of The Body Bag",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/22307746-Mestizo-Beat-Poppin-Off",
+ "videos": [
+  {
+   "duration": 153,
+   "title": "Mestizo Beat - \"Poppin' Off\"",
+   "uri": "https://www.youtube.com/watch?v=30XaMyRWTZ4"
+  },
+  {
+   "duration": 152,
+   "title": "Poppin' Off",
+   "uri": "https://www.youtube.com/watch?v=xQT9GSjzs88"
+  },
+  {
+   "duration": 230,
+   "title": "City Of The Body Bag",
+   "uri": "https://www.youtube.com/watch?v=ZqK6NV_I274"
+  }
+ ],
+ "year": 2022
+}

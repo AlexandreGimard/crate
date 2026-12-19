@@ -1,0 +1,174 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 258557,
+   "join": "",
+   "name": "Little Feat",
+   "resource_url": "https://api.discogs.com/artists/258557",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/94wzGNKl77moQixA0UEVWvYYgewfMh9PRJaEI6-cq7o/rs:fit/g:sm/q:90/h:561/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1ODU1/Ny0xNTI2ODM0NTM1/LTUyMDYuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1701642,
+ "images": [
+  {
+   "height": 280,
+   "resource_url": "https://i.discogs.com/yGtlrvruKR41NTbd4ZJ8VLeAw_MhSXXR4_YUP6eqNdA/rs:fit/g:sm/q:90/h:280/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDE2/NDItMTMwMTQ5NTcy/Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/yGtlrvruKR41NTbd4ZJ8VLeAw_MhSXXR4_YUP6eqNdA/rs:fit/g:sm/q:90/h:280/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDE2/NDItMTMwMTQ5NTcy/Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/PxMeLY_RKIs3Jz58121FjBZGAiFduKqRjvHMLmoELJ0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDE2/NDItMTMwMTQ5NTcy/Ni5qcGVn.jpeg",
+   "width": 280
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WB 56 030",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  },
+  {
+   "catno": "BS 2784",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Originally released in 1974.\n\nThis version has the coloured Burbank palm trees label AND a label code. The WB shield on top has \"Records\" crossing.\nThe title of track B1 is spelled on the label as \"Feets Don't Fail Me Now\"\n\nThis version came in a die-cut promo inner sleeve with a green \"wea\" logo. This inner sleeve promotes amongst others Fleetwood Mac's \"Rumours\" and Elvis Costello's \"This Years Model\", so most probably this is a reissue from 1978. Rereleases from 1979 onwards had the tan WB label.\n\nRunouts are etched, except “Manufactured in Germany” is stamped.\nScratched Information in Matrix/Runouts:  \nSide 1: A (hard to find) 2\nSide 2: B (hard to find) X5 (can be read as XS as well)\n“A” and “B” are scratched directly onto the text “Manufactured in Germany”\n\n[rear sleeve]\ntop right:\nWB 56 030\n(BS 2784)\nⓏ\n\nbottom right:\nLC 0392\n\nAs on quite many other versions, this has also an incorrect track listing on the rear sleeve.\n- \"Skin It Back\" is listed as B3 (actually A3)\n- \"Long Distance Love\" and \"Front Page News\" are shown as A3 & A4 (they do not appear on the album)\n- \"Down The Road\" and \"Spanish Moon\" are not listed at all.\n- \"The Fan\" is listed under original title \"Wait Till The Shit Hits The Fan\"\n\nAll the songs on the vinyl are mentioned correctly on the labels.",
+ "released": "1978",
+ "styles": [
+  "Blues Rock",
+  "Southern Rock",
+  "Classic Rock"
+ ],
+ "title": "Feats Don't Fail Me Now",
+ "tracklist": [
+  {
+   "duration": "2:57",
+   "position": "A1",
+   "title": "Rock And Roll Doctor",
+   "type_": "track"
+  },
+  {
+   "duration": "3:26",
+   "position": "A2",
+   "title": "Oh Atlanta",
+   "type_": "track"
+  },
+  {
+   "duration": "4:11",
+   "position": "A3",
+   "title": "Skin It Back",
+   "type_": "track"
+  },
+  {
+   "duration": "3:46",
+   "position": "A4",
+   "title": "Down The Road",
+   "type_": "track"
+  },
+  {
+   "duration": "3:01",
+   "position": "A5",
+   "title": "Spanish Moon",
+   "type_": "track"
+  },
+  {
+   "duration": "2:27",
+   "position": "B1",
+   "title": "Feets Don't Fail Me Now",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "position": "B2",
+   "title": "The Fan",
+   "type_": "track"
+  },
+  {
+   "duration": "10:00",
+   "position": "",
+   "title": "Medley",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "position": "B3a",
+   "title": "Cold Cold Cold",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3b",
+   "title": "Tripe Face Boogie",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1701642-Little-Feat-Feats-Dont-Fail-Me-Now",
+ "videos": [
+  {
+   "duration": 179,
+   "title": "Rock and Roll Doctor",
+   "uri": "https://www.youtube.com/watch?v=z3LNhZ7msI4"
+  },
+  {
+   "duration": 210,
+   "title": "Oh, Atlanta",
+   "uri": "https://www.youtube.com/watch?v=lZjDqdCmjqo"
+  },
+  {
+   "duration": 253,
+   "title": "Skin It Back",
+   "uri": "https://www.youtube.com/watch?v=LarsNu_s2KU"
+  },
+  {
+   "duration": 226,
+   "title": "Down the Road",
+   "uri": "https://www.youtube.com/watch?v=TBM8WE-DT1Q"
+  },
+  {
+   "duration": 187,
+   "title": "Spanish Moon",
+   "uri": "https://www.youtube.com/watch?v=o6ljNi7RRmE"
+  },
+  {
+   "duration": 148,
+   "title": "Feats Don't Fail Me Now",
+   "uri": "https://www.youtube.com/watch?v=hzjkE7Ky8Oc"
+  },
+  {
+   "duration": 270,
+   "title": "The Fan",
+   "uri": "https://www.youtube.com/watch?v=mw9l_ztwT3E"
+  },
+  {
+   "duration": 600,
+   "title": "Medley: Cold, Cold, Cold / Tripe Face Boogie",
+   "uri": "https://www.youtube.com/watch?v=pzicv2cmwac"
+  }
+ ],
+ "year": 1978
+}

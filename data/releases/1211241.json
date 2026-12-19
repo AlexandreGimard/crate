@@ -1,0 +1,227 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 166213,
+   "join": "",
+   "name": "Midi, Maxi & Efti",
+   "resource_url": "https://api.discogs.com/artists/166213",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zNmQoCcRva9oQwGBLS_tKGeKG37CBDMvpjAnXIRqHAU/rs:fit/g:sm/q:90/h:485/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2NjIx/My0xMzY1NDQxNDQy/LTk0NDIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Reggae"
+ ],
+ "id": 1211241,
+ "images": [
+  {
+   "height": 591,
+   "resource_url": "https://i.discogs.com/WKYu4p0XZiY31rWtDKysE7XRcbHvgIEHeJ-IYAW8mys/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTEy/NDEtMTQ0OTUxMjky/Ny05MDc4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/WKYu4p0XZiY31rWtDKysE7XRcbHvgIEHeJ-IYAW8mys/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTEy/NDEtMTQ0OTUxMjky/Ny05MDc4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/LZrEg4I5bItAgitjrx7SjyqIAVNyxc05-CRoL2X4LfQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTEy/NDEtMTQ0OTUxMjky/Ny05MDc4LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "1NTI 589",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 38584,
+   "name": "NTI Music",
+   "resource_url": "https://api.discogs.com/labels/38584",
+   "thumbnail_url": "https://i.discogs.com/aFi1C3U2QC2FMFQne5rlxi4cJU_VhtvC_QW_PnscSuA/rs:fit/g:sm/q:90/h:124/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4NTg0/LTEzOTEzNzYwNTUt/Nzg3Mi5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1991",
+ "styles": [
+  "Reggae",
+  "Dub"
+ ],
+ "title": "Bad Bad Boys",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Bad Bad Boys",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Bad Bad Boys (Dub Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Bad Bad Boys (Radio Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1211241-Midi-Maxi-Efti-Bad-Bad-Boys",
+ "videos": [
+  {
+   "duration": 207,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=5F3iy07CLqc"
+  },
+  {
+   "duration": 215,
+   "title": "Midi Maxi & Efti   Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=cLpf9XWLH3s"
+  },
+  {
+   "duration": 400,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys (mischief mix)",
+   "uri": "https://www.youtube.com/watch?v=f3_hYgif2lU"
+  },
+  {
+   "duration": 214,
+   "title": "Midi, Maxi And Efti    Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=ZPxJbp_KmBI"
+  },
+  {
+   "duration": 212,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys (bonus beats)",
+   "uri": "https://www.youtube.com/watch?v=cL_I06ECNGM"
+  },
+  {
+   "duration": 205,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys (HD, 1080p, 16:9)",
+   "uri": "https://www.youtube.com/watch?v=EmNk8WUXjSc"
+  },
+  {
+   "duration": 351,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys (Alex's Ext. Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=NtDlRMrE1KA"
+  },
+  {
+   "duration": 207,
+   "title": "Midi, Maxi & Efti - Ragga Steady",
+   "uri": "https://www.youtube.com/watch?v=FNHlgdrrxrM"
+  },
+  {
+   "duration": 205,
+   "title": "Midi Maxi & Efti  -  Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=589MudLqkZI"
+  },
+  {
+   "duration": 253,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys (Alex's Dub)",
+   "uri": "https://www.youtube.com/watch?v=IVepKl7a_YI"
+  },
+  {
+   "duration": 340,
+   "title": "Midi Maxi & Efty - Bad Bad Boys (Ext. Club Version) (1991)",
+   "uri": "https://www.youtube.com/watch?v=vMcfcQRsL04"
+  },
+  {
+   "duration": 343,
+   "title": "Bad Bad Boys (Extended Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=hrUNZ52ikpY"
+  },
+  {
+   "duration": 216,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys (с переводом)",
+   "uri": "https://www.youtube.com/watch?v=QbfbOb6MdvE"
+  },
+  {
+   "duration": 204,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=La658gJfC2I"
+  },
+  {
+   "duration": 438,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys (Shadowzone Dub)",
+   "uri": "https://www.youtube.com/watch?v=ab0jEdgGSlo"
+  },
+  {
+   "duration": 214,
+   "title": "Midi, Maxi And Efti - Bad Bad Boys - Tradução",
+   "uri": "https://www.youtube.com/watch?v=nhrgd2LYakw"
+  },
+  {
+   "duration": 207,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=MUPLumegUW4"
+  },
+  {
+   "duration": 180,
+   "title": "𝐌𝐢𝐝𝐢, 𝐌𝐚𝐱𝐢 & 𝐄𝐟𝐭𝐢 - 𝐁𝐚𝐝 𝐁𝐚𝐝 𝐁𝐨𝐲𝐬 (𝐑𝐞𝐦𝐢𝐱)",
+   "uri": "https://www.youtube.com/watch?v=AwuFsqdwotw"
+  },
+  {
+   "duration": 210,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=LaNlGEoZtxo"
+  },
+  {
+   "duration": 215,
+   "title": "Midi Maxi & Efti - Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=hjR50MLpEDw"
+  },
+  {
+   "duration": 207,
+   "title": "￼Midi, Maxi & Efti - Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=nPhFeM_h8wo"
+  },
+  {
+   "duration": 205,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=j4FqVAds98M"
+  },
+  {
+   "duration": 207,
+   "title": "Midi, Maxi & Efti * Bad Bad Boys * 8K UHD",
+   "uri": "https://www.youtube.com/watch?v=mR7-ivpRULw"
+  },
+  {
+   "duration": 205,
+   "title": "Midi, Maxi & Efti - Bad bad boys",
+   "uri": "https://www.youtube.com/watch?v=cxVmfGjgEC0"
+  },
+  {
+   "duration": 203,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys (MTV Europe 1991) HQ Sound",
+   "uri": "https://www.youtube.com/watch?v=4C4W5er9IyE"
+  },
+  {
+   "duration": 205,
+   "title": "Midi, Maxi & Efti - Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=WJaoNVHCgLc"
+  },
+  {
+   "duration": 205,
+   "title": "Midi, Maxi & Efti   Bad Bad Boys HD, 1080p, 16 9",
+   "uri": "https://www.youtube.com/watch?v=ge3xoWfK2rA"
+  },
+  {
+   "duration": 205,
+   "title": "Midi, Maxi & Efti – Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=E2VVVs5tGJI"
+  },
+  {
+   "duration": 205,
+   "title": "04 Midi Maxi Ft  Efti   Bad Bad Boys",
+   "uri": "https://www.youtube.com/watch?v=7zew5Gb7tnw"
+  }
+ ],
+ "year": 1991
+}

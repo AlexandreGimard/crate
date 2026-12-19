@@ -1,0 +1,78 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 696,
+   "join": "",
+   "name": "Glenn Underground",
+   "resource_url": "https://api.discogs.com/artists/696",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Zma6kl0t5JbMF2WygflCYeYsxSdn1DZUGNxZrBEPX9g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY5Ni0x/NDgxNDExMzQzLTg2/MDIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single Sided",
+    "Limited Edition",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Yellow "
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 8376645,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/cgMrA65vlaU6zsXJ0_pWPiZPyFG_PN40cVIakrjEo8k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNzY2/NDUtMTQ2MDgzNzAw/My03NDg5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/cgMrA65vlaU6zsXJ0_pWPiZPyFG_PN40cVIakrjEo8k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNzY2/NDUtMTQ2MDgzNzAw/My03NDg5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/7OQoUyl_cftHX_HeCBPVjUEjgZ4DNRbDZNlacJYmE-Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNzY2/NDUtMTQ2MDgzNzAw/My03NDg5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SJU12R20",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 219840,
+   "name": "Strictly Jaz Unit Muzic",
+   "resource_url": "https://api.discogs.com/labels/219840",
+   "thumbnail_url": "https://i.discogs.com/XvCJmibSTIQbI_SZ3e-TK2qj34vSrUDowVHt1Z-ugAA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxOTg0/MC0xNTkxMDEyNDcz/LTMwMDkuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Originally released on [m9053].\n\nThis mix is slower and longer than the version released on [l=Relief Records].",
+ "released": "2016-04-00",
+ "styles": [
+  "House",
+  "Techno"
+ ],
+ "title": "Cloud Burst",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Cloud Burst",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8376645-Glenn-Underground-Cloud-Burst",
+ "videos": [
+  {
+   "duration": 422,
+   "title": "Glenn Underground / Boo Williams - Cloud Burst",
+   "uri": "https://www.youtube.com/watch?v=-zgZgS3__Vs"
+  }
+ ],
+ "year": 2016
+}

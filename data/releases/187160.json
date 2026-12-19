@@ -1,0 +1,125 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 82844,
+   "join": "",
+   "name": "Ottawan",
+   "resource_url": "https://api.discogs.com/artists/82844",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/BACUSQju5huDYuhtY2aUNaOBX7Meeuu_2DBkxBx5V_g/rs:fit/g:sm/q:90/h:195/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgyODQ0/LTExNzI2NzExOTQu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 187160,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/qdk-HeeSM38NxtcNbsImEodtc8BSAYz16cq1rdqsywk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzE2/MC0xMTgyNTM1MTc3/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/qdk-HeeSM38NxtcNbsImEodtc8BSAYz16cq1rdqsywk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzE2/MC0xMTgyNTM1MTc3/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/qgrYM8aK6wpgGNNMEQvvqebaJl9P9_IqYIUjBEVyc10/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzE2/MC0xMTgyNTM1MTc3/LmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "49.528",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 28549,
+   "name": "Carrere",
+   "resource_url": "https://api.discogs.com/labels/28549",
+   "thumbnail_url": "https://i.discogs.com/qa_9UGaW-WCLI935KwVci6Bmdsmobb7-qqmHopG-jmc/rs:fit/g:sm/q:90/h:138/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTQ5/LTEyMzEwNzI5Mjcu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "On centre labels:\n℗ 1979 Carrere\nDistribution Carrere\nEd Zagora/Bleu Blanc Rouge\nProd. pour Zagora\n\nThis Release Is Printed by: France Imprimerie Sorel, only \"Version Anglaise\" on B side.\nSame Release, But Printed By [url=http://www.discogs.com/Ottawan-DISCO/release/1437030]\"A.R.E.A.C.E.M.\"[/url]",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "D.I.S.C.O.",
+ "tracklist": [
+  {
+   "duration": "3:33",
+   "position": "A",
+   "title": "D.I.S.C.O.",
+   "type_": "track"
+  },
+  {
+   "duration": "3:39",
+   "position": "B",
+   "title": "D.I.S.C.O. (Version Anglaise)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/187160-Ottawan-DISCO",
+ "videos": [
+  {
+   "duration": 428,
+   "title": "Ottawan ‎– D.I.S.C.O.(Version Anglaise) 1979",
+   "uri": "https://www.youtube.com/watch?v=ZKKYlOlLaoM"
+  },
+  {
+   "duration": 220,
+   "title": "OTTAWAN - D.I.S.C.O. (1980) OFFICIAL VIDEO",
+   "uri": "https://www.youtube.com/watch?v=0wMe8sqOoIA"
+  },
+  {
+   "duration": 216,
+   "title": "Ottawan \"D.I.S.C.O\" | Archive INA",
+   "uri": "https://www.youtube.com/watch?v=al1_vsd84lQ"
+  },
+  {
+   "duration": 226,
+   "title": "Ottawan - D.I.S.C.O - Tros Top50 • TopPop",
+   "uri": "https://www.youtube.com/watch?v=6TMR98j_Gkg"
+  },
+  {
+   "duration": 214,
+   "title": "Ottawan - D.I.S.C.O (1979)",
+   "uri": "https://www.youtube.com/watch?v=jzWlz-LLSOA"
+  },
+  {
+   "duration": 202,
+   "title": "Ottawan - T'es O.K. (1980)",
+   "uri": "https://www.youtube.com/watch?v=RmzwW-2lY8g"
+  },
+  {
+   "duration": 303,
+   "title": "D.I.S.C.O. (Version française)",
+   "uri": "https://www.youtube.com/watch?v=jN290u5xYGs"
+  },
+  {
+   "duration": 302,
+   "title": "D.I.S.C.O.",
+   "uri": "https://www.youtube.com/watch?v=s4bKHTVqoE0"
+  },
+  {
+   "duration": 366,
+   "title": "Ottawan - D.I.S.C.O. (angl)",
+   "uri": "https://www.youtube.com/watch?v=jieO-nYZUPM"
+  },
+  {
+   "duration": 299,
+   "title": "Ottawan - D.I.S.C.O (french)",
+   "uri": "https://www.youtube.com/watch?v=CwKpUzIluRo"
+  }
+ ],
+ "year": 1979
+}

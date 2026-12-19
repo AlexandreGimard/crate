@@ -1,0 +1,159 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 71785,
+   "join": "",
+   "name": "Cashmere (2)",
+   "resource_url": "https://api.discogs.com/artists/71785",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/JGmoci-6Uh6M1Z22dXAmvzcM1Iur3IVvTMmrstd05Hw/rs:fit/g:sm/q:90/h:198/w:359/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcxNzg1/LTExMjQ5ODAyNzgu/anBn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Promo",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 8358330,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/rm2txe6aFWfUwQ8bykL5DjoDxglM8B8ugY2sCowwsLU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTgz/MzAtMTY5MTY2MDAz/MC00NDA4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/rm2txe6aFWfUwQ8bykL5DjoDxglM8B8ugY2sCowwsLU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTgz/MzAtMTY5MTY2MDAz/MC00NDA4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/l76cqRMHU_0FB-AIFEk8e452_As9_P_qu3eLk3OHsQE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTgz/MzAtMTY5MTY2MDAz/MC00NDA4LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PWR-2009",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5013,
+   "name": "Philly World Records",
+   "resource_url": "https://api.discogs.com/labels/5013",
+   "thumbnail_url": "https://i.discogs.com/o_2v-a8y26cga5JW09uxLJ8PaRgjImJo9bguMF5x5AQ/rs:fit/g:sm/q:90/h:288/w:307/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUwMTMt/MTYzNzY2MDE0Ny05/MTUzLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Recorded & Mixed for Greater Sound Reproduction\r\nat Alpha Intl. Recording Studios, Inc.\r\nMfg by Philly World Records, Inc",
+ "released": "1983",
+ "styles": [
+  "Disco",
+  "Boogie",
+  "Funk"
+ ],
+ "title": "Do It Anyway You Wanna",
+ "tracklist": [
+  {
+   "duration": "5:57",
+   "position": "A",
+   "title": "Do It Anyway You Wanna",
+   "type_": "track"
+  },
+  {
+   "duration": "5:38",
+   "position": "B",
+   "title": "Do It Anyway You Wanna (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8358330-Cashmere-2-Do-It-Anyway-You-Wanna",
+ "videos": [
+  {
+   "duration": 359,
+   "title": "Cashmere   Do It Anyway You Wanna",
+   "uri": "https://www.youtube.com/watch?v=goBSpgAUd3I"
+  },
+  {
+   "duration": 234,
+   "title": "Do It Anyway You Wanna",
+   "uri": "https://www.youtube.com/watch?v=peu16q2YS2U"
+  },
+  {
+   "duration": 351,
+   "title": "Cashmere - Do It Anyway You Wanna (12\" Funk 1982)",
+   "uri": "https://www.youtube.com/watch?v=owSBCYLtpVs"
+  },
+  {
+   "duration": 346,
+   "title": "Cashmere - Do It Anyway You Wanna (Instrumental) (1982)",
+   "uri": "https://www.youtube.com/watch?v=JrVM-20xImg"
+  },
+  {
+   "duration": 359,
+   "title": "Cashmere    Do It Anyway You Wanna",
+   "uri": "https://www.youtube.com/watch?v=dvi1Y1hm-v0"
+  },
+  {
+   "duration": 345,
+   "title": "Cashmere - Do It Anyway You Wanna",
+   "uri": "https://www.youtube.com/watch?v=G5CCOD6RX0M"
+  },
+  {
+   "duration": 335,
+   "title": "Cashmere - Do It Anyway You Wanna (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=iqQnGE8WZyU"
+  },
+  {
+   "duration": 326,
+   "title": "Cashmere - Do It Anyway You Wanna (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=QMk2PIL6ft8"
+  },
+  {
+   "duration": 352,
+   "title": "Cashmere - Do It Anyway You Wanna",
+   "uri": "https://www.youtube.com/watch?v=qWKfF9YCioc"
+  },
+  {
+   "duration": 226,
+   "title": "Cashmere - Do It Anyway You Wanna",
+   "uri": "https://www.youtube.com/watch?v=IEGmI7A5hcc"
+  },
+  {
+   "duration": 358,
+   "title": "Cashmere - Do It Anyway You Wanna",
+   "uri": "https://www.youtube.com/watch?v=MNle39UqkUo"
+  },
+  {
+   "duration": 243,
+   "title": "Cashmere - Do It Anyway You Wanna (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=RWJC2i9ThD0"
+  },
+  {
+   "duration": 359,
+   "title": "Cashmere - Do It Anyway You Wanna",
+   "uri": "https://www.youtube.com/watch?v=yMNxZjLldw4"
+  },
+  {
+   "duration": 355,
+   "title": "Cashmere - Do It Anyway You Wanna (1983)",
+   "uri": "https://www.youtube.com/watch?v=omIm3FWFNac"
+  },
+  {
+   "duration": 359,
+   "title": "Cashmere - Do It Anyway You Wanna",
+   "uri": "https://www.youtube.com/watch?v=Pi3XVAkq3UQ"
+  },
+  {
+   "duration": 407,
+   "title": "Cashmere-Do It Any Way You Wanna (P Skillz Remix)",
+   "uri": "https://www.youtube.com/watch?v=qYRCqQPCGoA"
+  }
+ ],
+ "year": 1983
+}

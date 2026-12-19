@@ -1,0 +1,103 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 33533,
+   "join": "",
+   "name": "Shanice",
+   "resource_url": "https://api.discogs.com/artists/33533",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/A_lXEKantxjdCHfGj_d9ay5oIvz03O2rcTQVNd2dJ8s/rs:fit/g:sm/q:90/h:600/w:434/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzNTMz/LTE2NjQwNzQxOTQt/Mzk3Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Hip Hop",
+  "Pop"
+ ],
+ "id": 5590853,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/RuD-cEauQe_6fHvf5L2eyrjoP6AL4CQgVsW6Iel53kc/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1OTA4/NTMtMTM5NzQyMTQ4/NC03ODE3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/RuD-cEauQe_6fHvf5L2eyrjoP6AL4CQgVsW6Iel53kc/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1OTA4/NTMtMTM5NzQyMTQ4/NC03ODE3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/dzsgQ2CUt3XY0cYLocbFbHWUtHuvuGOyGpTPmSPtC4k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1OTA4/NTMtMTM5NzQyMTQ4/NC03ODE3LmpwZWc.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "860 002-7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": "Extrait de l'album \"Inner Child\" [url=https://www.discogs.com/it/Shanice-Inner-Child/release/2189881]530 008-1[/url]\n\nSide A: ℗ 1992 Motown Record Company LP\nSide B: ℗ 1991 Motown Record Company LP",
+ "released": "1992",
+ "styles": [
+  "RnB/Swing",
+  "Vocal"
+ ],
+ "title": "I Love Your Smile (Driza Bone Remix)",
+ "tracklist": [
+  {
+   "duration": "3:50",
+   "extraartists": [
+    {
+     "anv": "Driza Bone",
+     "id": 32336,
+     "join": "",
+     "name": "Drizabone",
+     "resource_url": "https://api.discogs.com/artists/32336",
+     "role": "Remix, Producer [Additional]",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "I Love Your Smile (Driza Bone Single Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:46",
+   "position": "B",
+   "title": "I Love Your Smile (Original Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5590853-Shanice-I-Love-Your-Smile-Driza-Bone-Remix",
+ "videos": [
+  {
+   "duration": 229,
+   "title": "Shanice - I Love Your Smile",
+   "uri": "https://www.youtube.com/watch?v=ysYyCElzB0A"
+  },
+  {
+   "duration": 258,
+   "title": "I Love Your Smile",
+   "uri": "https://www.youtube.com/watch?v=zokhyLQloBI"
+  },
+  {
+   "duration": 257,
+   "title": "I Love Your Smile (Driza Bone Single Remix)",
+   "uri": "https://www.youtube.com/watch?v=ngcYmBcg9p8"
+  }
+ ],
+ "year": 1992
+}

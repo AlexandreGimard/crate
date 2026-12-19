@@ -1,0 +1,106 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 16384582,
+   "join": "",
+   "name": "Andy Perfetti",
+   "resource_url": "https://api.discogs.com/artists/16384582",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 34519756,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/pWuva-KOdgDtDlTTpHSBK2D4nuIsuUuVufzDszwD-gE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTE5/NzU2LTE3ODk0NDEz/NTgtNTE0Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/pWuva-KOdgDtDlTTpHSBK2D4nuIsuUuVufzDszwD-gE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTE5/NzU2LTE3ODk0NDEz/NTgtNTE0Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/VAD6Gbpspzp5g7SSvb2UZ5yAyO8cWDIFo5y00ISXTdw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTE5/NzU2LTE3ODk0NDEz/NTgtNTE0Ni5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "HS002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4118991,
+   "name": "Hot Street Records",
+   "resource_url": "https://api.discogs.com/labels/4118991"
+  }
+ ],
+ "notes": null,
+ "released": "2025",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Track EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Track One",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Track Two",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Track Three",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Track Four",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/34519756-Andy-Perfetti-Track-EP",
+ "videos": [
+  {
+   "duration": 306,
+   "title": "Andy Perfetti - Track Four",
+   "uri": "https://www.youtube.com/watch?v=0T9uonPkd0Y"
+  },
+  {
+   "duration": 275,
+   "title": "Andy Perfetti - Track Two",
+   "uri": "https://www.youtube.com/watch?v=4pKshfi_ORo"
+  },
+  {
+   "duration": 284,
+   "title": "Andy Perfetti - Track One",
+   "uri": "https://www.youtube.com/watch?v=uUEH697i-lM"
+  },
+  {
+   "duration": 266,
+   "title": "Andy Perfetti - Track Three",
+   "uri": "https://www.youtube.com/watch?v=gajjQ8AD0-w"
+  }
+ ],
+ "year": 2025
+}

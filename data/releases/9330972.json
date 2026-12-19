@@ -1,0 +1,145 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 124,
+   "join": "",
+   "name": "Seven Grand Housing Authority",
+   "resource_url": "https://api.discogs.com/artists/124",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/XFffmsssJMDRPcXGZrcsP_nDXQrqjfrrrbLST0QSlrk/rs:fit/g:sm/q:90/h:398/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNC0x/NTE1OTAzNjA1LTE1/MTQuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 9330972,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/dQ2JRT5pAeiEdFwVDm9sInkcUFz-IZRTo6tkTE0w7Tw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzA5/NzItMTQ3ODcyMDAx/OS02OTg2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/dQ2JRT5pAeiEdFwVDm9sInkcUFz-IZRTo6tkTE0w7Tw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzA5/NzItMTQ3ODcyMDAx/OS02OTg2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/DKHDWVmKxP5jrHbZy8RYAqn9ehvKZgq-lCn-CHwipfo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzA5/NzItMTQ3ODcyMDAx/OS02OTg2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "INT-521",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 788,
+   "name": "Intangible Records & Soundworks",
+   "resource_url": "https://api.discogs.com/labels/788",
+   "thumbnail_url": "https://i.discogs.com/Q9sc75PcoWgcjDtkSRuZFxNwNSKc4x3OhzF-_vYAHFs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc4OC0x/NzY5MDE4MzM1LTE3/MzQuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Special thanks 2 God the Creator, my wife Tanya, my daughter Tatiana, my mother, father an brother, the entire Seven Grand Crew, Intellinet, Submerge, 7th City, Record Time, Medlodies & Memories, The Parish, Kenny Dixon Jr, Rick Wilhite, Bruce Baily & Co, WJLB, WCHB, Ken Collier and the city of Detroit.\n\nThis one's 4 U to JACK2!",
+ "released": "2016-11-00",
+ "styles": [
+  "House",
+  "Garage House"
+ ],
+ "title": "I Can't Wait",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "I Can't Wait (Original Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "I Can't Wait (Instrumental Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "TP",
+     "id": 119,
+     "join": "",
+     "name": "Terrence Parker",
+     "resource_url": "https://api.discogs.com/artists/119",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Love's Got Me High (Special TP 96 Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Seven Grand",
+     "id": 124,
+     "join": "",
+     "name": "Seven Grand Housing Authority",
+     "resource_url": "https://api.discogs.com/artists/124",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Can't Wait (Seven Grand Ballroom Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9330972-Seven-Grand-Housing-Authority-I-Cant-Wait",
+ "videos": [
+  {
+   "duration": 364,
+   "title": "Seven Grand Housing Authority - Can't Wait (Seven Grand Ballroom Mix)",
+   "uri": "https://www.youtube.com/watch?v=B4nQF9WN1NM"
+  },
+  {
+   "duration": 337,
+   "title": "Seven Grand Housing Authority - I Can't Wait",
+   "uri": "https://www.youtube.com/watch?v=ltJVOlkTqW0"
+  },
+  {
+   "duration": 411,
+   "title": "Seven Grand Housing Authority - Love's Got Me High (Special TP 96 Remix)",
+   "uri": "https://www.youtube.com/watch?v=qAE59kSC2Nk"
+  },
+  {
+   "duration": 363,
+   "title": "Seven Grand Housing Authority - Love's Got Me High",
+   "uri": "https://www.youtube.com/watch?v=NtY-MIBuMeQ"
+  },
+  {
+   "duration": 258,
+   "title": "I Can't Wait (Live)",
+   "uri": "https://www.youtube.com/watch?v=H7nJJvfiEOQ"
+  },
+  {
+   "duration": 327,
+   "title": "I Can't Wait (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=kQzuvWCCM3U"
+  },
+  {
+   "duration": 324,
+   "title": "I Can't Wait (Instrumental Mix)",
+   "uri": "https://www.youtube.com/watch?v=Q_9hw69NRZo"
+  }
+ ],
+ "year": 2016
+}

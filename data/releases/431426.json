@@ -1,0 +1,268 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 30724,
+   "join": "",
+   "name": "Santana",
+   "resource_url": "https://api.discogs.com/artists/30724",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/M0Nqf0Ee73V9HtMZWMa9Ldc4OyJq45dHD-ezT8KfYK4/rs:fit/g:sm/q:90/h:282/w:292/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwNzI0/LTE0ODY3NjQ4MzMt/MzEzNS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Latin"
+ ],
+ "id": 431426,
+ "images": [
+  {
+   "height": 573,
+   "resource_url": "https://i.discogs.com/PL92l-cVWkFXB040BlVYhlo_DZVpbvk_4rX_TeO_JlU/rs:fit/g:sm/q:90/h:573/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTQy/Ni0xMjgxMTk4MzE4/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/PL92l-cVWkFXB040BlVYhlo_DZVpbvk_4rX_TeO_JlU/rs:fit/g:sm/q:90/h:573/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTQy/Ni0xMjgxMTk4MzE4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/_2H0qzsv2juAnBnDM8_wZN3OdrC7zgAQ24tZRbhIfsc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTQy/Ni0xMjgxMTk4MzE4/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PC 33050",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Some copies have a white \"Santana\" sticker on the front cover. \r\nExport copies have \"CBS\" stickers covering the Columbia logo on the back cover and labels\r\n\r\nIncludes a printed inner sleeve displaying Santana's discography.\r\nThe inner sleeve displays both the Stereo and Quadraphonic catalog numbers (PC/PCQ 33050)\r\n\r\nThe selections are BMI except where noted [B2: (ASCAP)]\r\n© 1974 CBS Inc./℗ 1974 CBS Inc./Manufactured by Columbia Records",
+ "released": "1974",
+ "styles": [
+  "Blues Rock",
+  "Psychedelic Rock"
+ ],
+ "title": "Santana's Greatest Hits",
+ "tracklist": [
+  {
+   "duration": "3:00",
+   "extraartists": [
+    {
+     "anv": "S. Henry",
+     "id": 353901,
+     "join": "",
+     "name": "Sonny Henry",
+     "resource_url": "https://api.discogs.com/artists/353901",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Evil Ways",
+   "type_": "track"
+  },
+  {
+   "duration": "2:44",
+   "extraartists": [
+    {
+     "anv": "M. Olatunji",
+     "id": 203398,
+     "join": "",
+     "name": "Babatunde Olatunji",
+     "resource_url": "https://api.discogs.com/artists/203398",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Jingo",
+   "type_": "track"
+  },
+  {
+   "duration": "4:10",
+   "extraartists": [
+    {
+     "anv": "G. Rolie",
+     "id": 253441,
+     "join": "",
+     "name": "Gregg Rolie",
+     "resource_url": "https://api.discogs.com/artists/253441",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Hope You're Feeling Better",
+   "type_": "track"
+  },
+  {
+   "duration": "4:47",
+   "extraartists": [
+    {
+     "anv": "C. Santana",
+     "id": 79340,
+     "join": "",
+     "name": "Carlos Santana",
+     "resource_url": "https://api.discogs.com/artists/79340",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Samba Pa Ti",
+   "type_": "track"
+  },
+  {
+   "duration": "2:34",
+   "extraartists": [
+    {
+     "anv": "Santana Band",
+     "id": 30724,
+     "join": "",
+     "name": "Santana",
+     "resource_url": "https://api.discogs.com/artists/30724",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Persuasion",
+   "type_": "track"
+  },
+  {
+   "duration": "3:17",
+   "extraartists": [
+    {
+     "anv": "P. Green",
+     "id": 76045,
+     "join": "",
+     "name": "Peter Green (2)",
+     "resource_url": "https://api.discogs.com/artists/76045",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Black Magic Woman",
+   "type_": "track"
+  },
+  {
+   "duration": "4:19",
+   "extraartists": [
+    {
+     "anv": "T. Puente",
+     "id": 19594,
+     "join": "",
+     "name": "Tito Puente",
+     "resource_url": "https://api.discogs.com/artists/19594",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Oye Como Va",
+   "type_": "track"
+  },
+  {
+   "duration": "3:16",
+   "extraartists": [
+    {
+     "anv": "C. Santana",
+     "id": 79340,
+     "join": "",
+     "name": "Carlos Santana",
+     "resource_url": "https://api.discogs.com/artists/79340",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Everything's Coming Our Way",
+   "type_": "track"
+  },
+  {
+   "duration": "2:51",
+   "extraartists": [
+    {
+     "anv": "J. Areas",
+     "id": 3636177,
+     "join": "",
+     "name": "José \"Chepito\" Areas",
+     "resource_url": "https://api.discogs.com/artists/3636177",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Se A Cabo",
+   "type_": "track"
+  },
+  {
+   "duration": "3:31",
+   "extraartists": [
+    {
+     "anv": "C. Santana",
+     "id": 79340,
+     "join": "",
+     "name": "Carlos Santana",
+     "resource_url": "https://api.discogs.com/artists/79340",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Brown",
+     "id": 863599,
+     "join": "",
+     "name": "Milton Brown (3)",
+     "resource_url": "https://api.discogs.com/artists/863599",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Moss",
+     "id": 811091,
+     "join": "",
+     "name": "Tyrone Moss",
+     "resource_url": "https://api.discogs.com/artists/811091",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Everybody's Everything",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/431426-Santana-Santanas-Greatest-Hits",
+ "videos": [
+  {
+   "duration": 417,
+   "title": "Santana. Samba Pa Ti",
+   "uri": "https://www.youtube.com/watch?v=WzSayxVM_E0"
+  },
+  {
+   "duration": 164,
+   "title": "Jingo (Single Version)",
+   "uri": "https://www.youtube.com/watch?v=amdVF_Katuo"
+  },
+  {
+   "duration": 0,
+   "title": "SANTANA - SANTANA'S Greatest Hits (Full Album)",
+   "uri": "https://www.youtube.com/watch?v=Su2D1xIMDmk"
+  }
+ ],
+ "year": 1974
+}

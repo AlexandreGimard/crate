@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2068582,
+   "join": "",
+   "name": "Joshua Moses (2)",
+   "resource_url": "https://api.discogs.com/artists/2068582",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wF9CBQb-6AxlCMlghf7kiNZllUmsXKsiWxW6Ktn3EaI/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwNjg1/ODItMTU5MDQyNjYx/MC02MTUxLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Reggae"
+ ],
+ "id": 3483598,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/MFi4xJ6CFKd0MqvyJZfs1oSh0ci8ZO5lGP4M-1yvbhw/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODM1/OTgtMTU1ODk1NTU0/NS0xNTY3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/MFi4xJ6CFKd0MqvyJZfs1oSh0ci8ZO5lGP4M-1yvbhw/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODM1/OTgtMTU1ODk1NTU0/NS0xNTY3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/if1gAtRyPBgixKFEnYhRHXZD4w2KVEBZU7KhjPACeC4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODM1/OTgtMTU1ODk1NTU0/NS0xNTY3LmpwZWc.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ARC 221V",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 44768,
+   "name": "Bristol Archive Records",
+   "resource_url": "https://api.discogs.com/labels/44768",
+   "thumbnail_url": "https://i.discogs.com/uAiUQhegRBtkbWk1H2Hasq9_wGunbZJ4xmrzkTWySJI/rs:fit/g:sm/q:90/h:420/w:420/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0NzY4/LTE0OTc3ODI2NjMt/NDA1OC5wbmc.jpeg"
+  }
+ ],
+ "notes": "Produced by : UK Scientist\r\nRecorded in 1983. Previously unrealeased\r\n",
+ "released": "2012",
+ "styles": [
+  "Reggae"
+ ],
+ "title": "Rise Up",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Rise Up",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Rise Up (Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3483598-Joshua-Moses-2-Rise-Up",
+ "videos": [
+  {
+   "duration": 248,
+   "title": "Joshua Moses - Rise Up(2012)",
+   "uri": "https://www.youtube.com/watch?v=21fMLpJa-3I"
+  },
+  {
+   "duration": 123,
+   "title": "Joshua Moses - Rise Up + Dub.wmv",
+   "uri": "https://www.youtube.com/watch?v=70t7II0xj64"
+  }
+ ],
+ "year": 2012
+}

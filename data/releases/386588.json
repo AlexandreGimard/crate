@@ -1,0 +1,105 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 286267,
+   "join": "&",
+   "name": "Frank Rizzo",
+   "resource_url": "https://api.discogs.com/artists/286267",
+   "role": "",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 286266,
+   "join": "",
+   "name": "Randolf Turpin",
+   "resource_url": "https://api.discogs.com/artists/286266",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Limited Edition",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 386588,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/5GwuUNF7PI7c-9_yQBS11b_5jSmui5EqlrXp6-jeTGA/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjU4/OC0xMTU0NzM2NDM0/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/5GwuUNF7PI7c-9_yQBS11b_5jSmui5EqlrXp6-jeTGA/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjU4/OC0xMTU0NzM2NDM0/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/YWGc843ViGXWWcyweAprMtLv5ialTd8CpeybkxCMX98/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjU4/OC0xMTU0NzM2NDM0/LmpwZWc.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "IR 039",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 35153,
+   "name": "Inferno Records (2)",
+   "resource_url": "https://api.discogs.com/labels/35153",
+   "thumbnail_url": "https://i.discogs.com/n00zQG0Kvlm7_SKCgpFdD-a1gWgaItNUofXNhXbry9A/rs:fit/g:sm/q:90/h:599/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM1MTUz/LTE2NDQ2ODgxNDAt/NDM3NC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Produced for Inferno Enterprises.\r\nRecorded at Disco Central.\n",
+ "released": "1998",
+ "styles": [
+  "House",
+  "Disco"
+ ],
+ "title": "S.D.B. / Intensification Level 1&2",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "S.D.B.",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "AA1",
+   "title": "Intensification Level 1",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "AA2",
+   "title": "Intensification Level 2",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/386588-Frank-Rizzo-Randolf-Turpin-SDB-Intensification-Level-12",
+ "videos": [
+  {
+   "duration": 373,
+   "title": "Frank Rizzo & Randolf Turpin - Intensification Level 1",
+   "uri": "https://www.youtube.com/watch?v=2tI5shYQyl4"
+  },
+  {
+   "duration": 405,
+   "title": "Frank Rizzo & Randolf Turpin - Intensification Level 2",
+   "uri": "https://www.youtube.com/watch?v=c9TETp8xHkg"
+  },
+  {
+   "duration": 459,
+   "title": "Frank Rizzo & Randolf Turpin - S.D.B. (1998)",
+   "uri": "https://www.youtube.com/watch?v=1qul705qJuI"
+  }
+ ],
+ "year": 1998
+}

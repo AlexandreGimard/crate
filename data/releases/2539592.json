@@ -1,0 +1,274 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1186659,
+   "join": "",
+   "name": "Snail (4)",
+   "resource_url": "https://api.discogs.com/artists/1186659",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/kTB4uJywMzrEAXDykxIWCO6lgaxz_3UfRA6P9Qe5i9o/rs:fit/g:sm/q:90/h:381/w:194/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExODY2/NTktMTI5MzAzMjg2/MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 2539592,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/mGcFIlgSgGZZPFWLZMw0z1e6EBrizjeFXmmc3At9S4w/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mzk1/OTItMTUyMDEwNzg1/Mi03MjYzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/mGcFIlgSgGZZPFWLZMw0z1e6EBrizjeFXmmc3At9S4w/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mzk1/OTItMTUyMDEwNzg1/Mi03MjYzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/CB8IjAF2uZksM1QDD3cTT7ao8JK5K87YoV_3f5-BdJU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mzk1/OTItMTUyMDEwNzg1/Mi03MjYzLmpwZWc.jpeg",
+   "width": 592
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CRE 1012",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 532209,
+   "name": "Cream (6)",
+   "resource_url": "https://api.discogs.com/labels/532209",
+   "thumbnail_url": "https://i.discogs.com/MTgVMnwRkRHWp_YXSfUsd9ScfZqdNtpBm7R8OcdXwX4/rs:fit/g:sm/q:90/h:531/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUzMjIw/OS0xNTU5NDE0ODMy/LTMxNTguanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1979",
+ "styles": [],
+ "title": "Flow",
+ "tracklist": [
+  {
+   "duration": "3:20",
+   "extraartists": [
+    {
+     "anv": "O'Neill",
+     "id": 1186663,
+     "join": "",
+     "name": "Bob O'Neill (2)",
+     "resource_url": "https://api.discogs.com/artists/1186663",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "I've Got A Lady",
+   "type_": "track"
+  },
+  {
+   "duration": "3:43",
+   "extraartists": [
+    {
+     "anv": "O'Neill",
+     "id": 1186663,
+     "join": "",
+     "name": "Bob O'Neill (2)",
+     "resource_url": "https://api.discogs.com/artists/1186663",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kraft",
+     "id": 766649,
+     "join": "",
+     "name": "Ken Kraft",
+     "resource_url": "https://api.discogs.com/artists/766649",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Here With You",
+   "type_": "track"
+  },
+  {
+   "duration": "4:09",
+   "extraartists": [
+    {
+     "anv": "O'Neill",
+     "id": 1186663,
+     "join": "",
+     "name": "Bob O'Neill (2)",
+     "resource_url": "https://api.discogs.com/artists/1186663",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kraft",
+     "id": 766649,
+     "join": "",
+     "name": "Ken Kraft",
+     "resource_url": "https://api.discogs.com/artists/766649",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Love Should Flow",
+   "type_": "track"
+  },
+  {
+   "duration": "3:35",
+   "extraartists": [
+    {
+     "anv": "Kraft",
+     "id": 766649,
+     "join": "",
+     "name": "Ken Kraft",
+     "resource_url": "https://api.discogs.com/artists/766649",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Threw It Away",
+   "type_": "track"
+  },
+  {
+   "duration": "4:21",
+   "extraartists": [
+    {
+     "anv": "O'Neill",
+     "id": 1186663,
+     "join": "",
+     "name": "Bob O'Neill (2)",
+     "resource_url": "https://api.discogs.com/artists/1186663",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kraft",
+     "id": 766649,
+     "join": "",
+     "name": "Ken Kraft",
+     "resource_url": "https://api.discogs.com/artists/766649",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Lettin' Go",
+   "type_": "track"
+  },
+  {
+   "duration": "3:33",
+   "extraartists": [
+    {
+     "anv": "O'Neill (2)",
+     "id": 1186663,
+     "join": "",
+     "name": "Bob O'Neill (2)",
+     "resource_url": "https://api.discogs.com/artists/1186663",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Tonight",
+   "type_": "track"
+  },
+  {
+   "duration": "3:49",
+   "extraartists": [
+    {
+     "anv": "O'Neill (2)",
+     "id": 1186663,
+     "join": "",
+     "name": "Bob O'Neill (2)",
+     "resource_url": "https://api.discogs.com/artists/1186663",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Rollin' In Your Love",
+   "type_": "track"
+  },
+  {
+   "duration": "3:15",
+   "extraartists": [
+    {
+     "anv": "Kraft",
+     "id": 766649,
+     "join": "",
+     "name": "Ken Kraft",
+     "resource_url": "https://api.discogs.com/artists/766649",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Forever",
+   "type_": "track"
+  },
+  {
+   "duration": "2:28",
+   "extraartists": [
+    {
+     "anv": "McCartney/Lennon",
+     "id": 779927,
+     "join": "",
+     "name": "Lennon-McCartney",
+     "resource_url": "https://api.discogs.com/artists/779927",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "And Your Bird Can Sing",
+   "type_": "track"
+  },
+  {
+   "duration": "6:20",
+   "extraartists": [
+    {
+     "anv": "O'Neill",
+     "id": 1186663,
+     "join": "",
+     "name": "Bob O'Neill (2)",
+     "resource_url": "https://api.discogs.com/artists/1186663",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Broke Up, Broke Down",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2539592-Snail-4-Flow",
+ "videos": [
+  {
+   "duration": 244,
+   "title": "Snail - Love Should Flow",
+   "uri": "https://www.youtube.com/watch?v=HhTE3bj3GRk"
+  },
+  {
+   "duration": 312,
+   "title": "SNAIL \"Here With You\"",
+   "uri": "https://www.youtube.com/watch?v=rpFNOaf7B2w"
+  },
+  {
+   "duration": 211,
+   "title": "Snail - Threw It Away",
+   "uri": "https://www.youtube.com/watch?v=-myCnl8FMGo"
+  }
+ ],
+ "year": 1979
+}

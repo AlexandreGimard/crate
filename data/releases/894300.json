@@ -1,0 +1,332 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3470,
+   "join": "",
+   "name": "The Salsoul Orchestra",
+   "resource_url": "https://api.discogs.com/artists/3470",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/tr2GojyKdYNPVxXkmM55Y6g-hVfoER6X1YTGX8cgpMY/rs:fit/g:sm/q:90/h:409/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0NzAt/MTU1Mjk5MzczMC0y/NjQ1LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Pitman Pressing, Unipak"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 894300,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/Lm6k1Dt9l994fK4PgQWc6SnXuw4Qfi1N7NCobIHccso/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NDMw/MC0xMzQ5MDE1MDE5/LTU3NjEuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Lm6k1Dt9l994fK4PgQWc6SnXuw4Qfi1N7NCobIHccso/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NDMw/MC0xMzQ5MDE1MDE5/LTU3NjEuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/75he6mfN2_sZv-s8ABY8kcHQ8WmY80eNQgt82mXlUxQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NDMw/MC0xMzQ5MDE1MDE5/LTU3NjEuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SZS-5502",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 751,
+   "name": "Salsoul Records",
+   "resource_url": "https://api.discogs.com/labels/751",
+   "thumbnail_url": "https://i.discogs.com/LXIbRCtMsT-z69KTlwBUzmGrJnR_ps9vbXglZTVC_sc/rs:fit/g:sm/q:90/h:210/w:346/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1MS0x/NjQ2MjM1MTc2LTcz/NTIuanBlZw.jpeg"
+  },
+  {
+   "catno": "SZS 5502",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 751,
+   "name": "Salsoul Records",
+   "resource_url": "https://api.discogs.com/labels/751",
+   "thumbnail_url": "https://i.discogs.com/LXIbRCtMsT-z69KTlwBUzmGrJnR_ps9vbXglZTVC_sc/rs:fit/g:sm/q:90/h:210/w:346/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1MS0x/NjQ2MjM1MTc2LTcz/NTIuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Unipak cover, where the record slides in on the inside, near the spine\n\nRecorded at Sigma Sound Studios\nMastered at Frankford/Wayne Labs, N.Y.\n℗ & © 1976 Salsoul Record Corporation \nMfg. by Salsoul Records \nPrinted in USA\n\nTrack B2 from Thus Spoke Zarathustra\nTrack A1 is called It's Good For The Soul on back cover\nTrack B5 is not mentioned on back cover, only on label\n\nRunouts are etched",
+ "released": "1976",
+ "styles": [
+  "Disco",
+  "Funk",
+  "Soul"
+ ],
+ "title": "Nice 'n' Naasty",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "Left Cheek",
+   "type_": "heading"
+  },
+  {
+   "duration": "4:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 128026,
+     "join": "",
+     "name": "Norman Harris",
+     "resource_url": "https://api.discogs.com/artists/128026",
+     "role": "Soloist, Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 170322,
+     "join": "",
+     "name": "Vincent Montana, Jr.",
+     "resource_url": "https://api.discogs.com/artists/170322",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Good For The Soul",
+   "type_": "track"
+  },
+  {
+   "duration": "4:35",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 170322,
+     "join": "",
+     "name": "Vincent Montana, Jr.",
+     "resource_url": "https://api.discogs.com/artists/170322",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Nice 'n' Naasty",
+   "type_": "track"
+  },
+  {
+   "duration": "3:36",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 163232,
+     "join": "",
+     "name": "Ron Baker",
+     "resource_url": "https://api.discogs.com/artists/163232",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "It Don't Have To Be Funky (To Be A Groove)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:45",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 170322,
+     "join": "",
+     "name": "Vincent Montana, Jr.",
+     "resource_url": "https://api.discogs.com/artists/170322",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Nightcrawler",
+   "type_": "track"
+  },
+  {
+   "duration": "3:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 170322,
+     "join": "",
+     "name": "Vincent Montana, Jr.",
+     "resource_url": "https://api.discogs.com/artists/170322",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Don't Beat Around The Bush",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Right Cheek",
+   "type_": "heading"
+  },
+  {
+   "duration": "3:31",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 106309,
+     "join": "",
+     "name": "Floyd Smith",
+     "resource_url": "https://api.discogs.com/artists/106309",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 170322,
+     "join": "",
+     "name": "Vincent Montana, Jr.",
+     "resource_url": "https://api.discogs.com/artists/170322",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Standing And Waiting On Love",
+   "type_": "track"
+  },
+  {
+   "duration": "6:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 170322,
+     "join": "",
+     "name": "Vincent Montana, Jr.",
+     "resource_url": "https://api.discogs.com/artists/170322",
+     "role": "Adapted By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108439,
+     "join": "",
+     "name": "Richard Strauss",
+     "resource_url": "https://api.discogs.com/artists/108439",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Salsoul 3001",
+   "type_": "track"
+  },
+  {
+   "duration": "4:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 279630,
+     "join": "",
+     "name": "Paul Williams (2)",
+     "resource_url": "https://api.discogs.com/artists/279630",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 670153,
+     "join": "",
+     "name": "Roger Nichols (2)",
+     "resource_url": "https://api.discogs.com/artists/670153",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "We've Only Just Begun / Feelings",
+   "type_": "track"
+  },
+  {
+   "duration": "5:29",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 170322,
+     "join": "",
+     "name": "Vincent Montana, Jr.",
+     "resource_url": "https://api.discogs.com/artists/170322",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Ritzy Mambo",
+   "type_": "track"
+  },
+  {
+   "duration": "0:15",
+   "position": "B5",
+   "title": "Jack And Jill",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/894300-The-Salsoul-Orchestra-Nice-n-Naasty",
+ "videos": [
+  {
+   "duration": 275,
+   "title": "It’s Good For The Soul",
+   "uri": "https://www.youtube.com/watch?v=rYfNXNuJReU"
+  },
+  {
+   "duration": 288,
+   "title": "Nice 'N' Naasty",
+   "uri": "https://www.youtube.com/watch?v=iZhtfV5L04E"
+  },
+  {
+   "duration": 230,
+   "title": "It Don't Have To Be Funky (To Be A Groove)",
+   "uri": "https://www.youtube.com/watch?v=m_ATbcD4fxc"
+  },
+  {
+   "duration": 268,
+   "title": "Nightcrawler",
+   "uri": "https://www.youtube.com/watch?v=qAr9mK8sC20"
+  },
+  {
+   "duration": 204,
+   "title": "The Salsoul Orchestra - Don't Beat Around The Bush (1976)",
+   "uri": "https://www.youtube.com/watch?v=gwfgqJoxcQs"
+  },
+  {
+   "duration": 221,
+   "title": "Standing And Waiting On Love",
+   "uri": "https://www.youtube.com/watch?v=Kqn5TgLO-ck"
+  },
+  {
+   "duration": 359,
+   "title": "Salsoul 3001",
+   "uri": "https://www.youtube.com/watch?v=dW5umu46DhI"
+  },
+  {
+   "duration": 321,
+   "title": "We've Only Just Begun / Feelings",
+   "uri": "https://www.youtube.com/watch?v=RLprY8OLh4M"
+  },
+  {
+   "duration": 184,
+   "title": "Ritzy Mambo",
+   "uri": "https://www.youtube.com/watch?v=q1zs1ZpC3u0"
+  },
+  {
+   "duration": 14,
+   "title": "Jack And Jill",
+   "uri": "https://www.youtube.com/watch?v=qZql5xvpsxE"
+  }
+ ],
+ "year": 1976
+}

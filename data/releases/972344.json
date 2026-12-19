@@ -1,0 +1,189 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 98874,
+   "join": "",
+   "name": "Nino Ferrer",
+   "resource_url": "https://api.discogs.com/artists/98874",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/kVrUI5Kb6Eq-OZezhpwmIcTNlqU88NJ12VdBtPF-ZDk/rs:fit/g:sm/q:90/h:371/w:330/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk4ODc0/LTExMjk5MDk0NDku/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 972344,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/dS71o2mnXKqF9l2jMwZURAtwXG96nh1fi5ayIAq7d8I/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MjM0/NC0xMTc5Njc2ODU5/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/dS71o2mnXKqF9l2jMwZURAtwXG96nh1fi5ayIAq7d8I/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MjM0/NC0xMTc5Njc2ODU5/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/HC-8TXNtfw-lASJQRjcWtX-gTHS5dfzeftd9P-TRY9E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MjM0/NC0xMTc5Njc2ODU5/LmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CBS 2928",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Non Série Gemini version\nTwo other version of this French release exists: one with [url=https://www.discogs.com/Nino-Ferrer-Le-Sud/release/4214102]with Série Gemini and speed \"45 T\"[/url] and another [url=https://www.discogs.com/release/4214102]with Série Gemini but without the speed \"45 T.\" on centre labels and track titles and artist names in big lettering[/url].\n\nB-side featuring \"ICE\" by courtesy of IHP\n\nExtract from LP CBS 80 624 \"[m379410]\"\n\nMade in France\n\n℗ 1975 CBS Inc.",
+ "released": "1975",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Le Sud",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 98874,
+     "join": "",
+     "name": "Nino Ferrer",
+     "resource_url": "https://api.discogs.com/artists/98874",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:35",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 273983,
+     "join": "",
+     "name": "Bernard Estardy",
+     "resource_url": "https://api.discogs.com/artists/273983",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 98874,
+     "join": "",
+     "name": "Nino Ferrer",
+     "resource_url": "https://api.discogs.com/artists/98874",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Le Sud",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Nino",
+     "id": 98874,
+     "join": "And",
+     "name": "Nino Ferrer",
+     "resource_url": "https://api.discogs.com/artists/98874",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "Radiah",
+     "id": 155612,
+     "join": "Featuring",
+     "name": "Radiah Frye",
+     "resource_url": "https://api.discogs.com/artists/155612",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 98890,
+     "join": "",
+     "name": "Ice (3)",
+     "resource_url": "https://api.discogs.com/artists/98890",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 98890,
+     "join": "",
+     "name": "Ice (3)",
+     "resource_url": "https://api.discogs.com/artists/98890",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "Moses",
+     "id": 1182244,
+     "join": "",
+     "name": "Dorothy Moses",
+     "resource_url": "https://api.discogs.com/artists/1182244",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Frye",
+     "id": 155612,
+     "join": "",
+     "name": "Radiah Frye",
+     "resource_url": "https://api.discogs.com/artists/155612",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "The Garden",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/972344-Nino-Ferrer-Le-Sud",
+ "videos": [
+  {
+   "duration": 257,
+   "title": "Nino Ferrer ~ The Garden (1974)",
+   "uri": "https://www.youtube.com/watch?v=aDlYE_bwRqk"
+  },
+  {
+   "duration": 272,
+   "title": "Nino Ferrer : Le Sud  - 1975",
+   "uri": "https://www.youtube.com/watch?v=FgxwKEuy-pM"
+  },
+  {
+   "duration": 272,
+   "title": "Nino Ferrer  -Il Sud-",
+   "uri": "https://www.youtube.com/watch?v=xFdgGqQe4ww"
+  },
+  {
+   "duration": 419,
+   "title": "Nino Ferrer - Le Sud (maxi)",
+   "uri": "https://www.youtube.com/watch?v=AHNXz47pSvg"
+  },
+  {
+   "duration": 279,
+   "title": "Nino Ferrer - Il Sud (Le Sud) paroles - 1975",
+   "uri": "https://www.youtube.com/watch?v=OXxeVuthGuk"
+  }
+ ],
+ "year": 1975
+}

@@ -1,0 +1,145 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 7987,
+   "join": "",
+   "name": "The Police",
+   "resource_url": "https://api.discogs.com/artists/7987",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Fl52eWHQzgOgiTwFYAUpSPE9-fiPQADAnX0fz2pQDs8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc5ODct/MTUxMDQwOTc4NS03/MDg4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1818331,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/JKTQcrlmeoFHdHkoAyWcULKGzeNFhZdriEq6s0RMNgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTgz/MzEtMTI0NTQwMDc3/NC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/JKTQcrlmeoFHdHkoAyWcULKGzeNFhZdriEq6s0RMNgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTgz/MzEtMTI0NTQwMDc3/NC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/9lUliGauakRyal2XVAXTHJwra0BCzGZimEe12BJ_4tc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTgz/MzEtMTI0NTQwMDc3/NC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AMS 9110",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": "Track A: \nTaken from the A&M LP: \"[m=39269]\" AMLH 64831\nEd. Virgin Music Ltd.\n\nTrack B: \nNot available on album\nEd. Roxanne Music Overseas Ltd.\n\n℗ 1980 A&M Records Ltd./© 1980 A&M Records Ltd.\nMade in France\n\n[url=http://www.discogs.com/release/3415119]Other French issue[/url] has different texting on labels, such as 'SACEM' on the left side.\n\n\nSome copies were distributed with an additional silver juke-box sticker (see image #5)\nSome copies contain an oval sleeve opening (see image #6)",
+ "released": "1980",
+ "styles": [
+  "Pop Rock",
+  "New Wave"
+ ],
+ "title": "De Do Do Do, De Da Da Da",
+ "tracklist": [
+  {
+   "duration": "4:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 112605,
+     "join": "",
+     "name": "Nigel Gray",
+     "resource_url": "https://api.discogs.com/artists/112605",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 7987,
+     "join": "",
+     "name": "The Police",
+     "resource_url": "https://api.discogs.com/artists/7987",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 13961,
+     "join": "",
+     "name": "Sting",
+     "resource_url": "https://api.discogs.com/artists/13961",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "De Do Do Do, De Da Da Da",
+   "type_": "track"
+  },
+  {
+   "duration": "2:34",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 7987,
+     "join": "",
+     "name": "The Police",
+     "resource_url": "https://api.discogs.com/artists/7987",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Copeland",
+     "id": 126442,
+     "join": "",
+     "name": "Stewart Copeland",
+     "resource_url": "https://api.discogs.com/artists/126442",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "A Sermon",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1818331-The-Police-De-Do-Do-Do-De-Da-Da-Da",
+ "videos": [
+  {
+   "duration": 249,
+   "title": "The Police - De Do Do Do, De Da Da Da (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=7v2GDbEmjGE"
+  },
+  {
+   "duration": 242,
+   "title": "De Do Do Do, De Da Da Da (Japanese Version)",
+   "uri": "https://www.youtube.com/watch?v=mlwo_FNONHU"
+  },
+  {
+   "duration": 244,
+   "title": "The Police - De Do Do Do, De Da Da Da (Spanish Version) Cantada en Español",
+   "uri": "https://www.youtube.com/watch?v=wD1bfMrSEdc"
+  },
+  {
+   "duration": 217,
+   "title": "Friends",
+   "uri": "https://www.youtube.com/watch?v=NncnbgXU4KI"
+  }
+ ],
+ "year": 1980
+}

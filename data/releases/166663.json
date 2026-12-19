@@ -1,0 +1,251 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 9655,
+   "join": "",
+   "name": "The Course",
+   "resource_url": "https://api.discogs.com/artists/9655",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/TgdjMzcZ18s7qkuEaj9zPddrHV2drOFgRN6nGoFVaR0/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk2NTUt/MTQ5NDI1OTg2Ni01/MTYwLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 166663,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/-Y0umbEDsD3CX6b3UroQ-NaTWbRH-NqeA4yweh0aa9k/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjY2/My0xNDE1ODU4MjM0/LTkzNjcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/-Y0umbEDsD3CX6b3UroQ-NaTWbRH-NqeA4yweh0aa9k/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjY2/My0xNDE1ODU4MjM0/LTkzNjcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/W8TzjmUPaZ8IlCtDnKdg2nh2wTyKQ9XzDLhU0Lmjjyw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjY2/My0xNDE1ODU4MjM0/LTkzNjcuanBlZw.jpeg",
+   "width": 591
+  }
+ ],
+ "labels": [
+  {
+   "catno": "12 BRUV2",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4378,
+   "name": "Brothers",
+   "resource_url": "https://api.discogs.com/labels/4378",
+   "thumbnail_url": "https://i.discogs.com/0m0VuOrpWPxkxw_82c7sEJiT8kAhkwJ1bNDzWkiM7hE/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQzNzgt/MDAxLmpwZw.jpeg"
+  }
+ ],
+ "notes": "The label design has 'The Brothers org' large to the left of the label, and copyright around the edge. See separate release for the promo copy without the above text.",
+ "released": "1997",
+ "styles": [
+  "House"
+ ],
+ "title": "Ready Or Not / Killing Me Softly (Club House Remixes)",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "L. Hill",
+     "id": 42627,
+     "join": "",
+     "name": "Lauryn Hill",
+     "resource_url": "https://api.discogs.com/artists/42627",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Michel",
+     "id": 356428,
+     "join": "",
+     "name": "Pras Michel",
+     "resource_url": "https://api.discogs.com/artists/356428",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "N. Jean",
+     "id": 50200,
+     "join": "",
+     "name": "Wyclef Jean",
+     "resource_url": "https://api.discogs.com/artists/50200",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Bell",
+     "id": 164262,
+     "join": "",
+     "name": "Thom Bell",
+     "resource_url": "https://api.discogs.com/artists/164262",
+     "role": "Written-By [Sample]",
+     "tracks": ""
+    },
+    {
+     "anv": "W. Hart",
+     "id": 442945,
+     "join": "",
+     "name": "William Hart",
+     "resource_url": "https://api.discogs.com/artists/442945",
+     "role": "Written-By [Sample]",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Ready Or Not (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "L. Hill",
+     "id": 42627,
+     "join": "",
+     "name": "Lauryn Hill",
+     "resource_url": "https://api.discogs.com/artists/42627",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Michel",
+     "id": 356428,
+     "join": "",
+     "name": "Pras Michel",
+     "resource_url": "https://api.discogs.com/artists/356428",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "N. Jean",
+     "id": 50200,
+     "join": "",
+     "name": "Wyclef Jean",
+     "resource_url": "https://api.discogs.com/artists/50200",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Bell",
+     "id": 164262,
+     "join": "",
+     "name": "Thom Bell",
+     "resource_url": "https://api.discogs.com/artists/164262",
+     "role": "Written-By [Sample]",
+     "tracks": ""
+    },
+    {
+     "anv": "W. Hart",
+     "id": 442945,
+     "join": "",
+     "name": "William Hart",
+     "resource_url": "https://api.discogs.com/artists/442945",
+     "role": "Written-By [Sample]",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Ready Or Not (Radio Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "C. Fox",
+     "id": 252672,
+     "join": "",
+     "name": "Charles Fox",
+     "resource_url": "https://api.discogs.com/artists/252672",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "N. Gimbel",
+     "id": 566915,
+     "join": "",
+     "name": "Norman Gimbel",
+     "resource_url": "https://api.discogs.com/artists/566915",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Killing Me Softly (Killing My Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 93037,
+     "join": "",
+     "name": "Keepon",
+     "resource_url": "https://api.discogs.com/artists/93037",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Killing Me Softly (Killing Beats)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/166663-The-Course-Ready-Or-Not-Killing-Me-Softly-Club-House-Remixes",
+ "videos": [
+  {
+   "duration": 362,
+   "title": "Ready Or Not (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=lEQL0gMNFzY"
+  },
+  {
+   "duration": 194,
+   "title": "The Course - Ready Or Not (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=H6lxifd-EmI"
+  },
+  {
+   "duration": 304,
+   "title": "The Course - Killing Me Softly",
+   "uri": "https://www.youtube.com/watch?v=h8UFAYdIfbg"
+  },
+  {
+   "duration": 362,
+   "title": "The Course - Ready Or Not (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=rvyzXiFd8Io"
+  },
+  {
+   "duration": 190,
+   "title": "Milk & Sugar - Ready Or Not (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=Kn7WKV8FrIs"
+  },
+  {
+   "duration": 298,
+   "title": "Killing Me Softly (Killing My Remix)",
+   "uri": "https://www.youtube.com/watch?v=BtdThckEDL4"
+  },
+  {
+   "duration": 332,
+   "title": "Ready or Not (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=qnbCEYS8meE"
+  },
+  {
+   "duration": 189,
+   "title": "The Course - Ready or Not",
+   "uri": "https://www.youtube.com/watch?v=sLKfXluVlwE"
+  }
+ ],
+ "year": 1997
+}

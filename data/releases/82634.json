@@ -1,0 +1,157 @@
+{
+ "artists": [
+  {
+   "anv": "Herbert",
+   "id": 22217,
+   "join": "",
+   "name": "Matthew Herbert",
+   "resource_url": "https://api.discogs.com/artists/22217",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/EEVNXWa4h9v2cyI2_qzOwYPLymra10wm-EHE28-4G8c/rs:fit/g:sm/q:90/h:600/w:512/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyMjE3/LTE1MTY5Nzk1Njgt/NjkzOS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 82634,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/VVH8rl0DzvL8Hkt947PqOufzMehBlodIoesYvfPTuPc/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNjM0/LTE2MTI5MTU5OTgt/MzQwNC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/VVH8rl0DzvL8Hkt947PqOufzMehBlodIoesYvfPTuPc/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNjM0/LTE2MTI5MTU5OTgt/MzQwNC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Ec_QcFryZb_ME1XdQxD-QOGcJBTTcyb_anL1eqGTgXw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNjM0/LTE2MTI5MTU5OTgt/MzQwNC5qcGVn.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "!K7131EP",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 29377,
+   "name": "!K7 Records",
+   "resource_url": "https://api.discogs.com/labels/29377",
+   "thumbnail_url": "https://i.discogs.com/aw3_u_a2TqqK8HE9zbXS7ym6sd8uvWhxq628dlsjT1U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5Mzc3/LTE2NTAzNjM2MTEt/MTIyNy5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2002-11-25",
+ "styles": [
+  "Downtempo",
+  "Deep House"
+ ],
+ "title": "Addiction",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 27951,
+     "join": "",
+     "name": "Perry Farrell",
+     "resource_url": "https://api.discogs.com/artists/27951",
+     "role": "Backing Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Addiction",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "D. Siciliano",
+     "id": 21078,
+     "join": "",
+     "name": "Dani Siciliano",
+     "resource_url": "https://api.discogs.com/artists/21078",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "I'll Do It",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 31704,
+     "join": "",
+     "name": "Phil Parnell",
+     "resource_url": "https://api.discogs.com/artists/31704",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Suddenly (Phil Parnell's Pianissimo Play Through)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 64559,
+     "join": "",
+     "name": "Emerson Kitamura",
+     "resource_url": "https://api.discogs.com/artists/64559",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "The Last Beat (Emerson Kitamura Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/82634-Herbert-Addiction",
+ "videos": [
+  {
+   "duration": 371,
+   "title": "Matthew Herbert - Addiction (Perry Farrel Mix)",
+   "uri": "https://www.youtube.com/watch?v=hj4FVgZ6snw"
+  },
+  {
+   "duration": 405,
+   "title": "Herbert「Addiction」",
+   "uri": "https://www.youtube.com/watch?v=ba7yiCC74zo"
+  },
+  {
+   "duration": 353,
+   "title": "Herbert - I'll Do It",
+   "uri": "https://www.youtube.com/watch?v=AjgSmxDygvk"
+  },
+  {
+   "duration": 185,
+   "title": "Matthew Herbert - Suddenly (Phil Parnell's Pianissimo Play Through)",
+   "uri": "https://www.youtube.com/watch?v=xJuyQivFRjs"
+  },
+  {
+   "duration": 485,
+   "title": "Matthew Herbert - The Last Beat (Emerson Kitamura mix) 2002.",
+   "uri": "https://www.youtube.com/watch?v=P0bOZPbe7v0"
+  }
+ ],
+ "year": 2002
+}

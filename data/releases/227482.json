@@ -1,0 +1,93 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 94711,
+   "join": "",
+   "name": "Da Fresh Squad",
+   "resource_url": "https://api.discogs.com/artists/94711",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qRFcb7zmDnPyWYRnK0dDmaMHYsXaWhb_FDaJvtSDHYU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk0NzEx/LTE3NDI1NjI1MTgt/NTI0My5wbmc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 227482,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/GUu3E42pVkrtPSomZKxff9xuraRoWrBwk1u_cGt6jzA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzQ4/Mi0xMTQyMTkxMjU4/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/GUu3E42pVkrtPSomZKxff9xuraRoWrBwk1u_cGt6jzA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzQ4/Mi0xMTQyMTkxMjU4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/p6m7e18ZsAh8bwAmqhTX87lq99HdzVMLS6AunOl7n8k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzQ4/Mi0xMTQyMTkxMjU4/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "HTel 007",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 15231,
+   "name": "House Telecom",
+   "resource_url": "https://api.discogs.com/labels/15231"
+  }
+ ],
+ "notes": "P&C 2000 CYBER Production\nMastered @ Translab (Respect).\nShouts to friends and familiez, le dup, Dj Mood, Anna L., Pen. V.\nSACEM\n\nMarketed and distributed by CYBER Production\n",
+ "released": "2000",
+ "styles": [
+  "House"
+ ],
+ "title": "Spank Me Baby",
+ "tracklist": [
+  {
+   "duration": "5:54",
+   "position": "A",
+   "title": "Spank Me Baby",
+   "type_": "track"
+  },
+  {
+   "duration": "5:54",
+   "position": "B1",
+   "title": "P. Funkyfresh",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "position": "B2",
+   "title": "Spanking Beatz",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/227482-Da-Fresh-Squad-Spank-Me-Baby",
+ "videos": [
+  {
+   "duration": 351,
+   "title": "Da Fresh Squad - Spank Me Baby",
+   "uri": "https://www.youtube.com/watch?v=tLbUej3xuNg"
+  },
+  {
+   "duration": 260,
+   "title": "Da Fresh Squad - Spanking Beatz",
+   "uri": "https://www.youtube.com/watch?v=WIszqHoWXkU"
+  },
+  {
+   "duration": 358,
+   "title": "Da Fresh Squad - P. Funkyfresh",
+   "uri": "https://www.youtube.com/watch?v=Vfz81SiQ7hk"
+  }
+ ],
+ "year": 2000
+}

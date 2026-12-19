@@ -1,0 +1,250 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1570,
+   "join": "",
+   "name": "Felix Da Housecat",
+   "resource_url": "https://api.discogs.com/artists/1570",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/9Lwo92py2Ez9tik4CMM3bYJPhiyoyND85hQX4n3AAIs/rs:fit/g:sm/q:90/h:368/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1NzAt/MTc2NzMyOTc3NC05/MjE2LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 98975,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/UlvxLWT1w2O0U8aO9AikAaujTV6d2EQSM3scuonQtcg/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4OTc1/LTE0MjQyNzk1OTgt/MjI5MC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/UlvxLWT1w2O0U8aO9AikAaujTV6d2EQSM3scuonQtcg/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4OTc1/LTE0MjQyNzk1OTgt/MjI5MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/0k8DExKCcF7QlA9YRBPMfxIJxc2csInfydLkmTTNpq0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4OTc1/LTE0MjQyNzk1OTgt/MjI5MC5qcGVn.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "0927 46162-0",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2980,
+   "name": "Club Culture",
+   "resource_url": "https://api.discogs.com/labels/2980",
+   "thumbnail_url": "https://i.discogs.com/CsRlrMWX50moH6IRp-ZImEcJbfPqkR6ZyfGvdjWMf3E/rs:fit/g:sm/q:90/h:303/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5ODAt/MTQ1NzM4NTgwNy05/Nzg0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "On backsleeve:\nPublished by Sherlock Holmes Music / Zeka Music Ascap\nRecorded in Geneva, Switzerland in Thee Artamis Area at Paparazzi Studios.\nA1 final cut, mastered, engineered and edited at Clashbackk in Chicago. Edited at NHB Studios.\nA2 final cut, mastered, engineered and edited at Clashbackk in Chicago. Remixed for Fumakilla.\nTaken from the album '[url=https://www.discogs.com/master/43737-Felix-Da-Housecat-Kittenz-And-Thee-Glitz]Kittenz and Thee Glitz[/url] out on Club Culture / WEA\n[musicline.de]-logo\n\nOn back sleeve & labels:\n℗ 2002 City Rockers under exclusive licensing to WEA Records\n© 2002 WEA Records\nWarner Music Germany GmbH & Co Holding OHG.\nAn AOL Time Warner company.\nMade in Germany\n\nRunouts are stamped\n\nPromotional copies were stickered  with a 'PR-Copy'-sticker (see images)",
+ "released": "2002",
+ "styles": [
+  "Synth-pop",
+  "House"
+ ],
+ "title": "Madame Hollywood / What Does It Feel Like?",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "The Hustler",
+     "id": 11488,
+     "join": "",
+     "name": "Dave The Hustler",
+     "resource_url": "https://api.discogs.com/artists/11488",
+     "role": "Drum Programming [Programmed Beats By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 418286,
+     "join": "",
+     "name": "Elvis Ellington",
+     "resource_url": "https://api.discogs.com/artists/418286",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "Felix",
+     "id": 474026,
+     "join": "",
+     "name": "Felix Stallings Jr.",
+     "resource_url": "https://api.discogs.com/artists/474026",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5593,
+     "join": "",
+     "name": "Miss Kittin",
+     "resource_url": "https://api.discogs.com/artists/5593",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "C. Herve'",
+     "id": 533362,
+     "join": "",
+     "name": "Caroline Hervé",
+     "resource_url": "https://api.discogs.com/artists/533362",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Stallings Jr.",
+     "id": 474026,
+     "join": "",
+     "name": "Felix Stallings Jr.",
+     "resource_url": "https://api.discogs.com/artists/474026",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Madame Hollywood (Original Extended Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "The Hustler",
+     "id": 11488,
+     "join": "",
+     "name": "Dave The Hustler",
+     "resource_url": "https://api.discogs.com/artists/11488",
+     "role": "Drum Programming [Programmed Beats By]",
+     "tracks": ""
+    },
+    {
+     "anv": "Felix",
+     "id": 474026,
+     "join": "",
+     "name": "Felix Stallings Jr.",
+     "resource_url": "https://api.discogs.com/artists/474026",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 16652,
+     "join": "",
+     "name": "Woody",
+     "resource_url": "https://api.discogs.com/artists/16652",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5593,
+     "join": "",
+     "name": "Miss Kittin",
+     "resource_url": "https://api.discogs.com/artists/5593",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "C. Herve'",
+     "id": 533362,
+     "join": "",
+     "name": "Caroline Hervé",
+     "resource_url": "https://api.discogs.com/artists/533362",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Stallings Jr.",
+     "id": 474026,
+     "join": "",
+     "name": "Felix Stallings Jr.",
+     "resource_url": "https://api.discogs.com/artists/474026",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Madame Hollywood (Woody Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "The Hustler",
+     "id": 11488,
+     "join": "",
+     "name": "Dave The Hustler",
+     "resource_url": "https://api.discogs.com/artists/11488",
+     "role": "Drum Programming [Programmed By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 15596,
+     "join": "",
+     "name": "Röyksopp",
+     "resource_url": "https://api.discogs.com/artists/15596",
+     "role": "Remix [Remixed], Arranged By [Re-Arranged By], Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 50150,
+     "join": "",
+     "name": "Melistar",
+     "resource_url": "https://api.discogs.com/artists/50150",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5593,
+     "join": "",
+     "name": "Miss Kittin",
+     "resource_url": "https://api.discogs.com/artists/5593",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Stallings Jr.",
+     "id": 474026,
+     "join": "",
+     "name": "Felix Stallings Jr.",
+     "resource_url": "https://api.discogs.com/artists/474026",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "What Does It Feel Like? (Röyksopp Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/98975-Felix-Da-Housecat-Madame-Hollywood-What-Does-It-Feel-Like",
+ "videos": [
+  {
+   "duration": 295,
+   "title": "Felix Da Housecat - Madame Hollywood (Original Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=uj4wGez-OxU"
+  },
+  {
+   "duration": 433,
+   "title": "What Does it Feel Like (Royksopp Return To The Sun Remix)",
+   "uri": "https://www.youtube.com/watch?v=YxglgB3OM4Q"
+  }
+ ],
+ "year": 2002
+}

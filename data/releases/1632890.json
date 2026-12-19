@@ -1,0 +1,328 @@
+{
+ "artists": [
+  {
+   "anv": "Nicole",
+   "id": 102293,
+   "join": "",
+   "name": "Nicole J McCloud",
+   "resource_url": "https://api.discogs.com/artists/102293",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/d-nrUypp91bfug3oNcHvqf_fc4tm3B8n6EM1jKCV3OM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMjI5/My0xNDc4OTAwNjc2/LTgzNjEucG5n.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1632890,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/BlHnR2iMUE_j0bfWLKVWWBAbdfhUOYHd3PgsYqgBa5w/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzI4/OTAtMTI0NzY0MzY0/Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/BlHnR2iMUE_j0bfWLKVWWBAbdfhUOYHd3PgsYqgBa5w/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzI4/OTAtMTI0NzY0MzY0/Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/_-VWg_QMlKh7nRNtoxTgZj5xgJigLplt45pKM_fvMfg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzI4/OTAtMTI0NzY0MzY0/Ni5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PRT 26844",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5056,
+   "name": "Portrait",
+   "resource_url": "https://api.discogs.com/labels/5056",
+   "thumbnail_url": "https://i.discogs.com/Al4qnpadz-6ZKaicORstcbFUnKc117CNQcvRcndlg60/rs:fit/g:sm/q:90/h:192/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUwNTYt/MTcwODAzNzA3Ny01/MDcxLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "This version has only Nicole printed on the cover.\n[url=https://www.discogs.com/release/21818329]r21818329[/url]: Nicole McCloud printed on the cover.\n\nProduced for Freedom Sound Productions.\nRecorded and Mixed at International Sound Recording Studios, N.Miami Beach, FL.\nMade in Holland.\nDistribution CBS Records. / CBS Disques S.A.\n\n℗ ©  1985 CBS Inc.\nBIEM/STEMRA\nLC 4734",
+ "released": "1986",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "What About Me?",
+ "tracklist": [
+  {
+   "duration": "3:42",
+   "extraartists": [
+    {
+     "anv": "Juanito Marquez",
+     "id": 1294234,
+     "join": "",
+     "name": "Juanito Márquez",
+     "resource_url": "https://api.discogs.com/artists/1294234",
+     "role": "Arranged By [Horn]",
+     "tracks": ""
+    },
+    {
+     "anv": "A. Nova",
+     "id": 271019,
+     "join": "",
+     "name": "Aldo Nova",
+     "resource_url": "https://api.discogs.com/artists/271019",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Don't You Want My Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:42",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 32166,
+     "join": "",
+     "name": "Timmy Thomas",
+     "resource_url": "https://api.discogs.com/artists/32166",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Thomas",
+     "id": 32166,
+     "join": "",
+     "name": "Timmy Thomas",
+     "resource_url": "https://api.discogs.com/artists/32166",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "New York Eyes",
+   "type_": "track"
+  },
+  {
+   "duration": "4:13",
+   "extraartists": [
+    {
+     "anv": "D. Pain",
+     "id": 528100,
+     "join": "",
+     "name": "Duncan Pain",
+     "resource_url": "https://api.discogs.com/artists/528100",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Holding",
+     "id": 651761,
+     "join": "",
+     "name": "Mark Holding",
+     "resource_url": "https://api.discogs.com/artists/651761",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Nevil",
+     "id": 117224,
+     "join": "",
+     "name": "Robbie Nevil",
+     "resource_url": "https://api.discogs.com/artists/117224",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Housecalls",
+   "type_": "track"
+  },
+  {
+   "duration": "4:13",
+   "extraartists": [
+    {
+     "anv": "L. Pace",
+     "id": 114975,
+     "join": "",
+     "name": "Lou Pace",
+     "resource_url": "https://api.discogs.com/artists/114975",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "N. McCloud",
+     "id": 102293,
+     "join": "",
+     "name": "Nicole J McCloud",
+     "resource_url": "https://api.discogs.com/artists/102293",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Buie",
+     "id": 1351824,
+     "join": "",
+     "name": "Reggie Buie",
+     "resource_url": "https://api.discogs.com/artists/1351824",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "What About Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:52",
+   "extraartists": [
+    {
+     "anv": "R. Temperton",
+     "id": 148175,
+     "join": "",
+     "name": "Rod Temperton",
+     "resource_url": "https://api.discogs.com/artists/148175",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Always And Forever",
+   "type_": "track"
+  },
+  {
+   "duration": "4:07",
+   "extraartists": [
+    {
+     "anv": "N. McCloud",
+     "id": 102293,
+     "join": "",
+     "name": "Nicole J McCloud",
+     "resource_url": "https://api.discogs.com/artists/102293",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Why You Take My Love",
+   "type_": "track"
+  },
+  {
+   "duration": "3:41",
+   "extraartists": [
+    {
+     "anv": "L. Pace",
+     "id": 114975,
+     "join": "",
+     "name": "Lou Pace",
+     "resource_url": "https://api.discogs.com/artists/114975",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "W. English",
+     "id": 935034,
+     "join": "",
+     "name": "Will English",
+     "resource_url": "https://api.discogs.com/artists/935034",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Ordinary Girl",
+   "type_": "track"
+  },
+  {
+   "duration": "4:04",
+   "extraartists": [
+    {
+     "anv": "L. Pace",
+     "id": 114975,
+     "join": "",
+     "name": "Lou Pace",
+     "resource_url": "https://api.discogs.com/artists/114975",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "N. McCloud",
+     "id": 102293,
+     "join": "",
+     "name": "Nicole J McCloud",
+     "resource_url": "https://api.discogs.com/artists/102293",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Shy Boy",
+   "type_": "track"
+  },
+  {
+   "duration": "4:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 851833,
+     "join": "",
+     "name": "Larry Hirt",
+     "resource_url": "https://api.discogs.com/artists/851833",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Kalstein",
+     "id": 656109,
+     "join": "",
+     "name": "Ronald Kalstein",
+     "resource_url": "https://api.discogs.com/artists/656109",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "It Happens Every Night",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1632890-Nicole-What-About-Me",
+ "videos": [
+  {
+   "duration": 216,
+   "title": "Nicole McCloud - Don't You Want My Love",
+   "uri": "https://www.youtube.com/watch?v=KGTdoxQ4BMg"
+  },
+  {
+   "duration": 250,
+   "title": "Nicole McCloud - Housecalls",
+   "uri": "https://www.youtube.com/watch?v=tEfokAc2Wbc"
+  },
+  {
+   "duration": 250,
+   "title": "Nicole McCloud - What About Me",
+   "uri": "https://www.youtube.com/watch?v=35mE1QVTi_0"
+  },
+  {
+   "duration": 217,
+   "title": "Nicole McCloud - Ordinary Girl",
+   "uri": "https://www.youtube.com/watch?v=E0HI-aW0Kzo"
+  },
+  {
+   "duration": 230,
+   "title": "Nicole McCloud - Why You Take My Love",
+   "uri": "https://www.youtube.com/watch?v=hJ8-MncX5Zw"
+  },
+  {
+   "duration": 278,
+   "title": "niCOLE - nEW YoRK eYeS",
+   "uri": "https://www.youtube.com/watch?v=4Hsq3LaMZNI"
+  }
+ ],
+ "year": 1986
+}

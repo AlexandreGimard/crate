@@ -1,0 +1,485 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 29932,
+   "join": "",
+   "name": "Serious Intention",
+   "resource_url": "https://api.discogs.com/artists/29932",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/DexHUuUhG5hs3mBJaAGQlFUyM53spjDA2SkrspZ9Jjw/rs:fit/g:sm/q:90/h:388/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5OTMy/LTExMzM5MjE2MDMu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 605355,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/smbXqz5jRazjFBV2BVa6tG_fiJGoKkzNhh1YFs5aDhM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTM1/NS0xMjUyOTYxMDM3/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/smbXqz5jRazjFBV2BVa6tG_fiJGoKkzNhh1YFs5aDhM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTM1/NS0xMjUyOTYxMDM3/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/fpL0GjiMflruUQeot_iB6JoKJ30j8K0TLpG0yhKq8Nk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTM1/NS0xMjUyOTYxMDM3/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EZS-7512",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2118,
+   "name": "Easy Street Records",
+   "resource_url": "https://api.discogs.com/labels/2118",
+   "thumbnail_url": "https://i.discogs.com/rXPJ0eCV8QBftnBFTf8BLuKLCSMVk9hgbdqxM5ef7SQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxMTgt/MTU3ODg0NTEwNi00/NzA1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Same Track On Both Sides.",
+ "released": "1984",
+ "styles": [
+  "Garage House"
+ ],
+ "title": "You Don't Know (Limited Edition Special Remix)",
+ "tracklist": [
+  {
+   "duration": "8:15",
+   "position": "A",
+   "title": "You Don't Know (Limited Edition Special Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:15",
+   "position": "A",
+   "title": "You Don't Know (Limited Edition Special Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/605355-Serious-Intention-You-Dont-Know-Limited-Edition-Special-Remix",
+ "videos": [
+  {
+   "duration": 353,
+   "title": "Serious Intention - You Don't Know (Dance Vocal Mix)",
+   "uri": "https://www.youtube.com/watch?v=NRFrmokb42g"
+  },
+  {
+   "duration": 406,
+   "title": "Serious Intention - You Don't Know (Paul Know's) (Vocalmental Mix)",
+   "uri": "https://www.youtube.com/watch?v=NVI7gOpf-_I"
+  },
+  {
+   "duration": 501,
+   "title": "Serious Intention – You Don't Know (Special Remix) 1985 ",
+   "uri": "https://www.youtube.com/watch?v=diQuclZFKMs"
+  },
+  {
+   "duration": 360,
+   "title": "You Don't Know (Nevins Kommercial Klub)",
+   "uri": "https://www.youtube.com/watch?v=QbIrdPAvriU"
+  },
+  {
+   "duration": 422,
+   "title": "You Don't Know (Joeski Dub Mix)",
+   "uri": "https://www.youtube.com/watch?v=FY_bkw2s5Es"
+  },
+  {
+   "duration": 420,
+   "title": "Serious Intention - You Don't Know (Joeski Remix)",
+   "uri": "https://www.youtube.com/watch?v=UEey8WkbrME"
+  },
+  {
+   "duration": 351,
+   "title": "You Don't Know (Original Dance Mix)",
+   "uri": "https://www.youtube.com/watch?v=S59b3IMLN5E"
+  },
+  {
+   "duration": 406,
+   "title": "\"serious intention\"  \" serious\" Vocal mix 1986",
+   "uri": "https://www.youtube.com/watch?v=hJ6hFuZ6Beg"
+  },
+  {
+   "duration": 399,
+   "title": "Serious Intention - Niecy Don't Know (Acamental Mix) Easy Street Records 1984",
+   "uri": "https://www.youtube.com/watch?v=Tz75RfTfudg"
+  },
+  {
+   "duration": 96,
+   "title": "Serious Intention – You Don't Know (Anthony Know's Acapella Mix) 1985",
+   "uri": "https://www.youtube.com/watch?v=sWGhLQo47A4"
+  },
+  {
+   "duration": 404,
+   "title": "You Don't Know (Nevins Deep Dub)",
+   "uri": "https://www.youtube.com/watch?v=cv97f-S-MpY"
+  },
+  {
+   "duration": 351,
+   "title": "You Don't Know (Original Dance Mix)",
+   "uri": "https://www.youtube.com/watch?v=FN3qgTqn1sU"
+  },
+  {
+   "duration": 534,
+   "title": "Serious Intention – You Don't Know (Oh-oh-oh!) (Live / Extramental Mix) 1985",
+   "uri": "https://www.youtube.com/watch?v=bahs3a7xh-g"
+  },
+  {
+   "duration": 308,
+   "title": "You Don't Know (Deep Dub Bonus)",
+   "uri": "https://www.youtube.com/watch?v=euIFYCj_64s"
+  },
+  {
+   "duration": 301,
+   "title": "You Don't Know",
+   "uri": "https://www.youtube.com/watch?v=_rMmLbCMmAU"
+  },
+  {
+   "duration": 495,
+   "title": "Serious Intention, You Don't Know (Limited Edition Special Remix) - 1984",
+   "uri": "https://www.youtube.com/watch?v=yNYXRAHJo9g"
+  },
+  {
+   "duration": 193,
+   "title": "Serious Intention You Don't Know / A Michael Gray Remix",
+   "uri": "https://www.youtube.com/watch?v=HAVymGFq96w"
+  },
+  {
+   "duration": 0,
+   "title": "Serious Intention- You Don't Know (EXTRAMENTAL MIX W/ACAPPELLA)",
+   "uri": "https://www.youtube.com/watch?v=uEwgd9A0ojo"
+  },
+  {
+   "duration": 498,
+   "title": "You Don't Know (Special Remix)",
+   "uri": "https://www.youtube.com/watch?v=S2u3EsiYATw"
+  },
+  {
+   "duration": 301,
+   "title": "You Don't Know",
+   "uri": "https://www.youtube.com/watch?v=nYwpM6qRUH8"
+  },
+  {
+   "duration": 379,
+   "title": "You Don't Know (Michael Gray Remix)",
+   "uri": "https://www.youtube.com/watch?v=uiR3FBzBPIA"
+  },
+  {
+   "duration": 498,
+   "title": "Serious Intention - You Don't Know (Special Remix 1985)",
+   "uri": "https://www.youtube.com/watch?v=fDaa7HkgXFw"
+  },
+  {
+   "duration": 269,
+   "title": "You Don't Know (Vocal Mix)",
+   "uri": "https://www.youtube.com/watch?v=DGs7J2hYIDo"
+  },
+  {
+   "duration": 370,
+   "title": "Serious Intention - You Dont Know",
+   "uri": "https://www.youtube.com/watch?v=qV9GoVUxk3E"
+  },
+  {
+   "duration": 379,
+   "title": "You Don't Know (Michael Gray Remix)",
+   "uri": "https://www.youtube.com/watch?v=0M366Nwja6U"
+  },
+  {
+   "duration": 499,
+   "title": "Serious Intention - You Don't Know (Special Remix)",
+   "uri": "https://www.youtube.com/watch?v=PA0UVx-jn-Q"
+  },
+  {
+   "duration": 403,
+   "title": "You Don't Know (Niecey Don't Know)",
+   "uri": "https://www.youtube.com/watch?v=hkhguXH-u50"
+  },
+  {
+   "duration": 497,
+   "title": "Serious Intention - You Don't Know (1986) Easy Street",
+   "uri": "https://www.youtube.com/watch?v=TOxHpshEfME"
+  },
+  {
+   "duration": 422,
+   "title": "You Don't Know (DMC Greed Remix)",
+   "uri": "https://www.youtube.com/watch?v=a3r-J2SXr3E"
+  },
+  {
+   "duration": 221,
+   "title": "Serious Intention 'You Don't Know' Remix",
+   "uri": "https://www.youtube.com/watch?v=oDq68Xrz7iI"
+  },
+  {
+   "duration": 407,
+   "title": "You Don't Know (Paul Knows)",
+   "uri": "https://www.youtube.com/watch?v=V7rOje8nSdE"
+  },
+  {
+   "duration": 503,
+   "title": "Serious Intention ,You Don't Know",
+   "uri": "https://www.youtube.com/watch?v=gev_3gSAye8"
+  },
+  {
+   "duration": 405,
+   "title": "You Don't Know (Niecy Don't Know)",
+   "uri": "https://www.youtube.com/watch?v=DT0Mt4Bugy4"
+  },
+  {
+   "duration": 500,
+   "title": "Serious Intention - You Don't Know (12\" Limited Edition Special Remix 1984)",
+   "uri": "https://www.youtube.com/watch?v=_gwoA25p7A0"
+  },
+  {
+   "duration": 498,
+   "title": "You Don't Know (Limited Edition Special Remix)",
+   "uri": "https://www.youtube.com/watch?v=VIWPJU0VRjo"
+  },
+  {
+   "duration": 497,
+   "title": "Serious Intention - You Don't Know - 1984",
+   "uri": "https://www.youtube.com/watch?v=dnIw46CFa1Q"
+  },
+  {
+   "duration": 498,
+   "title": "You Don't Know (Buddha Wants To Know)",
+   "uri": "https://www.youtube.com/watch?v=OKwi_4SXX1k"
+  },
+  {
+   "duration": 498,
+   "title": "Serious Intention - You don't know",
+   "uri": "https://www.youtube.com/watch?v=Jpmedys1qmk"
+  },
+  {
+   "duration": 318,
+   "title": "You Don't Know (Mr. Flashin' Always Knows)",
+   "uri": "https://www.youtube.com/watch?v=3gObPcW5gbw"
+  },
+  {
+   "duration": 315,
+   "title": "Serious Intention ‎– You Don't Know (Deep Dub Bonus)",
+   "uri": "https://www.youtube.com/watch?v=tq6Ncrgkg2A"
+  },
+  {
+   "duration": 364,
+   "title": "You Don't Know (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=3w8KRa-w8x4"
+  },
+  {
+   "duration": 380,
+   "title": "Serious Intention (feat. Michael Gray) – You Don’t Know (Michael Gray Remix) [Official Lyric Video]",
+   "uri": "https://www.youtube.com/watch?v=LUG9sI-_Qn4"
+  },
+  {
+   "duration": 323,
+   "title": "Serious Intention - You Dont Know (The Greed DMC Remix)",
+   "uri": "https://www.youtube.com/watch?v=-DBpT6xF8E0"
+  },
+  {
+   "duration": 379,
+   "title": "You Don't Know (Micael Gray Remix)",
+   "uri": "https://www.youtube.com/watch?v=IJE1jqyJKdA"
+  },
+  {
+   "duration": 503,
+   "title": "Serious Intention - You Don't Know (Special Remix)",
+   "uri": "https://www.youtube.com/watch?v=JCSUyyw02fY"
+  },
+  {
+   "duration": 193,
+   "title": "You Don't Know (Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=UCvuAiWy4f8"
+  },
+  {
+   "duration": 497,
+   "title": "SERIOUS INTENTION - You Don't Know [Limited Edition Special Remix]",
+   "uri": "https://www.youtube.com/watch?v=6InUEOzT8IU"
+  },
+  {
+   "duration": 508,
+   "title": "You Don't Know (Benji Knows)",
+   "uri": "https://www.youtube.com/watch?v=8fmhpKj0RRs"
+  },
+  {
+   "duration": 500,
+   "title": "Serious Intention – You Don't Know (Special Remix) [Official Lyric Video]",
+   "uri": "https://www.youtube.com/watch?v=Cja_Z2X4g3w"
+  },
+  {
+   "duration": 58,
+   "title": "You Don't Know (Acappella II)",
+   "uri": "https://www.youtube.com/watch?v=2L3KcMy0t90"
+  },
+  {
+   "duration": 498,
+   "title": "Serious Intention - You Don't Know (Special Remix) (1985)",
+   "uri": "https://www.youtube.com/watch?v=2zQg_Jfv7iw"
+  },
+  {
+   "duration": 540,
+   "title": "You Don't Know (Live Extremental)",
+   "uri": "https://www.youtube.com/watch?v=rd-6MzMd63A"
+  },
+  {
+   "duration": 291,
+   "title": "SERIOUS INTENTION - 03 You Don't Know (Special Remix)",
+   "uri": "https://www.youtube.com/watch?v=9W2zPq5HQko"
+  },
+  {
+   "duration": 523,
+   "title": "You Don't Know (BC's Dub)",
+   "uri": "https://www.youtube.com/watch?v=oljxUEFO7u4"
+  },
+  {
+   "duration": 501,
+   "title": "Serious Intention - You Dont Know (Limited Edition Special Remix) 1984",
+   "uri": "https://www.youtube.com/watch?v=2O6n_LzXrbo"
+  },
+  {
+   "duration": 364,
+   "title": "You Don't Know (Michael Gray Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=gRl914s-ml0"
+  },
+  {
+   "duration": 80,
+   "title": "You Don't Know (Oh Oh Oh! Acapella) - Serious Intention",
+   "uri": "https://www.youtube.com/watch?v=BiCz6zrXMOw"
+  },
+  {
+   "duration": 421,
+   "title": "You Don't Know (Crissy Kybosh Remix)",
+   "uri": "https://www.youtube.com/watch?v=aCgNNc3PyhA"
+  },
+  {
+   "duration": 498,
+   "title": "Serious Intention - You Don't Know ( Limited Edition Special Remix )",
+   "uri": "https://www.youtube.com/watch?v=uIfFIETvNqs"
+  },
+  {
+   "duration": 105,
+   "title": "You Don't Know (Accapella III)",
+   "uri": "https://www.youtube.com/watch?v=CZQ-Mne6rZA"
+  },
+  {
+   "duration": 379,
+   "title": "Serious Intention - You Don't Know(1985) Michael Gray Remix",
+   "uri": "https://www.youtube.com/watch?v=Nr9uDf0d2lQ"
+  },
+  {
+   "duration": 497,
+   "title": "Serious Intention - Limited Edition Special Remix",
+   "uri": "https://www.youtube.com/watch?v=r93nZMQXtWc"
+  },
+  {
+   "duration": 499,
+   "title": "You Don't Know (Special Remix)",
+   "uri": "https://www.youtube.com/watch?v=U3PtUZMhASA"
+  },
+  {
+   "duration": 105,
+   "title": "You Don't Know (Acappella)",
+   "uri": "https://www.youtube.com/watch?v=8yhjus1tmZE"
+  },
+  {
+   "duration": 105,
+   "title": "You Don't Know (Acappella 1)",
+   "uri": "https://www.youtube.com/watch?v=WWdRF9zoxfc"
+  },
+  {
+   "duration": 58,
+   "title": "You Don't Know (Acappella 2)",
+   "uri": "https://www.youtube.com/watch?v=sTEA9uLp4GY"
+  },
+  {
+   "duration": 51,
+   "title": "Serious Intention - You Don't Know - Supernatural  Dj Ody Roc @ Club Cubic Macau",
+   "uri": "https://www.youtube.com/watch?v=Swvm6IZ6cAs"
+  },
+  {
+   "duration": 497,
+   "title": "Serious Intention - \"You Don't Know\" Special Remix - 12 Inch",
+   "uri": "https://www.youtube.com/watch?v=Uwi47mTFFLQ"
+  },
+  {
+   "duration": 500,
+   "title": "Serious Intention - \"You Don't Know\" (Special Remix)",
+   "uri": "https://www.youtube.com/watch?v=VSQrGejMgro"
+  },
+  {
+   "duration": 498,
+   "title": "Serious Intention - You Don't Know (Limited Edition Special Remix)",
+   "uri": "https://www.youtube.com/watch?v=AKD5zLtgeLI"
+  },
+  {
+   "duration": 500,
+   "title": "Serious Intention | You Don't Know (Special Remix)",
+   "uri": "https://www.youtube.com/watch?v=icYcobWbz20"
+  },
+  {
+   "duration": 499,
+   "title": "Serious Intention – You Don't Know (Limited Edition Special Remix) {Easy Street Records 1984}",
+   "uri": "https://www.youtube.com/watch?v=lj0UrMpTqRo"
+  },
+  {
+   "duration": 479,
+   "title": "serious intention you don't know",
+   "uri": "https://www.youtube.com/watch?v=YA9dZbf3Hos"
+  },
+  {
+   "duration": 499,
+   "title": "Serious Intention - You Don't Know Special Remix.wmv",
+   "uri": "https://www.youtube.com/watch?v=ZdkvyEJZR4M"
+  },
+  {
+   "duration": 276,
+   "title": "702 - You Don't Know (Reservoir Dogs Vocal Mix)(TO)",
+   "uri": "https://www.youtube.com/watch?v=M-hbrplrKMw"
+  },
+  {
+   "duration": 502,
+   "title": "Serious Intention - You Don't Know (Paul Simpson 12\" Remix) - 1984 (4K/HQ)",
+   "uri": "https://www.youtube.com/watch?v=CT32Zu0hOoA"
+  },
+  {
+   "duration": 502,
+   "title": "You Don't Know (Special Remix) - Serious Intention | 80s Club Mixes | 80s Club Music | 80s Dance Mix",
+   "uri": "https://www.youtube.com/watch?v=2QSdZi5H6KY"
+  },
+  {
+   "duration": 538,
+   "title": "SERIOUS INTENTION You don’t know (live / extramental mix) (1983)",
+   "uri": "https://www.youtube.com/watch?v=YVrGk9l4t-s"
+  },
+  {
+   "duration": 500,
+   "title": "SERIOUS INTENTION - YOU DON'T KNOW (SPECIAL REMIX)",
+   "uri": "https://www.youtube.com/watch?v=ddaTd1BNpE4"
+  },
+  {
+   "duration": 324,
+   "title": "Serious Intention  -  You Don't Know  (The Greed Remix)",
+   "uri": "https://www.youtube.com/watch?v=bw1zCsIdrxU"
+  },
+  {
+   "duration": 495,
+   "title": "serious intention ( you don't know ) special remix  1984",
+   "uri": "https://www.youtube.com/watch?v=3FGVODfTUAg"
+  },
+  {
+   "duration": 314,
+   "title": "Serious Intention - You Don't Know (DMC Greed Remix) [Official Lyric Video]",
+   "uri": "https://www.youtube.com/watch?v=SyW7zMHD0qc"
+  }
+ ],
+ "year": 1984
+}

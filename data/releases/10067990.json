@@ -1,0 +1,254 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 16747,
+   "join": "",
+   "name": "Rockers Revenge",
+   "resource_url": "https://api.discogs.com/artists/16747",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/C75hB5ZhaEQcBs4s4WhZke3UAqEo5BsSP52t5rubDjw/rs:fit/g:sm/q:90/h:449/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2NzQ3/LTE3ODAwNTQzMDQt/NjI2MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "WAV",
+    "Single"
+   ],
+   "name": "File",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 10067990,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Wyj2o_01A-yOX49pZ0P1KsKBo7b7J0k4F8QqkdsspEI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDY3/OTkwLTE0OTEwNTM5/MzMtNzQ1My5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/Wyj2o_01A-yOX49pZ0P1KsKBo7b7J0k4F8QqkdsspEI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDY3/OTkwLTE0OTEwNTM5/MzMtNzQ1My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/zwYjzIZ_dz10uYakIYtzI1-yt5N_Z4URj6xoRY2M80A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDY3/OTkwLTE0OTEwNTM5/MzMtNzQ1My5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GG1067",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1764,
+   "name": "Gossip Records",
+   "resource_url": "https://api.discogs.com/labels/1764",
+   "thumbnail_url": "https://i.discogs.com/6xIi4JMxdNYP5JwEU_OpRaHQGOCqXxW8rOpUCBalY6I/rs:fit/g:sm/q:90/h:600/w:501/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NjQt/MTIyMzI0OTk3MC5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Gossip has commissioned the ever popular hott 22 for the second set of 2005 mixes. The sampelicious mix is uplifting with smooth strings and a bubbling bassline while working the vocal hook \"sky's the limit\" on the intro. The track opens up and the chorus comes in giving the track peak performance. The rhodes revenge mix coins the classic side of this production team. Both mixes are already sought after by top dj's for their upcoming compilations this summer. Promotion in miami at the WMC/M3 was heavy and most rewarding. 1996 will go down as the year in which dance music looked over its shoulder and acknowledged its disco roots while revelling in fence-detonation cross-pollination. It's a perfect time for the return of Arthur Baker, one of the few producers who can actually lay claim to having changed dance music history. He made connections like Larry Levan at the \"Paradise Garage\" and was already foreseeing dance music trends by bringing in DJs (Jellybean Benetez, Shep Pettibone and Tee Scott) to help him mix records for maximum dancefloor effect (which could then be used on the new format of the 12\" single). Rockers Revenge 'Walking On Sunshine' (sampled on Pizzamans' 'Trippin On Sunshine) Produced by Arthur Baker, written by Eddie Grant.",
+ "released": "2005-06-28",
+ "styles": [
+  "House"
+ ],
+ "title": "Walking On Sunshine (Hott 22 Remixes)",
+ "tracklist": [
+  {
+   "duration": "7:37",
+   "position": "1",
+   "title": "Rockers Revenge (Hott 22 Samplelicious Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:44",
+   "position": "2",
+   "title": "Rockers Revenge (Hott 22 Rhodes Revenge Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/10067990-Rockers-Revenge-Walking-On-Sunshine-Hott-22-Remixes",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Rockers Revenge feat. Donnie Calvin - Rockin' On Sunshine (1982)",
+   "uri": "https://www.youtube.com/watch?v=q9Zt_LD5lEM"
+  },
+  {
+   "duration": 575,
+   "title": "ROCKERS REVENGE Featuring DONNIE CALVIN -  Walking On Sunshine '82",
+   "uri": "https://www.youtube.com/watch?v=4elFhUe5Uyc"
+  },
+  {
+   "duration": 575,
+   "title": "ROCKERS REVENGE Featuring Donnie Calvin - WALKING ON SUNSHINE '82",
+   "uri": "https://www.youtube.com/watch?v=shcgJkg7v24"
+  },
+  {
+   "duration": 292,
+   "title": "Walking on Sunshine '82 (feat. Donnie Calvin) (Edit)",
+   "uri": "https://www.youtube.com/watch?v=2oc08ZJgiNQ"
+  },
+  {
+   "duration": 0,
+   "title": "Rockers Revenge feat. Donnie Calvin - Rockin' On Sunshine",
+   "uri": "https://www.youtube.com/watch?v=Amr2lNXqFIM"
+  },
+  {
+   "duration": 0,
+   "title": "Rockin' on Sunshine",
+   "uri": "https://www.youtube.com/watch?v=OeK9HR6DstQ"
+  },
+  {
+   "duration": 235,
+   "title": "Acapella Sunshine (feat. Donnie Calvin)",
+   "uri": "https://www.youtube.com/watch?v=6-btXFA_pQs"
+  },
+  {
+   "duration": 576,
+   "title": "Walking on Sunshine '82 (feat. Donnie Calvin)",
+   "uri": "https://www.youtube.com/watch?v=O9c4IfArFZU"
+  },
+  {
+   "duration": 573,
+   "title": "Rockers Revenge Feat Donnie Calvin - Walking On Sunshine '82 (12\" Electro Disco-Funk)",
+   "uri": "https://www.youtube.com/watch?v=rm-e7NCsAkk"
+  },
+  {
+   "duration": 576,
+   "title": "Rockers Revenge - Walking On Sunshine '82",
+   "uri": "https://www.youtube.com/watch?v=YqwslgFt6WU"
+  },
+  {
+   "duration": 0,
+   "title": "Rockers Revenge- Walking On Sunshine '82 (VOCAL & DUB VERSION)",
+   "uri": "https://www.youtube.com/watch?v=n9GTz7iv9zk"
+  },
+  {
+   "duration": 414,
+   "title": "Dubbing in Sunshine",
+   "uri": "https://www.youtube.com/watch?v=R4g4omWMjKQ"
+  },
+  {
+   "duration": 575,
+   "title": "Rockers Revenge Feat. Donnie Calvin - Walking On Sunshine '82",
+   "uri": "https://www.youtube.com/watch?v=7GNKesLviQY"
+  },
+  {
+   "duration": 0,
+   "title": "ROCKERS REVENGE- ROCKIN' ON SUNSHINE  [EXTENDED VERSION]",
+   "uri": "https://www.youtube.com/watch?v=je44yabX3S4"
+  },
+  {
+   "duration": 449,
+   "title": "Rockers Revenge - Walking On Sunshine (Live Element Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=vrpCNklQ0Hg"
+  },
+  {
+   "duration": 575,
+   "title": "Rockers Revenge - Walking On Sunshine \"82 (12\" Version 1982) HQ SOUND",
+   "uri": "https://www.youtube.com/watch?v=wXqKYy-2NTk"
+  },
+  {
+   "duration": 580,
+   "title": "Rockers Revenge feat. Donnie Calvin~Walking On Sunshine [Original '82 Version]",
+   "uri": "https://www.youtube.com/watch?v=XF7NQiYZdv8"
+  },
+  {
+   "duration": 275,
+   "title": "Walking On Sunshine '82. Rockers Revenge Featuring Donnie Calvin (10/10/2020)",
+   "uri": "https://www.youtube.com/watch?v=3tG0gDSQxXg"
+  },
+  {
+   "duration": 302,
+   "title": "Rockers Revenge Featuring Donnie Calvin - Rockin' On Sunshine (7\" Mix)",
+   "uri": "https://www.youtube.com/watch?v=ERASbWO68To"
+  },
+  {
+   "duration": 415,
+   "title": "Rockers Revenge - Dubbing on Sunshine",
+   "uri": "https://www.youtube.com/watch?v=IfgcFnMW2CU"
+  },
+  {
+   "duration": 528,
+   "title": "Walking on Sunshine - Rockers Revenge (Twisted Funk sing on the Terraces Remix)",
+   "uri": "https://www.youtube.com/watch?v=ILZJQ8eGsko"
+  },
+  {
+   "duration": 416,
+   "title": "Rockers Revenge  - Dubbing in Sunshine",
+   "uri": "https://www.youtube.com/watch?v=DlvSElyHraM"
+  },
+  {
+   "duration": 0,
+   "title": "Rockers Revenge- Walking And Rockin On Sunshine (Long Version)",
+   "uri": "https://www.youtube.com/watch?v=EYfL-Yzsd0s"
+  },
+  {
+   "duration": 0,
+   "title": "Rockers Revenge feat. Donnie Calvin - Walking On Sunshine (JV Re-Edit)",
+   "uri": "https://www.youtube.com/watch?v=758S1LAJJbU"
+  },
+  {
+   "duration": 506,
+   "title": "Walking On Sunshine (Live Element Remix)",
+   "uri": "https://www.youtube.com/watch?v=XzWYRD46U3c"
+  },
+  {
+   "duration": 458,
+   "title": "Walking On Sunshine (Hott 22 Samplicious Remix)",
+   "uri": "https://www.youtube.com/watch?v=2dXCdqGYFfc"
+  },
+  {
+   "duration": 529,
+   "title": "Walking On Sunshine (Twisted Funk Remix)",
+   "uri": "https://www.youtube.com/watch?v=k-xSwO8WvUk"
+  },
+  {
+   "duration": 465,
+   "title": "Walking On Sunshine (Hott 22 Rhodes Revenge Remix)",
+   "uri": "https://www.youtube.com/watch?v=auqzAFR8R6g"
+  },
+  {
+   "duration": 526,
+   "title": "Walking on Sunshine (Ga's Disco Revenge)",
+   "uri": "https://www.youtube.com/watch?v=Iv-ts39JBxY"
+  },
+  {
+   "duration": 635,
+   "title": "Walking on Sunshine (Ga's Trackers Revenge)",
+   "uri": "https://www.youtube.com/watch?v=xPBoq4nkZRk"
+  },
+  {
+   "duration": 534,
+   "title": "Walking on Sunshine (Steve Mac Retro Bass Mix)",
+   "uri": "https://www.youtube.com/watch?v=xn2Xi2zvMPI"
+  },
+  {
+   "duration": 406,
+   "title": "Walking on Sunshine (Paige Remix)",
+   "uri": "https://www.youtube.com/watch?v=l_-IfsMm1J4"
+  },
+  {
+   "duration": 437,
+   "title": "Walking On Sunshine (Full Intention Vocal Dub)",
+   "uri": "https://www.youtube.com/watch?v=tm44bhSyTO8"
+  },
+  {
+   "duration": 381,
+   "title": "Walking on Sunshine (Full Intention Remix)",
+   "uri": "https://www.youtube.com/watch?v=efEzWteNAn4"
+  },
+  {
+   "duration": 367,
+   "title": "Walking on Sunshine (Full Intention Dub)",
+   "uri": "https://www.youtube.com/watch?v=RypYRCt_Z34"
+  },
+  {
+   "duration": 204,
+   "title": "Walking on Sunshine (Full Intention Remix Edit)",
+   "uri": "https://www.youtube.com/watch?v=gXaNVIpDu3E"
+  }
+ ],
+ "year": 2005
+}

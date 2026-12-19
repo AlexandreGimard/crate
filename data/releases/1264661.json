@@ -1,0 +1,162 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 57586,
+   "join": "Feat.",
+   "name": "Georgie Red",
+   "resource_url": "https://api.discogs.com/artists/57586",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/rBg444Ab7efE0N0P2Wenb-ghdv6wEWCzfF_ceZkQQ9M/rs:fit/g:sm/q:90/h:308/w:431/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU3NTg2/LTEyOTQzMTcxNDEu/anBlZw.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 122286,
+   "join": "",
+   "name": "Phill Edwards",
+   "resource_url": "https://api.discogs.com/artists/122286",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qJex_PNGOHn_jn19MSaAkWVqDaNi3WVp1brVbSz91OI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyMjI4/Ni0xNDQwMjY0ODk3/LTU5NjcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Maxi-Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1264661,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/xmj_ZsY4iwn_i6GF0u5QWSO1cmJ_Ub9BVjomf2_5n6s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjQ2/NjEtMTQ3NDI4ODQ5/Mi01MDM2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/xmj_ZsY4iwn_i6GF0u5QWSO1cmJ_Ub9BVjomf2_5n6s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjQ2/NjEtMTQ3NDI4ODQ5/Mi01MDM2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/iabUdO7y7JcLiNqZ_9sq9AdkY2I0fwVQ1-INVE3Lo9k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjQ2/NjEtMTQ3NDI4ODQ5/Mi01MDM2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WR 90012",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 84667,
+   "name": "Woolfe Recs",
+   "resource_url": "https://api.discogs.com/labels/84667",
+   "thumbnail_url": "https://i.discogs.com/m13IHUKLV5673b6qTmdzaJJjzT3MN-s6WgkdzVAeLmM/rs:fit/g:sm/q:90/h:168/w:244/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg0NjY3/LTEyOTI1ODc3MDku/cG5n.jpeg"
+  }
+ ],
+ "notes": "Duration of track A incorrectly printed as 7:44 on label.\n\nTrack A is published by [url=https://www.discogs.com/label/543071-Wolfbite-Music]Wolfbite Music[/url] / [url=https://www.discogs.com/label/145409-Gama-Musikverlags-GmbH]G.A.M.A.[/url].\nTrack B is published by [url=https://www.discogs.com/label/543071-Wolfbite-Music]Wolfbite Music[/url].\n\n℗ 1983\n",
+ "released": "1983",
+ "styles": [
+  "Disco",
+  "Funk"
+ ],
+ "title": "If I Say Stop Then Stop!",
+ "tracklist": [
+  {
+   "duration": "7:13",
+   "extraartists": [
+    {
+     "anv": "Kochbek",
+     "id": 454479,
+     "join": "",
+     "name": "George Kochbek",
+     "resource_url": "https://api.discogs.com/artists/454479",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Herten",
+     "id": 1054511,
+     "join": "",
+     "name": "Manfred Herten",
+     "resource_url": "https://api.discogs.com/artists/1054511",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Edwards",
+     "id": 122286,
+     "join": "",
+     "name": "Phill Edwards",
+     "resource_url": "https://api.discogs.com/artists/122286",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "If I Say Stop Then Stop!",
+   "type_": "track"
+  },
+  {
+   "duration": "5:04",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 454479,
+     "join": "",
+     "name": "George Kochbek",
+     "resource_url": "https://api.discogs.com/artists/454479",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "The Latest Limit",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1264661-Georgie-Red-Feat-Phill-Edwards-If-I-Say-Stop-Then-Stop",
+ "videos": [
+  {
+   "duration": 628,
+   "title": "Georgie Red ‎-- If I Say Stop, Then Stop!",
+   "uri": "https://www.youtube.com/watch?v=0fFg0dq-U9E"
+  },
+  {
+   "duration": 448,
+   "title": "Georgie Red - If I Say Stop Then Stop! (No York Voxmix) (1985 - Maxi 45T)",
+   "uri": "https://www.youtube.com/watch?v=_-nwfhXC2UQ"
+  },
+  {
+   "duration": 197,
+   "title": "Georgie Red - If I Say Stop, Then Stop! (Dub) - 1985",
+   "uri": "https://www.youtube.com/watch?v=3amXjI00wbg"
+  },
+  {
+   "duration": 347,
+   "title": "Georgie Red - If I Say Stop (J.J.'s Jazzy Meltdown Stories) (1989)",
+   "uri": "https://www.youtube.com/watch?v=0l5uJIpeggw"
+  },
+  {
+   "duration": 477,
+   "title": "Georgie Red - If I Say Stone (Say Stone!! Say Bass!!) - Dum Dum Records",
+   "uri": "https://www.youtube.com/watch?v=4cVQOwyJDso"
+  },
+  {
+   "duration": 229,
+   "title": "Georgie Red - If I Say Stop Then Stop",
+   "uri": "https://www.youtube.com/watch?v=rQFhWqOeTcA"
+  },
+  {
+   "duration": 303,
+   "title": "Georgie Red Feat. Phill Edwards – The Latest Limit (1983)",
+   "uri": "https://www.youtube.com/watch?v=VWABv_z1d8Y"
+  }
+ ],
+ "year": 1983
+}

@@ -1,0 +1,128 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 21,
+   "join": "Featuring",
+   "name": "Faze Action",
+   "resource_url": "https://api.discogs.com/artists/21",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/MMTMmW91WoT1-WiegmWFzYjtz6zgcVu-hTn8R_SX0QI/rs:fit/g:sm/q:90/h:151/w:131/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIxLTAw/MS5qcGc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 56668,
+   "join": "",
+   "name": "Zeke Manyika",
+   "resource_url": "https://api.discogs.com/artists/56668",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/9aqFhGcCF1BvpJuzasR4miarMynOZaNPNSvMXBxmDv8/rs:fit/g:sm/q:90/h:457/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU2NjY4/LTE3Mjk3OTU2ODMt/OTU0Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Latin"
+ ],
+ "id": 18975,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/MFpklq0BI1bqVkvIjHxQCdtbEjbBvMFjK9dhLI6UN0s/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTc1/LTE2ODY4NjE4MTct/ODg0MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/MFpklq0BI1bqVkvIjHxQCdtbEjbBvMFjK9dhLI6UN0s/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTc1/LTE2ODY4NjE4MTct/ODg0MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/eQcXjNF7X6VptyOBQ9ZufHCj_LqgiYIpU44gHKGDLNg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTc1/LTE2ODY4NjE4MTct/ODg0MS5qcGVn.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "NUX126",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 241,
+   "name": "Nuphonic",
+   "resource_url": "https://api.discogs.com/labels/241",
+   "thumbnail_url": "https://i.discogs.com/sg9Z-umYJa5AtqUg14ttb7jvjDO4RPp2C1xqJMIXdu4/rs:fit/g:sm/q:90/h:42/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0MS0x/MTU0OTQ4NTE4Lmpw/ZWc.jpeg"
+  }
+ ],
+ "notes": "126 BPM (measured)",
+ "released": "1998-09-28",
+ "styles": [
+  "House",
+  "Latin Jazz"
+ ],
+ "title": "Kariba",
+ "tracklist": [
+  {
+   "duration": "8:43",
+   "position": "A1",
+   "title": "Kariba",
+   "type_": "track"
+  },
+  {
+   "duration": "2:31",
+   "position": "A2",
+   "title": "Kariba (Accapella)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:47",
+   "position": "B1",
+   "title": "Kariba (Ramajam Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:45",
+   "position": "B2",
+   "title": "Kariba (Ramajan Beats)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/18975-Faze-Action-Featuring-Zeke-Manyika-Kariba",
+ "videos": [
+  {
+   "duration": 313,
+   "title": "(1999) Faze Action feat. Zeke Manyika - Kariba [Album Mix]",
+   "uri": "https://www.youtube.com/watch?v=DkI1HPGxfZo"
+  },
+  {
+   "duration": 139,
+   "title": "Faze Action - Kariba Live '99",
+   "uri": "https://www.youtube.com/watch?v=-Xlvumy7qq0"
+  },
+  {
+   "duration": 287,
+   "title": "Faze Action - Kariba (Ramajam Beats)",
+   "uri": "https://www.youtube.com/watch?v=cq2XMGeY7nk"
+  },
+  {
+   "duration": 523,
+   "title": "Kariba (12) (feat. Zeke Manyika)",
+   "uri": "https://www.youtube.com/watch?v=AF8aH1ETkeo"
+  },
+  {
+   "duration": 315,
+   "title": "Kariba",
+   "uri": "https://www.youtube.com/watch?v=08ACQ-q9YAM"
+  },
+  {
+   "duration": 313,
+   "title": "Kariba",
+   "uri": "https://www.youtube.com/watch?v=4D5_oO5z394"
+  }
+ ],
+ "year": 1998
+}

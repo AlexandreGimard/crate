@@ -1,0 +1,133 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10987184,
+   "join": "",
+   "name": "Known Artist",
+   "resource_url": "https://api.discogs.com/artists/10987184",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": null,
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 31008037,
+ "images": [
+  {
+   "height": 593,
+   "resource_url": "https://i.discogs.com/CETlkTb2OLP-45_78mq1YoJ2QgTj567jh11C6y8r0ik/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDA4/MDM3LTE3MjA5ODEy/MzYtOTk2NS5wbmc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/CETlkTb2OLP-45_78mq1YoJ2QgTj567jh11C6y8r0ik/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDA4/MDM3LTE3MjA5ODEy/MzYtOTk2NS5wbmc.jpeg",
+   "uri150": "https://i.discogs.com/xpeCRZL-E1IdgTXKZ0erdTmDa0UYXk67TOjWnHA-E5k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDA4/MDM3LTE3MjA5ODEy/MzYtOTk2NS5wbmc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CLUBREMIX002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3875280,
+   "name": "Club Mix Records (2)",
+   "resource_url": "https://api.discogs.com/labels/3875280",
+   "thumbnail_url": "https://i.discogs.com/pPqkVhhk7DBQSREiWkJ-kQ616IG2KPS3zyUIoXOsTlA/rs:fit/g:sm/q:90/h:110/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4NzUy/ODAtMTcyOTU2NzAx/Ny03NzY1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2024-05-25",
+ "styles": [
+  "Progressive House",
+  "House"
+ ],
+ "title": "CLUBREMIX002",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Get Up (Club Mix) ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3822652,
+     "join": "",
+     "name": "Alex Kassian",
+     "resource_url": "https://api.discogs.com/artists/3822652",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Get Up (Alex Kassian Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Say What ? (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 12551558,
+     "join": "",
+     "name": "Aldonna",
+     "resource_url": "https://api.discogs.com/artists/12551558",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Say What ? (Aldonna Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/31008037-Known-Artist-CLUBREMIX002",
+ "videos": [
+  {
+   "duration": 327,
+   "title": "KNOWN ARTIST CLUBREMIX002 Label: CLUBREMIX002 | Club Mix Records",
+   "uri": "https://www.youtube.com/watch?v=9-WyvFyOQxs"
+  },
+  {
+   "duration": 346,
+   "title": "Known Artist - Get Up (Club Mix) [CLUBREMIX002]",
+   "uri": "https://www.youtube.com/watch?v=JPgN0EQMdlE"
+  },
+  {
+   "duration": 408,
+   "title": "KNOWN ARTIST - GET UP (ALEX KASSIAN REMIX) [CLUBREMIX002]",
+   "uri": "https://www.youtube.com/watch?v=o_iQH_jSe_M"
+  },
+  {
+   "duration": 328,
+   "title": "Known Artist - Say What? (Club Mix) [CLUBREMIX002]",
+   "uri": "https://www.youtube.com/watch?v=ryzQKrugkEU"
+  },
+  {
+   "duration": 397,
+   "title": "Known Artist - Say What? (Aldonna Remix) [CLUBREMIX002]",
+   "uri": "https://www.youtube.com/watch?v=hbzayzCta8w"
+  }
+ ],
+ "year": 2024
+}

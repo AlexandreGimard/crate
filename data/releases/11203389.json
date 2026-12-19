@@ -1,0 +1,169 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "2",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 11203389,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/R4UeL7xS7HNbfdSktdk7tZywvwIeq67zrHZDEkiS95o/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjAz/Mzg5LTE1MTE3OTQz/MDAtODAwNS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/R4UeL7xS7HNbfdSktdk7tZywvwIeq67zrHZDEkiS95o/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjAz/Mzg5LTE1MTE3OTQz/MDAtODAwNS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/HP37Idi3aO8hh7dJO95Par8XmYgGxk6d3xCpf25KO94/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjAz/Mzg5LTE1MTE3OTQz/MDAtODAwNS5qcGVn.jpeg",
+   "width": 579
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AoS 002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1288439,
+   "name": "Act of Sedition",
+   "resource_url": "https://api.discogs.com/labels/1288439",
+   "thumbnail_url": "https://i.discogs.com/LxEfNkcQ-W1qU0N4GAJcOYaGiGlMwX-s9I_AVP0CBKM/rs:fit/g:sm/q:90/h:600/w:483/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyODg0/MzktMTUwNTIxNTI3/Ny0xOTM4LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Track 1 - Edit of [r1782304] from 1976\nTrack 2 - Edit of Jimi Hendrix - Freedom\nTrack 3 - Edit of [r1216935] from 1980\nTrack 4 - Refix of Kiki Gyan - Disco Dancer",
+ "released": "2017-12-04",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Le Fonky Guitar",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 6151534,
+     "join": "",
+     "name": "Sensational Luciano",
+     "resource_url": "https://api.discogs.com/artists/6151534",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:17",
+   "position": "A",
+   "title": "Help!",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1063653,
+     "join": "",
+     "name": "Fernan Dust",
+     "resource_url": "https://api.discogs.com/artists/1063653",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:12",
+   "position": "B",
+   "title": "Freedom",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1628392,
+     "join": "",
+     "name": "Frank Agrario",
+     "resource_url": "https://api.discogs.com/artists/1628392",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 621074,
+     "join": "",
+     "name": "Francesco Brini",
+     "resource_url": "https://api.discogs.com/artists/621074",
+     "role": "Mastered By",
+     "tracks": ""
+    }
+   ],
+   "position": "C",
+   "title": "You Gave Me Love",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5927737,
+     "join": "",
+     "name": "Bully Boy (2)",
+     "resource_url": "https://api.discogs.com/artists/5927737",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:19",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 621074,
+     "join": "",
+     "name": "Francesco Brini",
+     "resource_url": "https://api.discogs.com/artists/621074",
+     "role": "Mastered By",
+     "tracks": ""
+    }
+   ],
+   "position": "D",
+   "title": "Kiki Disco",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/11203389-Various-Le-Fonky-Guitar",
+ "videos": [
+  {
+   "duration": 405,
+   "title": "Act of Sedition - Le Fonky Guitar",
+   "uri": "https://www.youtube.com/watch?v=MQAJt99RaSk"
+  },
+  {
+   "duration": 291,
+   "title": "Jimi Hendrix - Freedom (Fernan Dust Funky Remix)",
+   "uri": "https://www.youtube.com/watch?v=rtXtnIsl4OM"
+  },
+  {
+   "duration": 421,
+   "title": "Kiki Gyan - Disco Dancer",
+   "uri": "https://www.youtube.com/watch?v=uf5UCFw-HzM"
+  }
+ ],
+ "year": 2017
+}

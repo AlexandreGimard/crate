@@ -1,0 +1,117 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 57244,
+   "join": "/",
+   "name": "Ilo",
+   "resource_url": "https://api.discogs.com/artists/57244",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/K_yyx1AlFwXUTSbkCllAMCRsvGcfvYHYyTBDc6orXH0/rs:fit/g:sm/q:90/h:600/w:424/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU3MjQ0/LTE1MzAyNDgxMzct/NjU4NS5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 1523605,
+   "join": "",
+   "name": "OOFT!",
+   "resource_url": "https://api.discogs.com/artists/1523605",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Iqp_f0eseVy0FmG79EOlX1oGk3z7H1C4Bf3TfY_R_EM/rs:fit/g:sm/q:90/h:208/w:312/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1MjM2/MDUtMTM2NDk5MzIx/Ny0zMjU5LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 10419745,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/mlVheZkrSAC-cdHPfZyjnSTL1208ysuromjgmaogYZA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDE5/NzQ1LTE1NTcwNjY2/NDEtNTg2NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/mlVheZkrSAC-cdHPfZyjnSTL1208ysuromjgmaogYZA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDE5/NzQ1LTE1NTcwNjY2/NDEtNTg2NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/nZO799lovlb1tZ0YA_4oP5qoGOj5-cCz4j-Y_YK0jwM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDE5/NzQ1LTE1NTcwNjY2/NDEtNTg2NS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FOTOX 002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 205008,
+   "name": "Foto Recordings",
+   "resource_url": "https://api.discogs.com/labels/205008",
+   "thumbnail_url": "https://i.discogs.com/xnAYir7RR1h0fc0nyRfqPVPYrQZAtCgJrnW9gw1exVs/rs:fit/g:sm/q:90/h:240/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIwNTAw/OC0xNDI1NTYxNDMy/LTkxMTMuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Limited vinyl-only release.",
+ "released": "2017-05-29",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "Untitled EP",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 57244,
+     "join": "",
+     "name": "Ilo",
+     "resource_url": "https://api.discogs.com/artists/57244",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A",
+   "title": "Everybody",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1523605,
+     "join": "",
+     "name": "OOFT!",
+     "resource_url": "https://api.discogs.com/artists/1523605",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B",
+   "title": "Howard's Way",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/10419745-Ilo-OOFT-Untitled-EP",
+ "videos": [
+  {
+   "duration": 541,
+   "title": "ILO - Everybody",
+   "uri": "https://www.youtube.com/watch?v=nUCeGIk-dCg"
+  },
+  {
+   "duration": 428,
+   "title": "OOFT! - Howard's Way",
+   "uri": "https://www.youtube.com/watch?v=6zocx7akhWc"
+  }
+ ],
+ "year": 2017
+}

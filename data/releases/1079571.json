@@ -1,0 +1,121 @@
+{
+ "artists": [
+  {
+   "anv": "The Webboes (The Webbs)",
+   "id": 281281,
+   "join": "",
+   "name": "The Webboes",
+   "resource_url": "https://api.discogs.com/artists/281281",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single",
+    "Promo",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1079571,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Oi2YHQfk7MfI4QWWp5KBZomdv8_zXtSf5bt_FhLailI/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzk1/NzEtMTE5MDUyNDk5/Ny5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/Oi2YHQfk7MfI4QWWp5KBZomdv8_zXtSf5bt_FhLailI/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzk1/NzEtMTE5MDUyNDk5/Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/TNURyon-wmJ4swJ4nJkS3c_X1FDnTVxr7Qp4pDSan5M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzk1/NzEtMTE5MDUyNDk5/Ny5qcGVn.jpeg",
+   "width": 597
+  }
+ ],
+ "labels": [
+  {
+   "catno": "S-12354",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 10299,
+   "name": "Sam Records",
+   "resource_url": "https://api.discogs.com/labels/10299",
+   "thumbnail_url": "https://i.discogs.com/fNT3p7eAcpm6e9c_EAtDTNuWODZ4pO_Ku_w6O1SUbT0/rs:fit/g:sm/q:90/h:80/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMjk5/LTEyMzA4MTcyMTIu/Z2lm.jpeg"
+  }
+ ],
+ "notes": "Promotional Copy\nNot For Sale\n\nA Marlon Mix\nRecorded at Unique Studio, New York\n\n©℗ 1982 SAM Records, Inc.",
+ "released": "1982",
+ "styles": [
+  "Disco",
+  "Electro"
+ ],
+ "title": "Under The Wear",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "Audio Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "6:24",
+   "position": "A",
+   "title": "Under The Wear",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Video Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "6:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 281281,
+     "join": "",
+     "name": "The Webboes",
+     "resource_url": "https://api.discogs.com/artists/281281",
+     "role": "Mixed By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Under The Wear (Webboe Mix) \"For Those Who Love To Webboe\"",
+   "type_": "track"
+  },
+  {
+   "duration": "3:47",
+   "position": "B2",
+   "title": "Webboe Groove",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1079571-The-Webboes-The-Webbs-Under-The-Wear",
+ "videos": [
+  {
+   "duration": 381,
+   "title": "The Webboes - Under The Wear (Webboe Mix)",
+   "uri": "https://www.youtube.com/watch?v=trmyKXIfVuo"
+  },
+  {
+   "duration": 378,
+   "title": "Under The Wear",
+   "uri": "https://www.youtube.com/watch?v=CRLXeS42IRs"
+  },
+  {
+   "duration": 228,
+   "title": "Webboe Groove",
+   "uri": "https://www.youtube.com/watch?v=AKH0TK_BC7I"
+  }
+ ],
+ "year": 1982
+}

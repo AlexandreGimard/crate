@@ -1,0 +1,305 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 70828,
+   "join": "",
+   "name": "King Crimson",
+   "resource_url": "https://api.discogs.com/artists/70828",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/v3MaD3V7IrdpdHpqUU2bqQV_y8Ow9sPOPzxfCGmhOBI/rs:fit/g:sm/q:90/h:600/w:438/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcwODI4/LTE0NTE2MTA2Mjct/NzI2OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Reissue",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 633422,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/l2ffoxSpc4qyGiwPVaegvWTkBL3ZRzMdFAhzVrsFEy4/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzQy/Mi0xMjUxOTU5MDc2/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/l2ffoxSpc4qyGiwPVaegvWTkBL3ZRzMdFAhzVrsFEy4/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzQy/Mi0xMjUxOTU5MDc2/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/BVbqcQAxGEDNjmZmYm50lJ7msxu7xvurMaqJGTwN8oM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzQy/Mi0xMjUxOTU5MDc2/LmpwZWc.jpeg",
+   "width": 592
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2310 516",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Produced for E.G. Productions.\nLabel: Made in France.\n\nCIDIS cutting and pressing. Printing by Polygram Industries Messageries.\nRed background plastic labels with black relief text and black \"bull's eye\" centre. \n\nSleeve printed by Polygram industries Messageries, different to [url=https://www.discogs.com/release/13521883]this similar version[/url] which was printed by JAT.",
+ "released": "1979",
+ "styles": [
+  "Prog Rock"
+ ],
+ "title": "In The Court Of The Crimson King (An Observation By King Crimson)",
+ "tracklist": [
+  {
+   "duration": "6:52",
+   "extraartists": [
+    {
+     "anv": "Lake",
+     "id": 259120,
+     "join": "",
+     "name": "Greg Lake",
+     "resource_url": "https://api.discogs.com/artists/259120",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "McDonald",
+     "id": 259119,
+     "join": "",
+     "name": "Ian McDonald",
+     "resource_url": "https://api.discogs.com/artists/259119",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Giles",
+     "id": 259121,
+     "join": "",
+     "name": "Michael Giles",
+     "resource_url": "https://api.discogs.com/artists/259121",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Sinfield",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "21st Century Schizoid Man (Including Mirrors)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:40",
+   "extraartists": [
+    {
+     "anv": "McDonald",
+     "id": 259119,
+     "join": "",
+     "name": "Ian McDonald",
+     "resource_url": "https://api.discogs.com/artists/259119",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Sinfield",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "I Talk To The Wind",
+   "type_": "track"
+  },
+  {
+   "duration": "8:30",
+   "extraartists": [
+    {
+     "anv": "Lake",
+     "id": 259120,
+     "join": "",
+     "name": "Greg Lake",
+     "resource_url": "https://api.discogs.com/artists/259120",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "McDonald",
+     "id": 259119,
+     "join": "",
+     "name": "Ian McDonald",
+     "resource_url": "https://api.discogs.com/artists/259119",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Giles",
+     "id": 259121,
+     "join": "",
+     "name": "Michael Giles",
+     "resource_url": "https://api.discogs.com/artists/259121",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Sinfield",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Epitaph (Including (A) March For No Reason; (B) Tomorrow And Tomorrow)",
+   "type_": "track"
+  },
+  {
+   "duration": "12:09",
+   "extraartists": [
+    {
+     "anv": "Lake",
+     "id": 259120,
+     "join": "",
+     "name": "Greg Lake",
+     "resource_url": "https://api.discogs.com/artists/259120",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "McDonald",
+     "id": 259119,
+     "join": "",
+     "name": "Ian McDonald",
+     "resource_url": "https://api.discogs.com/artists/259119",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Giles",
+     "id": 259121,
+     "join": "",
+     "name": "Michael Giles",
+     "resource_url": "https://api.discogs.com/artists/259121",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Moonchild (Including (A) The Dream; (B) The Illusion)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:48",
+   "extraartists": [
+    {
+     "anv": "McDonald",
+     "id": 259119,
+     "join": "",
+     "name": "Ian McDonald",
+     "resource_url": "https://api.discogs.com/artists/259119",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Sinfield",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "The Court Of The Crimson King (Including (A) The Return Of The Fire Witch; (B) The Dance Of The Puppets)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/633422-King-Crimson-In-The-Court-Of-The-Crimson-King-An-Observation-By-King-Crimson",
+ "videos": [
+  {
+   "duration": 443,
+   "title": "King Crimson - 21st Century Schizoid Man (Including \"Mirrors\")",
+   "uri": "https://www.youtube.com/watch?v=7OvW8Z7kiws"
+  },
+  {
+   "duration": 366,
+   "title": "King Crimson - I Talk To The Wind",
+   "uri": "https://www.youtube.com/watch?v=UlKrH07au6E"
+  },
+  {
+   "duration": 527,
+   "title": "King Crimson - Epitaph (Including \"March For No Reason\" and \"Tomorrow And Tomorrow\")",
+   "uri": "https://www.youtube.com/watch?v=vXrpFxHfppI"
+  },
+  {
+   "duration": 0,
+   "title": "King Crimson - Moonchild (Including \"The Dream\" And \"The Illusion\")",
+   "uri": "https://www.youtube.com/watch?v=DnYDqv8-lJE"
+  },
+  {
+   "duration": 0,
+   "title": "King Crimson - The Court Of The Crimson King",
+   "uri": "https://www.youtube.com/watch?v=ukgraQ-xkp4"
+  },
+  {
+   "duration": 4038,
+   "title": "King Crimson - In The Court Of The Crimson King (Album Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=0ju5LRTMFLw"
+  }
+ ],
+ "year": 1979
+}

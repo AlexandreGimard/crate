@@ -1,0 +1,339 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 185748,
+   "join": "",
+   "name": "Ned Doheny",
+   "resource_url": "https://api.discogs.com/artists/185748",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wjgTrUlp_FZPthJ-hcBUu9hydpRMc5W_5RZP-LH-u3o/rs:fit/g:sm/q:90/h:340/w:578/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4NTc0/OC0xNDAwNjU0OTQx/LTQ4NjYuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "180gram"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Funk / Soul"
+ ],
+ "id": 6588708,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/dCegviWWHlb2qzKhyS7PUe8ltYZsaKrBV_0Z8kqwPsc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1ODg3/MDgtMTQyOTE4OTM2/Ny02NTE5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/dCegviWWHlb2qzKhyS7PUe8ltYZsaKrBV_0Z8kqwPsc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1ODg3/MDgtMTQyOTE4OTM2/Ny02NTE5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/NvpcRoz5oZi2PsiCrmjb7lZI9GbGU2gJGw-f0a8fov8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1ODg3/MDgtMTQyOTE4OTM2/Ny02NTE5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BEWITH005LP",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 677500,
+   "name": "Be With Records",
+   "resource_url": "https://api.discogs.com/labels/677500",
+   "thumbnail_url": "https://i.discogs.com/drv7pPnShYm9-J82UXMrueaZmpSMsVVuzycWEgTW_zk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY3NzUw/MC0xNDY0MjU3NDkw/LTI3NTUuanBlZw.jpeg"
+  }
+ ],
+ "notes": "First ever officially licensed full reissue featuring the full vocal version of 'To Prove My Love' for the first time ever on a vinyl edition of the album.\n\nLimited edition 180gram pressing. \n\nComes with lyric insert with English lyrics.\n\nA1 \"To Prove My Love\"  (Full Vocal Version).",
+ "released": "2015",
+ "styles": [
+  "Soft Rock",
+  "Soul",
+  "Funk"
+ ],
+ "title": "Prone",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 280033,
+     "join": "",
+     "name": "Chuck Findley",
+     "resource_url": "https://api.discogs.com/artists/280033",
+     "role": "Arranged By [Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 185748,
+     "join": "",
+     "name": "Ned Doheny",
+     "resource_url": "https://api.discogs.com/artists/185748",
+     "role": "Arranged By [Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292375,
+     "join": "",
+     "name": "Steve Cropper",
+     "resource_url": "https://api.discogs.com/artists/292375",
+     "role": "Arranged By [Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 185748,
+     "join": "",
+     "name": "Ned Doheny",
+     "resource_url": "https://api.discogs.com/artists/185748",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "To Prove My Love",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 185748,
+     "join": "",
+     "name": "Ned Doheny",
+     "resource_url": "https://api.discogs.com/artists/185748",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Think Like A Lover",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 280033,
+     "join": "",
+     "name": "Chuck Findley",
+     "resource_url": "https://api.discogs.com/artists/280033",
+     "role": "Arranged By [Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 185748,
+     "join": "",
+     "name": "Ned Doheny",
+     "resource_url": "https://api.discogs.com/artists/185748",
+     "role": "Arranged By [Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292375,
+     "join": "",
+     "name": "Steve Cropper",
+     "resource_url": "https://api.discogs.com/artists/292375",
+     "role": "Arranged By [Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 185748,
+     "join": "",
+     "name": "Ned Doheny",
+     "resource_url": "https://api.discogs.com/artists/185748",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Labor Of Love",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "James Calire",
+     "id": 521302,
+     "join": "",
+     "name": "Jimmy Calire",
+     "resource_url": "https://api.discogs.com/artists/521302",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 185748,
+     "join": "",
+     "name": "Ned Doheny",
+     "resource_url": "https://api.discogs.com/artists/185748",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Thinking With My Heart",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 185748,
+     "join": "",
+     "name": "Ned Doheny",
+     "resource_url": "https://api.discogs.com/artists/185748",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Guess Who's Looking For Love Again",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 185748,
+     "join": "",
+     "name": "Ned Doheny",
+     "resource_url": "https://api.discogs.com/artists/185748",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "The Devil In You",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 185748,
+     "join": "",
+     "name": "Ned Doheny",
+     "resource_url": "https://api.discogs.com/artists/185748",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Funky Love",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 185748,
+     "join": "",
+     "name": "Ned Doheny",
+     "resource_url": "https://api.discogs.com/artists/185748",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "If You Only Knew",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 185748,
+     "join": "",
+     "name": "Ned Doheny",
+     "resource_url": "https://api.discogs.com/artists/185748",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Sweet Friction",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6588708-Ned-Doheny-Prone",
+ "videos": [
+  {
+   "duration": 287,
+   "title": "To Prove My Love",
+   "uri": "https://www.youtube.com/watch?v=Rsg4RBr5TcU"
+  },
+  {
+   "duration": 240,
+   "title": "Ned Doheny   To Prove My Love (U.S. Vocal version)",
+   "uri": "https://www.youtube.com/watch?v=jLJmURoBVxo"
+  },
+  {
+   "duration": 232,
+   "title": "Funky Love",
+   "uri": "https://www.youtube.com/watch?v=sYA_3RREwFw"
+  },
+  {
+   "duration": 277,
+   "title": "Think Like A Lover",
+   "uri": "https://www.youtube.com/watch?v=g0GeHRCPDDc"
+  },
+  {
+   "duration": 200,
+   "title": "Guess Who's Looking For Love Again",
+   "uri": "https://www.youtube.com/watch?v=eUlbwq7d1V4"
+  },
+  {
+   "duration": 245,
+   "title": "The Devil In You",
+   "uri": "https://www.youtube.com/watch?v=GOjH9TCKATY"
+  },
+  {
+   "duration": 263,
+   "title": "Labor Of Love",
+   "uri": "https://www.youtube.com/watch?v=hkWG7-iTm3I"
+  },
+  {
+   "duration": 228,
+   "title": "Sweet Friction",
+   "uri": "https://www.youtube.com/watch?v=RKd4xiAGD8U"
+  },
+  {
+   "duration": 286,
+   "title": "Thinking With My Heart",
+   "uri": "https://www.youtube.com/watch?v=wc3d7fU9HLE"
+  },
+  {
+   "duration": 309,
+   "title": "If You Only Knew",
+   "uri": "https://www.youtube.com/watch?v=2nKvvsgK_9g"
+  },
+  {
+   "duration": 0,
+   "title": "Ned Doheny - Prone.1979 @uthenticVinyl1963",
+   "uri": "https://www.youtube.com/watch?v=2OCQFo80wns"
+  }
+ ],
+ "year": 2015
+}

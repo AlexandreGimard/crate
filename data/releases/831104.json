@@ -1,0 +1,127 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 12596,
+   "join": "",
+   "name": "James Brown",
+   "resource_url": "https://api.discogs.com/artists/12596",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/iTYFVrfFoWenGCrdWDkPDt16OPico2pXXWXYgPRErrk/rs:fit/g:sm/q:90/h:479/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNTk2/LTE1NjU5OTY3MzEt/NTQzMi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Keel"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 831104,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/gWJzqYLpq2rFMtWqLd3m3UHalNiS_N86MD-AfSOkIfs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTEw/NC0xNDQwMDEwNTY4/LTgzOTQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/gWJzqYLpq2rFMtWqLd3m3UHalNiS_N86MD-AfSOkIfs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTEw/NC0xNDQwMDEwNTY4/LTgzOTQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/rxhvzWUWdVIpnfpUqJkjyMvDo6_oJl7X2BYPGyyWZb0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTEw/NC0xNDQwMDEwNTY4/LTgzOTQuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PD-1-6181",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  },
+  {
+   "catno": "PD 1 6181",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  },
+  {
+   "catno": "2391 384",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Label variation: JB little head on label. Other lay-out.\nUnion Jack in runout denotes [l294000] pressing.\n\nPrinted inner sleeve.\n\n© ℗ 1978 Polydor Incorporated\nManufactured and Marketed by Polydor Incorporated\nDistributed by Polydor Distribution, Inc.\nAlso Available on 8-Track (8T-1-6181) and Cassette (CT-1-6181)\n",
+ "released": "1978",
+ "styles": [
+  "Funk",
+  "Disco"
+ ],
+ "title": "Take A Look At Those Cakes",
+ "tracklist": [
+  {
+   "duration": "11:04",
+   "position": "A1",
+   "title": "For Goodness Sakes, Look At Those Cakes",
+   "type_": "track"
+  },
+  {
+   "duration": "8:30",
+   "position": "A2",
+   "title": "A Man Understands",
+   "type_": "track"
+  },
+  {
+   "duration": "7:02",
+   "position": "B1",
+   "title": "Someone To Talk To",
+   "type_": "track"
+  },
+  {
+   "duration": "6:18",
+   "position": "B2",
+   "title": "Spring",
+   "type_": "track"
+  },
+  {
+   "duration": "7:59",
+   "position": "B2",
+   "title": "As Long As I Love You",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/831104-James-Brown-Take-A-Look-At-Those-Cakes",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "For Goodness Sakes, Look At Those Cakes",
+   "uri": "https://www.youtube.com/watch?v=8OyYrD0cVsI"
+  },
+  {
+   "duration": 397,
+   "title": "Spring",
+   "uri": "https://www.youtube.com/watch?v=e8AJiraSae4"
+  },
+  {
+   "duration": 423,
+   "title": "Someone To Talk To",
+   "uri": "https://www.youtube.com/watch?v=PJiTkSf_2Ss"
+  }
+ ],
+ "year": 1978
+}

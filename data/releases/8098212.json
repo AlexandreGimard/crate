@@ -1,0 +1,92 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3686847,
+   "join": "",
+   "name": "Dona (7)",
+   "resource_url": "https://api.discogs.com/artists/3686847",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/43FfPzCgV7uFZ4k62w5iy695uGlguPJ7ZiLbOFF-dX4/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM2ODY4/NDctMTQwNzMwNzg5/Ni0xMzk4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "10\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 8098212,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/p7mbIj9T1Apc7q8W-JLLO9QrlUOnPvrIpx2XjFIL5Jc/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwOTgy/MTItMTQ1OTE5NTc1/MS0xMDI5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/p7mbIj9T1Apc7q8W-JLLO9QrlUOnPvrIpx2XjFIL5Jc/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwOTgy/MTItMTQ1OTE5NTc1/MS0xMDI5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Pb-Ukiua-XfpqjLq41Hl3sD6BrBA9GeFsDU-F8gFrlc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwOTgy/MTItMTQ1OTE5NTc1/MS0xMDI5LmpwZWc.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "Points006",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 652163,
+   "name": "Points Records",
+   "resource_url": "https://api.discogs.com/labels/652163",
+   "thumbnail_url": "https://i.discogs.com/t1LMf91s7a1G9SfAnwQ_20GFP7XM00Rh5NttGaNWkKg/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1MjE2/My0xNDA3MzA4MDIw/LTM0MDAuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Track titles are not listed on release.",
+ "released": "2016-02-08",
+ "styles": [
+  "Techno",
+  "Acid House"
+ ],
+ "title": "City With No Fear",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "City With No Fear",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 25370,
+     "join": "",
+     "name": "Hieroglyphic Being",
+     "resource_url": "https://api.discogs.com/artists/25370",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "City With No Fear (The Hieroglyphic Being Experience Rework)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8098212-Dona-7-City-With-No-Fear",
+ "videos": [
+  {
+   "duration": 549,
+   "title": "Dona - City With No Fear",
+   "uri": "https://www.youtube.com/watch?v=vN-53k7pnLA"
+  }
+ ],
+ "year": 2016
+}

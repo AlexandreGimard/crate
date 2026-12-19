@@ -1,0 +1,103 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 126082,
+   "join": "",
+   "name": "Rainy Davis",
+   "resource_url": "https://api.discogs.com/artists/126082",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/pBGvgVBDNBeIXAheV9yu7LU-EEBvD8KU_x8J1DHSx-c/rs:fit/g:sm/q:90/h:408/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNjA4/Mi0xMzUzMTgxMTgw/LTEwMzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Single",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 588267,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/uat-jDzCvAKhiM6n-gYhLYSfaBXH46viavMcKJ2zZFU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4ODI2/Ny0xMjgwNjQxMTY4/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/uat-jDzCvAKhiM6n-gYhLYSfaBXH46viavMcKJ2zZFU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4ODI2/Ny0xMjgwNjQxMTY4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Ww0psiTXFQXdRmmEJSZ6yYrhXEh67nr9q8D6kjYo44A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4ODI2/Ny0xMjgwNjQxMTY4/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "44 07820",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Special version from the Columbia LP: \"O U C H\" BFS 44109\r\nPublisher: W.B.M. Music Corp. / Rainysongs / What Songs (SESAC)\r\n℗ 1988 CBS Records Inc.\r\n",
+ "released": "1988",
+ "styles": [
+  "Freestyle"
+ ],
+ "title": "Indian Giver",
+ "tracklist": [
+  {
+   "duration": "6:23",
+   "position": "A1",
+   "title": "Indian Giver (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:30",
+   "position": "A2",
+   "title": "Indian Giver (Percapella)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "position": "B1",
+   "title": "Indian Giver (Dub Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:09",
+   "position": "B2",
+   "title": "Indian Giver (Bonus Beats)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/588267-Rainy-Davis-Indian-Giver",
+ "videos": [
+  {
+   "duration": 387,
+   "title": "Rainy Davis - Indian Giver",
+   "uri": "https://www.youtube.com/watch?v=5rGHAUJPP5k"
+  },
+  {
+   "duration": 319,
+   "title": "Rainy Davis - Indian Giver (Bonus Beats) 1988",
+   "uri": "https://www.youtube.com/watch?v=S6i4lXIHu9Y"
+  },
+  {
+   "duration": 274,
+   "title": "Rainy Davis –Indian Giver (Dub Mix) [88]",
+   "uri": "https://www.youtube.com/watch?v=-dIZrA9at7E"
+  }
+ ],
+ "year": 1988
+}

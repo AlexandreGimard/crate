@@ -1,0 +1,130 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 67928,
+   "join": "",
+   "name": "France Joli",
+   "resource_url": "https://api.discogs.com/artists/67928",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/7qbm5jAY0ajK01Ye5lF2bf-z8yZnfIBjK3Aavgw8vNQ/rs:fit/g:sm/q:90/h:600/w:405/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY3OTI4/LTE1MDYxMDQ3MTMt/NjMzNy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 84683,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/rBPeAQpJlPCw5d-V15rRxpMd8Cx5Fi1f6CoNJnHKtTs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0Njgz/LTE1NTIzNDgxNzIt/NzA4My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/rBPeAQpJlPCw5d-V15rRxpMd8Cx5Fi1f6CoNJnHKtTs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0Njgz/LTE1NTIzNDgxNzIt/NzA4My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/DRVAaQHkDcS9b9SsMT7-BfMTcU2sT80Saq7xiX12TWU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0Njgz/LTE1NTIzNDgxNzIt/NzA4My5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PRL D 610",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4081,
+   "name": "Prelude Records",
+   "resource_url": "https://api.discogs.com/labels/4081",
+   "thumbnail_url": "https://i.discogs.com/2f9P6ENEFTRZp6Y0kHev8iG0DXjxXIzsFv2izoWKC9A/rs:fit/g:sm/q:90/h:358/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwODEt/MTI4MDAzNjQ2Ni5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Produced and arranged for Donnie Linton Management\nPublished by Trumar Music (BMI)/Crown Heights Affair Publishing Co. (BMI)\nP & C 1981 Prelude Records\n",
+ "released": "1981",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Gonna Get Over You",
+ "tracklist": [
+  {
+   "duration": "7:19",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 89090,
+     "join": "",
+     "name": "Gene Leone",
+     "resource_url": "https://api.discogs.com/artists/89090",
+     "role": "Engineer [Mix]",
+     "tracks": ""
+    },
+    {
+     "anv": "Francois Kevorkian",
+     "id": 20662,
+     "join": "",
+     "name": "François Kevorkian",
+     "resource_url": "https://api.discogs.com/artists/20662",
+     "role": "Mixed By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Gonna Get Over You (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 89090,
+     "join": "",
+     "name": "Gene Leone",
+     "resource_url": "https://api.discogs.com/artists/89090",
+     "role": "Mixed By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Gonna Get Over You (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/84683-France-Joli-Gonna-Get-Over-You",
+ "videos": [
+  {
+   "duration": 250,
+   "title": "France Joli \"Gonna Get Over You\" 1981 with Lyrics and Artist Facts",
+   "uri": "https://www.youtube.com/watch?v=6F_lIGxCTUg"
+  },
+  {
+   "duration": 461,
+   "title": "France Joli - Gonna Get Over You (12inch version) HQsound",
+   "uri": "https://www.youtube.com/watch?v=O3m3-uE5Zyw"
+  },
+  {
+   "duration": 390,
+   "title": "France Joli - Gonna Get Over You (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=581Bj-bIjoo"
+  },
+  {
+   "duration": 451,
+   "title": "France Joli - Te Olvidaré (Gonna Get Over You - Spanish Version) [1981]",
+   "uri": "https://www.youtube.com/watch?v=80jADED1A0Y"
+  },
+  {
+   "duration": 359,
+   "title": "France Joli - Gonna Get Over You (Original + A-Trak & Wev Remix)",
+   "uri": "https://www.youtube.com/watch?v=ETLfVGUU2yk"
+  }
+ ],
+ "year": 1981
+}

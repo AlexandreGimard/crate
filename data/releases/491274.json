@@ -1,0 +1,238 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17957,
+   "join": "",
+   "name": "T-Connection",
+   "resource_url": "https://api.discogs.com/artists/17957",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/vISTIbFvgNQvsigt35EAlGwFegekItsrhTWG1B6EVPE/rs:fit/g:sm/q:90/h:482/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3OTU3/LTE2MzIwNzUyMjkt/ODMwMC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Los Angeles Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 491274,
+ "images": [
+  {
+   "height": 444,
+   "resource_url": "https://i.discogs.com/N13bB7AFOLw6iPqHC9iK2cgrjrGkxTbldZ1dbkq4Ats/rs:fit/g:sm/q:90/h:444/w:441/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MTI3/NC0xMjQ0MTcyODk1/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/N13bB7AFOLw6iPqHC9iK2cgrjrGkxTbldZ1dbkq4Ats/rs:fit/g:sm/q:90/h:444/w:441/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MTI3/NC0xMjQ0MTcyODk1/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/bKy2XdTsq8PdsQLZN8Fxrcfwdoe9pt2w0hD8vxNG5Lk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MTI3/NC0xMjQ0MTcyODk1/LmpwZWc.jpeg",
+   "width": 441
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ST-12128",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 654,
+   "name": "Capitol Records",
+   "resource_url": "https://api.discogs.com/labels/654",
+   "thumbnail_url": "https://i.discogs.com/jOm50Ncnop3VOhKg0rYbdvq7epxn5mnXdOWfVQNjOBg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1NC0x/NzgxODU0Mzk3LTU2/MzcuanBlZw.jpeg"
+  }
+ ],
+ "notes": "[l313266] pressing per ✲ stamp in runouts.\n\n℗ 1981 Capitol Records, Inc. \n© 1981 Capitol Records, Inc.\n\nPrinted in U.S.A.",
+ "released": "1981",
+ "styles": [
+  "Disco",
+  "Funk",
+  "Soul"
+ ],
+ "title": "Everything Is Cool",
+ "tracklist": [
+  {
+   "duration": "5:20",
+   "extraartists": [
+    {
+     "anv": "A. Flowers",
+     "id": 480194,
+     "join": "",
+     "name": "Anthony \"Monks\" Flowers",
+     "resource_url": "https://api.discogs.com/artists/480194",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Mackey",
+     "id": 418885,
+     "join": "",
+     "name": "David Mackey",
+     "resource_url": "https://api.discogs.com/artists/418885",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "K. Coakley",
+     "id": 418883,
+     "join": "",
+     "name": "Kirkwood Coakley",
+     "resource_url": "https://api.discogs.com/artists/418883",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Coakley",
+     "id": 252543,
+     "join": "",
+     "name": "Theophilus Coakley",
+     "resource_url": "https://api.discogs.com/artists/252543",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Groove City",
+   "type_": "track"
+  },
+  {
+   "duration": "4:57",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 252543,
+     "join": "",
+     "name": "Theophilus Coakley",
+     "resource_url": "https://api.discogs.com/artists/252543",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Spend The Night With Me",
+   "type_": "track"
+  },
+  {
+   "duration": "4:37",
+   "extraartists": [
+    {
+     "anv": "Anthony  Flowers",
+     "id": 480194,
+     "join": "",
+     "name": "Anthony \"Monks\" Flowers",
+     "resource_url": "https://api.discogs.com/artists/480194",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Spinnin'",
+   "type_": "track"
+  },
+  {
+   "duration": "5:22",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 252543,
+     "join": "",
+     "name": "Theophilus Coakley",
+     "resource_url": "https://api.discogs.com/artists/252543",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Paradise",
+   "type_": "track"
+  },
+  {
+   "duration": "4:27",
+   "extraartists": [
+    {
+     "anv": "Dave Mackey",
+     "id": 418885,
+     "join": "",
+     "name": "David Mackey",
+     "resource_url": "https://api.discogs.com/artists/418885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Everything Is Cool",
+   "type_": "track"
+  },
+  {
+   "duration": "4:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 252543,
+     "join": "",
+     "name": "Theophilus Coakley",
+     "resource_url": "https://api.discogs.com/artists/252543",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Give Me Your Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:36",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 252543,
+     "join": "",
+     "name": "Theophilus Coakley",
+     "resource_url": "https://api.discogs.com/artists/252543",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Heaven In Your Eyes",
+   "type_": "track"
+  },
+  {
+   "duration": "4:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 418883,
+     "join": "",
+     "name": "Kirkwood Coakley",
+     "resource_url": "https://api.discogs.com/artists/418883",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "We've Got A Good Thing",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/491274-T-Connection-Everything-Is-Cool",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "T-Connection - Everything Is Cool (1981) Full Album Funk",
+   "uri": "https://www.youtube.com/watch?v=1dTpvDiiJXY"
+  },
+  {
+   "duration": 270,
+   "title": "T-Connection - Spinnin'",
+   "uri": "https://www.youtube.com/watch?v=_UGBNo3hSBU"
+  }
+ ],
+ "year": 1981
+}

@@ -1,0 +1,114 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 13820,
+   "join": "",
+   "name": "Jody Watley",
+   "resource_url": "https://api.discogs.com/artists/13820",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/1gfmt8Tj4xVlAeOtg7LnVWXozlqQo_V2rAAGJnhu23Q/rs:fit/g:sm/q:90/h:407/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzODIw/LTEzNDQ0ODgxOTAt/OTIzNi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Single",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Generic Sleeve"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 2574780,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Qv8dzODG2pSLoWPHQQc2CHfib-t5Gh9gHmRLA-xQqj0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzQ3/ODAtMTI5MTIxMTc2/NC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Qv8dzODG2pSLoWPHQQc2CHfib-t5Gh9gHmRLA-xQqj0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzQ3/ODAtMTI5MTIxMTc2/NC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/nGpLHYvH3EPD1UEeDBCZxK13HZJa6tsrpl2b-aTKsvg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzQ3/ODAtMTI5MTIxMTc2/NC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCA-23785",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  }
+ ],
+ "notes": "Original version appears on the MCA LP, MCA-5898,  \"Jody Watley\" \r\nRightsong Music Inc./Franne Gee Music/Ardavan Music/Intersong-USA, Inc.\r\n℗ 1987 MCA Records, Inc.\r\nMfd. by MCA Records, Inc.\n",
+ "released": "1987",
+ "styles": [
+  "Freestyle"
+ ],
+ "title": "Don't You Want Me",
+ "tracklist": [
+  {
+   "duration": "6:48",
+   "position": "A1",
+   "title": "Don't You Want Me",
+   "type_": "track"
+  },
+  {
+   "duration": "4:12",
+   "position": "A2",
+   "title": "Don't You Want Me (A Cappella)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:17",
+   "position": "B1",
+   "title": "Don't You Want Me (Radio Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:54",
+   "position": "B2",
+   "title": "Don't You Want Me (Dub Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2574780-Jody-Watley-Dont-You-Want-Me",
+ "videos": [
+  {
+   "duration": 279,
+   "title": "Jody Watley – Don't You Want Me (Radio Edit) 1987",
+   "uri": "https://www.youtube.com/watch?v=MTVOp52PeJo"
+  },
+  {
+   "duration": 485,
+   "title": "Jody Watley – Don't You Want Me (Dub Version) 1987",
+   "uri": "https://www.youtube.com/watch?v=HsjqRrMmAYw"
+  },
+  {
+   "duration": 480,
+   "title": "Jody Watley- B2- Don't You Want Me- Dub Version",
+   "uri": "https://www.youtube.com/watch?v=hGZwu05rqCM"
+  },
+  {
+   "duration": 412,
+   "title": "Jody Watley - Don't You Want Me (Extended Remix)",
+   "uri": "https://www.youtube.com/watch?v=3Qb9Gl-qWZw"
+  },
+  {
+   "duration": 415,
+   "title": "Jody Watley - Don't You Want Me (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=ie7lKw9atxE"
+  }
+ ],
+ "year": 1987
+}

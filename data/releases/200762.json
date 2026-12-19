@@ -1,0 +1,90 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 157150,
+   "join": "",
+   "name": "The Underdog (2)",
+   "resource_url": "https://api.discogs.com/artists/157150",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/dcqX4DFMCNwDbzuoxLPRoROQyOVZkoR7l5c23LjybRo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1NzE1/MC0xNjYwMDg0OTkw/LTkwMTIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Belgium",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 200762,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/XwHqV9CgDu88o-OdhiMU4lnmokvBRNyA6q2CNwwS9QU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDc2/Mi0xNTU2MzY2MDY4/LTcwMzcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/XwHqV9CgDu88o-OdhiMU4lnmokvBRNyA6q2CNwwS9QU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDc2/Mi0xNTU2MzY2MDY4/LTcwMzcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/-j4qGl8t5UOVR0ijpd5Ds7dPpQIhyRb5dP_z3Ejya0k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDc2/Mi0xNTU2MzY2MDY4/LTcwMzcuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PKT 001-5",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 17000,
+   "name": "Park Tour Music",
+   "resource_url": "https://api.discogs.com/labels/17000"
+  }
+ ],
+ "notes": null,
+ "released": "1998",
+ "styles": [
+  "House",
+  "Trance"
+ ],
+ "title": "Listen To My Heart",
+ "tracklist": [
+  {
+   "duration": "7:52",
+   "position": "A1",
+   "title": "Listen To My Heart",
+   "type_": "track"
+  },
+  {
+   "duration": "7:23",
+   "position": "A2",
+   "title": "Listen To My Heart (Funky Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:52",
+   "position": "B1",
+   "title": "Listen To My Heart (Club Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:50",
+   "position": "B2",
+   "title": "Rotterdam Straight",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/200762-The-Underdog-2-Listen-To-My-Heart",
+ "videos": [
+  {
+   "duration": 403,
+   "title": "Underdog aka Ricky da Dragon - Listen to my Heart",
+   "uri": "https://www.youtube.com/watch?v=47OeG9P3a8E"
+  }
+ ],
+ "year": 1998
+}

@@ -1,0 +1,128 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 62836,
+   "join": "",
+   "name": "DirtDiggers",
+   "resource_url": "https://api.discogs.com/artists/62836",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Test Pressing"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1190186,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/25uMhXo0BAInh-A-W2Yp4nypY_zruhmtidDeWQzdzoA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTAx/ODYtMTI2NjQ3NDk5/MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/25uMhXo0BAInh-A-W2Yp4nypY_zruhmtidDeWQzdzoA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTAx/ODYtMTI2NjQ3NDk5/MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/yeUVT-QxG0S93c1qT8UphyJCCi_jPgyfiAHAeIksn3A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTAx/ODYtMTI2NjQ3NDk5/MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CUR004",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2774687,
+   "name": "Curious (3)",
+   "resource_url": "https://api.discogs.com/labels/2774687",
+   "thumbnail_url": "https://i.discogs.com/COZpg5l9CuJjsnIeax2eUFQtCABhCkfeuAQi0DhFKp4/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3NzQ2/ODctMTY2MjU3MTE4/MS05MzAzLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2000",
+ "styles": [
+  "House",
+  "Garage House"
+ ],
+ "title": "Disco Muff / Raw Funk",
+ "tracklist": [
+  {
+   "duration": "7:23",
+   "position": "A",
+   "title": "Disco Muff",
+   "type_": "track"
+  },
+  {
+   "duration": "8:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 335692,
+     "join": "",
+     "name": "Matt Gray (2)",
+     "resource_url": "https://api.discogs.com/artists/335692",
+     "role": "Bass [Live]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37012,
+     "join": "",
+     "name": "Richard Earnshaw",
+     "resource_url": "https://api.discogs.com/artists/37012",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "Edward Funk",
+     "id": 28622,
+     "join": "",
+     "name": "Ed Funk",
+     "resource_url": "https://api.discogs.com/artists/28622",
+     "role": "Percussion [Additional Live]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 128534,
+     "join": "",
+     "name": "Mark Horwood",
+     "resource_url": "https://api.discogs.com/artists/128534",
+     "role": "Synthesizer [Solo]",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Raw Funk",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1190186-DirtDiggers-Disco-Muff-Raw-Funk",
+ "videos": [
+  {
+   "duration": 434,
+   "title": "Dirt Diggers   Disco Muff",
+   "uri": "https://www.youtube.com/watch?v=gojASk0L4iw"
+  },
+  {
+   "duration": 439,
+   "title": "DirtDiggers - Disco Muff (2000)",
+   "uri": "https://www.youtube.com/watch?v=WYvA00hlhK0"
+  },
+  {
+   "duration": 496,
+   "title": "Dirtdiggers - Raw Funk",
+   "uri": "https://www.youtube.com/watch?v=HiuIBgg8VmM"
+  }
+ ],
+ "year": 2000
+}

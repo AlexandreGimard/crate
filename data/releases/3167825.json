@@ -1,0 +1,95 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 36807,
+   "join": "",
+   "name": "The Three Degrees",
+   "resource_url": "https://api.discogs.com/artists/36807",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/p8hNARnlJ6-aJAdu6_pGqwMCPYiAIni8cHTCj0OK1as/rs:fit/g:sm/q:90/h:600/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM2ODA3/LTE3OTA0ODQ1NTQt/NTAzNy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Generic Cover"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 3167825,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/AWUW8MkMClcFRLbzKX-DeGtFAkFI1EMK_Gq3eF2tDAQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjc4/MjUtMTMxODgzNjkz/Ny5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/AWUW8MkMClcFRLbzKX-DeGtFAkFI1EMK_Gq3eF2tDAQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjc4/MjUtMTMxODgzNjkz/Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/K0uDMLWR_wYzIshUj1VGD8u7qKgJi65__3fygIlrvaw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjc4/MjUtMTMxODgzNjkz/Ny5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "234.730",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12872,
+   "name": "Injection Disco Dance Label",
+   "resource_url": "https://api.discogs.com/labels/12872",
+   "thumbnail_url": "https://i.discogs.com/_lS4USZZrDRqEq3rukVuGWgIyGj6fQUhh1_EgLyvs_s/rs:fit/g:sm/q:90/h:237/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyODcy/LTExNDA3Mzk2MjQu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Marketed by CNR-Weesp\r\nDesigned in Baarn\r\nMade in Holland\r\n© ℗ PWL 1986\r\n℗ 1986\r\n\r\nAlso released with [url=http://www.discogs.com/release/438820]picture cover[/url] \r\n",
+ "released": "1986",
+ "styles": [
+  "Disco"
+ ],
+ "title": "This Is The House",
+ "tracklist": [
+  {
+   "duration": "7:38",
+   "position": "A",
+   "title": "This Is The House",
+   "type_": "track"
+  },
+  {
+   "duration": "5:56",
+   "position": "B",
+   "title": "This Is The House (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3167825-The-Three-Degrees-This-Is-The-House",
+ "videos": [
+  {
+   "duration": 460,
+   "title": "The Three Degrees - This Is The House (Extended Version) (86) (24-bit Linear PCM Upload)",
+   "uri": "https://www.youtube.com/watch?v=MsUslzCnwT4"
+  },
+  {
+   "duration": 210,
+   "title": "Three Degrees-This Is The House",
+   "uri": "https://www.youtube.com/watch?v=UQb2s5Hnsw8"
+  },
+  {
+   "duration": 319,
+   "title": "The Three Degrees - This Is The House (Mega Dance Version) (86) (24-bit Linear PCM Upload)",
+   "uri": "https://www.youtube.com/watch?v=hyTFzZyhAAM"
+  },
+  {
+   "duration": 308,
+   "title": "The Three Degrees - This Is The House (Real Bass 12'' Mix) (15) (24-bit Linear PCM Upload)",
+   "uri": "https://www.youtube.com/watch?v=OMK4wGfCf-s"
+  }
+ ],
+ "year": 1986
+}

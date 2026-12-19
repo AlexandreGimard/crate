@@ -1,0 +1,101 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 198102,
+   "join": "",
+   "name": "Dazz Band",
+   "resource_url": "https://api.discogs.com/artists/198102",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/h7ZkzxV6XllffpjuqM01tbsPvx147T6_j8EKUo6mFZg/rs:fit/g:sm/q:90/h:242/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE5ODEw/Mi0xMTExMjc4MTY1/LmpwZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 334716,
+ "images": [
+  {
+   "height": 493,
+   "resource_url": "https://i.discogs.com/OxRN37FdNp6wuh70ArdAQOWrSYeDljbh0TgD5DCl4k0/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDcx/Ni0xMTU2Mzk4Mzk4/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/OxRN37FdNp6wuh70ArdAQOWrSYeDljbh0TgD5DCl4k0/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDcx/Ni0xMTU2Mzk4Mzk4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/QSOxpW02qxaMzQi2dUZkGIeHIoASCjXjylWus4zcPj8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDcx/Ni0xMTU2Mzk4Mzk4/LmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "4524MG",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1984",
+ "styles": [
+  "Synth-pop",
+  "Disco"
+ ],
+ "title": "Let It All Blow",
+ "tracklist": [
+  {
+   "duration": "6:45",
+   "position": "A",
+   "title": "Let It All Blow (Long Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:11",
+   "position": "B",
+   "title": "Let It All Blow (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/334716-Dazz-Band-Let-It-All-Blow",
+ "videos": [
+  {
+   "duration": 407,
+   "title": "Dazz Band - Let It All Blow (Long Version) (1984)",
+   "uri": "https://www.youtube.com/watch?v=9ix9Q_Ub8S8"
+  },
+  {
+   "duration": 410,
+   "title": "Dazz Band - Let It All Blow",
+   "uri": "https://www.youtube.com/watch?v=ebjHItXTUGg"
+  },
+  {
+   "duration": 373,
+   "title": "Dazz Band ‎– Let It All Blow(Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=hCh-nfNM6b4"
+  },
+  {
+   "duration": 370,
+   "title": "Dazz Band - Let It All Blow (1984) Album Version - HQsound",
+   "uri": "https://www.youtube.com/watch?v=huNs2MCObu0"
+  },
+  {
+   "duration": 319,
+   "title": "Dazz Band- Now That I Have You",
+   "uri": "https://www.youtube.com/watch?v=pYsUNG6P-DE"
+  }
+ ],
+ "year": 1984
+}

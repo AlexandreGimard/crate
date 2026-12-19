@@ -1,0 +1,106 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 13151,
+   "join": "",
+   "name": "Kurtis Blow",
+   "resource_url": "https://api.discogs.com/artists/13151",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/O9LrnSsoEaq690XJHVphzGX2842SnKNhCtJOSdl7Jb8/rs:fit/g:sm/q:90/h:600/w:501/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzMTUx/LTE2NDY3MDA4NjUt/MjQ0MS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "19 - Bestway Pressing"
+  }
+ ],
+ "genres": [
+  "Hip Hop",
+  "Funk / Soul"
+ ],
+ "id": 80291,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/ZKt4CCxtetdIT9nqR-mxEeiyRwwfOKjLR5ndzkCx8YY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMjkx/LTE2NTk1NDEwODUt/NDc5OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ZKt4CCxtetdIT9nqR-mxEeiyRwwfOKjLR5ndzkCx8YY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMjkx/LTE2NTk1NDEwODUt/NDc5OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/rTW48a9sETuOFxCHHXq5iT2DWijsvMP35GjRA9qUZwM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMjkx/LTE2NTk1NDEwODUt/NDc5OS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MDS-4010",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  },
+  {
+   "catno": "6167.941",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Manufactured and marketed by [l=Phonogram, Inc.], a [l=Polygram] company.\nProduced for [url=http://www.discogs.com/label/689672-PrepStreet-Productions]Prep Street Productions[/url].\n℗ © 1980 [l=Phonogram, Inc.]\nPrinted in U.S.A.\n\nThis version is the Bestway pressing plant variation and can be identified by the matrix numbers and plant code on the labels as well as the runout grooves.",
+ "released": "1980",
+ "styles": [
+  "Disco"
+ ],
+ "title": "The Breaks",
+ "tracklist": [
+  {
+   "duration": "7:41",
+   "position": "A",
+   "title": "The Breaks (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:52",
+   "position": "B",
+   "title": "The Breaks (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/80291-Kurtis-Blow-The-Breaks",
+ "videos": [
+  {
+   "duration": 361,
+   "title": "Kurtis Blow - The Breaks (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=-hBh6H_unFM"
+  },
+  {
+   "duration": 472,
+   "title": "Kurtis Blow-The Breaks",
+   "uri": "https://www.youtube.com/watch?v=5ZDUEilS5M4"
+  },
+  {
+   "duration": 283,
+   "title": "Rappin Blow (Part 2)",
+   "uri": "https://www.youtube.com/watch?v=tdE5fZFWhb0"
+  },
+  {
+   "duration": 464,
+   "title": "The Breaks",
+   "uri": "https://www.youtube.com/watch?v=ulBhSNEkMrM"
+  }
+ ],
+ "year": 1980
+}

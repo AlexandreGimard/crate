@@ -1,0 +1,262 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3483,
+   "join": "",
+   "name": "Larry Levan",
+   "resource_url": "https://api.discogs.com/artists/3483",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/jwq1nQIAscFoq2f4d-KG9FOGbuzl1uplJJekb4dnwO8/rs:fit/g:sm/q:90/h:449/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0ODMt/MTY1MjczNDA0Ny01/NTU2LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Japan",
+ "formats": [
+  {
+   "descriptions": [
+    "Compilation"
+   ],
+   "name": "CD",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 2851064,
+ "images": [
+  {
+   "height": 200,
+   "resource_url": "https://i.discogs.com/O3gqZBfWoQpIIsyn_tI9qsFVxgjksJzfHYOqB0qvkAE/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NTEw/NjQtMTM2NjYyMzY2/OC03NzIzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/O3gqZBfWoQpIIsyn_tI9qsFVxgjksJzfHYOqB0qvkAE/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NTEw/NjQtMTM2NjYyMzY2/OC03NzIzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/QyUZNrbdukdy63ux1woO5xgV80wp4XdwurfEB_L8Zac/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NTEw/NjQtMTM2NjYyMzY2/OC03NzIzLmpwZWc.jpeg",
+   "width": 200
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TOCP-64302",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 751,
+   "name": "Salsoul Records",
+   "resource_url": "https://api.discogs.com/labels/751",
+   "thumbnail_url": "https://i.discogs.com/LXIbRCtMsT-z69KTlwBUzmGrJnR_ps9vbXglZTVC_sc/rs:fit/g:sm/q:90/h:210/w:346/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1MS0x/NjQ2MjM1MTc2LTcz/NTIuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Produced and compiled for King Street Records, a division of HI's Production USA Inc.\r\n℗&©2003 Salsoul Records, a division of Bethlehem Music Company Inc. ©2003 Toshiba-EMI Ltd.\r\n",
+ "released": "2003",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Larry Levan's Paradise Garage - The Legend Of Dance Music Vol. 2",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 8600,
+     "join": "",
+     "name": "First Choice",
+     "resource_url": "https://api.discogs.com/artists/8600",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "1",
+   "title": "Love Thang",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 9461,
+     "join": "",
+     "name": "Instant Funk",
+     "resource_url": "https://api.discogs.com/artists/9461",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "2",
+   "title": "I Got My Mind Made Up (You Can Get It Girl)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3470,
+     "join": "",
+     "name": "The Salsoul Orchestra",
+     "resource_url": "https://api.discogs.com/artists/3470",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "3",
+   "title": "You're Just The Right Size",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 8405,
+     "join": "",
+     "name": "Skyy",
+     "resource_url": "https://api.discogs.com/artists/8405",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "4",
+   "title": "First Time Around",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 10589,
+     "join": "",
+     "name": "Candido",
+     "resource_url": "https://api.discogs.com/artists/10589",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "5",
+   "title": "Thousand Finger Man",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3470,
+     "join": "",
+     "name": "The Salsoul Orchestra",
+     "resource_url": "https://api.discogs.com/artists/3470",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "6",
+   "title": "Salsoul Hustle",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 17959,
+     "join": "",
+     "name": "Bunny Sigler",
+     "resource_url": "https://api.discogs.com/artists/17959",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3483,
+     "join": "",
+     "name": "Larry Levan",
+     "resource_url": "https://api.discogs.com/artists/3483",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "7",
+   "title": "By The Way You Dance (Unreleased Larry Levan Mix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 17413,
+     "join": "",
+     "name": "Loleatta Holloway",
+     "resource_url": "https://api.discogs.com/artists/17413",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "8",
+   "title": "Catch Me On The Rebound",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 52318,
+     "join": "",
+     "name": "Kebekelektrik",
+     "resource_url": "https://api.discogs.com/artists/52318",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "9",
+   "title": "War Dance",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 8600,
+     "join": "",
+     "name": "First Choice",
+     "resource_url": "https://api.discogs.com/artists/8600",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "10",
+   "title": "Let No Man Put Asunder",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2851064-Larry-Levan-Larry-Levans-Paradise-Garage-The-Legend-Of-Dance-Music-Vol-2",
+ "videos": [
+  {
+   "duration": 453,
+   "title": "Candido - Thousand Finger Man (HQ) 1979",
+   "uri": "https://www.youtube.com/watch?v=8HJE5uBMyYA"
+  },
+  {
+   "duration": 394,
+   "title": "[New York] Skyy – First Time Around (Special Remix) A (HQ)",
+   "uri": "https://www.youtube.com/watch?v=8f3ZHBqOgqw"
+  },
+  {
+   "duration": 404,
+   "title": "Skyy  -  First Time Around",
+   "uri": "https://www.youtube.com/watch?v=L4m4XFOHViQ"
+  },
+  {
+   "duration": 612,
+   "title": "Bunny Sigler - By The Way You Dance (Larry Levan Mix)",
+   "uri": "https://www.youtube.com/watch?v=4QgKf9c4-5Y"
+  }
+ ],
+ "year": 2003
+}

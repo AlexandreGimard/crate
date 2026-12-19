@@ -1,0 +1,253 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Sampler"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 28633684,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/6xPhFE1CgC5E5iMW4p2frmfY8c9IhTOjyySbld98GeU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NjMz/Njg0LTE2OTc5MTAx/MzAtNTM3NC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/6xPhFE1CgC5E5iMW4p2frmfY8c9IhTOjyySbld98GeU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NjMz/Njg0LTE2OTc5MTAx/MzAtNTM3NC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/9UnAcphpAVbDYQsatBKo2MkExE57IpRknJ8xYM5o47E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NjMz/Njg0LTE2OTc5MTAx/MzAtNTM3NC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DISRWAX007",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1056769,
+   "name": "Deep Inspiration Show Records",
+   "resource_url": "https://api.discogs.com/labels/1056769",
+   "thumbnail_url": "https://i.discogs.com/MH6QHfsdtPiRUxmH-dYLBD44PX2GmfxuuXff8O6S_9g/rs:fit/g:sm/q:90/h:202/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNTY3/NjktMTUxNTUxOTM3/My02MTk4LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Track duration not given on label.\nTrack B2 recorded, produced and mixed at Cycle Studio Zagreb.",
+ "released": "2023-10-07",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "Global Essence Sampler",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "This Side",
+   "type_": "heading"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4030154,
+     "join": "",
+     "name": "Allstarr Motomusic",
+     "resource_url": "https://api.discogs.com/artists/4030154",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:16",
+   "position": "A1",
+   "title": "Precious Path",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3700547,
+     "join": "",
+     "name": "Barce",
+     "resource_url": "https://api.discogs.com/artists/3700547",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:29",
+   "position": "A2",
+   "title": "Clean That Shit",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3287623,
+     "join": "",
+     "name": "Zarenzeit",
+     "resource_url": "https://api.discogs.com/artists/3287623",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:05",
+   "position": "A3",
+   "title": "Zahara",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Other Side",
+   "type_": "heading"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5606772,
+     "join": "",
+     "name": "Jank (4)",
+     "resource_url": "https://api.discogs.com/artists/5606772",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:47",
+   "position": "B1",
+   "title": "What Becomes Of",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 441174,
+     "join": "",
+     "name": "Jan Kincl",
+     "resource_url": "https://api.discogs.com/artists/441174",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "8:10",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 441174,
+     "join": "",
+     "name": "Jan Kincl",
+     "resource_url": "https://api.discogs.com/artists/441174",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 868741,
+     "join": "",
+     "name": "Ishfaq",
+     "resource_url": "https://api.discogs.com/artists/868741",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 868741,
+     "join": "",
+     "name": "Ishfaq",
+     "resource_url": "https://api.discogs.com/artists/868741",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 868741,
+     "join": "",
+     "name": "Ishfaq",
+     "resource_url": "https://api.discogs.com/artists/868741",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 9359644,
+     "join": "",
+     "name": "Wolford Heifer",
+     "resource_url": "https://api.discogs.com/artists/9359644",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 868741,
+     "join": "",
+     "name": "Ishfaq",
+     "resource_url": "https://api.discogs.com/artists/868741",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 441174,
+     "join": "",
+     "name": "Jan Kincl",
+     "resource_url": "https://api.discogs.com/artists/441174",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 441174,
+     "join": "",
+     "name": "Jan Kincl",
+     "resource_url": "https://api.discogs.com/artists/441174",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 441174,
+     "join": "",
+     "name": "Jan Kincl",
+     "resource_url": "https://api.discogs.com/artists/441174",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "3300 Gratiot Ave",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/28633684-Various-Global-Essence-Sampler",
+ "videos": [
+  {
+   "duration": 248,
+   "title": "Zarenzeit - Zahara",
+   "uri": "https://www.youtube.com/watch?v=4-M1fjzcr_A"
+  },
+  {
+   "duration": 500,
+   "title": "Jan Kincl - 3300 Gratiot Ave (feat Ishfaq & Wolford Heifer)",
+   "uri": "https://www.youtube.com/watch?v=G5TOI6ew1Ws"
+  }
+ ],
+ "year": 2023
+}

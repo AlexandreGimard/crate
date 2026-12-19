@@ -1,0 +1,116 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 268217,
+   "join": "",
+   "name": "Phil Upchurch",
+   "resource_url": "https://api.discogs.com/artists/268217",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/EerWMc9IwQljBq0DvyqkvhCKynXlAVF86qP4XDmuROw/rs:fit/g:sm/q:90/h:600/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2ODIx/Ny0xNjIwMjIwNDEy/LTkwNjkuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Funk / Soul"
+ ],
+ "id": 5691220,
+ "images": [],
+ "labels": [
+  {
+   "catno": "MARLIN 2209/Promo",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12186,
+   "name": "Marlin",
+   "resource_url": "https://api.discogs.com/labels/12186",
+   "thumbnail_url": "https://i.discogs.com/Arzzuh9LlcstXOyxX2RxCsdw3DKXs1iL7SKFvn_Gt6E/rs:fit/g:sm/q:90/h:171/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMTg2/LTE0NTEzMDg1NDEt/MTg4Mi5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Distributed by T.K. Productions, Inc.",
+ "released": "1978",
+ "styles": [
+  "Jazz-Funk"
+ ],
+ "title": "Phil Upchurch",
+ "tracklist": [
+  {
+   "duration": "5:12",
+   "position": "A1",
+   "title": "Strawberry Letter 23",
+   "type_": "track"
+  },
+  {
+   "duration": "5:25",
+   "position": "A2",
+   "title": "Free",
+   "type_": "track"
+  },
+  {
+   "duration": "4:07",
+   "position": "A3",
+   "title": "Good Times",
+   "type_": "track"
+  },
+  {
+   "duration": "6:30",
+   "position": "A4",
+   "title": "Church Street Music",
+   "type_": "track"
+  },
+  {
+   "duration": "4:47",
+   "position": "B1",
+   "title": "It's Almost Five",
+   "type_": "track"
+  },
+  {
+   "duration": "3:36",
+   "position": "B2",
+   "title": "Foolin' Around",
+   "type_": "track"
+  },
+  {
+   "duration": "5:30",
+   "position": "B3",
+   "title": "Cyrenna",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5691220-Phil-Upchurch-Phil-Upchurch",
+ "videos": [
+  {
+   "duration": 306,
+   "title": "Phil Upchurch - Strawberry Letter 23 (1977)",
+   "uri": "https://www.youtube.com/watch?v=aEAhq-GUYy8"
+  },
+  {
+   "duration": 321,
+   "title": "Phil Upchurch   Free (1977)",
+   "uri": "https://www.youtube.com/watch?v=y6Xi91h9Zm0"
+  },
+  {
+   "duration": 244,
+   "title": "Phil Upchurch   Good Times 1977",
+   "uri": "https://www.youtube.com/watch?v=gGWTGsLDFcQ"
+  },
+  {
+   "duration": 283,
+   "title": "Phil Upchurch - It's Almost Five",
+   "uri": "https://www.youtube.com/watch?v=EqLZBdWzNDI"
+  }
+ ],
+ "year": 1978
+}

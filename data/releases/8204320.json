@@ -1,0 +1,127 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 29478,
+   "join": "Presents",
+   "name": "Smash Hunter",
+   "resource_url": "https://api.discogs.com/artists/29478",
+   "role": "",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 24648,
+   "join": "",
+   "name": "Jazzy Grooves",
+   "resource_url": "https://api.discogs.com/artists/24648",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 8204320,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/aZrDStEQgWK8KIA-gP0rkeJZGodQvA0lFLLH8-4if5Y/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMDQz/MjAtMTQ1NzA5Nzg1/MS01Nzg2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/aZrDStEQgWK8KIA-gP0rkeJZGodQvA0lFLLH8-4if5Y/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMDQz/MjAtMTQ1NzA5Nzg1/MS01Nzg2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/0kuu9IZJbtFYURVtE_jPsPrAs3IThyNfsBRk6z1CyXk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMDQz/MjAtMTQ1NzA5Nzg1/MS01Nzg2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BCS005",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1328177,
+   "name": "Boogie Cafe Stamp",
+   "resource_url": "https://api.discogs.com/labels/1328177",
+   "thumbnail_url": "https://i.discogs.com/nUtaAjxzHXoidQItEyKqc6Ruob3KsR1GY80xIuB4xzE/rs:fit/g:sm/q:90/h:548/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzMjgx/NzctMTUwODY4MzU3/Mi01MDk0LmpwZWc.jpeg"
+  },
+  {
+   "catno": "BC006",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 645168,
+   "name": "Boogie Cafe Records",
+   "resource_url": "https://api.discogs.com/labels/645168",
+   "thumbnail_url": "https://i.discogs.com/jEqXbIx0F_zqUmM3qvPMBedeXKck_u5rgKncwRCWCVc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY0NTE2/OC0xNjgzODAyNDky/LTUwMTAucG5n.jpeg"
+  }
+ ],
+ "notes": "Stems Remixes and Reworks by Wayne \"$mash\" Hunter under his Jazzy Grooves moniker.\n\n",
+ "released": "2016",
+ "styles": [
+  "Nu-Disco",
+  "Boogie",
+  "Jazzdance"
+ ],
+ "title": "Smash Hunter Presents Jazzy Grooves",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Escuchame",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "The Groove (Jazz Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "The Groove (Boogie Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Heavy Healin ",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8204320-Smash-Hunter-Presents-Jazzy-Grooves-Smash-Hunter-Presents-Jazzy-Grooves",
+ "videos": [
+  {
+   "duration": 447,
+   "title": "Smash Hunter - The Groove (Boogie Mix)",
+   "uri": "https://www.youtube.com/watch?v=cVvLqIp6_As"
+  },
+  {
+   "duration": 385,
+   "title": "Smash Hunter - Heavy Healin'",
+   "uri": "https://www.youtube.com/watch?v=c9uGqcZ6YjM"
+  },
+  {
+   "duration": 430,
+   "title": "Smash Hunter - The Groove (Jazzy Mix)",
+   "uri": "https://www.youtube.com/watch?v=WonTgc4XTjs"
+  },
+  {
+   "duration": 484,
+   "title": "Smash Hunter - Escuchame",
+   "uri": "https://www.youtube.com/watch?v=7yXY1ezTWWY"
+  }
+ ],
+ "year": 2016
+}

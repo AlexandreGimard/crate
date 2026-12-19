@@ -1,0 +1,94 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 170575,
+   "join": "",
+   "name": "B.T. Express",
+   "resource_url": "https://api.discogs.com/artists/170575",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/r39RSGI_Znknnrg9SnOFhUX9Kv4zswysEzIiNuqWuVQ/rs:fit/g:sm/q:90/h:336/w:437/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3MDU3/NS0xMTU0NjYxODQ5/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1672309,
+ "images": [
+  {
+   "height": 400,
+   "resource_url": "https://i.discogs.com/a_Bw_baLjRFtUWmb3ikknUbthtw0M3oJ7nAB8KLCmFM/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NzIz/MDktMTQwNDU0MTE1/NS0yNzM2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/a_Bw_baLjRFtUWmb3ikknUbthtw0M3oJ7nAB8KLCmFM/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NzIz/MDktMTQwNDU0MTE1/NS0yNzM2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/P3XSGoa-KgcxV6x0EDOgz2eePaXohkMLnJ7JM6AHw4s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NzIz/MDktMTQwNDU0MTE1/NS0yNzM2LmpwZWc.jpeg",
+   "width": 400
+  }
+ ],
+ "labels": [
+  {
+   "catno": "4Z9 02631",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 53960,
+   "name": "Coast To Coast (2)",
+   "resource_url": "https://api.discogs.com/labels/53960",
+   "thumbnail_url": "https://i.discogs.com/7UYgGlYdhPgVDgvGoSEQDS74WTQV1qFRueLSpsWgr5g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUzOTYw/LTE2NTc1NjQ4Njgt/NDA4NS5qcGVn.jpeg"
+  },
+  {
+   "catno": "4Z9 02631",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 28486,
+   "name": "Roadshow",
+   "resource_url": "https://api.discogs.com/labels/28486",
+   "thumbnail_url": "https://i.discogs.com/LZhqVq_-ipQhSPsK1gcd_vIGc7JzV6QL-J9EFsJZQUY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NDg2/LTE2NTc1Njc0MDMt/ODA1OC5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1981",
+ "styles": [
+  "Funk"
+ ],
+ "title": "Let Yourself Go",
+ "tracklist": [
+  {
+   "duration": "5:57",
+   "position": "A",
+   "title": "Let Yourself Go",
+   "type_": "track"
+  },
+  {
+   "duration": "5:57",
+   "position": "B",
+   "title": "Let Yourself Go",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1672309-BT-Express-Let-Yourself-Go",
+ "videos": [
+  {
+   "duration": 358,
+   "title": "B T EXPRESS - Let yourself go (12 version)",
+   "uri": "https://www.youtube.com/watch?v=7Nk-8OSI26A"
+  },
+  {
+   "duration": 373,
+   "title": "B.T. EXPRESS - Cowboy dancer",
+   "uri": "https://www.youtube.com/watch?v=XQCV7JmTEzA"
+  }
+ ],
+ "year": 1981
+}

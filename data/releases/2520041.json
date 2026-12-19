@@ -1,0 +1,85 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6627,
+   "join": "",
+   "name": "Angel Moraes",
+   "resource_url": "https://api.discogs.com/artists/6627",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/kTbzgQhGopTIy5LFPeqFLPpwZ9xIyaFkIWrwiHvimSY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY2Mjct/MTYxNDU3MDc4OC01/Nzk1LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Test Pressing"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 2520041,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/4yaiG_Y9qDPuhTFsvWD5uAmvgZKdTgiyPTGNvp_qQEE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjAw/NDEtMTI5MjUxODUy/NC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/4yaiG_Y9qDPuhTFsvWD5uAmvgZKdTgiyPTGNvp_qQEE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjAw/NDEtMTI5MjUxODUy/NC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Tk88TwwDMa6wmYI28ADVo-5Yaf3BL37Sx-aFkPD15zE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjAw/NDEtMTI5MjUxODUy/NC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "HNS 810",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6538,
+   "name": "Hot 'n' Spycy",
+   "resource_url": "https://api.discogs.com/labels/6538",
+   "thumbnail_url": "https://i.discogs.com/6ad2Nv8RmVY7gOHTzoflRme0fl86sZ8MdXZ4RKSy-B8/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1Mzgt/MTY5MTc5NzAyMy01/ODYxLnBuZw.jpeg"
+  }
+ ],
+ "notes": "Printed 'HOT .n. SPYCY RECORDINGS. INC.   TEST' on just one side. White label with sticker on sleeve giving cat#, artist & track title.\n\nHNS 810 is ALSO printed on Europadisk, LTD. label with \"TEST PRESSING\" on both sides. No tracklisting, just the catalog number. ",
+ "released": null,
+ "styles": [
+  "House"
+ ],
+ "title": "Music's Got A Hold On Me",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Music's Got A Hold On Me (Mix 1)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Music's Got A Hold On Me (Mix 2)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Music's Got A Hold On Me (Mix 3)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Music's Got A Hold On Me (Mix 4)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2520041-Angel-Moraes-Musics-Got-A-Hold-On-Me",
+ "videos": [],
+ "year": 0
+}

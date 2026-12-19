@@ -1,0 +1,403 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 110217,
+   "join": "",
+   "name": "Champaign",
+   "resource_url": "https://api.discogs.com/artists/110217",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/XbrjTEjnGQ2LtLC0bkBZJDbpEcTmmdPOWSpV4hCa42k/rs:fit/g:sm/q:90/h:250/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMDIx/Ny0xMzIwODY4ODg3/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 486773,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/69OwGWCDIJhnVrX5plz7U1a9kmk0rjG9FUHn0GEqLlU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Njc3/My0xNTMwOTczMDk4/LTg2NzQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/69OwGWCDIJhnVrX5plz7U1a9kmk0rjG9FUHn0GEqLlU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Njc3/My0xNTMwOTczMDk4/LTg2NzQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/9D6JzqsQsP4ytv2BuWotQSWKDeo3ZO0Q9-ZU8TxaQbQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Njc3/My0xNTMwOTczMDk4/LTg2NzQuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CBS 84927",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  },
+  {
+   "catno": "JC 37008",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  },
+  {
+   "catno": "84927",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Recorded at Universal Recording, Chicago, Illinois\nMastered at Capitol Records, Los Angeles, California\n℗ 1981 CBS Inc./© 1981 CBS Inc.\nMade & Printed in Holland\n\nTrack A1: McMac Music (ASCAP)\nTrack A2: Terry Shaddick Music (BMI) / Going Music (PRS)\nTracks A3, B2, B4: Michael Day\nTrack A4: Geffen/Kaye Music, House of Ruff Music / Sorave Publishing (ASCAP)\nTracks B1, B5: Dana Walden\nTrack B2: Rocky Maffitt\nTrack B3: Foz Music / Big Stuff Music (ASCAP)\nTrack B4: Paulie Carman\n\nSpecials thanks to: [a800193] and all our friends at [l93330] for making it like it's never been before. [a1747340], [a1720259] & Joe Ruffalo for clout, creative guidance and a future. [a2094276] for confidence. Creative Audio for the dream machine. [a208356], [a1069461], Keith Robbins and the Champaign music community for being there when we needed them.\n\nComes with a one side printed inner sleeve with lyrics and credits, the back side is unprinted.\n\nCat# CBS 84927 on the spine and labels.\nCat# JC 37008 on the labels between parentheses.\nCat# 84927 on the back cover and inner sleeve.",
+ "released": "1981",
+ "styles": [
+  "Soul",
+  "Funk",
+  "Disco"
+ ],
+ "title": "How 'Bout Us",
+ "tracklist": [
+  {
+   "duration": "4:04",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 338174,
+     "join": "",
+     "name": "Danny McLane",
+     "resource_url": "https://api.discogs.com/artists/338174",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 329887,
+     "join": "",
+     "name": "Gary Mackey",
+     "resource_url": "https://api.discogs.com/artists/329887",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Can You Find The Time?",
+   "type_": "track"
+  },
+  {
+   "duration": "5:01",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 527996,
+     "join": "",
+     "name": "Terry Shaddick",
+     "resource_url": "https://api.discogs.com/artists/527996",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1219315,
+     "join": "",
+     "name": "Tony Craig",
+     "resource_url": "https://api.discogs.com/artists/1219315",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Party People",
+   "type_": "track"
+  },
+  {
+   "duration": "3:36",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 722579,
+     "join": "",
+     "name": "Michael Day",
+     "resource_url": "https://api.discogs.com/artists/722579",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Whiplash",
+   "type_": "track"
+  },
+  {
+   "duration": "4:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1380534,
+     "join": "",
+     "name": "Barry Ruff",
+     "resource_url": "https://api.discogs.com/artists/1380534",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2136541,
+     "join": "",
+     "name": "Gene Evaro",
+     "resource_url": "https://api.discogs.com/artists/2136541",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1380535,
+     "join": "",
+     "name": "Renee Ruff",
+     "resource_url": "https://api.discogs.com/artists/1380535",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "I'm On Fire",
+   "type_": "track"
+  },
+  {
+   "duration": "4:34",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 944545,
+     "join": "",
+     "name": "Ken Soderblom",
+     "resource_url": "https://api.discogs.com/artists/944545",
+     "role": "Soloist, Alto Saxophone [Alto Sax]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 563951,
+     "join": "",
+     "name": "Dana Walden",
+     "resource_url": "https://api.discogs.com/artists/563951",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "How 'Bout Us",
+   "type_": "track"
+  },
+  {
+   "duration": "3:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 722579,
+     "join": "",
+     "name": "Michael Day",
+     "resource_url": "https://api.discogs.com/artists/722579",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 722578,
+     "join": "",
+     "name": "Rocky Maffit",
+     "resource_url": "https://api.discogs.com/artists/722578",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Spinnin'",
+   "type_": "track"
+  },
+  {
+   "duration": "3:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 208356,
+     "join": "",
+     "name": "Barry Fasman",
+     "resource_url": "https://api.discogs.com/artists/208356",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1385029,
+     "join": "",
+     "name": "Richard Reicheg",
+     "resource_url": "https://api.discogs.com/artists/1385029",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Dancin' Together Again",
+   "type_": "track"
+  },
+  {
+   "duration": "3:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 722579,
+     "join": "",
+     "name": "Michael Day",
+     "resource_url": "https://api.discogs.com/artists/722579",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 356995,
+     "join": "",
+     "name": "Pauli Carman",
+     "resource_url": "https://api.discogs.com/artists/356995",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Lighten Up",
+   "type_": "track"
+  },
+  {
+   "duration": "4:03",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 563951,
+     "join": "",
+     "name": "Dana Walden",
+     "resource_url": "https://api.discogs.com/artists/563951",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "If One More Morning",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/486773-Champaign-How-Bout-Us",
+ "videos": [
+  {
+   "duration": 195,
+   "title": "Spinnin'",
+   "uri": "https://www.youtube.com/watch?v=g0H5TrO5wMA"
+  },
+  {
+   "duration": 246,
+   "title": "Champaign - How 'Bout Us (1981) - A1 - Can You Find The Time?",
+   "uri": "https://www.youtube.com/watch?v=iymFkfZbm34"
+  },
+  {
+   "duration": 257,
+   "title": "I'm on Fire",
+   "uri": "https://www.youtube.com/watch?v=nzWAAduoqQw"
+  },
+  {
+   "duration": 303,
+   "title": "Champaign - How 'Bout Us (1981) - A2 - Party People",
+   "uri": "https://www.youtube.com/watch?v=n2bcQCaojpk"
+  },
+  {
+   "duration": 218,
+   "title": "Champaign - How 'Bout Us (1981) - A3 - Whiplash",
+   "uri": "https://www.youtube.com/watch?v=Y1fxw8Q_mbo"
+  },
+  {
+   "duration": 257,
+   "title": "Champaign - How 'Bout Us (1981) - A4 - I'm On Fire",
+   "uri": "https://www.youtube.com/watch?v=pbQZ36Lw8Xc"
+  },
+  {
+   "duration": 276,
+   "title": "Champaign - How 'Bout Us (1981) - B1 - How 'bout Us",
+   "uri": "https://www.youtube.com/watch?v=BPsfT4vMzqg"
+  },
+  {
+   "duration": 197,
+   "title": "Champaign - How 'Bout Us (1981) - B2 - Spinnin'",
+   "uri": "https://www.youtube.com/watch?v=Gxr6wPsMJ9A"
+  },
+  {
+   "duration": 195,
+   "title": "Champaign - How 'Bout Us (1981) - B3 - Dancin' Together Again",
+   "uri": "https://www.youtube.com/watch?v=IFJTqZGDwOI"
+  },
+  {
+   "duration": 198,
+   "title": "Champaign - How 'Bout Us (1981) - B4 - Lighten Up",
+   "uri": "https://www.youtube.com/watch?v=YsbNs0mf6b4"
+  },
+  {
+   "duration": 245,
+   "title": "Champaign - How 'Bout Us (1981) - B5 - Lighten Up",
+   "uri": "https://www.youtube.com/watch?v=Tvcs8aaiDlQ"
+  },
+  {
+   "duration": 244,
+   "title": "Can You Find the Time?",
+   "uri": "https://www.youtube.com/watch?v=JbuvgpfruHY"
+  },
+  {
+   "duration": 302,
+   "title": "Party People",
+   "uri": "https://www.youtube.com/watch?v=vFvYwxkM1mM"
+  },
+  {
+   "duration": 217,
+   "title": "Whiplash",
+   "uri": "https://www.youtube.com/watch?v=rdidwtaxXds"
+  },
+  {
+   "duration": 278,
+   "title": "Champaign - 1981 - How 'Bout Us",
+   "uri": "https://www.youtube.com/watch?v=r9VvcMhsKZw"
+  },
+  {
+   "duration": 194,
+   "title": "Dancin' Together Again",
+   "uri": "https://www.youtube.com/watch?v=5ACYugo48DU"
+  },
+  {
+   "duration": 197,
+   "title": "Lighten Up",
+   "uri": "https://www.youtube.com/watch?v=NIR4FPz7sFo"
+  },
+  {
+   "duration": 244,
+   "title": "If One More Morning",
+   "uri": "https://www.youtube.com/watch?v=besz3SYR4E0"
+  },
+  {
+   "duration": 212,
+   "title": "Champaign - How 'Bout Us (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=YBUqDr14DEw"
+  }
+ ],
+ "year": 1981
+}

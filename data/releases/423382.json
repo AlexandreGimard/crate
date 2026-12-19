@@ -1,0 +1,241 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 28332,
+   "join": "",
+   "name": "The Temptations",
+   "resource_url": "https://api.discogs.com/artists/28332",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qHWllBsOCltzYWf1IQ06hU84cw2tvnUNLwoYcBq4UUQ/rs:fit/g:sm/q:90/h:536/w:383/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI4MzMy/LTE0MDU2OTQwODUt/MzA0Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 423382,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/L_wa2oHyjcvYKKEx82Ai_havbfKeJo71-LAHJoqlc3A/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMzM4/Mi0xMzMxMzE5Mzc0/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/L_wa2oHyjcvYKKEx82Ai_havbfKeJo71-LAHJoqlc3A/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMzM4/Mi0xMzMxMzE5Mzc0/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/RaFiS93H7VGitOBYATzOPKYNPgAOg6OwmMqyRWL_KyQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMzM4/Mi0xMzMxMzE5Mzc0/LmpwZWc.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ZB-64350",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": "[Label A]\n℗ 1984 Motown Record Corporation\nJobete Music Co. Inc.\nProduced for Rhythm Records Inc.\nFrom the Album \"Truly For You\"\nMade in Holland by RCA\n\n[Label B]\n℗ 1981 Motown Record Corporation\nJobete Music Co. Inc.\nFrom the album \"Back To Basics\"\nMade in Holland by RCA\n\n\nPrinted in Holland by EMI Services Benelux B.V. Uden\nMarketed by RCA\n\nRunouts are stamped\nThe 006 in variant 3 side A is crossed out. The 3 at the end of variant 3 is mirrored",
+ "released": "1984",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Treat Her Like A Lady",
+ "tracklist": [
+  {
+   "duration": "3:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 221255,
+     "join": "",
+     "name": "Victor Carstarphen",
+     "resource_url": "https://api.discogs.com/artists/221255",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "Albert Phillip McKay",
+     "id": 310689,
+     "join": "",
+     "name": "Al McKay",
+     "resource_url": "https://api.discogs.com/artists/310689",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "Ralph Randolph Johnson",
+     "id": 399209,
+     "join": "",
+     "name": "Ralph Johnson",
+     "resource_url": "https://api.discogs.com/artists/399209",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "O. Woodson",
+     "id": 831677,
+     "join": "",
+     "name": "Ali-Ollie Woodson",
+     "resource_url": "https://api.discogs.com/artists/831677",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "O. Williams",
+     "id": 387773,
+     "join": "",
+     "name": "Otis Williams",
+     "resource_url": "https://api.discogs.com/artists/387773",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Treat Her Like A Lady",
+   "type_": "track"
+  },
+  {
+   "duration": "4:58",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 267899,
+     "join": "",
+     "name": "Paul Riser",
+     "resource_url": "https://api.discogs.com/artists/267899",
+     "role": "Arranged By [Horn & String Arrangements]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 140603,
+     "join": "",
+     "name": "McKinley Jackson",
+     "resource_url": "https://api.discogs.com/artists/140603",
+     "role": "Arranged By [Rhythm Arrangement]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 229467,
+     "join": "",
+     "name": "Berry Gordy",
+     "resource_url": "https://api.discogs.com/artists/229467",
+     "role": "Executive-Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 291970,
+     "join": "",
+     "name": "Angelo Bond",
+     "resource_url": "https://api.discogs.com/artists/291970",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 229467,
+     "join": "",
+     "name": "Berry Gordy",
+     "resource_url": "https://api.discogs.com/artists/229467",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "D. English",
+     "id": 912714,
+     "join": "",
+     "name": "David English",
+     "resource_url": "https://api.discogs.com/artists/912714",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Edwards",
+     "id": 94079,
+     "join": "",
+     "name": "Dennis Edwards",
+     "resource_url": "https://api.discogs.com/artists/94079",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Leonard",
+     "id": 1824112,
+     "join": "",
+     "name": "Glenn Leonard",
+     "resource_url": "https://api.discogs.com/artists/1824112",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "O. Williams",
+     "id": 387773,
+     "join": "",
+     "name": "Otis Williams",
+     "resource_url": "https://api.discogs.com/artists/387773",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Street",
+     "id": 387771,
+     "join": "",
+     "name": "Richard Street",
+     "resource_url": "https://api.discogs.com/artists/387771",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Isn't The Night Fantastic",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/423382-The-Temptations-Treat-Her-Like-A-Lady",
+ "videos": [
+  {
+   "duration": 286,
+   "title": "The Temptations - Treat Her Like A Lady (Special Re-Mix)",
+   "uri": "https://www.youtube.com/watch?v=bTYdhLRXBaA"
+  },
+  {
+   "duration": 282,
+   "title": "The Temptations - Treat Her Like a Lady",
+   "uri": "https://www.youtube.com/watch?v=CVZQPJQykpg"
+  },
+  {
+   "duration": 260,
+   "title": "Isn't The Night Fantastic",
+   "uri": "https://www.youtube.com/watch?v=4k7JqUuz5Rw"
+  },
+  {
+   "duration": 0,
+   "title": "The Temptations - Treat Her Like A Lady (12\" Extended Remix)",
+   "uri": "https://www.youtube.com/watch?v=72j_dbF7G9g"
+  },
+  {
+   "duration": 369,
+   "title": "The Temptations - Treat Her Like a Lady (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=3vDqvv8aSqI"
+  }
+ ],
+ "year": 1984
+}

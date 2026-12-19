@@ -1,0 +1,177 @@
+{
+ "artists": [
+  {
+   "anv": "Clint Eastwood & General Saint",
+   "id": 21041,
+   "join": "",
+   "name": "Clint Eastwood And General Saint",
+   "resource_url": "https://api.discogs.com/artists/21041",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/LWy_Q0QUHzrSyb5gMfzx92QwyVjLgfn5wrmihKEmIHA/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIxMDQx/LTE2MTEzMzQ4MjEt/NjE5NC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Reggae"
+ ],
+ "id": 376338,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/ZbgeK8v6G_B5NCPBYkts5MlKbEqxEWCFKkxh7jyQxVQ/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjMz/OC0xNjk1NjQ2ODI4/LTM2NzQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ZbgeK8v6G_B5NCPBYkts5MlKbEqxEWCFKkxh7jyQxVQ/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjMz/OC0xNjk1NjQ2ODI4/LTM2NzQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/Q7lTmG1ycaSmLDI5ZTIpECkLGPy3w2NRo0G_pt4Wlts/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjMz/OC0xNjk1NjQ2ODI4/LTM2NzQuanBlZw.jpeg",
+   "width": 588
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MRS 705",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 19284,
+   "name": "Munich Records",
+   "resource_url": "https://api.discogs.com/labels/19284",
+   "thumbnail_url": "https://i.discogs.com/B8Mgx1TkUGT1EEdvhS60g-tk9mMxKwXlXqVocpQvMBE/rs:fit/g:sm/q:90/h:90/w:361/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5Mjg0/LTE1MjE0MTkyMTIt/Mzk4OC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "(P 1983\n\nRunouts are etched.",
+ "released": "1983",
+ "styles": [
+  "Reggae",
+  "Dancehall"
+ ],
+ "title": "Stop That Train",
+ "tracklist": [
+  {
+   "duration": "3:14",
+   "extraartists": [
+    {
+     "anv": "Harriott",
+     "id": 166283,
+     "join": "",
+     "name": "Derrick Harriott",
+     "resource_url": "https://api.discogs.com/artists/166283",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Rowe",
+     "id": 369285,
+     "join": "",
+     "name": "Keith Rowe (2)",
+     "resource_url": "https://api.discogs.com/artists/369285",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Dixon",
+     "id": 641369,
+     "join": "",
+     "name": "Texas Dixon",
+     "resource_url": "https://api.discogs.com/artists/641369",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Stop That Train",
+   "type_": "track"
+  },
+  {
+   "duration": "3:12",
+   "extraartists": [
+    {
+     "anv": "Clint Eastwood & General Saint",
+     "id": 21041,
+     "join": "",
+     "name": "Clint Eastwood And General Saint",
+     "resource_url": "https://api.discogs.com/artists/21041",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Monkey Man",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/376338-Clint-Eastwood-General-Saint-Stop-That-Train",
+ "videos": [
+  {
+   "duration": 314,
+   "title": "Stop That Train - Clint Eastwood And General Saint (Vinyl 12\" Maxi Single)(Audiophile Audio)",
+   "uri": "https://www.youtube.com/watch?v=bCgttepvJi4"
+  },
+  {
+   "duration": 198,
+   "title": "Monkey Man",
+   "uri": "https://www.youtube.com/watch?v=cnpsBVLGHuI"
+  },
+  {
+   "duration": 386,
+   "title": "Clint Eastwood & General Saint - Stop The Train \\ Monkey Man 7'",
+   "uri": "https://www.youtube.com/watch?v=YOOAWo0M-ic"
+  },
+  {
+   "duration": 306,
+   "title": "Clint Eastwood And General Saint - Stop That Train (1984)",
+   "uri": "https://www.youtube.com/watch?v=z8C12_IyqbY"
+  },
+  {
+   "duration": 312,
+   "title": "CLINT EASTWOOD GENERAL SAINT STOP THAT TRAIN UK 1983 GREENSLEEVES VINYL 12 \" 12OINK4 REGGAE",
+   "uri": "https://www.youtube.com/watch?v=sPFLn43dA1A"
+  },
+  {
+   "duration": 241,
+   "title": "Clint Eastwood & General Saint - Stop That Train",
+   "uri": "https://www.youtube.com/watch?v=jTPuhEC71Wg"
+  },
+  {
+   "duration": 328,
+   "title": "Stop That Train",
+   "uri": "https://www.youtube.com/watch?v=Il1vQiptXdU"
+  },
+  {
+   "duration": 307,
+   "title": "Clint Eastwood & General Saint - Stop That Train",
+   "uri": "https://www.youtube.com/watch?v=8hocJOQ2uz8"
+  },
+  {
+   "duration": 308,
+   "title": "Stop That Train - Clint Eastwood & General Saint (with lyrics)",
+   "uri": "https://www.youtube.com/watch?v=X75CmqkjCyE"
+  },
+  {
+   "duration": 308,
+   "title": "Stop That Train",
+   "uri": "https://www.youtube.com/watch?v=FvKd_QVmGpQ"
+  },
+  {
+   "duration": 311,
+   "title": "Stop That Train",
+   "uri": "https://www.youtube.com/watch?v=auypZn7SgIM"
+  },
+  {
+   "duration": 237,
+   "title": "Stop That Train",
+   "uri": "https://www.youtube.com/watch?v=jvkfl2gPrGA"
+  }
+ ],
+ "year": 1983
+}

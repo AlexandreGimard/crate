@@ -1,0 +1,90 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 19798,
+   "join": "",
+   "name": "Time",
+   "resource_url": "https://api.discogs.com/artists/19798",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ly9BRRcZf0wT3Jt6u5PQeNtfv2ux8o3xpZKel67JmLU/rs:fit/g:sm/q:90/h:600/w:405/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE5Nzk4/LTEyNTgzMDQ1MzIu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 724417,
+ "images": [
+  {
+   "height": 224,
+   "resource_url": "https://i.discogs.com/KDzdN_SCvi8-L-3wbzzZgQjCZqrPKZwFhj7SIgCA3Dg/rs:fit/g:sm/q:90/h:224/w:228/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNDQx/Ny0xMjcyOTI5NjIy/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/KDzdN_SCvi8-L-3wbzzZgQjCZqrPKZwFhj7SIgCA3Dg/rs:fit/g:sm/q:90/h:224/w:228/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNDQx/Ny0xMjcyOTI5NjIy/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/fojw3Bshpa-W1vbcVjHXEWuAgeDjlO6PbUHCJgQH83U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNDQx/Ny0xMjcyOTI5NjIy/LmpwZWc.jpeg",
+   "width": 228
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RA.RE 04088",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 17409,
+   "name": "RA - RE Productions",
+   "resource_url": "https://api.discogs.com/labels/17409",
+   "thumbnail_url": "https://i.discogs.com/ldUvw1IQWWnv8_x9qp0QJbzGvEt6g-U1KHEPdXkVVNQ/rs:fit/g:sm/q:90/h:202/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NDA5/LTEzOTAxOTkxNTEt/MTgzOC5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1988",
+ "styles": [
+  "Italo-Disco",
+  "House"
+ ],
+ "title": "I Am",
+ "tracklist": [
+  {
+   "duration": "5:33",
+   "position": "A",
+   "title": "I Am (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:50",
+   "position": "B",
+   "title": "I Am (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/724417-Time-I-Am",
+ "videos": [
+  {
+   "duration": 335,
+   "title": "TIME   I am 1988",
+   "uri": "https://www.youtube.com/watch?v=BokGEe5RUHA"
+  },
+  {
+   "duration": 337,
+   "title": "Time - I Am [HQSound][ITALO-DISCO][1988]",
+   "uri": "https://www.youtube.com/watch?v=boNgR4JNQHU"
+  },
+  {
+   "duration": 201,
+   "title": "Time - I Am",
+   "uri": "https://www.youtube.com/watch?v=ruItziguiQE"
+  }
+ ],
+ "year": 1988
+}

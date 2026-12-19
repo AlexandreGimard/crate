@@ -1,0 +1,131 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 42177,
+   "join": "",
+   "name": "Big Foot",
+   "resource_url": "https://api.discogs.com/artists/42177",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/6I-oWQUdZv5arhDQwuSSesDirEAVh9rLvAslfX1nYic/rs:fit/g:sm/q:90/h:533/w:227/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQyMTc3/LTE1MTMyMDI4MjQt/OTQ5OC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 670051,
+ "images": [
+  {
+   "height": 580,
+   "resource_url": "https://i.discogs.com/ncoqdxFf4y-m2wJQuFjRy1Hq4cf67Px0p567RiTc6mg/rs:fit/g:sm/q:90/h:580/w:574/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MDA1/MS0xMTQ1OTE4NTU0/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ncoqdxFf4y-m2wJQuFjRy1Hq4cf67Px0p567RiTc6mg/rs:fit/g:sm/q:90/h:580/w:574/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MDA1/MS0xMTQ1OTE4NTU0/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/cdWicX5tgnwadHWgEHttbvGQtQFyduJ0LZUEdTMBqNE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MDA1/MS0xMTQ1OTE4NTU0/LmpwZWc.jpeg",
+   "width": 574
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SRI-1124",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 61410,
+   "name": "Sue Records International",
+   "resource_url": "https://api.discogs.com/labels/61410",
+   "thumbnail_url": "https://i.discogs.com/lLOVvYTYWbeHwiDTGEpa5dDtLebqMdA3vhrvX4GSEm4/rs:fit/g:sm/q:90/h:190/w:376/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYxNDEw/LTExODkzNTYwOTMu/anBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": null,
+ "styles": [
+  "Disco"
+ ],
+ "title": "I Apologize (For Taking You For Granted)",
+ "tracklist": [
+  {
+   "duration": "10:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1168221,
+     "join": "",
+     "name": "Jimmy Landers",
+     "resource_url": "https://api.discogs.com/artists/1168221",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "I Apologize (For Taking You For Granted)",
+   "type_": "track"
+  },
+  {
+   "duration": "10:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1168220,
+     "join": "",
+     "name": "Roger Coles",
+     "resource_url": "https://api.discogs.com/artists/1168220",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Watch Your Step (In This Society)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/670051-Big-Foot-I-Apologize-For-Taking-You-For-Granted",
+ "videos": [
+  {
+   "duration": 636,
+   "title": "Big Foot - I apologize (For Taking You For Granted)",
+   "uri": "https://www.youtube.com/watch?v=81wuKLGuYqE"
+  },
+  {
+   "duration": 463,
+   "title": "I Apologize {Apologise} - Big Foot",
+   "uri": "https://www.youtube.com/watch?v=fwshaQDlEsg"
+  },
+  {
+   "duration": 430,
+   "title": "Big Foot - Watch Your Step",
+   "uri": "https://www.youtube.com/watch?v=bEWpm6I21hA"
+  },
+  {
+   "duration": 430,
+   "title": "Big Foot ‎– Watch Your Step (In This Society) 1981",
+   "uri": "https://www.youtube.com/watch?v=rSQu-cWMDbw"
+  },
+  {
+   "duration": 304,
+   "title": "Big Foot - I Apologize",
+   "uri": "https://www.youtube.com/watch?v=EcXXL17EyyI"
+  },
+  {
+   "duration": 0,
+   "title": "Big Foot - Watch Your Step (In This Society)",
+   "uri": "https://www.youtube.com/watch?v=Uw7An3M4q-8"
+  },
+  {
+   "duration": 310,
+   "title": "Big Foot - Watch Your Step",
+   "uri": "https://www.youtube.com/watch?v=AyQ8Oz3z0zY"
+  }
+ ],
+ "year": 0
+}

@@ -1,0 +1,86 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 42190,
+   "join": "",
+   "name": "Hi Voltage",
+   "resource_url": "https://api.discogs.com/artists/42190",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 223140,
+ "images": [
+  {
+   "height": 579,
+   "resource_url": "https://i.discogs.com/vO2GHw3CRd9V2jyDD-PEKUwUl24155jERTvuKP6Qhzg/rs:fit/g:sm/q:90/h:579/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzE0/MC0xMTY5MDM0MzM1/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/vO2GHw3CRd9V2jyDD-PEKUwUl24155jERTvuKP6Qhzg/rs:fit/g:sm/q:90/h:579/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzE0/MC0xMTY5MDM0MzM1/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/dGzlpitYoTxJ2Pdc001yU0aQFcu5yvpIK-Nh9E35xIs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzE0/MC0xMTY5MDM0MzM1/LmpwZWc.jpeg",
+   "width": 583
+  }
+ ],
+ "labels": [
+  {
+   "catno": "OW-004",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 17507,
+   "name": "One Way Records",
+   "resource_url": "https://api.discogs.com/labels/17507",
+   "thumbnail_url": "https://i.discogs.com/Bt-u7LegYhhz1WzcPWmOm1R1es3HCr--F-mSftSjj9Y/rs:fit/g:sm/q:90/h:70/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NTA3/LTExMzE5MzE1Nzgu/Z2lm.jpeg"
+  }
+ ],
+ "notes": "Music on both sides is instrumental, based on [a100446]'s [m=95100]\n\nRunouts are etched, except for the MASTERING BY FRANKFORD/WAYNE NEW YORK stamp",
+ "released": "1982",
+ "styles": [
+  "Disco",
+  "Boogie"
+ ],
+ "title": "Somewhere Beyond / Let's Get Horny",
+ "tracklist": [
+  {
+   "duration": "7:45",
+   "position": "A",
+   "title": "Somewhere Beyond",
+   "type_": "track"
+  },
+  {
+   "duration": "9:00",
+   "position": "B",
+   "title": "Let's Get Horny",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/223140-Hi-Voltage-Somewhere-Beyond-Lets-Get-Horny",
+ "videos": [
+  {
+   "duration": 465,
+   "title": "Hi Voltage - Somewhere Beyond",
+   "uri": "https://www.youtube.com/watch?v=inLT6FTj3cM"
+  },
+  {
+   "duration": 546,
+   "title": "Hi Voltage - Let's Get Horny (12 inch 1982)",
+   "uri": "https://www.youtube.com/watch?v=9d4hQ8l4WO4"
+  }
+ ],
+ "year": 1982
+}

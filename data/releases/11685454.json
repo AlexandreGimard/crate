@@ -1,0 +1,134 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2502188,
+   "join": "",
+   "name": "Saucy Lady",
+   "resource_url": "https://api.discogs.com/artists/2502188",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/cHSE3j9FLz6mJDt3PeQHtPqB36frtaAKwRXdv5y7VuU/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1MDIx/ODgtMTQ4MjI3NjQz/MC00ODY5LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 11685454,
+ "images": [
+  {
+   "height": 584,
+   "resource_url": "https://i.discogs.com/1Mras3syx2-jo_a-fnAKZgdAPQ3qrhtHB1BKbHvvl-w/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjg1/NDU0LTE1MjI5NjMx/MTQtMTg2OC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/1Mras3syx2-jo_a-fnAKZgdAPQ3qrhtHB1BKbHvvl-w/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjg1/NDU0LTE1MjI5NjMx/MTQtMTg2OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/nbmut8o7qsltHrOp05wALZ987cZzyg0t2-i6cfqmA9c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjg1/NDU0LTE1MjI5NjMx/MTQtMTg2OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SC7023",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 802283,
+   "name": "Star Creature",
+   "resource_url": "https://api.discogs.com/labels/802283",
+   "thumbnail_url": "https://i.discogs.com/3Jc2bZRitK4A8IFa3oWvZ-1b7y4Mm_N3JuCN9APBtiI/rs:fit/g:sm/q:90/h:175/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgwMjI4/My0xNTI0ODAxMTkx/LTk5NjcuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Repressed in 2024.",
+ "released": "2018-04-03",
+ "styles": [
+  "Boogie",
+  "Nu-Disco",
+  "Funk",
+  "House"
+ ],
+ "title": "Magic Dust",
+ "tracklist": [
+  {
+   "duration": "4:28",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5312443,
+     "join": "",
+     "name": "Yuma Hara",
+     "resource_url": "https://api.discogs.com/artists/5312443",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Yuki Kanesaka",
+     "id": 2950362,
+     "join": "",
+     "name": "Yukihiro Kanesaka",
+     "resource_url": "https://api.discogs.com/artists/2950362",
+     "role": "Keyboards [Keys]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 516700,
+     "join": "",
+     "name": "U-Key",
+     "resource_url": "https://api.discogs.com/artists/516700",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Magic Dust (U-Key Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4247142,
+     "join": "",
+     "name": "E. Live",
+     "resource_url": "https://api.discogs.com/artists/4247142",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Magic Dust (E. Live Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/11685454-Saucy-Lady-Magic-Dust",
+ "videos": [
+  {
+   "duration": 269,
+   "title": "Saucy Lady - Magic Dust (U-Key Remix)(Star Creature SC7023)",
+   "uri": "https://www.youtube.com/watch?v=FkvCT-t1pEY"
+  },
+  {
+   "duration": 271,
+   "title": "Saucy Lady - Magic Dust (E. Live Remix)(Star Creature SC7023)",
+   "uri": "https://www.youtube.com/watch?v=2b5aFLehXao"
+  },
+  {
+   "duration": 271,
+   "title": "Saucy Lady - Magic Dust (E. Live Remix)",
+   "uri": "https://www.youtube.com/watch?v=wYe-vIrAPaY"
+  }
+ ],
+ "year": 2018
+}

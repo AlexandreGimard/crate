@@ -1,0 +1,174 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 251517,
+   "join": "",
+   "name": "Supertramp",
+   "resource_url": "https://api.discogs.com/artists/251517",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wm1xagaMNDgCFdW3NYDspY83UEIzHc5v67REqUh3Yus/rs:fit/g:sm/q:90/h:360/w:508/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1MTUx/Ny0xMzU0NTA3MDUw/LTU5MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1834102,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/AEUN6jo0Mo0ugZYOCtc5KAZpqj-EHhbWPBV76QD-fWQ/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzQx/MDItMTI0NjU2NzA4/Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/AEUN6jo0Mo0ugZYOCtc5KAZpqj-EHhbWPBV76QD-fWQ/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzQx/MDItMTI0NjU2NzA4/Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/UF6ss-1B2blKWUX9BnEb_SPqfz-bujWfouQbWpMlXfI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzQx/MDItMTI0NjU2NzA4/Ni5qcGVn.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "394 560-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": "Distribution Polydor/Made in Germany on cover.\n\nMade in Holland by Polygram on labels\n\nPrinted inner sleeve with lyrics.\n\nSome durations are listed different from other issues.\n",
+ "released": null,
+ "styles": [
+  "Art Rock",
+  "Pop Rock"
+ ],
+ "title": "Crisis? What Crisis?",
+ "tracklist": [
+  {
+   "duration": "2:17",
+   "position": "A1",
+   "title": "Easy Does It",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "position": "A2",
+   "title": "Sister Moonshine",
+   "type_": "track"
+  },
+  {
+   "duration": "5:12",
+   "position": "A3",
+   "title": "Ain't Nobody But Me",
+   "type_": "track"
+  },
+  {
+   "duration": "4:50",
+   "position": "A4",
+   "title": "A Soapbox Opera",
+   "type_": "track"
+  },
+  {
+   "duration": "6:20",
+   "position": "A5",
+   "title": "Another Man's Woman",
+   "type_": "track"
+  },
+  {
+   "duration": "5:24",
+   "position": "B1",
+   "title": "Lady",
+   "type_": "track"
+  },
+  {
+   "duration": "5:08",
+   "position": "B2",
+   "title": "Poor Boy",
+   "type_": "track"
+  },
+  {
+   "duration": "3:59",
+   "position": "B3",
+   "title": "Just A Normal Day",
+   "type_": "track"
+  },
+  {
+   "duration": "5:21",
+   "position": "B4",
+   "title": "The Meaning",
+   "type_": "track"
+  },
+  {
+   "duration": "3:29",
+   "position": "B5",
+   "title": "Two Of Us",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1834102-Supertramp-Crisis-What-Crisis",
+ "videos": [
+  {
+   "duration": 139,
+   "title": "Supertramp - Easy Does It (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=3E2t96Tvpto"
+  },
+  {
+   "duration": 316,
+   "title": "Supertramp - Sister Moonshine (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=b95cVg3eY-4"
+  },
+  {
+   "duration": 314,
+   "title": "Supertramp - Ain't Nobody But Me (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=wH-sOgoey68"
+  },
+  {
+   "duration": 325,
+   "title": "Supertramp - Lady (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=DQjzD8cHxPc"
+  },
+  {
+   "duration": 294,
+   "title": "Supertramp - A Soapbox Opera (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=K7MwbRvsbKs"
+  },
+  {
+   "duration": 376,
+   "title": "Supertramp - Another Man's Woman (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=JxitfwacCrk"
+  },
+  {
+   "duration": 307,
+   "title": "Supertramp - Poor Boy (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=tvXsmdloIR4"
+  },
+  {
+   "duration": 242,
+   "title": "Supertramp - Just A Normal Day (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=m36DQ7uQ1pw"
+  },
+  {
+   "duration": 323,
+   "title": "Supertramp - The Meaning (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=ip-BvvRCgoQ"
+  },
+  {
+   "duration": 207,
+   "title": "Supertramp - Two Of Us (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=vngyvAGGRa0"
+  }
+ ],
+ "year": 0
+}

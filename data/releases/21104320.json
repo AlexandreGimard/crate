@@ -1,0 +1,94 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10402549,
+   "join": "",
+   "name": "Z.ZEE",
+   "resource_url": "https://api.discogs.com/artists/10402549",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/nSyzxcfKLiTa9fcXYlTZ85jVX1eSNHo63_tFAF7PKSg/rs:fit/g:sm/q:90/h:562/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNDAy/NTQ5LTE2Mzg4ODg5/MzktMTQwMC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Latin"
+ ],
+ "id": 21104320,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/LoDlvaWLtLB3du68-e78aYiIAP5MvbOaPmnmQ5u0bJc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTA0/MzIwLTE2Mzg4MDc5/NzItNjY1MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/LoDlvaWLtLB3du68-e78aYiIAP5MvbOaPmnmQ5u0bJc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTA0/MzIwLTE2Mzg4MDc5/NzItNjY1MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/uFl_eOyeYcEhljiE2kwOnXLOGhBYsfwdwQGKoTqfBOg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTA0/MzIwLTE2Mzg4MDc5/NzItNjY1MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "LR-ROOTS001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2517328,
+   "name": "Love Reaction",
+   "resource_url": "https://api.discogs.com/labels/2517328",
+   "thumbnail_url": "https://i.discogs.com/kok2ObsHJl2QHrUL7Td3bCKxhApHwJwK6r60PdFmwH4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1MTcz/MjgtMTYzODgwODMw/MC05Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "150 copies. \nScreen printed cover.\nFirst 50 copies come with an A3 riso printed poster of the artwork.\n\nManufactured by Mother Tongue.",
+ "released": "2021-09-18",
+ "styles": [
+  "House"
+ ],
+ "title": "Save The Child In You",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "More Of It",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "One Special Day",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Brazil Meets India In Martillo",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Fleur d'Oranger",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/21104320-ZZEE-Save-The-Child-In-You",
+ "videos": [
+  {
+   "duration": 455,
+   "title": "Z.ZEE - More Of It",
+   "uri": "https://www.youtube.com/watch?v=jwEH-rScPjQ"
+  }
+ ],
+ "year": 2021
+}

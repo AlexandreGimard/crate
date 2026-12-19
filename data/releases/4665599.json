@@ -1,0 +1,193 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1590302,
+   "join": "",
+   "name": "Inkswel",
+   "resource_url": "https://api.discogs.com/artists/1590302",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/z4HJ99sOHhpdIyCUy8-hiKJqzC8R2OWqPTvgoZ3tyiw/rs:fit/g:sm/q:90/h:577/w:529/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1OTAz/MDItMTcxMjUxMDQz/OC04MTM2LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Hip Hop"
+ ],
+ "id": 4665599,
+ "images": [
+  {
+   "height": 426,
+   "resource_url": "https://i.discogs.com/Mx8VPz-odbVZcfpDPdtjklFc89dwxX-ZtDM4nilFTXE/rs:fit/g:sm/q:90/h:426/w:425/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjU1/OTktMTM3MTU2MTQ3/OC00Nzg3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Mx8VPz-odbVZcfpDPdtjklFc89dwxX-ZtDM4nilFTXE/rs:fit/g:sm/q:90/h:426/w:425/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjU1/OTktMTM3MTU2MTQ3/OC00Nzg3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/MwI4ETzGmFw_fx-M-6RhZAPVykwmu9Nw02bwDf6K1gw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjU1/OTktMTM3MTU2MTQ3/OC00Nzg3LmpwZWc.jpeg",
+   "width": 425
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FACES EP-002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12493,
+   "name": "Faces Records",
+   "resource_url": "https://api.discogs.com/labels/12493",
+   "thumbnail_url": "https://i.discogs.com/P8RidvxSvY5S6bQgFD04VrizS35seaV8LUxLKM1nHgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyNDkz/LTE1NTIxODk2Nzct/Mzc4NS5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2013-06-00",
+ "styles": [
+  "Disco",
+  "Experimental",
+  "House",
+  "Downtempo"
+ ],
+ "title": "Australaborialis EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Australaborialis",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 581557,
+     "join": "",
+     "name": "Wouda",
+     "resource_url": "https://api.discogs.com/artists/581557",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Circle Jerks (Feat. Wouda)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 939988,
+     "join": "",
+     "name": "Reggie B",
+     "resource_url": "https://api.discogs.com/artists/939988",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Earth Girls (Feat. Reggie B)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3340551,
+     "join": "",
+     "name": "Jitwam Sinha",
+     "resource_url": "https://api.discogs.com/artists/3340551",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Devil In Disguise (Feat. Jitwam Sinha)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Daisy Age",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Stardusted",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "The Bootleg",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 902415,
+     "join": "",
+     "name": "Eagle Nebula",
+     "resource_url": "https://api.discogs.com/artists/902415",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Fearless (Feat. Eagle Nebula)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4665599-Inkswel-Australaborialis-EP",
+ "videos": [
+  {
+   "duration": 291,
+   "title": "Australaborialis",
+   "uri": "https://www.youtube.com/watch?v=WNasX_vJCu4"
+  },
+  {
+   "duration": 183,
+   "title": "Stardusted",
+   "uri": "https://www.youtube.com/watch?v=lCRjnU8tXA4"
+  },
+  {
+   "duration": 157,
+   "title": "Daisy Age",
+   "uri": "https://www.youtube.com/watch?v=7QlmFWqEO_U"
+  },
+  {
+   "duration": 249,
+   "title": "Circle Jerks",
+   "uri": "https://www.youtube.com/watch?v=7g9igDjf6dQ"
+  },
+  {
+   "duration": 172,
+   "title": "Devil in Disguise",
+   "uri": "https://www.youtube.com/watch?v=5dByNv1oIl8"
+  },
+  {
+   "duration": 104,
+   "title": "Earth Girls",
+   "uri": "https://www.youtube.com/watch?v=Dn1dqI3cO3s"
+  },
+  {
+   "duration": 211,
+   "title": "Fearless",
+   "uri": "https://www.youtube.com/watch?v=I1g0fgoV87Y"
+  }
+ ],
+ "year": 2013
+}

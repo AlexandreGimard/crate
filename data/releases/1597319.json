@@ -1,0 +1,173 @@
+{
+ "artists": [
+  {
+   "anv": "A.M. Tala",
+   "id": 748592,
+   "join": "",
+   "name": "Tala André Marie",
+   "resource_url": "https://api.discogs.com/artists/748592",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/NPV1bP3p8E_icI0eYnoVxpDo56ho8NZqjGcSOumI_mw/rs:fit/g:sm/q:90/h:310/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc0ODU5/Mi0xNjAyODcwNDMz/LTE2OTUuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Reggae",
+  "Funk / Soul",
+  "Folk, World, & Country"
+ ],
+ "id": 1597319,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/t0e-bd0PjP2QfNkxJkKQmaUdncdcjwwOT-8KcqpuE4E/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTcz/MTktMTM3MjM1ODUz/MS0xMjM2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/t0e-bd0PjP2QfNkxJkKQmaUdncdcjwwOT-8KcqpuE4E/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTcz/MTktMTM3MjM1ODUz/MS0xMjM2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/_a-0KYgmzER5pZvSBYEm6zCvMZeavJhvWUN_tQZXWwo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTcz/MTktMTM3MjM1ODUz/MS0xMjM2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AND 33802",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 444692,
+   "name": "Andy's (2)",
+   "resource_url": "https://api.discogs.com/labels/444692",
+   "thumbnail_url": "https://i.discogs.com/BosYMypokUdXvHnIZ7elH3fx1e4I8A1m4fgt_QasG1o/rs:fit/g:sm/q:90/h:569/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0NDY5/Mi0xNzkzOTE2NDgw/LTM2ODcuanBlZw.jpeg"
+  },
+  {
+   "catno": "AND 33 802",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 444692,
+   "name": "Andy's (2)",
+   "resource_url": "https://api.discogs.com/labels/444692",
+   "thumbnail_url": "https://i.discogs.com/BosYMypokUdXvHnIZ7elH3fx1e4I8A1m4fgt_QasG1o/rs:fit/g:sm/q:90/h:569/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0NDY5/Mi0xNzkzOTE2NDgw/LTM2ODcuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Recorded & mixed at Studio Jean Jaures, Paris .                \r\nDistribution exclusive au Cameroun par Andy's production, B.P. 1000 Douala.\r\n",
+ "released": "1981",
+ "styles": [
+  "Reggae",
+  "Afrobeat",
+  "Funk"
+ ],
+ "title": "Tala 81",
+ "tracklist": [
+  {
+   "duration": "3:06",
+   "position": "A1",
+   "title": "Get Up Tchamassi",
+   "type_": "track"
+  },
+  {
+   "duration": "4:22",
+   "position": "A2",
+   "title": "Sesu",
+   "type_": "track"
+  },
+  {
+   "duration": "5:33",
+   "position": "A3",
+   "title": "Hop Sy Trong",
+   "type_": "track"
+  },
+  {
+   "duration": "4:28",
+   "position": "A4",
+   "title": "Gue Ghokte Wo",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "position": "B1",
+   "title": "Wamsé",
+   "type_": "track"
+  },
+  {
+   "duration": "4:54",
+   "position": "B2",
+   "title": "What Your Problem",
+   "type_": "track"
+  },
+  {
+   "duration": "4:07",
+   "position": "B3",
+   "title": "Wambo",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "position": "B4",
+   "title": "Mete Nè Msè",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1597319-AM-Tala-Tala-81",
+ "videos": [
+  {
+   "duration": 190,
+   "title": "A.M. Tala - Get Up Tchamassi (France, 1981)",
+   "uri": "https://www.youtube.com/watch?v=ocn5BoxkKLA"
+  },
+  {
+   "duration": 188,
+   "title": "A M  Tala - Get Up Tchamassi - Cameroon Disco Boogie Funk Rare Groove",
+   "uri": "https://www.youtube.com/watch?v=TT7C9LqXsVQ"
+  },
+  {
+   "duration": 191,
+   "title": "Get Up Tchamassi",
+   "uri": "https://www.youtube.com/watch?v=iVyht9sCyCA"
+  },
+  {
+   "duration": 265,
+   "title": "Sesu",
+   "uri": "https://www.youtube.com/watch?v=N5SOXDwnk0w"
+  },
+  {
+   "duration": 336,
+   "title": "Hop Sy Trong",
+   "uri": "https://www.youtube.com/watch?v=MAcE7H_eBgs"
+  },
+  {
+   "duration": 274,
+   "title": "Gue Ghokte Wo",
+   "uri": "https://www.youtube.com/watch?v=FrikTi7_I9Q"
+  },
+  {
+   "duration": 246,
+   "title": "Wamsé",
+   "uri": "https://www.youtube.com/watch?v=95335Ng3X50"
+  },
+  {
+   "duration": 298,
+   "title": "What Your Problem",
+   "uri": "https://www.youtube.com/watch?v=jhpOaHsh7Ng"
+  },
+  {
+   "duration": 249,
+   "title": "Wambo",
+   "uri": "https://www.youtube.com/watch?v=NhAdOwbpQfU"
+  },
+  {
+   "duration": 304,
+   "title": "Mete Nè Msè",
+   "uri": "https://www.youtube.com/watch?v=yxc-JI2tOEs"
+  }
+ ],
+ "year": 1981
+}

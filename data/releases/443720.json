@@ -1,0 +1,294 @@
+{
+ "artists": [
+  {
+   "anv": "Whispers",
+   "id": 51979,
+   "join": "",
+   "name": "The Whispers",
+   "resource_url": "https://api.discogs.com/artists/51979",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ZlbaZHtzrNH4UYjOv81v4MkmYwGjRMAP6q3NQ1p2bYs/rs:fit/g:sm/q:90/h:406/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTUxOTc5/LTE1NjEyNjE5MDkt/NjY3MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 443720,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/7iLAMv_VoizD_T9ZrNCqSwuEQZoIKw5CrT8VhHDuB7k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0Mzcy/MC0xNTYzNzQ4NzEz/LTI5NjkuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/7iLAMv_VoizD_T9ZrNCqSwuEQZoIKw5CrT8VhHDuB7k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0Mzcy/MC0xNTYzNzQ4NzEz/LTI5NjkuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/gDWDVJrK0pRrtcUN6ioUf6Nex_OVGVPC6Sz-q5z3Tt4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0Mzcy/MC0xNTYzNzQ4NzEz/LTI5NjkuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "V-71153",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8270,
+   "name": "Solar",
+   "resource_url": "https://api.discogs.com/labels/8270",
+   "thumbnail_url": "https://i.discogs.com/N5zK619rk0JkttLhfV8oaaIh8shhEjfN5VIdqn1UqJc/rs:fit/g:sm/q:90/h:209/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgyNzAt/MTI2Mzk2MjY0NS5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Stickered generic Solar die cut cover.\r\n\r\n\"Rock Steady,\" recorded & mixed at Studio Masters, Los Angeles, CA.\r\nProduced for Deelesongz, Inc.\r\nMastered at Capitol Records.\r\nHip Trip Music / Hip Chic Music / Midstar Music-BMI\r\nHitwell Music-ASCAP\r\n℗ 1987 Solar Records, Inc.\r\n\r\n\"Are You Going My Way,\" recorded & mixed at The Automatt, San Francisco, CA / Studio Masters, Los Angeles, CA.\r\nMastered at Capitol Records.\r\nHip Trip Music / Whisperdex Music-BMI\r\n℗ 1984 Solar Records, Inc.\r\n",
+ "released": "1987",
+ "styles": [
+  "Contemporary R&B"
+ ],
+ "title": "Rock Steady",
+ "tracklist": [
+  {
+   "duration": "5:10",
+   "extraartists": [
+    {
+     "anv": "L.A.",
+     "id": 51281,
+     "join": "",
+     "name": "L.A. Reid",
+     "resource_url": "https://api.discogs.com/artists/51281",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 63543,
+     "join": "",
+     "name": "Jon Gass",
+     "resource_url": "https://api.discogs.com/artists/63543",
+     "role": "Engineer [Mix Engineer]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 154765,
+     "join": "",
+     "name": "L.A. & Babyface",
+     "resource_url": "https://api.discogs.com/artists/154765",
+     "role": "Producer, Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 50703,
+     "join": "",
+     "name": "Babyface",
+     "resource_url": "https://api.discogs.com/artists/50703",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "B. Watson",
+     "id": 246604,
+     "join": "",
+     "name": "Bo Watson",
+     "resource_url": "https://api.discogs.com/artists/246604",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Ladd",
+     "id": 579169,
+     "join": "",
+     "name": "Dwayne Ladd",
+     "resource_url": "https://api.discogs.com/artists/579169",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L.A.",
+     "id": 51281,
+     "join": "",
+     "name": "L.A. Reid",
+     "resource_url": "https://api.discogs.com/artists/51281",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Rock Steady",
+   "type_": "track"
+  },
+  {
+   "duration": "5:08",
+   "extraartists": [
+    {
+     "anv": "L.A.",
+     "id": 51281,
+     "join": "",
+     "name": "L.A. Reid",
+     "resource_url": "https://api.discogs.com/artists/51281",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 63543,
+     "join": "",
+     "name": "Jon Gass",
+     "resource_url": "https://api.discogs.com/artists/63543",
+     "role": "Engineer [Mix Engineer]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 154765,
+     "join": "",
+     "name": "L.A. & Babyface",
+     "resource_url": "https://api.discogs.com/artists/154765",
+     "role": "Producer, Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 50703,
+     "join": "",
+     "name": "Babyface",
+     "resource_url": "https://api.discogs.com/artists/50703",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "B. Watson",
+     "id": 246604,
+     "join": "",
+     "name": "Bo Watson",
+     "resource_url": "https://api.discogs.com/artists/246604",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Ladd",
+     "id": 579169,
+     "join": "",
+     "name": "Dwayne Ladd",
+     "resource_url": "https://api.discogs.com/artists/579169",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L.A.",
+     "id": 51281,
+     "join": "",
+     "name": "L.A. Reid",
+     "resource_url": "https://api.discogs.com/artists/51281",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Rock Steady (Instrumental)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:08",
+   "extraartists": [
+    {
+     "anv": "Rik Probst",
+     "id": 701601,
+     "join": "",
+     "name": "Ric Probst",
+     "resource_url": "https://api.discogs.com/artists/701601",
+     "role": "Engineer [Recording & Mix Engineer]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 50698,
+     "join": "",
+     "name": "Taavi Mote",
+     "resource_url": "https://api.discogs.com/artists/50698",
+     "role": "Engineer [Recording & Mix Engineer]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255243,
+     "join": "",
+     "name": "Eddy Schreyer",
+     "resource_url": "https://api.discogs.com/artists/255243",
+     "role": "Mastered By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 306662,
+     "join": "",
+     "name": "Nicholas Caldwell",
+     "resource_url": "https://api.discogs.com/artists/306662",
+     "role": "Producer, Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Are You Going My Way",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/443720-Whispers-Rock-Steady",
+ "videos": [
+  {
+   "duration": 308,
+   "title": "THE WHISPERS - Rock Steady [HQ]",
+   "uri": "https://www.youtube.com/watch?v=NSIv_SCRaj8"
+  },
+  {
+   "duration": 315,
+   "title": "Whispers -  Rock Steady (Instrumental) (1987)",
+   "uri": "https://www.youtube.com/watch?v=u_OUAF6UYU4"
+  },
+  {
+   "duration": 309,
+   "title": "WHISPERS ♪ARE YOU GOING MY WAY♪",
+   "uri": "https://www.youtube.com/watch?v=WFJEeAM-Y7g"
+  },
+  {
+   "duration": 306,
+   "title": "The Whispers - Rock Steady (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=rPJz3syNbtE"
+  },
+  {
+   "duration": 306,
+   "title": "The Whispers- Rock Steady",
+   "uri": "https://www.youtube.com/watch?v=YSflCd2l1T0"
+  },
+  {
+   "duration": 313,
+   "title": "Rock Steady",
+   "uri": "https://www.youtube.com/watch?v=Om_YUcKYLB4"
+  },
+  {
+   "duration": 244,
+   "title": "Rock Steady (Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=R1Ukg_33qts"
+  },
+  {
+   "duration": 313,
+   "title": "Rock Steady",
+   "uri": "https://www.youtube.com/watch?v=hh0w5axvSEU"
+  },
+  {
+   "duration": 242,
+   "title": "The Whispers - Rock Steady (Radio Mix)",
+   "uri": "https://www.youtube.com/watch?v=D8O9eQjT4dA"
+  }
+ ],
+ "year": 1987
+}

@@ -1,0 +1,114 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 715843,
+   "join": "",
+   "name": "Professor Supercool",
+   "resource_url": "https://api.discogs.com/artists/715843",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 31665485,
+ "images": [
+  {
+   "height": 587,
+   "resource_url": "https://i.discogs.com/13_cBp5RyD1Va6OhOuH_Alv2RwzCFfabc7CGVEI-cic/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjY1/NDg1LTE3MjU5ODEz/NTMtMzI5Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/13_cBp5RyD1Va6OhOuH_Alv2RwzCFfabc7CGVEI-cic/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjY1/NDg1LTE3MjU5ODEz/NTMtMzI5Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/M_xJRYKEBK2vpRvisjAoWL-QSNGmRE9es--PZSRi11M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjY1/NDg1LTE3MjU5ODEz/NTMtMzI5Ny5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RBSSS8",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 9291,
+   "name": "Running Back",
+   "resource_url": "https://api.discogs.com/labels/9291",
+   "thumbnail_url": "https://i.discogs.com/h5ShM2GP3ACRjacbkGh1IIK_C0-P16zg2v9Vws0d4l8/rs:fit/g:sm/q:90/h:157/w:314/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkyOTEt/MTE0MjIzODk2MC5q/cGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2024-09-00",
+ "styles": [
+  "House",
+  "Deep House",
+  "Balearic"
+ ],
+ "title": "If You Love Somebody",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "If You Love Somebody",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Gerd Jans♥n",
+     "id": 796780,
+     "join": "",
+     "name": "Gerd Janson",
+     "resource_url": "https://api.discogs.com/artists/796780",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "If You Love Somebody (Gerd Jans♥n Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "If You Love Somebody (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/31665485-Professor-Supercool-If-You-Love-Somebody",
+ "videos": [
+  {
+   "duration": 393,
+   "title": "Professor Supercool If You Love Somebody Aside",
+   "uri": "https://www.youtube.com/watch?v=els-M3GSj4U"
+  },
+  {
+   "duration": 424,
+   "title": "Professor Supercool Instrumental Bside",
+   "uri": "https://www.youtube.com/watch?v=war_C9kuF40"
+  },
+  {
+   "duration": 427,
+   "title": "Professor Supercool - If You Love Somebody (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=nX2qOhaDp6c"
+  },
+  {
+   "duration": 385,
+   "title": "Professor Supercool - If You Love Somebody (Gerd Janson Edit) [RBSSS8]",
+   "uri": "https://www.youtube.com/watch?v=yl9WHF5mGYQ"
+  }
+ ],
+ "year": 2024
+}

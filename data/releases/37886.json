@@ -1,0 +1,143 @@
+{
+ "artists": [
+  {
+   "anv": "Jazz Not Jazz Massive",
+   "id": 21270,
+   "join": "",
+   "name": "Jazz Not Jazz",
+   "resource_url": "https://api.discogs.com/artists/21270",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 37886,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/78hRDkItsFWIrabYTYjhY7PDA8-ExwZ1t2hqxjMz3vk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODg2/LTE1NDU4Mjk1MTEt/Nzk2OC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/78hRDkItsFWIrabYTYjhY7PDA8-ExwZ1t2hqxjMz3vk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODg2/LTE1NDU4Mjk1MTEt/Nzk2OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/H8vpz5SbkKBVYeMnxAI2SViEkm7agAn7ikIpitC41XE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODg2/LTE1NDU4Mjk1MTEt/Nzk2OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "NBR 0015",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11246,
+   "name": "Peace Records (2)",
+   "resource_url": "https://api.discogs.com/labels/11246",
+   "thumbnail_url": "https://i.discogs.com/2UH6JMld4rjYrA_267fpTzHU9RiTyqaqG8IDtx38EU4/rs:fit/g:sm/q:90/h:99/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMjQ2/LTE0NzI2NDA5NDEt/NDMzMi5qcGVn.jpeg"
+  },
+  {
+   "catno": "NBR 0015",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4748,
+   "name": "New Breed",
+   "resource_url": "https://api.discogs.com/labels/4748",
+   "thumbnail_url": "https://i.discogs.com/YpYX_pfGf8Ds29NyGOny2u1JucUKtJwONdIhHLIBR0Q/rs:fit/g:sm/q:90/h:183/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ3NDgt/MTQ3MjU5NTQyMy03/MzY4LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Despite the catalog number fitting New Breed's numbers, the record label and the sleeve only carry the Peace Records (2) logo.\r\n\r\nThe spine says: \"Peace Records a dimension of new breed entertainment\".\r\nRecord label says: \"Manufactured & distributed by new breed entertainment\".\r\n\r\nRun-out groove etchings:\r\nA. F/W RCE NBR-0015 A\r\nB. F/W RCE NBR-0015 B\r\n\r\nMastered at Frankford/Wayne Mastering Labs, NYC.\r\n",
+ "released": "1994",
+ "styles": [
+  "House",
+  "Acid Jazz",
+  "Deep House"
+ ],
+ "title": "Makin' Luv, Makin' Music...",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Makin' Luv, Makin' Music... (Vocalese Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Makin' Luv, Makin' Music... (Horny Horns Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 884241,
+     "join": "",
+     "name": "Brown Surround",
+     "resource_url": "https://api.discogs.com/artists/884241",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "New Type Of Jazz (Strictly Freestyle Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 198364,
+     "join": "",
+     "name": "Fabio Morgera",
+     "resource_url": "https://api.discogs.com/artists/198364",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "New Type Of Jazz (The Man With The Horn Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/37886-Jazz-Not-Jazz-Massive-Makin-Luv-Makin-Music",
+ "videos": [
+  {
+   "duration": 289,
+   "title": "Jazz Not Jazz Massive -  New Type Of Jazz (Remix)",
+   "uri": "https://www.youtube.com/watch?v=YHSwuDKLxNM"
+  },
+  {
+   "duration": 311,
+   "title": "Jazz Not Jazz Massive - Making Love, Making Music",
+   "uri": "https://www.youtube.com/watch?v=gFzcgJapD-Y"
+  },
+  {
+   "duration": 248,
+   "title": "Jazz Not Jazz Massive - Still Makin' It",
+   "uri": "https://www.youtube.com/watch?v=_XOqw6ZFjwA"
+  },
+  {
+   "duration": 289,
+   "title": "Jazz Not Jazz Massive - New Type of Jazz (Remix) ft. Brown Surround",
+   "uri": "https://www.youtube.com/watch?v=bzWA65iqasc"
+  },
+  {
+   "duration": 373,
+   "title": "Jazz Not Jazz Massive - T.S.O.J (The Sound of Jazz)",
+   "uri": "https://www.youtube.com/watch?v=u7C-GtXCCq0"
+  }
+ ],
+ "year": 1994
+}

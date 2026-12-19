@@ -1,0 +1,173 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 66842,
+   "join": "",
+   "name": "Kasso",
+   "resource_url": "https://api.discogs.com/artists/66842",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/CCCiKs2uRV8IkjbiQp-ZxxhyNXI_UcNLNmMjcxxTU9M/rs:fit/g:sm/q:90/h:424/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY2ODQy/LTE1MDY4MzkxODUt/NTc3Mi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 3655267,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/I-CpqABw40tStAeIk9GTs_b3UC7MBALhLEOba-ueZ9Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTUy/NjctMTMzOTA5NjY0/Ni0zNzY5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/I-CpqABw40tStAeIk9GTs_b3UC7MBALhLEOba-ueZ9Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTUy/NjctMTMzOTA5NjY0/Ni0zNzY5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/c6EycTlJcScZMZg-PdMg7qAaMcufdOL2NS9gqGj68mM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTUy/NjctMTMzOTA5NjY0/Ni0zNzY5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "791 821",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 22362,
+   "name": "Starnight Records",
+   "resource_url": "https://api.discogs.com/labels/22362",
+   "thumbnail_url": "https://i.discogs.com/6gCs5-DEF-FR0hANCU0xpNoXALIu-4a3uTxoxhRjfu4/rs:fit/g:sm/q:90/h:169/w:421/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyMzYy/LTEyMzUzOTAyNzYu/anBlZw.jpeg"
+  },
+  {
+   "catno": "791.821",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 22362,
+   "name": "Starnight Records",
+   "resource_url": "https://api.discogs.com/labels/22362",
+   "thumbnail_url": "https://i.discogs.com/6gCs5-DEF-FR0hANCU0xpNoXALIu-4a3uTxoxhRjfu4/rs:fit/g:sm/q:90/h:169/w:421/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyMzYy/LTEyMzUzOTAyNzYu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "[url=https://www.discogs.com/fr/Kasso-Walkman/release/320994]Another version of this French release exists with a different A-side label, with Walkman® Sony® logo.[/url]\nCatalogue number appears as \"791 821\" on sleeve and as \"791.821\" on centre labels.\n\nOn front cover:\n\"Version Originale\"\nWalkman® Sony®\n\nOn back cover:\nDistribution wea filipacchi music\n\n\nOn labels:\n℗ 1982 Night Records\nProd. for IMAGE-BANANA Records\nMade in France\n\nSide A : similar version of \"Walkman\" also appears on [r669411]\n",
+ "released": "1982",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Walkman (Version Originale)",
+ "tracklist": [
+  {
+   "duration": "3:50",
+   "extraartists": [
+    {
+     "anv": "Claudeking",
+     "id": 59648,
+     "join": "",
+     "name": "Claude King",
+     "resource_url": "https://api.discogs.com/artists/59648",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Walkman",
+   "type_": "track"
+  },
+  {
+   "duration": "3:51",
+   "extraartists": [
+    {
+     "anv": "Kappa",
+     "id": 1039667,
+     "join": "",
+     "name": "Dino Kappa",
+     "resource_url": "https://api.discogs.com/artists/1039667",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Meo",
+     "id": 133394,
+     "join": "",
+     "name": "Giancarlo Meo",
+     "resource_url": "https://api.discogs.com/artists/133394",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Wesley",
+     "id": 249238,
+     "join": "",
+     "name": "Linda Wesley",
+     "resource_url": "https://api.discogs.com/artists/249238",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "One More Round",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3655267-Kasso-Walkman-Version-Originale",
+ "videos": [
+  {
+   "duration": 228,
+   "title": "Kasso - Walkman (Single Edit) 1982",
+   "uri": "https://www.youtube.com/watch?v=rjAKfpozGRY"
+  },
+  {
+   "duration": 270,
+   "title": "Kasso -- Walkman (Remix)",
+   "uri": "https://www.youtube.com/watch?v=QrijHNI7bwg"
+  },
+  {
+   "duration": 330,
+   "title": "Kasso - Walkman (Original Extended) 1982",
+   "uri": "https://www.youtube.com/watch?v=Et2AFkWRKFM"
+  },
+  {
+   "duration": 219,
+   "title": "Kasso - Slave (LP Version)",
+   "uri": "https://www.youtube.com/watch?v=pRBDoG2-xrM"
+  },
+  {
+   "duration": 235,
+   "title": "KASSO - One More Round (7'' Version) - 1982",
+   "uri": "https://www.youtube.com/watch?v=VS2RDgkxtEU"
+  },
+  {
+   "duration": 233,
+   "title": "KASSO - Walkman (7'' Version) - 1982",
+   "uri": "https://www.youtube.com/watch?v=_g40-u0jHK0"
+  },
+  {
+   "duration": 458,
+   "title": "Kasso - The Walkman (Special Dutch House Mix) (1987)",
+   "uri": "https://www.youtube.com/watch?v=K0r8e9f8UyM"
+  },
+  {
+   "duration": 273,
+   "title": "Kasso - One More Round (High Quality)",
+   "uri": "https://www.youtube.com/watch?v=wG-1JTa7meM"
+  },
+  {
+   "duration": 315,
+   "title": "Kasso - Brazilian Dancer (Italo-Disco 1981) (Extended Version) AUDIO HQ - FULL HD",
+   "uri": "https://www.youtube.com/watch?v=p9B338njSaQ"
+  },
+  {
+   "duration": 253,
+   "title": "Kasso - Key West (Original Mix) ● ITALO DISCO Legends ●",
+   "uri": "https://www.youtube.com/watch?v=YwHAmATSAWQ"
+  }
+ ],
+ "year": 1982
+}

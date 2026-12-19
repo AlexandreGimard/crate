@@ -1,0 +1,123 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 337373,
+   "join": "",
+   "name": "Six Cups Of Rebel",
+   "resource_url": "https://api.discogs.com/artists/337373",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/jjwH3dbDml2Fz_O9oOhcg1HloJz7peufWsNk7zYeaTE/rs:fit/g:sm/q:90/h:600/w:518/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzNzM3/My0xNTE2OTc5NDY0/LTI3NDIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Norway",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 487112,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/9nT48sF5iTqQspvEsggttCwJrwamASqYEy5653i0CC8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NzEx/Mi0xNzc4MTY0MjQy/LTUzMjQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/9nT48sF5iTqQspvEsggttCwJrwamASqYEy5653i0CC8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NzEx/Mi0xNzc4MTY0MjQy/LTUzMjQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/SP3ToXLbwZvs2rxcarwZzkdHPktSKIeTksmgB6ksKgs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NzEx/Mi0xNzc4MTY0MjQy/LTUzMjQuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FEED005",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 18500,
+   "name": "Feedelity",
+   "resource_url": "https://api.discogs.com/labels/18500",
+   "thumbnail_url": "https://i.discogs.com/5tihSFI3Bi1pWtb1mDSSjMEsy1x-_RkidStR7_SqLnk/rs:fit/g:sm/q:90/h:93/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NTAw/LTEwNzMwNTMyNTAu/Z2lm.jpeg"
+  }
+ ],
+ "notes": "Mixed @ Feedelity Studios.\nMastered @ Livingroom, Oslo.\n℗ & © 2005 Feedelity Recordings\n",
+ "released": "2005-07-26",
+ "styles": [
+  "House",
+  "Disco",
+  "Nu-Disco"
+ ],
+ "title": "Arp She Said",
+ "tracklist": [
+  {
+   "duration": "5:50",
+   "position": "A1",
+   "title": "Gentle As A Giant",
+   "type_": "track"
+  },
+  {
+   "duration": "7:52",
+   "position": "A2",
+   "title": "Temperert",
+   "type_": "track"
+  },
+  {
+   "duration": "6:32",
+   "position": "B1",
+   "title": "Arp She Said",
+   "type_": "track"
+  },
+  {
+   "duration": "7:00",
+   "position": "B2",
+   "title": "Kontroll (The Organ-Grinders Breakdown)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/487112-Six-Cups-Of-Rebel-Arp-She-Said",
+ "videos": [
+  {
+   "duration": 298,
+   "title": "Lindstrøm - Arp She Said",
+   "uri": "https://www.youtube.com/watch?v=SHsoxSC93YE"
+  },
+  {
+   "duration": 298,
+   "title": "Lindstrøm - Gentle As A Giant",
+   "uri": "https://www.youtube.com/watch?v=5KUdO4ZsOSE"
+  },
+  {
+   "duration": 390,
+   "title": "Arp She Said",
+   "uri": "https://www.youtube.com/watch?v=uCl2RUG_KgU"
+  },
+  {
+   "duration": 300,
+   "title": "Arp She Said-Lindstrøm",
+   "uri": "https://www.youtube.com/watch?v=NDyuJT8xTl0"
+  },
+  {
+   "duration": 392,
+   "title": "Kontroll",
+   "uri": "https://www.youtube.com/watch?v=cjSV5WtqqAE"
+  },
+  {
+   "duration": 352,
+   "title": "Gentle as a Giant",
+   "uri": "https://www.youtube.com/watch?v=MMp9sTTgxa0"
+  },
+  {
+   "duration": 430,
+   "title": "Temperert",
+   "uri": "https://www.youtube.com/watch?v=PPojNma3tP8"
+  }
+ ],
+ "year": 2005
+}

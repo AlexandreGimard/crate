@@ -1,0 +1,103 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 723315,
+   "join": "",
+   "name": "Lu Colombo",
+   "resource_url": "https://api.discogs.com/artists/723315",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/pnTB6DkeAXDSl_2GOm_o4Ihg2WPIM_xJs9qEbvPpZPg/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcyMzMx/NS0xMjU0MDQzMjAy/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 34636930,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/8sFq1XeoGUhL6Dtcr_jbtdkiO9MJSKlNbfND_uJj5vw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjM2/OTMwLTE3NTM0NDM0/OTYtODc3MC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/8sFq1XeoGUhL6Dtcr_jbtdkiO9MJSKlNbfND_uJj5vw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjM2/OTMwLTE3NTM0NDM0/OTYtODc3MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/soKS6SaIpILRwER4bVfOe51ygpHoU9J_SlcjzMPG6Q8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjM2/OTMwLTE3NTM0NDM0/OTYtODc3MC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MD 33012",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2903828,
+   "name": "Maledetta Discoteca",
+   "resource_url": "https://api.discogs.com/labels/2903828",
+   "thumbnail_url": "https://i.discogs.com/_71SJgvV4Mkk8Mdq801CcIlyFi6PsWLrdutkixknuis/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5MDM4/MjgtMTY2MjExNzE2/Mi01Mjg5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "A1 - Written By – David Riondino, Lu Colombo\nB1 - Written By P. Pozz, U. Zappa\n\nfirst release in 1993 on Soul Xpression – SEX 9227",
+ "released": "2025-07-10",
+ "styles": [
+  "Disco",
+  "Italo-Disco",
+  "Balearic",
+  "House",
+  "Nu-Disco",
+  "Downtempo"
+ ],
+ "title": "Nuda",
+ "tracklist": [
+  {
+   "duration": "5:52",
+   "position": "A",
+   "title": "Er Mar (Submarine Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "9:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4659371,
+     "join": "",
+     "name": "Feel Fly",
+     "resource_url": "https://api.discogs.com/artists/4659371",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Er Mar (Feel Fly Onda Erotica Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/34636930-Lu-Colombo-Nuda",
+ "videos": [
+  {
+   "duration": 586,
+   "title": "LU COLOMBO - NUDA :: Feel Fly Onda Erotic Remix",
+   "uri": "https://www.youtube.com/watch?v=Y_ggiDtz9oo"
+  },
+  {
+   "duration": 357,
+   "title": "LU COLOMBO - NUDA :: Er Mar (Submarine Mix)",
+   "uri": "https://www.youtube.com/watch?v=xp_AQUpXwcc"
+  }
+ ],
+ "year": 2025
+}

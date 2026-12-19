@@ -1,0 +1,109 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 12596,
+   "join": "",
+   "name": "James Brown",
+   "resource_url": "https://api.discogs.com/artists/12596",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/iTYFVrfFoWenGCrdWDkPDt16OPico2pXXWXYgPRErrk/rs:fit/g:sm/q:90/h:479/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNTk2/LTE1NjU5OTY3MzEt/NTQzMi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 2307656,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/WX7ky2EjpJrvSKuQClXGKyVDSxwNF_BSaEpPu3-7K8g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDc2/NTYtMTU4MzQyMTIw/MS01MjgzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/WX7ky2EjpJrvSKuQClXGKyVDSxwNF_BSaEpPu3-7K8g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDc2/NTYtMTU4MzQyMTIw/MS01MjgzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/qz6nIJbXKmuyn_5LRgEzSlH1hX86_Rd-4BnHEFFoB0Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDc2/NTYtMTU4MzQyMTIw/MS01MjgzLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2391 384",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "All titles BMI\n℗ 1978 Polydor Inc.\nImp. PolyGram Industries Messageries\n\"Imprimé et fabriqué en France\"\n\nReleased 1979 according to legal deposit at BNF\n",
+ "released": "1979",
+ "styles": [
+  "Soul",
+  "Funk",
+  "Disco"
+ ],
+ "title": "Take A Look At Those Cakes",
+ "tracklist": [
+  {
+   "duration": "11:04",
+   "position": "A1",
+   "title": "For Goodness Sakes, Look At Those Cakes",
+   "type_": "track"
+  },
+  {
+   "duration": "8:30",
+   "position": "A2",
+   "title": "A Man Understands",
+   "type_": "track"
+  },
+  {
+   "duration": "7:02",
+   "position": "B1",
+   "title": "Someone To Talk To",
+   "type_": "track"
+  },
+  {
+   "duration": "6:18",
+   "position": "B2",
+   "title": "Spring",
+   "type_": "track"
+  },
+  {
+   "duration": "7:59",
+   "position": "B3",
+   "title": "As Long As I Love You",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2307656-James-Brown-Take-A-Look-At-Those-Cakes",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "For Goodness Sakes, Look At Those Cakes",
+   "uri": "https://www.youtube.com/watch?v=8OyYrD0cVsI"
+  },
+  {
+   "duration": 397,
+   "title": "Spring",
+   "uri": "https://www.youtube.com/watch?v=e8AJiraSae4"
+  },
+  {
+   "duration": 423,
+   "title": "Someone To Talk To",
+   "uri": "https://www.youtube.com/watch?v=PJiTkSf_2Ss"
+  }
+ ],
+ "year": 1979
+}

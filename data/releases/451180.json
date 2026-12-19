@@ -1,0 +1,120 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17641,
+   "join": "",
+   "name": "Wham!",
+   "resource_url": "https://api.discogs.com/artists/17641",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3SSDOQlEaCSdfYr8GQjyZTkyLE2KIwphK-qJEe33Pss/rs:fit/g:sm/q:90/h:469/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NjQx/LTE0MzM5ODQyMjct/Mjk5My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 451180,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Uv2xHe8icvRalPlGzHTzRgQmw3vEFjm2IeZTuEqa1gM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTE4/MC0xMTQ0NTI2NzY5/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Uv2xHe8icvRalPlGzHTzRgQmw3vEFjm2IeZTuEqa1gM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTE4/MC0xMTQ0NTI2NzY5/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/cU2d8Swf7vHPEnuqf7HX4rDqbIv2JVGIcSTuqa1KUBw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTE4/MC0xMTQ0NTI2NzY5/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "A 2766",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "EPCA 2766",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "A 2766",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 137715,
+   "name": "Innervision Records (2)",
+   "resource_url": "https://api.discogs.com/labels/137715",
+   "thumbnail_url": "https://i.discogs.com/r2Sn0vwHVq0rkX3lEesOXHY9bEpTNaFih1R2yqZfexY/rs:fit/g:sm/q:90/h:359/w:359/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNzcx/NS0xNjY3OTU3MDg3/LTg0OTQuanBlZw.jpeg"
+  }
+ ],
+ "notes": "[Catalog numbers:]\nCat# A 2766 on the rear sleeve\nCat# EPCA 2766 on the labels\n\n[Rear sleeve:]\nSpecial thanks to Shirlie Lorraine.\n℗ 1982 CBS Records / © 1982 CBS Records / EPIC ® & [Epic logo] are trademarks of CBS Inc. / Printed in Holland\n\n[Labels:]\n℗ 1982 Inner Vision\nMade in Holland",
+ "released": "1982",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Young Guns (Go For It)",
+ "tracklist": [
+  {
+   "duration": "3:41",
+   "position": "A",
+   "title": "Young Guns (Go For It)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:49",
+   "position": "B",
+   "title": "Going For It!",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/451180-Wham-Young-Guns-Go-For-It",
+ "videos": [
+  {
+   "duration": 223,
+   "title": "Wham! - Young Guns (Go For It!) (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=doZ6wOJHu_E"
+  },
+  {
+   "duration": 237,
+   "title": "Wham! - Young Guns (Go for It!) (Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=9C1V-fsOV2g"
+  },
+  {
+   "duration": 417,
+   "title": "Wham! - Young Guns (Go for It!) (12\" Mix - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=Cy9_-2-Jn1o"
+  },
+  {
+   "duration": 290,
+   "title": "Wham! - Go for It! (Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=r-95D6Apv1g"
+  },
+  {
+   "duration": 312,
+   "title": "Young Guns (Go For It!)",
+   "uri": "https://www.youtube.com/watch?v=7slq0x3RlIQ"
+  }
+ ],
+ "year": 1982
+}

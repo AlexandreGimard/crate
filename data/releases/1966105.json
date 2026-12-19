@@ -1,0 +1,152 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 251517,
+   "join": "",
+   "name": "Supertramp",
+   "resource_url": "https://api.discogs.com/artists/251517",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wm1xagaMNDgCFdW3NYDspY83UEIzHc5v67REqUh3Yus/rs:fit/g:sm/q:90/h:360/w:508/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1MTUx/Ny0xMzU0NTA3MDUw/LTU5MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1966105,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/GUxQjfDj1N9qfBdq1NfsbBX8GrYz7mapap_4YA3tDzw/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjYx/MDUtMTc0NzU4ODg3/Mi05NTY0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/GUxQjfDj1N9qfBdq1NfsbBX8GrYz7mapap_4YA3tDzw/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjYx/MDUtMTc0NzU4ODg3/Mi05NTY0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/o_YSjG_CDM_n7ZbvAvDpMq9iDCBhDDomhiiMmVxufHc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjYx/MDUtMTc0NzU4ODg3/Mi05NTY0LmpwZWc.jpeg",
+   "width": 597
+  }
+ ],
+ "labels": [
+  {
+   "catno": "985 058",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  },
+  {
+   "catno": "N° 985.058",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": "Recorded at the Caribou Ranch, Colorado and the Record Plant, Los Angeles.",
+ "released": "1977",
+ "styles": [
+  "Art Rock",
+  "Pop Rock",
+  "Prog Rock"
+ ],
+ "title": "Even In The Quietest Moments...",
+ "tracklist": [
+  {
+   "duration": "4:07",
+   "position": "A1",
+   "title": "Give A Little Bit",
+   "type_": "track"
+  },
+  {
+   "duration": "6:49",
+   "position": "A2",
+   "title": "Lover Boy",
+   "type_": "track"
+  },
+  {
+   "duration": "6:39",
+   "position": "A3",
+   "title": "Even In The Quietest Moments",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "position": "A4",
+   "title": "Downstream",
+   "type_": "track"
+  },
+  {
+   "duration": "4:49",
+   "position": "B1",
+   "title": "Babaji",
+   "type_": "track"
+  },
+  {
+   "duration": "6:10",
+   "position": "B2",
+   "title": "From Now On",
+   "type_": "track"
+  },
+  {
+   "duration": "10:51",
+   "position": "B3",
+   "title": "Fool's Overture",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1966105-Supertramp-Even-In-The-Quietest-Moments",
+ "videos": [
+  {
+   "duration": 249,
+   "title": "Give A Little Bit",
+   "uri": "https://www.youtube.com/watch?v=J9JOut9yh5g"
+  },
+  {
+   "duration": 388,
+   "title": "Supertramp - Even In The Quietest Moments (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=Bfgu31KtKZE"
+  },
+  {
+   "duration": 410,
+   "title": "Lover Boy",
+   "uri": "https://www.youtube.com/watch?v=c23Ph9huI2E"
+  },
+  {
+   "duration": 241,
+   "title": "Downstream",
+   "uri": "https://www.youtube.com/watch?v=ed_3j6vIfts"
+  },
+  {
+   "duration": 291,
+   "title": "Supertramp - Babaji (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=KB2sZyzLObk"
+  },
+  {
+   "duration": 381,
+   "title": "Supertramp - From Now On (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=i9DcQtpfwAk"
+  },
+  {
+   "duration": 0,
+   "title": "Supertramp - Fool's Overture (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=9gn4KFJLdKs"
+  }
+ ],
+ "year": 1977
+}

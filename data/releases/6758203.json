@@ -1,0 +1,154 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 170355,
+   "join": "",
+   "name": "Deep Purple",
+   "resource_url": "https://api.discogs.com/artists/170355",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/53Qt8vZl-wO-5m1ENErFuRa8yyPYcnGJopin6mllQWQ/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3MDM1/NS0xMzE4MDgwOTAx/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 6758203,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/jGICA4dUjDrq3p2L3skkS8e4USgv_rX7fyH6tdyzpR4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NTgy/MDMtMTQ1MTY3MTQ3/MS0xMzU2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/jGICA4dUjDrq3p2L3skkS8e4USgv_rX7fyH6tdyzpR4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NTgy/MDMtMTQ1MTY3MTQ3/MS0xMzU2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Ji0KOdKPk5VBv4hiyxFdUxx9007yHCLFxwiUhXGY65E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NTgy/MDMtMTQ1MTY3MTQ3/MS0xMzU2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SHVL 777",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2564,
+   "name": "Harvest",
+   "resource_url": "https://api.discogs.com/labels/2564",
+   "thumbnail_url": "https://i.discogs.com/V70cKw5XmG3aw3oTfxD39_6gXY0-bgZjFVyMQcy_kYE/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NjQt/MTY0MjU0NDU2MC02/MTMwLmpwZWc.jpeg"
+  },
+  {
+   "catno": "1E 062 º 91442",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2564,
+   "name": "Harvest",
+   "resource_url": "https://api.discogs.com/labels/2564",
+   "thumbnail_url": "https://i.discogs.com/V70cKw5XmG3aw3oTfxD39_6gXY0-bgZjFVyMQcy_kYE/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NjQt/MTY0MjU0NDU2MC02/MTMwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "The sleeve is intended to an english record but inside it's a french record.\r\n\r\nOn the sleeve:\r\n\r\n℗ 1970\r\n\r\nMade and Printed in Great Britain\r\nFile under POPULAR   :   Pop Groups      7006    TPS    Printed and made by Garrod & Lofthouse Ltd.    Patent No. 943,895    SHVL777\r\n\r\nOn the record:\r\n\r\nMade in France by Pathé Marconi",
+ "released": "1970",
+ "styles": [
+  "Hard Rock"
+ ],
+ "title": "Deep Purple In Rock",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Speed King",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Bloodsucker",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Child In Time",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Flight Of The Rat",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Into The Fire",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Living Wreck",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Hard Lovin' Man",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6758203-Deep-Purple-Deep-Purple-In-Rock",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Deep Purple - Deep Purple in Rock [Full Album]",
+   "uri": "https://www.youtube.com/watch?v=b46gZyzbMNk"
+  },
+  {
+   "duration": 352,
+   "title": "Speed King (2018 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=_XO3QmYfdrI"
+  },
+  {
+   "duration": 253,
+   "title": "Bloodsucker (2018 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=cgeUzDWGMmY"
+  },
+  {
+   "duration": 0,
+   "title": "Child in Time (2016 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=MC8ZX4RRP2w"
+  },
+  {
+   "duration": 478,
+   "title": "Flight of the Rat",
+   "uri": "https://www.youtube.com/watch?v=Qx-3dKcmT_g"
+  },
+  {
+   "duration": 210,
+   "title": "Into the Fire (2018 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=g4jqgWI0hb8"
+  },
+  {
+   "duration": 273,
+   "title": "Living Wreck (2018 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=NZdhvKgvH94"
+  },
+  {
+   "duration": 429,
+   "title": "Hard Lovin' Man (2018 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=ZM_sjiqvIrc"
+  }
+ ],
+ "year": 1970
+}

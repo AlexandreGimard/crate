@@ -1,0 +1,215 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 140582,
+   "join": "",
+   "name": "The Flying Pickets",
+   "resource_url": "https://api.discogs.com/artists/140582",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/oFsL-Vm5GAzGvp3k4rZXEfZVlagjcukcc38R7Gp5zxw/rs:fit/g:sm/q:90/h:360/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0MDU4/Mi0xNTc4MTgzNTY0/LTU2MjMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 1209772,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/HiTTNvzMmMu_i9ymveHe_RS2XTekxlTn58xMy7u05fo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDk3/NzItMTM0OTYyNTMx/OC04NDAxLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/HiTTNvzMmMu_i9ymveHe_RS2XTekxlTn58xMy7u05fo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDk3/NzItMTM0OTYyNTMx/OC04NDAxLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/FSyzEw5Sv8DFz6uW_XcAfHyXdPYtp81EuQTaBdhfcPI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDk3/NzItMTM0OTYyNTMx/OC04NDAxLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "70254",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 902,
+   "name": "10 Records",
+   "resource_url": "https://api.discogs.com/labels/902",
+   "thumbnail_url": "https://i.discogs.com/qEUoQQ3d7MFCDLCq7oAKR5cGeJYLQCA4Opta53WYXDs/rs:fit/g:sm/q:90/h:445/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwMi0x/NjUyOTkyNjEyLTg1/ODIuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1984",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Lost Boys",
+ "tracklist": [
+  {
+   "duration": "2:31",
+   "position": "A1",
+   "title": "Remember This",
+   "type_": "track"
+  },
+  {
+   "duration": "3:31",
+   "position": "A2",
+   "title": "I Heard It Through The Grapevine",
+   "type_": "track"
+  },
+  {
+   "duration": "3:21",
+   "position": "A3",
+   "title": "Disco Down",
+   "type_": "track"
+  },
+  {
+   "duration": "3:23",
+   "position": "A4",
+   "title": "So Close",
+   "type_": "track"
+  },
+  {
+   "duration": "2:37",
+   "position": "A5",
+   "title": "The Tears Of A Clown",
+   "type_": "track"
+  },
+  {
+   "duration": "3:22",
+   "position": "A6",
+   "title": "When You're Young And In Love",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "position": "B1",
+   "title": "You've Lost That Lovin' Feeling",
+   "type_": "track"
+  },
+  {
+   "duration": "4:01",
+   "position": "B2",
+   "title": "Psycho Killer",
+   "type_": "track"
+  },
+  {
+   "duration": "3:06",
+   "position": "B3",
+   "title": "Wideboy",
+   "type_": "track"
+  },
+  {
+   "duration": "1:47",
+   "position": "B4",
+   "title": "Factory",
+   "type_": "track"
+  },
+  {
+   "duration": "3:37",
+   "position": "B5",
+   "title": "Monika/Engineer",
+   "type_": "track"
+  },
+  {
+   "duration": "3:22",
+   "position": "B6",
+   "title": "Only You",
+   "type_": "track"
+  },
+  {
+   "duration": "3:16",
+   "position": "B7",
+   "title": "Masters Of War",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1209772-The-Flying-Pickets-Lost-Boys",
+ "videos": [
+  {
+   "duration": 160,
+   "title": "The Tears Of A Clown",
+   "uri": "https://www.youtube.com/watch?v=861O48oT3fA"
+  },
+  {
+   "duration": 204,
+   "title": "Only You",
+   "uri": "https://www.youtube.com/watch?v=HFdZ99ZmIUs"
+  },
+  {
+   "duration": 216,
+   "title": "The Flying Pickets - Only You",
+   "uri": "https://www.youtube.com/watch?v=FN2X5JwMdEE"
+  },
+  {
+   "duration": 219,
+   "title": "Who's That Girl",
+   "uri": "https://www.youtube.com/watch?v=ME6FvThkwPY"
+  },
+  {
+   "duration": 205,
+   "title": "Disco Down",
+   "uri": "https://www.youtube.com/watch?v=UXc4Z9OXbfQ"
+  },
+  {
+   "duration": 310,
+   "title": "Flying Pickets from christmas number ones show",
+   "uri": "https://www.youtube.com/watch?v=X7p64pESzRU"
+  },
+  {
+   "duration": 276,
+   "title": "Psycho Killer",
+   "uri": "https://www.youtube.com/watch?v=qak2rPkeAF8"
+  },
+  {
+   "duration": 154,
+   "title": "Remember This",
+   "uri": "https://www.youtube.com/watch?v=hGrnESJ9Fyg"
+  },
+  {
+   "duration": 214,
+   "title": "I Heard It Through The Grapevine",
+   "uri": "https://www.youtube.com/watch?v=AJDz3qZF2aU"
+  },
+  {
+   "duration": 214,
+   "title": "I Heard It Through The Grapevine",
+   "uri": "https://www.youtube.com/watch?v=YgLDTYKT79w"
+  },
+  {
+   "duration": 232,
+   "title": "You've Lost That Lovin' Feelin'",
+   "uri": "https://www.youtube.com/watch?v=lzwTFJkKLS0"
+  },
+  {
+   "duration": 191,
+   "title": "Wide Boy",
+   "uri": "https://www.youtube.com/watch?v=ojlQSrUUd0w"
+  },
+  {
+   "duration": 154,
+   "title": "Remember This",
+   "uri": "https://www.youtube.com/watch?v=D5hg1m5fbYg"
+  },
+  {
+   "duration": 219,
+   "title": "Monica Engineer",
+   "uri": "https://www.youtube.com/watch?v=gNBBl_ywcWs"
+  },
+  {
+   "duration": 198,
+   "title": "Masters Of War",
+   "uri": "https://www.youtube.com/watch?v=GgDl1cUVPMc"
+  }
+ ],
+ "year": 1984
+}

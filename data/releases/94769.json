@@ -1,0 +1,261 @@
+{
+ "artists": [
+  {
+   "anv": "BNX Mondo Globo",
+   "id": 12203,
+   "join": "",
+   "name": "BNX",
+   "resource_url": "https://api.discogs.com/artists/12203",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/48dHhu-9I9x3jaYNKiVbg-Xqih-VFQwvOJ-X-BHextc/rs:fit/g:sm/q:90/h:317/w:318/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyMjAz/LTEyMDAzMDkxNjUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Jazz",
+  "Funk / Soul"
+ ],
+ "id": 94769,
+ "images": [
+  {
+   "height": 486,
+   "resource_url": "https://i.discogs.com/iA2flxp-NDDVpwlA328gLtSBypiPhFuRfBgbpcyRdXo/rs:fit/g:sm/q:90/h:486/w:474/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NzY5/LTE1NDY4OTQ1MzYt/NzY2MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/iA2flxp-NDDVpwlA328gLtSBypiPhFuRfBgbpcyRdXo/rs:fit/g:sm/q:90/h:486/w:474/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NzY5/LTE1NDY4OTQ1MzYt/NzY2MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/q_BD_E1urVwBMn__5J_3z1clD1O2SQkT-lT2aiS3WWg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NzY5/LTE1NDY4OTQ1MzYt/NzY2MS5qcGVn.jpeg",
+   "width": 474
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FANT005",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 753839,
+   "name": "Fantômas Records",
+   "resource_url": "https://api.discogs.com/labels/753839",
+   "thumbnail_url": "https://i.discogs.com/rRVMCksnt21blC52pnU9QJ0IC9YebId2eUFR_Y5-2ho/rs:fit/g:sm/q:90/h:191/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1Mzgz/OS0xNDE0MDYwMTk3/LTcwNzQuanBlZw.jpeg"
+  }
+ ],
+ "notes": "℗ - 1998 - Accaba for Fantômas Records / France - FANT005\r\nMastering : Translab - Paris\r\n\r\nTrack A2: © 1968 - CBE / Chatelain Bisson\r\nTrack A3: Courtesy of Sony Music Entertainment (UK) Ltd\r\nTrack B3: ℗ 1975 Créa Sound Ltd / © Warner Music\r\n\r\nSide A called \"FACE\" & side B called \"PILE\".\r\n",
+ "released": "1998",
+ "styles": [
+  "House",
+  "Breaks",
+  "Acid Jazz",
+  "Downtempo",
+  "Jazz-Funk"
+ ],
+ "title": "Top Timing!",
+ "tracklist": [
+  {
+   "duration": "3:02",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 12203,
+     "join": "",
+     "name": "BNX",
+     "resource_url": "https://api.discogs.com/artists/12203",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Bordonneau",
+     "id": 76224,
+     "join": "",
+     "name": "Gilles Bordonneau",
+     "resource_url": "https://api.discogs.com/artists/76224",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Top Timing!",
+   "type_": "track"
+  },
+  {
+   "duration": "2:20",
+   "extraartists": [
+    {
+     "anv": "B. Estardy",
+     "id": 273983,
+     "join": "",
+     "name": "Bernard Estardy",
+     "resource_url": "https://api.discogs.com/artists/273983",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Cma Tatch Ka",
+   "type_": "track"
+  },
+  {
+   "duration": "7:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 768,
+     "join": "",
+     "name": "Minus 8",
+     "resource_url": "https://api.discogs.com/artists/768",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "Robert Jean Meyer",
+     "id": 353784,
+     "join": "",
+     "name": "Robert Jan Meyer",
+     "resource_url": "https://api.discogs.com/artists/353784",
+     "role": "Remix [Credited To]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 12203,
+     "join": "",
+     "name": "BNX",
+     "resource_url": "https://api.discogs.com/artists/12203",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Mondo Popp",
+   "type_": "track"
+  },
+  {
+   "duration": "4:35",
+   "extraartists": [
+    {
+     "anv": "Madji-K",
+     "id": 10245,
+     "join": "",
+     "name": "Madji'k",
+     "resource_url": "https://api.discogs.com/artists/10245",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Philopsis",
+   "type_": "track"
+  },
+  {
+   "duration": "4:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 842155,
+     "join": "",
+     "name": "B. Blanchedan",
+     "resource_url": "https://api.discogs.com/artists/842155",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Walters",
+     "id": 78248,
+     "join": "",
+     "name": "David Walters",
+     "resource_url": "https://api.discogs.com/artists/78248",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10441,
+     "join": "",
+     "name": "Karum",
+     "resource_url": "https://api.discogs.com/artists/10441",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Funkicité",
+   "type_": "track"
+  },
+  {
+   "duration": "8:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 12203,
+     "join": "",
+     "name": "BNX",
+     "resource_url": "https://api.discogs.com/artists/12203",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Bordonneau",
+     "id": 76224,
+     "join": "",
+     "name": "Gilles Bordonneau",
+     "resource_url": "https://api.discogs.com/artists/76224",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Ultra Bossa",
+   "type_": "track"
+  },
+  {
+   "duration": "2:10",
+   "extraartists": [
+    {
+     "anv": "M. Dibango",
+     "id": 20560,
+     "join": "",
+     "name": "Manu Dibango",
+     "resource_url": "https://api.discogs.com/artists/20560",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Soul Fiesta",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/94769-BNX-Mondo-Globo-Top-Timing",
+ "videos": [
+  {
+   "duration": 185,
+   "title": "BNX Mondo Globo \"Top timing!\" 1998 Fantômas Records",
+   "uri": "https://www.youtube.com/watch?v=ZOpn5Rwzw80"
+  },
+  {
+   "duration": 427,
+   "title": "BNX Mondo Globo \"Mondo popp\" (Minus 8 remix) 1998 Fantômas Records",
+   "uri": "https://www.youtube.com/watch?v=PDvQex2lGXg"
+  },
+  {
+   "duration": 274,
+   "title": "BNX Mondo Globo \"Philopsis\" 1998 Fantômas Records",
+   "uri": "https://www.youtube.com/watch?v=YfONlYsXwWo"
+  },
+  {
+   "duration": 296,
+   "title": "BNX Mondo Globo \"Funkicité\" 1998 Fantômas Records",
+   "uri": "https://www.youtube.com/watch?v=OpObLo8nYtw"
+  }
+ ],
+ "year": 1998
+}

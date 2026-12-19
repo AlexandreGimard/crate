@@ -1,0 +1,95 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3482847,
+   "join": "",
+   "name": "Bodhi (4)",
+   "resource_url": "https://api.discogs.com/artists/3482847",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/pMO1M97zLJk50iqhdYV-2db7pAJD-xVrwzsSVSue7JU/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0ODI4/NDctMTM4NDMzNzM1/MC03NDgyLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 6815227,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/TU1jw4x_oPk09swbtB8Ht7eLKrZ8GBkXiob9YkOOvAk/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MTUy/MjctMTQyNzIwNTc0/Mi0yNzg1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/TU1jw4x_oPk09swbtB8Ht7eLKrZ8GBkXiob9YkOOvAk/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MTUy/MjctMTQyNzIwNTc0/Mi0yNzg1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/zyW4JpaoE3KAZr5SPCQb5x6MsTMve_PiHdbHzC5mw6k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MTUy/MjctMTQyNzIwNTc0/Mi0yNzg1LmpwZWc.jpeg",
+   "width": 589
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GH 31",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 83559,
+   "name": "Exploited",
+   "resource_url": "https://api.discogs.com/labels/83559",
+   "thumbnail_url": "https://i.discogs.com/JufscAum99wmLDX5zi0ah-Nx-A6GrbKDvl9QNUKG_Lw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzNTU5/LTE0NDA0MTM1NjQt/NzM3Ni5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2015-03-23",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Satisfaction",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Satisfaction",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Soul Music",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Truth",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6815227-Bodhi-4-Satisfaction",
+ "videos": [
+  {
+   "duration": 346,
+   "title": "Bodhi - Satisfaction | Exploited",
+   "uri": "https://www.youtube.com/watch?v=F6Nt4mj7DtU"
+  },
+  {
+   "duration": 352,
+   "title": "Bodhi - Soul Music | Exploited",
+   "uri": "https://www.youtube.com/watch?v=0jrpXVHmui8"
+  },
+  {
+   "duration": 439,
+   "title": "Bodhi - Truth | Exploited",
+   "uri": "https://www.youtube.com/watch?v=W8QRtg2u_Zs"
+  }
+ ],
+ "year": 2015
+}

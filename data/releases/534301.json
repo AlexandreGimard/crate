@@ -1,0 +1,154 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6270,
+   "join": "",
+   "name": "Donna Summer",
+   "resource_url": "https://api.discogs.com/artists/6270",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/x0csLKt3q3GYc1ej4PJDZKuNCa9u1BTo35si01TVjac/rs:fit/g:sm/q:90/h:600/w:524/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYyNzAt/MTc4MTg5MzUwNS0z/NTY3LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "Single",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 534301,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Ea7QLrcRs0LEP0a1saCa2cmEkrYyKb3wdvqphOAJu6A/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNDMw/MS0xMzI2MDQ3Mjkw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Ea7QLrcRs0LEP0a1saCa2cmEkrYyKb3wdvqphOAJu6A/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNDMw/MS0xMzI2MDQ3Mjkw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/a-Z1Kx5QsL7v79lgPM8RxnxnaO1AEhf8jpKA2EyDyJI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNDMw/MS0xMzI2MDQ3Mjkw/LmpwZWc.jpeg",
+   "width": 593
+  }
+ ],
+ "labels": [
+  {
+   "catno": "10.958",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  },
+  {
+   "catno": "10958",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1977",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Can't We Just Sit Down (And Talk It Over)",
+ "tracklist": [
+  {
+   "duration": "3:56",
+   "extraartists": [
+    {
+     "anv": "T. Mc Cauley",
+     "id": 333827,
+     "join": "",
+     "name": "Tony Macaulay",
+     "resource_url": "https://api.discogs.com/artists/333827",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Can't We Just Sit Down (And Talk It Over)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:53",
+   "extraartists": [
+    {
+     "anv": "D. Summer",
+     "id": 6270,
+     "join": "",
+     "name": "Donna Summer",
+     "resource_url": "https://api.discogs.com/artists/6270",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Moroder",
+     "id": 4205,
+     "join": "",
+     "name": "Giorgio Moroder",
+     "resource_url": "https://api.discogs.com/artists/4205",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Bellotte",
+     "id": 41085,
+     "join": "",
+     "name": "Pete Bellotte",
+     "resource_url": "https://api.discogs.com/artists/41085",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "I Feel Love",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/534301-Donna-Summer-Cant-We-Just-Sit-Down-And-Talk-It-Over",
+ "videos": [
+  {
+   "duration": 226,
+   "title": "Donna Summer - I Feel Love (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=gHF-w8yGrHI"
+  },
+  {
+   "duration": 239,
+   "title": "Donna Summer - I Feel Love",
+   "uri": "https://www.youtube.com/watch?v=yEbaeLv-aOo"
+  },
+  {
+   "duration": 266,
+   "title": "Can't We Just Sit Down (And Talk It Over)",
+   "uri": "https://www.youtube.com/watch?v=k-UF_pzG3no"
+  },
+  {
+   "duration": 341,
+   "title": "I Feel Love",
+   "uri": "https://www.youtube.com/watch?v=SIN_yDVv4ZQ"
+  },
+  {
+   "duration": 228,
+   "title": "Donna Summer - I Feel Love (Live)",
+   "uri": "https://www.youtube.com/watch?v=f0h8Pjf4vNM"
+  },
+  {
+   "duration": 255,
+   "title": "Donna Summer - Can't We Just Sit Down (And Talk It Over)",
+   "uri": "https://www.youtube.com/watch?v=I7AV9-euGTI"
+  }
+ ],
+ "year": 1977
+}

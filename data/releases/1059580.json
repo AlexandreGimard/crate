@@ -1,0 +1,159 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 30092,
+   "join": "",
+   "name": "Nona Hendryx",
+   "resource_url": "https://api.discogs.com/artists/30092",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/U9DWp-8WrG34j0hqXO0oVJdmU0bfFqATzRewLjK_LsQ/rs:fit/g:sm/q:90/h:594/w:401/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwMDky/LTEyNDc4NzE3ODYu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1059580,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/BdRVqKnlHPTwrqqaLZBorb3kitjObf8HU59i5xWAV3I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTk1/ODAtMTcyMDg3Mzg1/Ny0xODc5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/BdRVqKnlHPTwrqqaLZBorb3kitjObf8HU59i5xWAV3I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTk1/ODAtMTcyMDg3Mzg1/Ny0xODc5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/o0K6QidnuUvb1VHjvrmwWaqYmzlLlwJNZgL2Y1mU48w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTk1/ODAtMTcyMDg3Mzg1/Ny0xODc5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PD-13560",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11358,
+   "name": "RCA Victor",
+   "resource_url": "https://api.discogs.com/labels/11358",
+   "thumbnail_url": "https://i.discogs.com/ZCo68cHzmhLrSleTHNX_kOp4d2Rwy6waokVzr-sHxWs/rs:fit/g:sm/q:90/h:256/w:306/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMzU4/LTE1NDgyODQ5ODMt/OTY5OS5wbmc.jpeg"
+  }
+ ],
+ "notes": "Taken from the \"Nona\" album.\n",
+ "released": "1983",
+ "styles": [
+  "Electro",
+  "Funk"
+ ],
+ "title": "Transformation / Design For Living",
+ "tracklist": [
+  {
+   "duration": "5:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 577831,
+     "join": "",
+     "name": "Nick Martinelli & David Todd",
+     "resource_url": "https://api.discogs.com/artists/577831",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "Carol Pope",
+     "id": 101159,
+     "join": "",
+     "name": "Carole Pope",
+     "resource_url": "https://api.discogs.com/artists/101159",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 279596,
+     "join": "",
+     "name": "Kevan Staples",
+     "resource_url": "https://api.discogs.com/artists/279596",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 30092,
+     "join": "",
+     "name": "Nona Hendryx",
+     "resource_url": "https://api.discogs.com/artists/30092",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Transformation",
+   "type_": "track"
+  },
+  {
+   "duration": "5:22",
+   "extraartists": [
+    {
+     "anv": "Carol Pope",
+     "id": 101159,
+     "join": "",
+     "name": "Carole Pope",
+     "resource_url": "https://api.discogs.com/artists/101159",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 279596,
+     "join": "",
+     "name": "Kevan Staples",
+     "resource_url": "https://api.discogs.com/artists/279596",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 30092,
+     "join": "",
+     "name": "Nona Hendryx",
+     "resource_url": "https://api.discogs.com/artists/30092",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Design For Living",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1059580-Nona-Hendryx-Transformation-Design-For-Living",
+ "videos": [
+  {
+   "duration": 184,
+   "title": "Nona Hendryx - Transformation 1983",
+   "uri": "https://www.youtube.com/watch?v=ZmERPya1wes"
+  },
+  {
+   "duration": 335,
+   "title": "Nona Hendryx - Trasformation (1983 12\")",
+   "uri": "https://www.youtube.com/watch?v=Z2C4LyYQAFE"
+  },
+  {
+   "duration": 326,
+   "title": "Nona Hendryx - Design for living (1983 12\")",
+   "uri": "https://www.youtube.com/watch?v=95BRMP_N8Qw"
+  }
+ ],
+ "year": 1983
+}

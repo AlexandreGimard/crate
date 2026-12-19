@@ -1,0 +1,98 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 838,
+   "join": "",
+   "name": "Move D",
+   "resource_url": "https://api.discogs.com/artists/838",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/g3JfA_73rdXOqOkhaB9bybeF9PrKhjT2cf0vFmRABCw/rs:fit/g:sm/q:90/h:315/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgzOC0x/NDAxNjcwNjc4LTkz/MjMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 6297572,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/BcUWcvZ4uStjgWYCEqa7rPBHpNWDWSm-KxKoPM-fYRM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyOTc1/NzItMTQxNjAwMDUx/NS03MjM2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/BcUWcvZ4uStjgWYCEqa7rPBHpNWDWSm-KxKoPM-fYRM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyOTc1/NzItMTQxNjAwMDUx/NS03MjM2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/yHTZbYzt7iumTzATihBYz9AuNfqPdfzYlDgv_10CqoQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyOTc1/NzItMTQxNjAwMDUx/NS03MjM2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "OMRKM202",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 560398,
+   "name": "Off Minor Recordings",
+   "resource_url": "https://api.discogs.com/labels/560398",
+   "thumbnail_url": "https://i.discogs.com/N0kNdo68GQRYhIECTkC9e8Gk_SUKoQIqrZZeJu-ye-w/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2MDM5/OC0xMzg5MTA1NjM4/LTY1NjkuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Track durations and BPM not given.\r\nBPM:\r\nA1: 125\r\nB1: 118 | B2: 166",
+ "released": "2014-11-00",
+ "styles": [
+  "Techno",
+  "Minimal",
+  "Acid",
+  "Dub"
+ ],
+ "title": "The KM20 Tapes Volume 2 (1992 - 1996)",
+ "tracklist": [
+  {
+   "duration": "11:50",
+   "position": "A1",
+   "title": "Willenlos",
+   "type_": "track"
+  },
+  {
+   "duration": "5:34",
+   "position": "B1",
+   "title": "Evil Trak",
+   "type_": "track"
+  },
+  {
+   "duration": "8:54",
+   "position": "B2",
+   "title": "Inside The Dollhouse",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6297572-Move-D-The-KM20-Tapes-Volume-2-1992-1996",
+ "videos": [
+  {
+   "duration": 269,
+   "title": "move d - willenlos @ out of focus",
+   "uri": "https://www.youtube.com/watch?v=TlG0tuA-K8U"
+  },
+  {
+   "duration": 247,
+   "title": "Move D - Evil Trak",
+   "uri": "https://www.youtube.com/watch?v=Ckv6gOgABhw"
+  },
+  {
+   "duration": 397,
+   "title": "Move D - Inside The Dollhouse",
+   "uri": "https://www.youtube.com/watch?v=TI4XJS6Mn34"
+  }
+ ],
+ "year": 2014
+}

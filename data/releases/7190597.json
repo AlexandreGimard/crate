@@ -1,0 +1,110 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3984212,
+   "join": "",
+   "name": "Modini",
+   "resource_url": "https://api.discogs.com/artists/3984212",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/9dcOSXcWqG1dWsv7te7kOcyP3Enge3VDyidQC70IIaw/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM5ODQy/MTItMTQxMjg2Nzg1/NS02OTExLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 7190597,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/-l253gbibKCpPpZSI-R1Y55hq2bTBewUYSnjk1eOvzM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTA1/OTctMTczOTkxODgz/Mi03NTU2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/-l253gbibKCpPpZSI-R1Y55hq2bTBewUYSnjk1eOvzM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTA1/OTctMTczOTkxODgz/Mi03NTU2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/wRbS2W3_9y21Yjod7t3OX8Afrb9_QlCkr2DaL8lzgdc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTA1/OTctMTczOTkxODgz/Mi03NTU2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DABJ-1215",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 414248,
+   "name": "Dixon Avenue Basement Jams",
+   "resource_url": "https://api.discogs.com/labels/414248",
+   "thumbnail_url": "https://i.discogs.com/KKaWa-nfG-HaxVs8nA41TAGhf_B8mE20rSqt-pnKh80/rs:fit/g:sm/q:90/h:255/w:255/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQxNDI0/OC0xMzQxNTc3ODcx/LTYyNDQuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2015-06-29",
+ "styles": [
+  "House"
+ ],
+ "title": "Tart",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Budgie",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Romance",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Cisco",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Europa",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7190597-Modini-Tart",
+ "videos": [
+  {
+   "duration": 262,
+   "title": "Modini - Europa [2015]",
+   "uri": "https://www.youtube.com/watch?v=1TRd2yfUjys"
+  },
+  {
+   "duration": 247,
+   "title": "Modini - Cisco",
+   "uri": "https://www.youtube.com/watch?v=bjSKzknXir4"
+  },
+  {
+   "duration": 272,
+   "title": "Modini - Budgie",
+   "uri": "https://www.youtube.com/watch?v=hbPOn3Eb4is"
+  },
+  {
+   "duration": 266,
+   "title": "Modini - Europa",
+   "uri": "https://www.youtube.com/watch?v=4k7Ym9pRGm0"
+  },
+  {
+   "duration": 285,
+   "title": "Romance",
+   "uri": "https://www.youtube.com/watch?v=Tq6rvdZwmo8"
+  }
+ ],
+ "year": 2015
+}

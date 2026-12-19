@@ -1,0 +1,121 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3592,
+   "join": "",
+   "name": "Random Factor",
+   "resource_url": "https://api.discogs.com/artists/3592",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3Z81KpWJPPHpFG-2kMp4Ywyg1tlpeeGsupIILiWeKUI/rs:fit/g:sm/q:90/h:142/w:120/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1OTIt/MTA4MjY0Nzk0NS5q/cGc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1314760,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/HkXSAV3-TSVb8s-A9zB-ryiLmxh6VSR6dQ-EodqcoNg/rs:fit/g:sm/q:90/h:596/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTQ3/NjAtMTIzNTkzMjU0/OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/HkXSAV3-TSVb8s-A9zB-ryiLmxh6VSR6dQ-EodqcoNg/rs:fit/g:sm/q:90/h:596/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTQ3/NjAtMTIzNTkzMjU0/OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/bXW8w0PKC7AVY2qMSzRuPXQEClzlxCcNMNqahcFdlv0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTQ3/NjAtMTIzNTkzMjU0/OS5qcGVn.jpeg",
+   "width": 596
+  }
+ ],
+ "labels": [
+  {
+   "catno": "VIS162",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 15,
+   "name": "20:20 Vision",
+   "resource_url": "https://api.discogs.com/labels/15",
+   "thumbnail_url": "https://i.discogs.com/USUZb2iZQBHOWlrDsvS3sg1xeG-lGEAtk9YstsqdVSQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1LTE1/MTg0MzU2NzktMTA4/Ny5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2008-04-00",
+ "styles": [
+  "House"
+ ],
+ "title": "Beaten (Art Of Tones Remixes)",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Beaten (Original Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 385578,
+     "join": "",
+     "name": "Art Of Tones",
+     "resource_url": "https://api.discogs.com/artists/385578",
+     "role": "Remix, Producer [Additional]",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Beaten (Art Of Tones Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 385578,
+     "join": "",
+     "name": "Art Of Tones",
+     "resource_url": "https://api.discogs.com/artists/385578",
+     "role": "Remix, Producer [Additional]",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Beaten (Art Of Tones Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1314760-Random-Factor-Beaten-Art-Of-Tones-Remixes",
+ "videos": [
+  {
+   "duration": 545,
+   "title": "Random Factor – Beaten (Art Of Tones Dub)",
+   "uri": "https://www.youtube.com/watch?v=IW04pqmxm18"
+  },
+  {
+   "duration": 372,
+   "title": "Random Factor - Beaten",
+   "uri": "https://www.youtube.com/watch?v=ASGI71LF2Ks"
+  },
+  {
+   "duration": 449,
+   "title": "Beaten (Art Of Tones Remix)",
+   "uri": "https://www.youtube.com/watch?v=Amt9aEFg2g4"
+  },
+  {
+   "duration": 371,
+   "title": "Beaten",
+   "uri": "https://www.youtube.com/watch?v=pIL9kA2eQI8"
+  }
+ ],
+ "year": 2008
+}

@@ -1,0 +1,83 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 355,
+   "join": "",
+   "name": "Unknown Artist",
+   "resource_url": "https://api.discogs.com/artists/355",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 31764488,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/-IWnX5nOgSMvxNJodSujbRMf_EK4UnZR61Tird_vTtE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY0/NDg4LTE3MjY3Mjc5/OTAtODU0Ny5wbmc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/-IWnX5nOgSMvxNJodSujbRMf_EK4UnZR61Tird_vTtE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY0/NDg4LTE3MjY3Mjc5/OTAtODU0Ny5wbmc.jpeg",
+   "uri150": "https://i.discogs.com/aLnLPOd9PSzpcPTTCoCRJGRHpnaFzc8vjAe3tnTfxPk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY0/NDg4LTE3MjY3Mjc5/OTAtODU0Ny5wbmc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TARTAN006",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2585662,
+   "name": "Tartan Records (6)",
+   "resource_url": "https://api.discogs.com/labels/2585662",
+   "thumbnail_url": "https://i.discogs.com/w6oPPu9rgXEymEvxk92cy6N9x8OQQDuvB5sQl4-8N8I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1ODU2/NjItMTY3MzAxOTcw/Ny05ODAwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2024-09-16",
+ "styles": [
+  "Balearic",
+  "Deep House"
+ ],
+ "title": "Haai / Orleans",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Haai",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Orleans",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/31764488-Unknown-Artist-Haai-Orleans",
+ "videos": [
+  {
+   "duration": 350,
+   "title": "Unknown Artist - Haai",
+   "uri": "https://www.youtube.com/watch?v=t5dVKEegtDc"
+  },
+  {
+   "duration": 472,
+   "title": "Unknown Artist - Orleans",
+   "uri": "https://www.youtube.com/watch?v=ssALBhZFprE"
+  }
+ ],
+ "year": 2024
+}

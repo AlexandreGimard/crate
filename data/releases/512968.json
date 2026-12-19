@@ -1,0 +1,105 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17641,
+   "join": "",
+   "name": "Wham!",
+   "resource_url": "https://api.discogs.com/artists/17641",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3SSDOQlEaCSdfYr8GQjyZTkyLE2KIwphK-qJEe33Pss/rs:fit/g:sm/q:90/h:469/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NjQx/LTE0MzM5ODQyMjct/Mjk5My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 512968,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/gjvZtI67FQzPBOtbE5B-umnUz86PNOFdPJUuF2wkm-k/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjk2/OC0xMzU0OTU4OTk0/LTIxODEuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/gjvZtI67FQzPBOtbE5B-umnUz86PNOFdPJUuF2wkm-k/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjk2/OC0xMzU0OTU4OTk0/LTIxODEuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/sPb9Eb5L3509TjFscGCs8XkkfRgkFBQsZ3fnif_DhW8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjk2/OC0xMzU0OTU4OTk0/LTIxODEuanBlZw.jpeg",
+   "width": 586
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPCA 6716",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "A 6716",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "[Catalog numbers:]\nCat# EPCA 6716 on the labels\nCat# A 6716 on the front and rear sleeve\n\n[Rear sleeve:]\n℗ 1985 CBS Records/ © 1985 CBS Records/EPIC ® are trademarks of CBS Inc.\nMade in Holland\nDistribution CBS Records/CBS Disques S.A.\n\n[Labels:]\n℗ 1985 CBS Records\nMade in Holland\n\n[Runouts:]\nThe runouts are hand-etched",
+ "released": "1985",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "I'm Your Man",
+ "tracklist": [
+  {
+   "duration": "4:04",
+   "position": "A",
+   "title": "I'm Your Man",
+   "type_": "track"
+  },
+  {
+   "duration": "4:03",
+   "position": "B",
+   "title": "Do It Right (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/512968-Wham-Im-Your-Man",
+ "videos": [
+  {
+   "duration": 243,
+   "title": "Wham! - I'm Your Man (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=6W0d9xMhZbo"
+  },
+  {
+   "duration": 420,
+   "title": "Wham! - I'm Your Man (Extended Stimulation - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=QXBbviCrnvw"
+  },
+  {
+   "duration": 246,
+   "title": "Wham! - Do It Right (Instrumental - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=donvx5R25Ss"
+  },
+  {
+   "duration": 258,
+   "title": "Wham! - I'm Your Man (Acapella - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=Exial7vvGb0"
+  }
+ ],
+ "year": 1985
+}

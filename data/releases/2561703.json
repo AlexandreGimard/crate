@@ -1,0 +1,102 @@
+{
+ "artists": [
+  {
+   "anv": "Snagga-Puss",
+   "id": 415055,
+   "join": "",
+   "name": "Snagga Puss",
+   "resource_url": "https://api.discogs.com/artists/415055",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/5m15tdEAQEIevKpVsCOuN-bXhLWCjrO6IMa7JIvNQ5k/rs:fit/g:sm/q:90/h:274/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQxNTA1/NS0xNjA0MzUxMjcz/LTk0NzAuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Reggae"
+ ],
+ "id": 2561703,
+ "images": [
+  {
+   "height": 579,
+   "resource_url": "https://i.discogs.com/0HnRgTrrRH5LNo0EqiTg4LBD-qcR-h23qO7A6XaXBV0/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjE3/MDMtMTI5MDUzNjI4/Mi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/0HnRgTrrRH5LNo0EqiTg4LBD-qcR-h23qO7A6XaXBV0/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjE3/MDMtMTI5MDUzNjI4/Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/vp8MSVcLC40-7DPUbrO6IjizBXyOMF9zRrAh6rpdFkE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjE3/MDMtMTI5MDUzNjI4/Mi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TUF 128079",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5678,
+   "name": "Tuff City",
+   "resource_url": "https://api.discogs.com/labels/5678",
+   "thumbnail_url": "https://i.discogs.com/w34n4rIG69O8nqjgd_5kQWgGjrhkpEi4Nkv1DYzeiTg/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2Nzgt/MTcwMTE2NDMxMi01/ODI1LnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1994",
+ "styles": [
+  "Dancehall"
+ ],
+ "title": "Jaba Daba / You Mek Clothes",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Jaba Daba (Straight Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Jaba Daba (Yankee Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Jaba Daba (Dub Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "You Mek Clothes (Straight Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "You Mek Clothes (Dancehall Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2561703-Snagga-Puss-Jaba-Daba-You-Mek-Clothes",
+ "videos": [
+  {
+   "duration": 247,
+   "title": "Jaba Daba (Straight Mix)",
+   "uri": "https://www.youtube.com/watch?v=jBo1ayfKFh8"
+  },
+  {
+   "duration": 240,
+   "title": "You Mek Clothes (Straight Mix)",
+   "uri": "https://www.youtube.com/watch?v=7Um8vMB4bQk"
+  }
+ ],
+ "year": 1994
+}

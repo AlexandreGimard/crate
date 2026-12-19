@@ -1,0 +1,119 @@
+{
+ "artists": [
+  {
+   "anv": "Stock Aitken Waterman",
+   "id": 20942,
+   "join": "",
+   "name": "Stock, Aitken & Waterman",
+   "resource_url": "https://api.discogs.com/artists/20942",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/yO85MDaT-RNpvY3TdWprWXEXf5J4wnpoSP_TyzLqO0Q/rs:fit/g:sm/q:90/h:396/w:483/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwOTQy/LTE0MTU1NTQwMDQt/ODg2Mi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Single",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 660902,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/NiiBhZunWIbputgfV9GsdTqP9p-zDCcc8_TX2Rtk5Y4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDkw/Mi0xNTU4OTg2MzIw/LTgxNDAuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/NiiBhZunWIbputgfV9GsdTqP9p-zDCcc8_TX2Rtk5Y4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDkw/Mi0xNTU4OTg2MzIw/LTgxNDAuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/56tIOPmoFBSaW_UBu9oEtGezmzuBrIR_5dL0KMfywQ8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDkw/Mi0xNTU4OTg2MzIw/LTgxNDAuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SP-12250",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": "Terrace Music (ASCAP)\r\n℗ 1987 A&M Records, Inc.\r\n",
+ "released": "1987",
+ "styles": [
+  "Synth-pop",
+  "Funk"
+ ],
+ "title": "Roadblock",
+ "tracklist": [
+  {
+   "duration": "8:00",
+   "position": "A1",
+   "title": "Roadblock (Extended)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:18",
+   "position": "A2",
+   "title": "Roadblock (7\" Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:15",
+   "position": "B1",
+   "title": "Roadblock (Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:20",
+   "position": "B2",
+   "title": "Roadblock (7\" Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/660902-Stock-Aitken-Waterman-Roadblock",
+ "videos": [
+  {
+   "duration": 479,
+   "title": "Stock Aitken Waterman - Roadblock (Rare Groove Mix) (87) (24-bit Linear PCM Upload)",
+   "uri": "https://www.youtube.com/watch?v=doCnIdAmuGs"
+  },
+  {
+   "duration": 264,
+   "title": "Stock Aitken Waterman - Roadblock (Horn Jammin' Dub 12\")",
+   "uri": "https://www.youtube.com/watch?v=vVKhkenTrZQ"
+  },
+  {
+   "duration": 199,
+   "title": "Stock Aitken Waterman - Roadblock - Official Video",
+   "uri": "https://www.youtube.com/watch?v=PZbAEHswIfw"
+  },
+  {
+   "duration": 482,
+   "title": "Stock Aitken Waterman - Roadblock (Original Extended Mix) (87) (24-bit Linear PCM Upload)",
+   "uri": "https://www.youtube.com/watch?v=ksvB_fS8Npo"
+  },
+  {
+   "duration": 420,
+   "title": "Stock Aitken Waterman - Roadblock (No Block 'til Deutschland Mix) (87) (24-bit Linear PCM Upload)",
+   "uri": "https://www.youtube.com/watch?v=XOhgk1uLWDQ"
+  },
+  {
+   "duration": 437,
+   "title": "Stock Aitken Waterman - Roadblock (Alternative Rare Groove Mix) (15) (24-bit Linear PCM Upload)",
+   "uri": "https://www.youtube.com/watch?v=Czo2hIKelw4"
+  }
+ ],
+ "year": 1987
+}

@@ -1,0 +1,191 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 37757,
+   "join": "",
+   "name": "a-ha",
+   "resource_url": "https://api.discogs.com/artists/37757",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zhabEIaJGxAxcd9GopUlKOgewvSIQ2KTzIF1ol9ZnsY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM3NzU3/LTE3Mzk5MTQwNTIt/OTIzMC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 528607,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/oa35_tyljxiU0L1CT9mKOA23BlCJjd5MxRCHeKNGXKY/rs:fit/g:sm/q:90/h:595/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyODYw/Ny0xMTY1MjYzOTMy/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/oa35_tyljxiU0L1CT9mKOA23BlCJjd5MxRCHeKNGXKY/rs:fit/g:sm/q:90/h:595/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyODYw/Ny0xMTY1MjYzOTMy/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/OD0GmJyuG59kqqF19HgBCTf5FE4qC8fk2zwDlyKF2G8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyODYw/Ny0xMTY1MjYzOTMy/LmpwZWc.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "929 006-7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  },
+  {
+   "catno": "92 9006-7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Published by Ed. ATV Music Ltd.\r\n℗ 1985 Warner Bros. Records\r\n© 1985 A Warner Bros. Recording\r\n\r\nDistributed by WEA Filipacchi Music.\r\nMade in France.\r\n\r\nArtist printed as \"AHA\" on the vinyl. Cat# printed as \"92 9006-7\" on the vinyl.\r\nVinyl incorrectly lists \"Alan Tarney\" as producer of \"Love Is Reason\".",
+ "released": "1985",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Take On Me",
+ "tracklist": [
+  {
+   "duration": "3:46",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 122232,
+     "join": "",
+     "name": "Alan Tarney",
+     "resource_url": "https://api.discogs.com/artists/122232",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 480435,
+     "join": "",
+     "name": "Mags (2)",
+     "resource_url": "https://api.discogs.com/artists/480435",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 333419,
+     "join": "",
+     "name": "Morten Harket",
+     "resource_url": "https://api.discogs.com/artists/333419",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Pál Waaktaar",
+     "id": 114934,
+     "join": "",
+     "name": "Pål Waaktaar",
+     "resource_url": "https://api.discogs.com/artists/114934",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Take On Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:04",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 136628,
+     "join": "",
+     "name": "John Ratcliff",
+     "resource_url": "https://api.discogs.com/artists/136628",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37757,
+     "join": "",
+     "name": "a-ha",
+     "resource_url": "https://api.discogs.com/artists/37757",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 480435,
+     "join": "",
+     "name": "Mags (2)",
+     "resource_url": "https://api.discogs.com/artists/480435",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Pál Waaktaar",
+     "id": 114934,
+     "join": "",
+     "name": "Pål Waaktaar",
+     "resource_url": "https://api.discogs.com/artists/114934",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Love Is Reason",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/528607-a-ha-Take-On-Me",
+ "videos": [
+  {
+   "duration": 244,
+   "title": "a-ha - Take On Me (Official Video) [4K]",
+   "uri": "https://www.youtube.com/watch?v=djV11Xbc914"
+  },
+  {
+   "duration": 227,
+   "title": "1985 Take On Me - a-ha (a #1 record--stereo 45)",
+   "uri": "https://www.youtube.com/watch?v=2Op7QgoDF9A"
+  },
+  {
+   "duration": 291,
+   "title": "A-HA - Take On Me - (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=Pl8AG5Zhy_M"
+  },
+  {
+   "duration": 451,
+   "title": "A-ha - Take On Me (40th Anniversary Extended Version) [2025, by Jos Leene & Vinny Vero]",
+   "uri": "https://www.youtube.com/watch?v=tFOWX9LauTY"
+  },
+  {
+   "duration": 232,
+   "title": "a-ha - Take On Me (Symphonic Version) (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=X50VeoRaNmY"
+  },
+  {
+   "duration": 191,
+   "title": "A-ha Love is Reason",
+   "uri": "https://www.youtube.com/watch?v=S1o2XYIECFI"
+  }
+ ],
+ "year": 1985
+}

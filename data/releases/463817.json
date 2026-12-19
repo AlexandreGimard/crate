@@ -1,0 +1,452 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17967,
+   "join": "",
+   "name": "Change",
+   "resource_url": "https://api.discogs.com/artists/17967",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/hsXA1a41Z1FnDrHoxPYybjSomM_AQ3PciRKz1KbLcyg/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3OTY3/LTEyODg0MDM5MjUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "AR - Allied Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 463817,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/IlfhMHsvPs1z3PaCRvHRGnPRDV4SZAMxpQFDXilqlho/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Mzgx/Ny0xMjk3Nzg2MTk2/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/IlfhMHsvPs1z3PaCRvHRGnPRDV4SZAMxpQFDXilqlho/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Mzgx/Ny0xMjk3Nzg2MTk2/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/aJMvh9J0vG-fvR6N9SzotyfwbTO2ltOTZ5nWUWMnOi0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Mzgx/Ny0xMjk3Nzg2MTk2/LmpwZWc.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SD 19342",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  },
+  {
+   "catno": "SD 19342",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 17700,
+   "name": "RFC Records",
+   "resource_url": "https://api.discogs.com/labels/17700",
+   "thumbnail_url": "https://i.discogs.com/FHCbB2pH0vLwbCM7yUl1EQUHXr-Rn3Rvj9ZLSfRPZb0/rs:fit/g:sm/q:90/h:386/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NzAw/LTEyNzM0NDkwNTIu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "[l=Allied Record Company] pressing denoted by \"AR\" plant code on labels.\n\nRecorded at Media Sound Studios, New York \nMastered at Sterling Sound, Inc., New York\n℗ © 1982 Atlantic Recording Corporation\nMfg. by Atlantic Recording Corp.\nPrinted in U.S.A.",
+ "released": "1982-04-00",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "Sharing Your Love",
+ "tracklist": [
+  {
+   "duration": "5:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 382188,
+     "join": "",
+     "name": "Herb Smith",
+     "resource_url": "https://api.discogs.com/artists/382188",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 106187,
+     "join": "",
+     "name": "Mauro Malavasi",
+     "resource_url": "https://api.discogs.com/artists/106187",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "The Very Best In You",
+   "type_": "track"
+  },
+  {
+   "duration": "5:23",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 202424,
+     "join": "",
+     "name": "Davide Romani",
+     "resource_url": "https://api.discogs.com/artists/202424",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Alfonso Thornton",
+     "id": 80725,
+     "join": "",
+     "name": "Fonzi Thornton",
+     "resource_url": "https://api.discogs.com/artists/80725",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fred Petrus",
+     "id": 96569,
+     "join": "",
+     "name": "Jacques Fred Petrus",
+     "resource_url": "https://api.discogs.com/artists/96569",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 106187,
+     "join": "",
+     "name": "Mauro Malavasi",
+     "resource_url": "https://api.discogs.com/artists/106187",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Hard Times (It's Gonna Be Alright)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:23",
+   "extraartists": [
+    {
+     "anv": "Robert Gaudio",
+     "id": 225965,
+     "join": "",
+     "name": "Bob Gaudio",
+     "resource_url": "https://api.discogs.com/artists/225965",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Judy M. Parker",
+     "id": 660090,
+     "join": "",
+     "name": "Judy Parker",
+     "resource_url": "https://api.discogs.com/artists/660090",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Oh What A Night",
+   "type_": "track"
+  },
+  {
+   "duration": "4:27",
+   "extraartists": [
+    {
+     "anv": "Alfonso Thornton",
+     "id": 80725,
+     "join": "",
+     "name": "Fonzi Thornton",
+     "resource_url": "https://api.discogs.com/artists/80725",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 106187,
+     "join": "",
+     "name": "Mauro Malavasi",
+     "resource_url": "https://api.discogs.com/artists/106187",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Promise Your Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:23",
+   "extraartists": [
+    {
+     "anv": "Larry LaFalce",
+     "id": 270010,
+     "join": "",
+     "name": "Larry La Falce",
+     "resource_url": "https://api.discogs.com/artists/270010",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 196192,
+     "join": "",
+     "name": "Len Boone",
+     "resource_url": "https://api.discogs.com/artists/196192",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Everything And More",
+   "type_": "track"
+  },
+  {
+   "duration": "6:03",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 283256,
+     "join": "",
+     "name": "James Robinson",
+     "resource_url": "https://api.discogs.com/artists/283256",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Sharing Your Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:26",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 202424,
+     "join": "",
+     "name": "Davide Romani",
+     "resource_url": "https://api.discogs.com/artists/202424",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 145420,
+     "join": "",
+     "name": "Johnny Kemp",
+     "resource_url": "https://api.discogs.com/artists/145420",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Take You To Heaven",
+   "type_": "track"
+  },
+  {
+   "duration": "5:36",
+   "extraartists": [
+    {
+     "anv": "Kae Williams",
+     "id": 113016,
+     "join": "",
+     "name": "Kae Williams Jr.",
+     "resource_url": "https://api.discogs.com/artists/113016",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Keep On It",
+   "type_": "track"
+  },
+  {
+   "duration": "4:21",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 239996,
+     "join": "",
+     "name": "James Calloway",
+     "resource_url": "https://api.discogs.com/artists/239996",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32439,
+     "join": "",
+     "name": "Leroy Burgess",
+     "resource_url": "https://api.discogs.com/artists/32439",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Sonny Davenport",
+     "id": 564347,
+     "join": "",
+     "name": "Sonny T. Davenport",
+     "resource_url": "https://api.discogs.com/artists/564347",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "You're My Number 1",
+   "type_": "track"
+  },
+  {
+   "duration": "4:08",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 202424,
+     "join": "",
+     "name": "Davide Romani",
+     "resource_url": "https://api.discogs.com/artists/202424",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Alfonso Thornton",
+     "id": 80725,
+     "join": "",
+     "name": "Fonzi Thornton",
+     "resource_url": "https://api.discogs.com/artists/80725",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 106187,
+     "join": "",
+     "name": "Mauro Malavasi",
+     "resource_url": "https://api.discogs.com/artists/106187",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "You're My Girl",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/463817-Change-Sharing-Your-Love",
+ "videos": [
+  {
+   "duration": 343,
+   "title": "Change - Sharing Your Love (1982) - A1 - The Very Best In You",
+   "uri": "https://www.youtube.com/watch?v=vsGABB811fQ"
+  },
+  {
+   "duration": 322,
+   "title": "Change - Sharing Your Love (1982) - A2 - Hard Times (It's Gonna Be Alright)",
+   "uri": "https://www.youtube.com/watch?v=0xBkfcL4m9c"
+  },
+  {
+   "duration": 327,
+   "title": "Change - Sharing Your Love (1982) - A3 - Oh What A Night",
+   "uri": "https://www.youtube.com/watch?v=lVGBg3KuIvA"
+  },
+  {
+   "duration": 269,
+   "title": "Change - Sharing Your Love (1982) - A4 - Promise Your Love",
+   "uri": "https://www.youtube.com/watch?v=2Ust08AXFcs"
+  },
+  {
+   "duration": 261,
+   "title": "Change - Sharing Your Love (1982) - A5 - Everything And More",
+   "uri": "https://www.youtube.com/watch?v=NpTvqoLQ1vU"
+  },
+  {
+   "duration": 364,
+   "title": "Change - Sharing Your Love (1982) - B1 - Sharing Your Love",
+   "uri": "https://www.youtube.com/watch?v=gDkhD3nF8CM"
+  },
+  {
+   "duration": 327,
+   "title": "Change - Sharing Your Love (1982) - B2 - Take You To Heaven",
+   "uri": "https://www.youtube.com/watch?v=qqj8hLbzphw"
+  },
+  {
+   "duration": 338,
+   "title": "Change - Sharing Your Love (1982) - B3 - Keep On It",
+   "uri": "https://www.youtube.com/watch?v=_9sZEnVWxDY"
+  },
+  {
+   "duration": 262,
+   "title": "Change - Sharing Your Love (1982) - B4 - You're My Number 1",
+   "uri": "https://www.youtube.com/watch?v=Xi-Y48txe-E"
+  },
+  {
+   "duration": 247,
+   "title": "Change - Sharing Your Love (1982) - B5 - You're My Girl",
+   "uri": "https://www.youtube.com/watch?v=SB5Vs5pLff4"
+  },
+  {
+   "duration": 342,
+   "title": "Change - The Very Best In You (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=pljagehF1zw"
+  },
+  {
+   "duration": 323,
+   "title": "Change - Hard Times (It's Gonna Be Alright) (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=Wiey-64lzAY"
+  },
+  {
+   "duration": 268,
+   "title": "Change - Promise Your Love (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=4efA8CRA2Ow"
+  },
+  {
+   "duration": 258,
+   "title": "Change - Everything And More (1985 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=qT2_TwqhbTM"
+  },
+  {
+   "duration": 364,
+   "title": "Change - Sharing Your Love (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=R6fYHZtFOGw"
+  },
+  {
+   "duration": 328,
+   "title": "Change - Take You To Heaven (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=AQTKFp0p888"
+  },
+  {
+   "duration": 335,
+   "title": "Change - Keep On It (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=x2kBwlt2VWs"
+  },
+  {
+   "duration": 258,
+   "title": "Change - You're My Number 1 (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=hd6fDrcZPvw"
+  },
+  {
+   "duration": 249,
+   "title": "Change - You're My Girl (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=wyvf3yD8HkU"
+  },
+  {
+   "duration": 417,
+   "title": "Change - The Very Best In You (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=AvXlZ-oGnq4"
+  }
+ ],
+ "year": 1982
+}

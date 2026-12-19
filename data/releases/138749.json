@@ -1,0 +1,512 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17035,
+   "join": "",
+   "name": "Chaka Khan",
+   "resource_url": "https://api.discogs.com/artists/17035",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/-kszRTNtmQOy7oGPWTfuAkiLFkqVrV7J-iHxtESfitE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3MDM1/LTE2NDk3Mjg1NjUt/MzgwMy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Maxi-Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 138749,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/xOtbO_orNtvapyujCOKeu8hG02OOnFU7VBda_ufmYnE/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODc0/OS0xNjQyNzI0MjE5/LTQxNjYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/xOtbO_orNtvapyujCOKeu8hG02OOnFU7VBda_ufmYnE/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODc0/OS0xNjQyNzI0MjE5/LTQxNjYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/KuEKA1TN5UF9DCtG0udUj2ts60bKQHmOPVK7QjCg2b8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODc0/OS0xNjQyNzI0MjE5/LTQxNjYuanBlZw.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "0-21250",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Original version of \"Soul Talkin'\" taken from [m111897].\nSongs on Side B are from [m150799].",
+ "released": "1988",
+ "styles": [
+  "House",
+  "Jazzdance",
+  "Disco"
+ ],
+ "title": "Soul Talkin'",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "Now",
+   "type_": "heading"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 17035,
+     "join": "",
+     "name": "Chaka Khan",
+     "resource_url": "https://api.discogs.com/artists/17035",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 135890,
+     "join": "",
+     "name": "Russell Elevado",
+     "resource_url": "https://api.discogs.com/artists/135890",
+     "role": "Engineer [Remix Assistant]",
+     "tracks": ""
+    },
+    {
+     "anv": "Danny \"Micro-Chip\" Miller",
+     "id": 85315,
+     "join": "",
+     "name": "Danny Miller",
+     "resource_url": "https://api.discogs.com/artists/85315",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 510758,
+     "join": "",
+     "name": "David Darlington",
+     "resource_url": "https://api.discogs.com/artists/510758",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 59551,
+     "join": "",
+     "name": "Terry Burrus",
+     "resource_url": "https://api.discogs.com/artists/59551",
+     "role": "Percussion [Additional], Programmed By [Keyboards]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 42986,
+     "join": "",
+     "name": "Winston Jones",
+     "resource_url": "https://api.discogs.com/artists/42986",
+     "role": "Percussion [Additional], Programmed By [Keyboards]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 107042,
+     "join": "",
+     "name": "Russ Titelman",
+     "resource_url": "https://api.discogs.com/artists/107042",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5829,
+     "join": "",
+     "name": "Paul Simpson",
+     "resource_url": "https://api.discogs.com/artists/5829",
+     "role": "Remix, Producer [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 269036,
+     "join": "",
+     "name": "Brenda Russell (2)",
+     "resource_url": "https://api.discogs.com/artists/269036",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Soul Talkin' (Serious Soul Mix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 17035,
+     "join": "",
+     "name": "Chaka Khan",
+     "resource_url": "https://api.discogs.com/artists/17035",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 135890,
+     "join": "",
+     "name": "Russell Elevado",
+     "resource_url": "https://api.discogs.com/artists/135890",
+     "role": "Engineer [Remix Assistant]",
+     "tracks": ""
+    },
+    {
+     "anv": "Danny \"Micro-Chip\" Miller",
+     "id": 85315,
+     "join": "",
+     "name": "Danny Miller",
+     "resource_url": "https://api.discogs.com/artists/85315",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 510758,
+     "join": "",
+     "name": "David Darlington",
+     "resource_url": "https://api.discogs.com/artists/510758",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 59551,
+     "join": "",
+     "name": "Terry Burrus",
+     "resource_url": "https://api.discogs.com/artists/59551",
+     "role": "Percussion [Additional], Programmed By [Keyboards]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 42986,
+     "join": "",
+     "name": "Winston Jones",
+     "resource_url": "https://api.discogs.com/artists/42986",
+     "role": "Percussion [Additional], Programmed By [Keyboards]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 107042,
+     "join": "",
+     "name": "Russ Titelman",
+     "resource_url": "https://api.discogs.com/artists/107042",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5829,
+     "join": "",
+     "name": "Paul Simpson",
+     "resource_url": "https://api.discogs.com/artists/5829",
+     "role": "Remix, Producer [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 269036,
+     "join": "",
+     "name": "Brenda Russell (2)",
+     "resource_url": "https://api.discogs.com/artists/269036",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Soul Talkin' (Serious Soul Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Then",
+   "type_": "heading"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 17035,
+     "join": "",
+     "name": "Chaka Khan",
+     "resource_url": "https://api.discogs.com/artists/17035",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "8:34",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 481988,
+     "join": "",
+     "name": "Steve Murrell",
+     "resource_url": "https://api.discogs.com/artists/481988",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 28927,
+     "join": "",
+     "name": "Jeremy Allom",
+     "resource_url": "https://api.discogs.com/artists/28927",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 38208,
+     "join": "",
+     "name": "Marius de Vries",
+     "resource_url": "https://api.discogs.com/artists/38208",
+     "role": "Percussion [Additional], Programmed By [Keyboards]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 15446,
+     "join": "",
+     "name": "Arif Mardin",
+     "resource_url": "https://api.discogs.com/artists/15446",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 34214,
+     "join": "",
+     "name": "Dancin' Danny D",
+     "resource_url": "https://api.discogs.com/artists/34214",
+     "role": "Remix, Producer [Additional], Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 15875,
+     "join": "",
+     "name": "Ashford & Simpson",
+     "resource_url": "https://api.discogs.com/artists/15875",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "I'm Every Woman (Remix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 17035,
+     "join": "",
+     "name": "Chaka Khan",
+     "resource_url": "https://api.discogs.com/artists/17035",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:29",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 481988,
+     "join": "",
+     "name": "Steve Murrell",
+     "resource_url": "https://api.discogs.com/artists/481988",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 28927,
+     "join": "",
+     "name": "Jeremy Allom",
+     "resource_url": "https://api.discogs.com/artists/28927",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 38208,
+     "join": "",
+     "name": "Marius de Vries",
+     "resource_url": "https://api.discogs.com/artists/38208",
+     "role": "Percussion [Additional], Programmed By [Keyboards]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 15446,
+     "join": "",
+     "name": "Arif Mardin",
+     "resource_url": "https://api.discogs.com/artists/15446",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 34214,
+     "join": "",
+     "name": "Dancin' Danny D",
+     "resource_url": "https://api.discogs.com/artists/34214",
+     "role": "Remix, Producer [Additional], Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 15875,
+     "join": "",
+     "name": "Ashford & Simpson",
+     "resource_url": "https://api.discogs.com/artists/15875",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "I'm Every Woman (Remix / Edit)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Rufus And Chaka Khan",
+     "id": 18982,
+     "join": "",
+     "name": "Rufus & Chaka Khan",
+     "resource_url": "https://api.discogs.com/artists/18982",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 456357,
+     "join": "",
+     "name": "Abdu Malahi",
+     "resource_url": "https://api.discogs.com/artists/456357",
+     "role": "Engineer [Remix Assistant]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 33148,
+     "join": "",
+     "name": "John Poppo",
+     "resource_url": "https://api.discogs.com/artists/33148",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 7624,
+     "join": "",
+     "name": "David Morales",
+     "resource_url": "https://api.discogs.com/artists/7624",
+     "role": "Percussion [Additional], Programmed By [Keyboards]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 23517,
+     "join": "",
+     "name": "Peter Schwartz",
+     "resource_url": "https://api.discogs.com/artists/23517",
+     "role": "Percussion [Additional], Programmed By [Keyboards]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 107042,
+     "join": "",
+     "name": "Russ Titelman",
+     "resource_url": "https://api.discogs.com/artists/107042",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2447,
+     "join": "",
+     "name": "Frankie Knuckles",
+     "resource_url": "https://api.discogs.com/artists/2447",
+     "role": "Remix, Producer [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "Hawk Wolinski",
+     "id": 97425,
+     "join": "",
+     "name": "David \"Hawk\" Wolinski",
+     "resource_url": "https://api.discogs.com/artists/97425",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Ain't Nobody",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/138749-Chaka-Khan-Soul-Talkin",
+ "videos": [
+  {
+   "duration": 508,
+   "title": "Chaka Khan - I'm Every Woman Dancin' (Danny Dee Remix) (1978 - Maxi 45T)",
+   "uri": "https://www.youtube.com/watch?v=e4RDlHR92dw"
+  },
+  {
+   "duration": 406,
+   "title": "Rufus & Chaka Khan~Aint Nobody [Frankie Knuckles Hallucinogenic Version]",
+   "uri": "https://www.youtube.com/watch?v=MoZeDmY6Rz8"
+  },
+  {
+   "duration": 259,
+   "title": "Soul Talkin'",
+   "uri": "https://www.youtube.com/watch?v=a1ZvFGRASzI"
+  },
+  {
+   "duration": 269,
+   "title": "Chaka Khan ‎– Soul Talkin' (Serious Soul Edit)",
+   "uri": "https://www.youtube.com/watch?v=aWCj86OMj9M"
+  },
+  {
+   "duration": 373,
+   "title": "1989 Chaka Khan - Soul Talkin (Serious Soul Mix)",
+   "uri": "https://www.youtube.com/watch?v=5MRQABRwtnY"
+  }
+ ],
+ "year": 1988
+}

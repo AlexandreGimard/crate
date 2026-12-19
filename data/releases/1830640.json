@@ -1,0 +1,225 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 30542,
+   "join": "",
+   "name": "Whitney Houston",
+   "resource_url": "https://api.discogs.com/artists/30542",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/1hsJs_3Wzi8WI3lDopYsvlh_Y6rL8kL-Cl25RwGGYPQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwNTQy/LTE2NTg3NTg4NDkt/NzUxMC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 1830640,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/hBymCzojMB6cdccz3lZDPF3Uy2i_W2oH_Z9mbNWFTg0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzA2/NDAtMTU5NTUxNDMw/OC04Mjc4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/hBymCzojMB6cdccz3lZDPF3Uy2i_W2oH_Z9mbNWFTg0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzA2/NDAtMTU5NTUxNDMw/OC04Mjc4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/8MJ9xfwuH8iwntWRmn6VVcHbgUV0EbOlr1HtDQj7nxs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzA2/NDAtMTU5NTUxNDMw/OC04Mjc4LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "113 594",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 362,
+   "name": "Arista",
+   "resource_url": "https://api.discogs.com/labels/362",
+   "thumbnail_url": "https://i.discogs.com/LtFQ5vk9L_iX2QuscmOFE0TAcLtsQB7olAcijyQUZdA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2Mi0x/NTUwNzg3ODg4LTc0/ODguanBlZw.jpeg"
+  },
+  {
+   "catno": "113594",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1003,
+   "name": "BMG",
+   "resource_url": "https://api.discogs.com/labels/1003",
+   "thumbnail_url": "https://i.discogs.com/npeTfOdI-oWjqDG6ZDcUV-B-Dc52kRNQ9g_UQbT61sg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDMt/MTc5MzQxNDcwNy05/Njc0LnBuZw.jpeg"
+  }
+ ],
+ "notes": "Label side A:\nKear Music/Epic/Solar Songs Inc. (BMI)\nProduced for LaFace, Inc.\nAdditional Production and Remix at Axis Studios, NYC\n\nLabel side B:\nRhettrhyme Music & BMG Songs, Inc. (ASCAP)/EMI Blackwood Music Inc. & Benny's Music (BMI)/New Minor Music (BMI)\n\nOuter ring:\nMade in Germany. Fabriqué en Allemagne\nMarketed by BMG Ariola from protected recordings.\n\nSleeve:\n℗ 1990 Arista Records Inc.\n© 1990 Arista Records Inc.\nDistributed in the UK by BMG Records · Distribué en Europe par BMG Ariola · Vertrieb in Europa durch BMG Ariola\nA Bertelsmann Music Group Company\nPrinted in Germany by TOPAC · Imprimé en Allemagne par TOPAC\n\nSome copies came with info sheet for promotional purposes.\nRunouts are stamped, except for any Roman numerals which are etched.",
+ "released": "1990",
+ "styles": [
+  "New Jack Swing",
+  "Contemporary R&B",
+  "Vocal"
+ ],
+ "title": "I'm Your Baby Tonight",
+ "tracklist": [
+  {
+   "duration": "4:13",
+   "extraartists": [
+    {
+     "anv": "L.A. Reid, BabyFace",
+     "id": 154765,
+     "join": "",
+     "name": "L.A. & Babyface",
+     "resource_url": "https://api.discogs.com/artists/154765",
+     "role": "Arranged By [Vocal Arrangement]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 30542,
+     "join": "",
+     "name": "Whitney Houston",
+     "resource_url": "https://api.discogs.com/artists/30542",
+     "role": "Arranged By [Vocal Arrangement]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 89106,
+     "join": "",
+     "name": "Rodney Ascue",
+     "resource_url": "https://api.discogs.com/artists/89106",
+     "role": "Engineer [Remix Engineer]",
+     "tracks": ""
+    },
+    {
+     "anv": "L.A. Reid And BabyFace",
+     "id": 154765,
+     "join": "",
+     "name": "L.A. & Babyface",
+     "resource_url": "https://api.discogs.com/artists/154765",
+     "role": "Lyrics By, Music By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 39591,
+     "join": "",
+     "name": "Yvonne Turner",
+     "resource_url": "https://api.discogs.com/artists/39591",
+     "role": "Remix, Producer [Additional Production]",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "I'm Your Baby Tonight",
+   "type_": "track"
+  },
+  {
+   "duration": "4:04",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 14212,
+     "join": "",
+     "name": "BeBe Winans",
+     "resource_url": "https://api.discogs.com/artists/14212",
+     "role": "Arranged By [Vocal Arrangement]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 30542,
+     "join": "",
+     "name": "Whitney Houston",
+     "resource_url": "https://api.discogs.com/artists/30542",
+     "role": "Arranged By [Vocal Arrangement]",
+     "tracks": ""
+    },
+    {
+     "anv": "Benjamin Winans",
+     "id": 14212,
+     "join": "",
+     "name": "BeBe Winans",
+     "resource_url": "https://api.discogs.com/artists/14212",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 129238,
+     "join": "",
+     "name": "Rhett Lawrence",
+     "resource_url": "https://api.discogs.com/artists/129238",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 158176,
+     "join": "",
+     "name": "Rickey Minor",
+     "resource_url": "https://api.discogs.com/artists/158176",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 158176,
+     "join": "",
+     "name": "Rickey Minor",
+     "resource_url": "https://api.discogs.com/artists/158176",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 30542,
+     "join": "",
+     "name": "Whitney Houston",
+     "resource_url": "https://api.discogs.com/artists/30542",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "I'm Knockin'",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1830640-Whitney-Houston-Im-Your-Baby-Tonight",
+ "videos": [
+  {
+   "duration": 382,
+   "title": "I'm Your Baby Tonight (Yvonne Turner Extended Remix)",
+   "uri": "https://www.youtube.com/watch?v=CUeXXo1nF1U"
+  },
+  {
+   "duration": 0,
+   "title": "Whitney Houston - I'm Your Baby Tonight (CJ Mackintosh Mix)",
+   "uri": "https://www.youtube.com/watch?v=a2zyFBEJBcc"
+  },
+  {
+   "duration": 299,
+   "title": "Feels So Good",
+   "uri": "https://www.youtube.com/watch?v=q7ufME1xkKc"
+  },
+  {
+   "duration": 254,
+   "title": "Whitney Houston - I'm Your Baby Tonight (European Version) (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=0H-jLOoz-YY"
+  },
+  {
+   "duration": 260,
+   "title": "Whitney Houston - I'm Your Baby Tonight (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=i0oRnyXxIrY"
+  }
+ ],
+ "year": 1990
+}

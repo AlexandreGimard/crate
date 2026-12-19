@@ -1,0 +1,167 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1107228,
+   "join": "",
+   "name": "Blue Train (4)",
+   "resource_url": "https://api.discogs.com/artists/1107228",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/AnthKJGhU6p99KWr1u2QaV5we295ohhDisd7Brl8E84/rs:fit/g:sm/q:90/h:359/w:364/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMDcy/MjgtMTI1MzE1NDEw/My5wbmc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1362771,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Lsb0SIVa9u8f-qgBwmag4njqgXkxEIqjLEG1YG0wDDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjI3/NzEtMTQyNzE3ODM3/Ni01NzY0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Lsb0SIVa9u8f-qgBwmag4njqgXkxEIqjLEG1YG0wDDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjI3/NzEtMTQyNzE3ODM3/Ni01NzY0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/bpCyraFkT6fwdueHEwELmxeFvaeCsI0uzwI9TW7Rpbg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjI3/NzEtMTQyNzE3ODM3/Ni01NzY0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "72445-14020-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12695,
+   "name": "Zoo Entertainment",
+   "resource_url": "https://api.discogs.com/labels/12695",
+   "thumbnail_url": "https://i.discogs.com/C2ACdn6KMx61KLwEouRSiqPpZ8qKyanmstcfQmho2ZY/rs:fit/g:sm/q:90/h:413/w:327/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyNjk1/LTE2MDA4OTM3MDQt/Mjk5MS5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1991",
+ "styles": [
+  "Euro House"
+ ],
+ "title": "All I Need Is You",
+ "tracklist": [
+  {
+   "duration": "5:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 11617,
+     "join": "",
+     "name": "Chris Cox",
+     "resource_url": "https://api.discogs.com/artists/11617",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "All I Need Is You (Red's Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 11617,
+     "join": "",
+     "name": "Chris Cox",
+     "resource_url": "https://api.discogs.com/artists/11617",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "All I Need Is You (The \"Other\" Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 11617,
+     "join": "",
+     "name": "Chris Cox",
+     "resource_url": "https://api.discogs.com/artists/11617",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "All I Need Is You (Sherwood Forest Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:17",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1107231,
+     "join": "",
+     "name": "JGB",
+     "resource_url": "https://api.discogs.com/artists/1107231",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "All I Need Is You (U.K. Alternative Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1107231,
+     "join": "",
+     "name": "JGB",
+     "resource_url": "https://api.discogs.com/artists/1107231",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "All I Need Is You (7\" Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1362771-Blue-Train-4-All-I-Need-Is-You",
+ "videos": [
+  {
+   "duration": 371,
+   "title": "Blue Train - All I Need Is You (Red's Mix)",
+   "uri": "https://www.youtube.com/watch?v=_9hPKBylZ8Q"
+  },
+  {
+   "duration": 303,
+   "title": "Blue Train - All I need is you",
+   "uri": "https://www.youtube.com/watch?v=_SI0yggbTlk"
+  },
+  {
+   "duration": 261,
+   "title": "Blue Train - All I Need Is You",
+   "uri": "https://www.youtube.com/watch?v=SKuWkN2eTow"
+  },
+  {
+   "duration": 380,
+   "title": "Blue Train - All I Need Is You (@ UR Service Version)",
+   "uri": "https://www.youtube.com/watch?v=TPFKdm-Njyc"
+  }
+ ],
+ "year": 1991
+}

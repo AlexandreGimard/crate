@@ -1,0 +1,127 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10987184,
+   "join": "",
+   "name": "Known Artist",
+   "resource_url": "https://api.discogs.com/artists/10987184",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": null,
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 29338195,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/RwlMhyCbqfZbP_eERYkmYB9mRWw6_q4FiIz4wEtvATI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MzM4/MTk1LTE3MjA5ODEy/MDItMzc0NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/RwlMhyCbqfZbP_eERYkmYB9mRWw6_q4FiIz4wEtvATI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MzM4/MTk1LTE3MjA5ODEy/MDItMzc0NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Wlw8Yb8YPm6w9wwnV_p9JtClQczLJWFZpsECht7dHDU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MzM4/MTk1LTE3MjA5ODEy/MDItMzc0NS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CLUBREMIX001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3875280,
+   "name": "Club Mix Records (2)",
+   "resource_url": "https://api.discogs.com/labels/3875280",
+   "thumbnail_url": "https://i.discogs.com/pPqkVhhk7DBQSREiWkJ-kQ616IG2KPS3zyUIoXOsTlA/rs:fit/g:sm/q:90/h:110/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM4NzUy/ODAtMTcyOTU2NzAx/Ny03NzY1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2023-12-22",
+ "styles": [
+  "House",
+  "Progressive House",
+  "Acid",
+  "Techno"
+ ],
+ "title": "CLUBREMIX001",
+ "tracklist": [
+  {
+   "duration": "6:04",
+   "position": "A1",
+   "title": "I Need (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:47",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 9745090,
+     "join": "",
+     "name": "Rosa Red",
+     "resource_url": "https://api.discogs.com/artists/9745090",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "I Need (Rosa Red Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "position": "B1",
+   "title": "X83 (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3370013,
+     "join": "",
+     "name": "Jex Opolis",
+     "resource_url": "https://api.discogs.com/artists/3370013",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "X83 (Jex Opolis Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/29338195-Known-Artist-CLUBREMIX001",
+ "videos": [
+  {
+   "duration": 365,
+   "title": "Known Artist - CLUBMIX003 - 02 X83 (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=WVvbyyVbnB8"
+  },
+  {
+   "duration": 401,
+   "title": "Known Artist ─ X83 (Jex Opolis Remix) [CLUBREMIX001]",
+   "uri": "https://www.youtube.com/watch?v=C6XNzs576uo"
+  },
+  {
+   "duration": 227,
+   "title": "Known Artist - I Need (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=1GdwNNI9mCs"
+  }
+ ],
+ "year": 2023
+}

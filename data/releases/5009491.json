@@ -1,0 +1,213 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 18666,
+   "join": "",
+   "name": "Mike Oldfield",
+   "resource_url": "https://api.discogs.com/artists/18666",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/xAOVCrmS_D3cL4U7XgLtlgiGEJSqp6Gj38qx883kgfU/rs:fit/g:sm/q:90/h:487/w:390/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4NjY2/LTExNDg4MzY1MDUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 5009491,
+ "images": [
+  {
+   "height": 454,
+   "resource_url": "https://i.discogs.com/MfTLVcGApgZfhySGnfO_eaO9yXFgaVFztagl1_V_geE/rs:fit/g:sm/q:90/h:454/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMDk0/OTEtMTQ3ODY5MTEz/Mi0xNjg4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/MfTLVcGApgZfhySGnfO_eaO9yXFgaVFztagl1_V_geE/rs:fit/g:sm/q:90/h:454/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMDk0/OTEtMTQ3ODY5MTEz/Mi0xNjg4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/ACGgEGGYFlrgM2vSPfiqtLpOGq9wd-l0YTbbarUbURE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMDk0/OTEtMTQ3ODY5MTEz/Mi0xNjg4LmpwZWc.jpeg",
+   "width": 448
+  }
+ ],
+ "labels": [
+  {
+   "catno": "80515",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3304,
+   "name": "Barclay",
+   "resource_url": "https://api.discogs.com/labels/3304",
+   "thumbnail_url": "https://i.discogs.com/kj6NhdyI91JHbXOuvgRKwomS5_4iXoJXa3z1JQwzBuQ/rs:fit/g:sm/q:90/h:179/w:248/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzMDQt/MTc2ODU4Mzk4MS03/ODA3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "First French pressing on Barclay.\nMono - Stereo.",
+ "released": "1974",
+ "styles": [
+  "Folk Rock",
+  "Modern Classical",
+  "Prog Rock",
+  "Classic Rock"
+ ],
+ "title": "Tubular Bells",
+ "tracklist": [
+  {
+   "duration": "25:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 420526,
+     "join": "",
+     "name": "Mundy Ellis",
+     "resource_url": "https://api.discogs.com/artists/420526",
+     "role": "Chorus [Girlie Chorus]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 91291,
+     "join": "",
+     "name": "Sally Oldfield",
+     "resource_url": "https://api.discogs.com/artists/91291",
+     "role": "Chorus [Girlie Chorus]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 399134,
+     "join": "",
+     "name": "Nasal Choir",
+     "resource_url": "https://api.discogs.com/artists/399134",
+     "role": "Chorus [Nasal Chorus]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 440953,
+     "join": "",
+     "name": "Lindsay Cooper (2)",
+     "resource_url": "https://api.discogs.com/artists/440953",
+     "role": "Double Bass [String Basses]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 399132,
+     "join": "",
+     "name": "Jon Field",
+     "resource_url": "https://api.discogs.com/artists/399132",
+     "role": "Flute [Flutes]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 18666,
+     "join": "",
+     "name": "Mike Oldfield",
+     "resource_url": "https://api.discogs.com/artists/18666",
+     "role": "Grand Piano, Glockenspiel [Glokenspiel], Organ [Farfisa, Lowrey], Bass Guitar, Electric Guitar, Electronics [Taped Motor Drive Amplified Organ Chord], Guitar [Speed, Fuzz, Mandolin-like], Percussion [Assorted], Acoustic Guitar, Flageolet, Piano [Honky Tonk], Tubular Bells",
+     "tracks": ""
+    },
+    {
+     "anv": "Viv Stanshall",
+     "id": 394483,
+     "join": "",
+     "name": "Vivian Stanshall",
+     "resource_url": "https://api.discogs.com/artists/394483",
+     "role": "MC [Master Of Ceremonies]",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Tubular Bells Side One",
+   "type_": "track"
+  },
+  {
+   "duration": "23:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 99601,
+     "join": "",
+     "name": "Tom Newman (2)",
+     "resource_url": "https://api.discogs.com/artists/99601",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 420527,
+     "join": "",
+     "name": "Manor Choir",
+     "resource_url": "https://api.discogs.com/artists/420527",
+     "role": "Chorus [Bootleg Chorus]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 420526,
+     "join": "",
+     "name": "Mundy Ellis",
+     "resource_url": "https://api.discogs.com/artists/420526",
+     "role": "Chorus [Girlie Chorus]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 91291,
+     "join": "",
+     "name": "Sally Oldfield",
+     "resource_url": "https://api.discogs.com/artists/91291",
+     "role": "Chorus [Girlie Chorus]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 18666,
+     "join": "",
+     "name": "Mike Oldfield",
+     "resource_url": "https://api.discogs.com/artists/18666",
+     "role": "Conductor [Bootleg Chorus]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 353627,
+     "join": "",
+     "name": "Steve Broughton",
+     "resource_url": "https://api.discogs.com/artists/353627",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 18666,
+     "join": "",
+     "name": "Mike Oldfield",
+     "resource_url": "https://api.discogs.com/artists/18666",
+     "role": "Electric Guitar, Organ [Farfisa, Lowrey, Hammond], Bass Guitar, Acoustic Guitar, Piano, Electric Guitar [Speed Elec. Guitars], Timpani [Concert Tympani], Guitar [Sounding Like Bagpipes, Spanish], Vocals [Piltdown Man], Chorus [Moribund]",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Tubular Bells Side Two",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5009491-Mike-Oldfield-Tubular-Bells",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Mike Oldfield - Tubular Bells Full Album",
+   "uri": "https://www.youtube.com/watch?v=bv_4sZCLlr0"
+  }
+ ],
+ "year": 1974
+}

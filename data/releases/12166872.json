@@ -1,0 +1,157 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1446921,
+   "join": "/",
+   "name": "Kambo Super Sound",
+   "resource_url": "https://api.discogs.com/artists/1446921",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/CLG7IFtN4JCVhIGNlpuToioO5yONg5UgfX48JY95VNE/rs:fit/g:sm/q:90/h:375/w:422/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0NDY5/MjEtMTM4MDEzNjU2/OS01MzQyLmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 1290761,
+   "join": "",
+   "name": "Don Papa",
+   "resource_url": "https://api.discogs.com/artists/1290761",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/bVp9NZpb0zQGjLnVm8gSS9nNCMOzcb1l3iwTfRDWzlQ/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyOTA3/NjEtMTU0OTU1NTg5/Mi00NzY0LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Norway",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Reggae"
+ ],
+ "id": 12166872,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/_ZHJ5p4eegQbVC60_EX9Iaxyo4jPaGVWWfWKuFJRHUA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTY2/ODcyLTE1Mjk2NDcy/ODEtNzc5MC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/_ZHJ5p4eegQbVC60_EX9Iaxyo4jPaGVWWfWKuFJRHUA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTY2/ODcyLTE1Mjk2NDcy/ODEtNzc5MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/xd8U_rNoAQjY1TR1ikvShdhwQKuZFElUXW5Q7aGkEN8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTY2/ODcyLTE1Mjk2NDcy/ODEtNzc5MC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AMFIBIA 26",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 54635,
+   "name": "Sex Tags Amfibia",
+   "resource_url": "https://api.discogs.com/labels/54635",
+   "thumbnail_url": "https://i.discogs.com/quuxU_UaY1WBJbTN35aU9OwzvEs_ZOk6_5QPpVx5bbU/rs:fit/g:sm/q:90/h:180/w:197/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0NjM1/LTExNTQ5NDQ4Njcu/Z2lm.jpeg"
+  }
+ ],
+ "notes": "\"Round Piece Of Dub\" produced at Kambo, 1538 Moss in 2018.\nOriginal take and recording of \"Kånge (DJ Sotofett Remix)\" produced inna Moss 2011. Remix & Drum Prog. by DJ Sotofett in 2018.\n\nRecord released on 23rd of June 2018 at the annual BBQ/Blockparty and Sex Tags event \"Graff et Grill\" outside the supermarket Kambo Super on the northern part of Moss, Norway.",
+ "released": "2018-06-23",
+ "styles": [
+  "Dub"
+ ],
+ "title": "Round Piece Of Dub / Kånge (DJ Sotofett Remix)",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1446921,
+     "join": "",
+     "name": "Kambo Super Sound",
+     "resource_url": "https://api.discogs.com/artists/1446921",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:11",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4600059,
+     "join": "",
+     "name": "Manoot",
+     "resource_url": "https://api.discogs.com/artists/4600059",
+     "role": "Arranged By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5837095,
+     "join": "",
+     "name": "Win Diesel",
+     "resource_url": "https://api.discogs.com/artists/5837095",
+     "role": "Trombone",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Round Piece Of Dub",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1290761,
+     "join": "",
+     "name": "Don Papa",
+     "resource_url": "https://api.discogs.com/artists/1290761",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:03",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1290761,
+     "join": "",
+     "name": "Don Papa",
+     "resource_url": "https://api.discogs.com/artists/1290761",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1158290,
+     "join": "",
+     "name": "DJ Sotofett",
+     "resource_url": "https://api.discogs.com/artists/1158290",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Kånge (DJ Sotofett Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/12166872-Kambo-Super-Sound-Don-Papa-Round-Piece-Of-Dub-Kånge-DJ-Sotofett-Remix",
+ "videos": [
+  {
+   "duration": 256,
+   "title": "Kambo Super Sound - Round Piece Of Dub",
+   "uri": "https://www.youtube.com/watch?v=DJJ_wQIOr_c"
+  },
+  {
+   "duration": 186,
+   "title": "Don Papa - Kånge (DJ Sotofett Remix)",
+   "uri": "https://www.youtube.com/watch?v=ZTNI6IhhbU4"
+  }
+ ],
+ "year": 2018
+}

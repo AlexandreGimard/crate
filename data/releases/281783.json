@@ -1,0 +1,293 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 5310,
+   "join": "",
+   "name": "Ten City",
+   "resource_url": "https://api.discogs.com/artists/5310",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/yqgmgYcSx2x64JgY_eCEdpA8ZtxRwG5edOFm_3mFw_k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTUzMTAt/MTc5MzQ3NjE0MS05/MDc2LnBuZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 281783,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/2sBpCbImWCCJKVmddBcvYtaCybKrZCgh-0tBOFFuFFg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTc4/My0xNjMzMTAxMzY2/LTY2MTQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/2sBpCbImWCCJKVmddBcvYtaCybKrZCgh-0tBOFFuFFg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTc4/My0xNjMzMTAxMzY2/LTY2MTQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/dkhqrHCgJC_ToV8dmuxGMJbHRlzp6LySDC_c25_4ZJs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTc4/My0xNjMzMTAxMzY2/LTY2MTQuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "A 9088 TX",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  },
+  {
+   "catno": "786536-0",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": "℗ 1988 WEA International, Inc.",
+ "released": "1988",
+ "styles": [
+  "House"
+ ],
+ "title": "One Kiss Will Make It Better / Right Back To You",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1104,
+     "join": "",
+     "name": "Marshall Jefferson",
+     "resource_url": "https://api.discogs.com/artists/1104",
+     "role": "Arranged By [Big Band Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 422213,
+     "join": "",
+     "name": "Frank Pappalardo",
+     "resource_url": "https://api.discogs.com/artists/422213",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 194667,
+     "join": "",
+     "name": "Farley \"Jackmaster\" Funk",
+     "resource_url": "https://api.discogs.com/artists/194667",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 19968,
+     "join": "",
+     "name": "Byron Burke",
+     "resource_url": "https://api.discogs.com/artists/19968",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Jefferson",
+     "id": 1104,
+     "join": "",
+     "name": "Marshall Jefferson",
+     "resource_url": "https://api.discogs.com/artists/1104",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "One Kiss Will Make It Better (House Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1104,
+     "join": "",
+     "name": "Marshall Jefferson",
+     "resource_url": "https://api.discogs.com/artists/1104",
+     "role": "Arranged By [Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 149814,
+     "join": "",
+     "name": "Julian Herzfeld",
+     "resource_url": "https://api.discogs.com/artists/149814",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 207982,
+     "join": "",
+     "name": "Steve \"Silk\" Hurley",
+     "resource_url": "https://api.discogs.com/artists/207982",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 11004,
+     "join": "",
+     "name": "Byron Stingily",
+     "resource_url": "https://api.discogs.com/artists/11004",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "B. Burke",
+     "id": 19968,
+     "join": "",
+     "name": "Byron Burke",
+     "resource_url": "https://api.discogs.com/artists/19968",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "B. Stingily",
+     "id": 11004,
+     "join": "",
+     "name": "Byron Stingily",
+     "resource_url": "https://api.discogs.com/artists/11004",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "H. Lawson",
+     "id": 168001,
+     "join": "",
+     "name": "Herb Lawson",
+     "resource_url": "https://api.discogs.com/artists/168001",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Jefferson",
+     "id": 1104,
+     "join": "",
+     "name": "Marshall Jefferson",
+     "resource_url": "https://api.discogs.com/artists/1104",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Right Back To You (Extended Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/281783-Ten-City-One-Kiss-Will-Make-It-Better-Right-Back-To-You",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Ten City - One Kiss Will Make it Better 1988 (HQ)",
+   "uri": "https://www.youtube.com/watch?v=GLxCmJXfg80"
+  },
+  {
+   "duration": 551,
+   "title": "Ten City -Right Back To You (EXTENDED VERSION) CLASSIC!",
+   "uri": "https://www.youtube.com/watch?v=9IutIJKfZI8"
+  },
+  {
+   "duration": 462,
+   "title": "TEN CITY - RIGHT BACK TO YOU  (12 INCH VERSION NY MIX)",
+   "uri": "https://www.youtube.com/watch?v=kiE_RWwfHP4"
+  },
+  {
+   "duration": 516,
+   "title": "Ten City - Right Back to You 1988",
+   "uri": "https://www.youtube.com/watch?v=tPB2MgKB1RQ"
+  },
+  {
+   "duration": 532,
+   "title": "TEN CITY - RIGHT BACK TO YOU (12 INCH EXTENDED VERSION)",
+   "uri": "https://www.youtube.com/watch?v=UVyz9rbdkbA"
+  },
+  {
+   "duration": 480,
+   "title": "Ten City -Right Back To You (NY mix) - Jazz Dub",
+   "uri": "https://www.youtube.com/watch?v=C2iyFBWACCw"
+  },
+  {
+   "duration": 270,
+   "title": "Ten City-Right Back To You",
+   "uri": "https://www.youtube.com/watch?v=2xhLEQVu91Q"
+  },
+  {
+   "duration": 548,
+   "title": "Ten City - Right Back To You (Extended Mix)",
+   "uri": "https://www.youtube.com/watch?v=Lx9jD7KM1ng"
+  },
+  {
+   "duration": 551,
+   "title": "Right Back to You (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=TY9OaHbdC6E"
+  },
+  {
+   "duration": 551,
+   "title": "Right Back to You (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=juWI6MTWchg"
+  },
+  {
+   "duration": 399,
+   "title": "Ten City - Right Back to You (Extended Mi",
+   "uri": "https://www.youtube.com/watch?v=-LGzODoCbTA"
+  },
+  {
+   "duration": 542,
+   "title": "Ten City - Right Back To You (Extended Mix)",
+   "uri": "https://www.youtube.com/watch?v=wzCAb6peKqo"
+  },
+  {
+   "duration": 551,
+   "title": "ten city  devotion ( right back to you ) extended version   1989",
+   "uri": "https://www.youtube.com/watch?v=O8SOeuXE4WA"
+  },
+  {
+   "duration": 551,
+   "title": "Ten City - Right Back To You (Extended Mix)",
+   "uri": "https://www.youtube.com/watch?v=8wasdXArHg0"
+  },
+  {
+   "duration": 551,
+   "title": "Right Back To You (Original 12\" Mix) - Ten City | 80s Club Mixes | 80s Dance Music | 80s House Music",
+   "uri": "https://www.youtube.com/watch?v=nUpqjzFwz-o"
+  },
+  {
+   "duration": 551,
+   "title": "Ten City – Right Back To You (Ext.)  [88]",
+   "uri": "https://www.youtube.com/watch?v=nNrTkg86mAM"
+  },
+  {
+   "duration": 270,
+   "title": "Ten City - Right Back To You (Edit) 45 RPM vinyl (UK Import)",
+   "uri": "https://www.youtube.com/watch?v=9ufl9QPGfw0"
+  },
+  {
+   "duration": 0,
+   "title": "ten city ( one kiss will make lt better ) house mix 1988",
+   "uri": "https://www.youtube.com/watch?v=gdnsolTL5nU"
+  }
+ ],
+ "year": 1988
+}

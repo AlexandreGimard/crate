@@ -1,0 +1,714 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation"
+   ],
+   "name": "Vinyl",
+   "qty": "3"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 18625009,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/WdLfwtegpRHU-C22o0axWmpeHDHvuiFtB8wT0ilk5AY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjI1/MDA5LTE2MjAzOTYx/MjktNzgzMC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/WdLfwtegpRHU-C22o0axWmpeHDHvuiFtB8wT0ilk5AY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjI1/MDA5LTE2MjAzOTYx/MjktNzgzMC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Jmm6UhHjsCYp_0PjgnTYbuG9yk49FmdU_EGl7m4GgMQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjI1/MDA5LTE2MjAzOTYx/MjktNzgzMC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DEEWEE050",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 901323,
+   "name": "Deewee",
+   "resource_url": "https://api.discogs.com/labels/901323",
+   "thumbnail_url": "https://i.discogs.com/43iFaH5jTGcKif0DoJFbOk5ajpAmXmRmxUuuphfCAks/rs:fit/g:sm/q:90/h:600/w:427/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwMTMy/My0xNTE1NzI4ODk3/LTgxMjYucG5n.jpeg"
+  },
+  {
+   "catno": "BEC5676867",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 54379,
+   "name": "Because Music",
+   "resource_url": "https://api.discogs.com/labels/54379",
+   "thumbnail_url": "https://i.discogs.com/hCnQ7eINYuhslt-dC2Ub26qjZl4Y5QgXKDWslpAIL6E/rs:fit/g:sm/q:90/h:338/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0Mzc5/LTE2MzE4NzIxOTMt/NDQ5Ny5qcGVn.jpeg"
+  },
+  {
+   "catno": "DEEWEE 050",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 901323,
+   "name": "Deewee",
+   "resource_url": "https://api.discogs.com/labels/901323",
+   "thumbnail_url": "https://i.discogs.com/43iFaH5jTGcKif0DoJFbOk5ajpAmXmRmxUuuphfCAks/rs:fit/g:sm/q:90/h:600/w:427/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwMTMy/My0xNTE1NzI4ODk3/LTgxMjYucG5n.jpeg"
+  }
+ ],
+ "notes": "Tracks A1, A5 & D4 exclusive to this compilation.\nTracks A2, A4, B1 to B3, C2 to D1, D3, E2 to F1 & F3 edited for this compilation.\n\nThe tracks on the compilation are arranged with the BPM increasing from slowest to fastest:\n100 BPM - A1 to A3\n101 BPM - A4\n102 BPM - A5 to B1\n103 BPM - B2 to B3\n105 BPM - B4\n106 BPM - C1 to C2\n108 BPM - C3\n109 BPM - C4\n110 BPM - D1 to D3\n112 BPM - D4 to D5\n120 BPM - E1 to F1\n124 BPM - F2\n125 BPM - F3\n128 BPM - F4\n146 BPM - F5\n\nAll tracks written by the artists and David & Stephen Dewaele.\n\nEach side start with a narration from the Dewaele brothers (A, C, E by David and B, D, F by Stephen) : \"Deewee 050, Side (A, B, C, D, E or F)\".\nEach side end in a locked inner groove.\n\nPublishing credits:\nA3 published by DEEWEE, Imel Music BMI, Passé Publishing.\nA5 published by DEEWEE, Beggars Music.\nB3, B4, C1, D2 published by DEEWEE.\nB4 ℗ 2017 DEEWEE under exclusive license to [PIAS].\nD1 ℗ 2019 DEEWEE under exclusive license to [PIAS].\nE2 published by DEEWEE, BMG, Domino.\nE3 & F4 published by DEEWEE, BMT Produções Artisticas.\nE4 recorded & produced at Sounds And Sons, DEEWEE. Mixed at DEEWEE. Published by DEEWEE, Kobalt, IMEL Music BMI, BMG.\nF2 published by Kobalt. ℗ 2018 DEEWEE under exclusive license to [PIAS].\nF3 contains a sample by B. Hamilton. Published by DEEWEE, BMG, Domino, Sweet Bippy.",
+ "released": "2021-05-07",
+ "styles": [
+  "Nu-Disco",
+  "Synth-pop"
+ ],
+ "title": "Foundations",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2081898,
+     "join": "",
+     "name": "Charlotte Adigéry",
+     "resource_url": "https://api.discogs.com/artists/2081898",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:28",
+   "position": "A1",
+   "title": "Bear With Me (And I'll Stand Bare Before You)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Laima",
+     "id": 996410,
+     "join": "",
+     "name": "Laima Leyton",
+     "resource_url": "https://api.discogs.com/artists/996410",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:38",
+   "position": "A2",
+   "title": "Disco Pregnancy (Tonal + Rhythmical)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 7659576,
+     "join": "",
+     "name": "Each Other (3)",
+     "resource_url": "https://api.discogs.com/artists/7659576",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:13",
+   "position": "A3",
+   "title": "Burn It Down",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5049052,
+     "join": "",
+     "name": "Bolis Pupul",
+     "resource_url": "https://api.discogs.com/artists/5049052",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:35",
+   "position": "A4",
+   "title": "Moon Theme",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 740131,
+     "join": "",
+     "name": "James Righton",
+     "resource_url": "https://api.discogs.com/artists/740131",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:20",
+   "position": "A5",
+   "title": "Release Party",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1529563,
+     "join": "",
+     "name": "Die Verboten",
+     "resource_url": "https://api.discogs.com/artists/1529563",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:35",
+   "position": "B1",
+   "title": "Aquarius",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 34128,
+     "join": "",
+     "name": "Soulwax",
+     "resource_url": "https://api.discogs.com/artists/34128",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 231569,
+     "join": "",
+     "name": "Chloë Sevigny",
+     "resource_url": "https://api.discogs.com/artists/231569",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Heaven Scent",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 7976033,
+     "join": "",
+     "name": "EMS Synthi 100",
+     "resource_url": "https://api.discogs.com/artists/7976033",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:35",
+   "position": "B3",
+   "title": "Movement 6",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 34128,
+     "join": "",
+     "name": "Soulwax",
+     "resource_url": "https://api.discogs.com/artists/34128",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:34",
+   "position": "B4",
+   "title": "Conditions Of A Shared Belief",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 34128,
+     "join": "",
+     "name": "Soulwax",
+     "resource_url": "https://api.discogs.com/artists/34128",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "7:07",
+   "position": "C1",
+   "title": "Close To Paradise",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4904360,
+     "join": "",
+     "name": "Asa Moto",
+     "resource_url": "https://api.discogs.com/artists/4904360",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:50",
+   "position": "C2",
+   "title": "Kifesh",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Laila",
+     "id": 7331207,
+     "join": "",
+     "name": "Laila Sakini",
+     "resource_url": "https://api.discogs.com/artists/7331207",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:44",
+   "position": "C3",
+   "title": "The Other Me (Deeweedub)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4904360,
+     "join": "",
+     "name": "Asa Moto",
+     "resource_url": "https://api.discogs.com/artists/4904360",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:52",
+   "position": "C4",
+   "title": "Wanowan Efem",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2081898,
+     "join": "",
+     "name": "Charlotte Adigéry",
+     "resource_url": "https://api.discogs.com/artists/2081898",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:14",
+   "position": "D1",
+   "title": "Paténipat",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4626094,
+     "join": "",
+     "name": "Klanken",
+     "resource_url": "https://api.discogs.com/artists/4626094",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:56",
+   "position": "D2",
+   "title": "Drie",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Phillipi",
+     "id": 6071901,
+     "join": "",
+     "name": "Luiz Phillipi Alves",
+     "resource_url": "https://api.discogs.com/artists/6071901",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "5:18",
+   "position": "D3",
+   "title": "9000",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 9288289,
+     "join": "",
+     "name": "Movulango",
+     "resource_url": "https://api.discogs.com/artists/9288289",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:49",
+   "position": "D4",
+   "title": "Leave",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Laima",
+     "id": 996410,
+     "join": "",
+     "name": "Laima Leyton",
+     "resource_url": "https://api.discogs.com/artists/996410",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:00",
+   "position": "D5",
+   "title": "Home",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Emmanuelle",
+     "id": 16629848,
+     "join": "",
+     "name": "Emmanuelle Moutinho",
+     "resource_url": "https://api.discogs.com/artists/16629848",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "5:19",
+   "position": "E1",
+   "title": "Italove",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4354578,
+     "join": "",
+     "name": "Sworn Virgins",
+     "resource_url": "https://api.discogs.com/artists/4354578",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "5:06",
+   "position": "E2",
+   "title": "Take Your Lady",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5268524,
+     "join": "",
+     "name": "Phillipi & Rodrigo",
+     "resource_url": "https://api.discogs.com/artists/5268524",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:00",
+   "position": "E3",
+   "title": "Paciencia",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 7489292,
+     "join": "",
+     "name": "Extra Credit (2)",
+     "resource_url": "https://api.discogs.com/artists/7489292",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "7:00",
+   "extraartists": [
+    {
+     "anv": "J. Goddard",
+     "id": 509363,
+     "join": "",
+     "name": "Joe Goddard",
+     "resource_url": "https://api.discogs.com/artists/509363",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Strauss",
+     "id": 2731,
+     "join": "",
+     "name": "Justin Strauss",
+     "resource_url": "https://api.discogs.com/artists/2731",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Marr",
+     "id": 1672934,
+     "join": "",
+     "name": "Marcus Marr",
+     "resource_url": "https://api.discogs.com/artists/1672934",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "E4",
+   "title": "Drive Me",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5049052,
+     "join": "",
+     "name": "Bolis Pupul",
+     "resource_url": "https://api.discogs.com/artists/5049052",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:19",
+   "position": "F1",
+   "title": "Wéi?",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 34128,
+     "join": "",
+     "name": "Soulwax",
+     "resource_url": "https://api.discogs.com/artists/34128",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:13",
+   "position": "F2",
+   "title": "Essential Eleven",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4354578,
+     "join": "",
+     "name": "Sworn Virgins",
+     "resource_url": "https://api.discogs.com/artists/4354578",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:04",
+   "position": "F3",
+   "title": "Fifty Dollar Bills",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5268524,
+     "join": "",
+     "name": "Phillipi & Rodrigo",
+     "resource_url": "https://api.discogs.com/artists/5268524",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:06",
+   "position": "F4",
+   "title": "Retrogrado",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5377372,
+     "join": "",
+     "name": "Future Sound Of Antwerp",
+     "resource_url": "https://api.discogs.com/artists/5377372",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:41",
+   "position": "F5",
+   "title": "Tom Cruise, Scientologist",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/18625009-Various-Foundations",
+ "videos": [
+  {
+   "duration": 269,
+   "title": "Charlotte Adigéry – Bear With Me (and I’ll stand bare before you) – Official Audio",
+   "uri": "https://www.youtube.com/watch?v=_D0X4Z90B8o"
+  },
+  {
+   "duration": 221,
+   "title": "Laima Disco - Pregnancy (Tonal + Rhythmical) ε Official Audio",
+   "uri": "https://www.youtube.com/watch?v=O4UUPwIhoFY"
+  },
+  {
+   "duration": 255,
+   "title": "Each Other - Burn It Down (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=7WsLgl49V50"
+  },
+  {
+   "duration": 279,
+   "title": "Bolis Pupul - Moon Theme ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=kzJBf0HTfDk"
+  },
+  {
+   "duration": 261,
+   "title": "James Righton - Release Party (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=seUF04gABgs"
+  },
+  {
+   "duration": 398,
+   "title": "Die Verboten - Aquarius ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=2aXlt8lz2cI"
+  },
+  {
+   "duration": 240,
+   "title": "Soulwax - Heaven Scent feat. Chloe Sevigny ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=6UFyh7_GqSc"
+  },
+  {
+   "duration": 397,
+   "title": "EMS Synthi 100 - Movement 6 ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=LvSNwUVrj5s"
+  },
+  {
+   "duration": 218,
+   "title": "Soulwax - Conditions of a Shared Belief (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=CytqoN8LQYY"
+  },
+  {
+   "duration": 428,
+   "title": "Soulwax - Close to Paradise (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=oC4XdUEsrHQ"
+  },
+  {
+   "duration": 236,
+   "title": "Asa Moto - Wanowan Efem ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=6SZZb-DEg1U"
+  },
+  {
+   "duration": 234,
+   "title": "Asa Moto - Kifesh ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=73NQP8WDIYs"
+  },
+  {
+   "duration": 257,
+   "title": "Charlotte Adigéry - Paténipat ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=vt3Lp2954ZI"
+  },
+  {
+   "duration": 240,
+   "title": "Klanken - Drie (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=5XthgiFHfpo"
+  },
+  {
+   "duration": 322,
+   "title": "Phillipi - 9000 ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=impPzvTpDig"
+  },
+  {
+   "duration": 172,
+   "title": "Movulango - Leave (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=FO54i5q7pug"
+  },
+  {
+   "duration": 177,
+   "title": "Laima - Home (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=OlXSgS7Hs0I"
+  },
+  {
+   "duration": 318,
+   "title": "Emmanuelle - Italove (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=OmDuR2MRV44"
+  },
+  {
+   "duration": 309,
+   "title": "Sworn Virgins - Take Your Lady ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=BgzAEMUzsSU"
+  },
+  {
+   "duration": 243,
+   "title": "Phillipi & Rodrigo - Paciencia ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=sqv4J8dNLzg"
+  },
+  {
+   "duration": 423,
+   "title": "Extra Credit - Drive Me ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=z_-RbP6TSIM"
+  },
+  {
+   "duration": 261,
+   "title": "Bolis Pupul - Wéi ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=Ly2gqp-2u0g"
+  },
+  {
+   "duration": 196,
+   "title": "Soulwax - Essential Eleven (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=H-k_gYJUfgA"
+  },
+  {
+   "duration": 247,
+   "title": "Sworn Virgins - Fifty Dollar Bills ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=LGxKWxwe4VY"
+  },
+  {
+   "duration": 248,
+   "title": "Phillipi & Rodrigo - Retrogrado (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=k1fXWPwC-18"
+  },
+  {
+   "duration": 287,
+   "title": "Laila - The Other Me DEEWEEDUB ε (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=eFpAFi8EO7U"
+  },
+  {
+   "duration": 282,
+   "title": "Future Sound Of Antwerp - Tom Cruise, Scientologist (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=r2aFrQfo9CM"
+  }
+ ],
+ "year": 2021
+}

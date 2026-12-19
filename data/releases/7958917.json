@@ -1,0 +1,327 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 374137,
+   "join": "",
+   "name": "Maxime Le Forestier",
+   "resource_url": "https://api.discogs.com/artists/374137",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/UFB2gcGf3gBmfjKmfDzkDkM9Z9qGv_qGIfCQvmoKhy8/rs:fit/g:sm/q:90/h:600/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM3NDEz/Ny0xNjM1NTQ4NTE0/LTYzMzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 7958917,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/BRKsKEg7UEjdzpMQBysUwj5FF4LnNdKtmGhDzwcsOfA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTg5/MTctMTQ1MjQ0MDMy/MS03NjQ0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/BRKsKEg7UEjdzpMQBysUwj5FF4LnNdKtmGhDzwcsOfA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTg5/MTctMTQ1MjQ0MDMy/MS03NjQ0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/vhD0ILB4eJs6euut-0tH2JMcQz7_Oc78eDmGH2dqKGA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTg5/MTctMTQ1MjQ0MDMy/MS03NjQ0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2473 033",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Public concert recorded at Olympia during a Musicorama Europe n° 1 (French radio).\r\nPatrice Caratini on label Patrick Caratini on back cover.\r\nAlain Ledouarin on label Jean-Paul Ledouarin on back cover.\r\nMade in France on label.",
+ "released": "1974",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Enregistrement Public",
+ "tracklist": [
+  {
+   "duration": "1:50",
+   "extraartists": [
+    {
+     "anv": "M. Le Forestier",
+     "id": 374137,
+     "join": "",
+     "name": "Maxime Le Forestier",
+     "resource_url": "https://api.discogs.com/artists/374137",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "La Ballade Des Marguerites",
+   "type_": "track"
+  },
+  {
+   "duration": "3:15",
+   "extraartists": [
+    {
+     "anv": "Kernoa",
+     "id": 597647,
+     "join": "",
+     "name": "Jean-Pierre Kernoa",
+     "resource_url": "https://api.discogs.com/artists/597647",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Le Forestier",
+     "id": 374137,
+     "join": "",
+     "name": "Maxime Le Forestier",
+     "resource_url": "https://api.discogs.com/artists/374137",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "L'éducation Sentimentale",
+   "type_": "track"
+  },
+  {
+   "duration": "2:30",
+   "extraartists": [
+    {
+     "anv": "J.M. Caradec",
+     "id": 375020,
+     "join": "",
+     "name": "Jean-Michel Caradec",
+     "resource_url": "https://api.discogs.com/artists/375020",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Mai 1968",
+   "type_": "track"
+  },
+  {
+   "duration": "2:00",
+   "extraartists": [
+    {
+     "anv": "M. Le Forestier",
+     "id": 374137,
+     "join": "",
+     "name": "Maxime Le Forestier",
+     "resource_url": "https://api.discogs.com/artists/374137",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Dialogue",
+   "type_": "track"
+  },
+  {
+   "duration": "3:45",
+   "extraartists": [
+    {
+     "anv": "Kernoa",
+     "id": 597647,
+     "join": "",
+     "name": "Jean-Pierre Kernoa",
+     "resource_url": "https://api.discogs.com/artists/597647",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Le Forestier",
+     "id": 374137,
+     "join": "",
+     "name": "Maxime Le Forestier",
+     "resource_url": "https://api.discogs.com/artists/374137",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Mauve",
+   "type_": "track"
+  },
+  {
+   "duration": "2:15",
+   "extraartists": [
+    {
+     "anv": "M. Le Forestier",
+     "id": 374137,
+     "join": "",
+     "name": "Maxime Le Forestier",
+     "resource_url": "https://api.discogs.com/artists/374137",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Marie Pierre Et Charlemagne",
+   "type_": "track"
+  },
+  {
+   "duration": "3:02",
+   "extraartists": [
+    {
+     "anv": "M. Le Forestier",
+     "id": 374137,
+     "join": "",
+     "name": "Maxime Le Forestier",
+     "resource_url": "https://api.discogs.com/artists/374137",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Billon",
+     "id": 475511,
+     "join": "",
+     "name": "Pierre Billon",
+     "resource_url": "https://api.discogs.com/artists/475511",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Ballade Pour Un Traitre",
+   "type_": "track"
+  },
+  {
+   "duration": "1:32",
+   "extraartists": [
+    {
+     "anv": "Ricet-Barrier",
+     "id": 558626,
+     "join": "",
+     "name": "Ricet Barrier",
+     "resource_url": "https://api.discogs.com/artists/558626",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Relaxe",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "extraartists": [
+    {
+     "anv": "M. Le Forestier",
+     "id": 374137,
+     "join": "",
+     "name": "Maxime Le Forestier",
+     "resource_url": "https://api.discogs.com/artists/374137",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "San Francisco",
+   "type_": "track"
+  },
+  {
+   "duration": "4:40",
+   "extraartists": [
+    {
+     "anv": "M. Le Forestier",
+     "id": 374137,
+     "join": "",
+     "name": "Maxime Le Forestier",
+     "resource_url": "https://api.discogs.com/artists/374137",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Entre 14 Et 40 Ans",
+   "type_": "track"
+  },
+  {
+   "duration": "4:25",
+   "extraartists": [
+    {
+     "anv": "Kernoa",
+     "id": 597647,
+     "join": "",
+     "name": "Jean-Pierre Kernoa",
+     "resource_url": "https://api.discogs.com/artists/597647",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Le Forestier",
+     "id": 374137,
+     "join": "",
+     "name": "Maxime Le Forestier",
+     "resource_url": "https://api.discogs.com/artists/374137",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Mourir Pour Une Nuit",
+   "type_": "track"
+  },
+  {
+   "duration": "3:30",
+   "extraartists": [
+    {
+     "anv": "M. Le Forestier",
+     "id": 374137,
+     "join": "",
+     "name": "Maxime Le Forestier",
+     "resource_url": "https://api.discogs.com/artists/374137",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "Mon Frère",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7958917-Maxime-Le-Forestier-Enregistrement-Public",
+ "videos": [
+  {
+   "duration": 152,
+   "title": "Education Sentimentale, Maxime Leforestier",
+   "uri": "https://www.youtube.com/watch?v=XINh1P1L0qA"
+  },
+  {
+   "duration": 190,
+   "title": "Maxime Le Forestier - Oncle Archibald",
+   "uri": "https://www.youtube.com/watch?v=nYL7xdZujiw"
+  },
+  {
+   "duration": 171,
+   "title": "- mai 68 -  Maxime Le Forestier, olympia 73",
+   "uri": "https://www.youtube.com/watch?v=dAZCIn6r9as"
+  },
+  {
+   "duration": 161,
+   "title": "Maxime Le Forestier : San Francisco",
+   "uri": "https://www.youtube.com/watch?v=0uT87XQrki0"
+  },
+  {
+   "duration": 131,
+   "title": "- le temps des marguerites -  Maxime Le Forestier, olympia 73",
+   "uri": "https://www.youtube.com/watch?v=ly4uGN214mE"
+  }
+ ],
+ "year": 1974
+}

@@ -1,0 +1,113 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 38563,
+   "join": "",
+   "name": "Commodores",
+   "resource_url": "https://api.discogs.com/artists/38563",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Qy5JQwgzX_bRmLVtUu9mBaxnlJJ63g5rA3ABmIxskkY/rs:fit/g:sm/q:90/h:500/w:497/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM4NTYz/LTEyMzE3ODc4NDUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1215780,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/np9iM8Dgs40cLuiZgNkFqjzsb0yoHJGmdZmoxRkxaKk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTU3/ODAtMTcxMTEyMTE2/NC0xMDc2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/np9iM8Dgs40cLuiZgNkFqjzsb0yoHJGmdZmoxRkxaKk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTU3/ODAtMTcxMTEyMTE2/NC0xMDc2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/IdQCoBagDeZ4ruyZLxHKTYAvKJ9kgeN4uZHQXrjxUoI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTU3/ODAtMTcxMTEyMTE2/NC0xMDc2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "4533MG",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": "\"An M&M Mix\"\nAlbum version in \"NIGHTSHIFT\"",
+ "released": "1985",
+ "styles": [
+  "Downtempo",
+  "Rhythm & Blues",
+  "Funk"
+ ],
+ "title": "Nightshift",
+ "tracklist": [
+  {
+   "duration": "4:48",
+   "position": "A",
+   "title": "Nightshift (Edit Of Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:02",
+   "position": "B1",
+   "title": "Nightshift (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:12",
+   "position": "B2",
+   "title": "Nightshift (Instrumental Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1215780-Commodores-Nightshift",
+ "videos": [
+  {
+   "duration": 279,
+   "title": "Commodores - Nightshift (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=FrkEDe6Ljqs"
+  },
+  {
+   "duration": 253,
+   "title": "I Keep Running",
+   "uri": "https://www.youtube.com/watch?v=iRSlsKTv6n0"
+  },
+  {
+   "duration": 440,
+   "title": "Commodores- B2- Nightshift- Instrumental Mix",
+   "uri": "https://www.youtube.com/watch?v=8-xf8TRvwgY"
+  },
+  {
+   "duration": 424,
+   "title": "Nightshift (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=uizSD-SK0M0"
+  },
+  {
+   "duration": 425,
+   "title": "Nightshift (Club Mix) - Commodores",
+   "uri": "https://www.youtube.com/watch?v=UT0JMAtFH1A"
+  },
+  {
+   "duration": 286,
+   "title": "Commodores - Nightshift (Edit of Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=IN2wwTwBBDI"
+  }
+ ],
+ "year": 1985
+}

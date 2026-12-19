@@ -1,0 +1,396 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17551,
+   "join": "",
+   "name": "The Gap Band",
+   "resource_url": "https://api.discogs.com/artists/17551",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/-VS2tBVfXRxEBAufAGqh45Es6I4TwMhkIcVG6wnoBco/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NTUx/LTE0OTk5MjQ2Njct/NDQ5Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Presswell Pressing, Gatefold"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 891348,
+ "images": [
+  {
+   "height": 589,
+   "resource_url": "https://i.discogs.com/Zgr3hCowzwpfXJURiWdLdJK7lmktxaRRR57tHPCfYPA/rs:fit/g:sm/q:90/h:589/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTM0/OC0xMjk0NTEzODU5/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Zgr3hCowzwpfXJURiWdLdJK7lmktxaRRR57tHPCfYPA/rs:fit/g:sm/q:90/h:589/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTM0/OC0xMjk0NTEzODU5/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/aGxMQCysalnEWzB8q-tPNgJ__08hU1QrIaonv8106Ks/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTM0/OC0xMjk0NTEzODU5/LmpwZWc.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TE-1-3001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 10481,
+   "name": "Total Experience Records",
+   "resource_url": "https://api.discogs.com/labels/10481",
+   "thumbnail_url": "https://i.discogs.com/-bVsgBbdhY9ow__hhlfEEkQwMeTBJ8652fubZ7Ajchc/rs:fit/g:sm/q:90/h:196/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNDgx/LTE0MTYxNjExNzMt/MTI2OS5qcGVn.jpeg"
+  },
+  {
+   "catno": "6337 223",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 10481,
+   "name": "Total Experience Records",
+   "resource_url": "https://api.discogs.com/labels/10481",
+   "thumbnail_url": "https://i.discogs.com/-bVsgBbdhY9ow__hhlfEEkQwMeTBJ8652fubZ7Ajchc/rs:fit/g:sm/q:90/h:196/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNDgx/LTE0MTYxNjExNzMt/MTI2OS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "- Marva King appears courtesy of Arista Records\n- Alisa Peoples & Cavin Yarbrough appear courtesy of Total Experience Records\n\nRecorded and mixed at Total Experience Recording Studios, Hollywood, California\nMastered at Allen Zentz L.A., California\nAll songs (C) 1982, published by  Total Experience Music, Inc. (BMI)\n\nThis version is the Presswell pressing plant variation and can be differentiated by the runout groove etchings and by the plant ID code printed on the labels.",
+ "released": "1982",
+ "styles": [
+  "Soul",
+  "Funk",
+  "Disco"
+ ],
+ "title": "Gap Band IV",
+ "tracklist": [
+  {
+   "duration": "6:28",
+   "extraartists": [
+    {
+     "anv": "C. Wilson",
+     "id": 115941,
+     "join": "",
+     "name": "Charlie Wilson",
+     "resource_url": "https://api.discogs.com/artists/115941",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Simmons",
+     "id": 131656,
+     "join": "",
+     "name": "Lonnie Simmons",
+     "resource_url": "https://api.discogs.com/artists/131656",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Taylor",
+     "id": 329988,
+     "join": "",
+     "name": "Rudy Taylor",
+     "resource_url": "https://api.discogs.com/artists/329988",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Early In The Morning",
+   "type_": "track"
+  },
+  {
+   "duration": "4:47",
+   "extraartists": [
+    {
+     "anv": "C. Wilson",
+     "id": 115941,
+     "join": "",
+     "name": "Charlie Wilson",
+     "resource_url": "https://api.discogs.com/artists/115941",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Simmons",
+     "id": 131656,
+     "join": "",
+     "name": "Lonnie Simmons",
+     "resource_url": "https://api.discogs.com/artists/131656",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Wilson",
+     "id": 192580,
+     "join": "",
+     "name": "Ronnie Wilson",
+     "resource_url": "https://api.discogs.com/artists/192580",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Season's No Reason To Change",
+   "type_": "track"
+  },
+  {
+   "duration": "5:08",
+   "extraartists": [
+    {
+     "anv": "L. Simmons",
+     "id": 131656,
+     "join": "",
+     "name": "Lonnie Simmons",
+     "resource_url": "https://api.discogs.com/artists/131656",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Wilson",
+     "id": 192580,
+     "join": "",
+     "name": "Ronnie Wilson",
+     "resource_url": "https://api.discogs.com/artists/192580",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Taylor",
+     "id": 329988,
+     "join": "",
+     "name": "Rudy Taylor",
+     "resource_url": "https://api.discogs.com/artists/329988",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Lonely Like Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:10",
+   "extraartists": [
+    {
+     "anv": "Raymond Cathound",
+     "id": 394031,
+     "join": "",
+     "name": "Raymond Calhoun",
+     "resource_url": "https://api.discogs.com/artists/394031",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Outstanding",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "extraartists": [
+    {
+     "anv": "R. Wilson",
+     "id": 192580,
+     "join": "",
+     "name": "Ronnie Wilson",
+     "resource_url": "https://api.discogs.com/artists/192580",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Stay With Me",
+   "type_": "track"
+  },
+  {
+   "duration": "5:10",
+   "extraartists": [
+    {
+     "anv": "C. Wilson",
+     "id": 115941,
+     "join": "",
+     "name": "Charlie Wilson",
+     "resource_url": "https://api.discogs.com/artists/115941",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Simmons",
+     "id": 131656,
+     "join": "",
+     "name": "Lonnie Simmons",
+     "resource_url": "https://api.discogs.com/artists/131656",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Taylor",
+     "id": 329988,
+     "join": "",
+     "name": "Rudy Taylor",
+     "resource_url": "https://api.discogs.com/artists/329988",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "You Dropped A Bomb On Me",
+   "type_": "track"
+  },
+  {
+   "duration": "6:02",
+   "extraartists": [
+    {
+     "anv": "C. Wilson",
+     "id": 115941,
+     "join": "",
+     "name": "Charlie Wilson",
+     "resource_url": "https://api.discogs.com/artists/115941",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Simmons",
+     "id": 131656,
+     "join": "",
+     "name": "Lonnie Simmons",
+     "resource_url": "https://api.discogs.com/artists/131656",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Wilson",
+     "id": 192580,
+     "join": "",
+     "name": "Ronnie Wilson",
+     "resource_url": "https://api.discogs.com/artists/192580",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "I Can't Get Over You",
+   "type_": "track"
+  },
+  {
+   "duration": "6:27",
+   "extraartists": [
+    {
+     "anv": "C. Wilson",
+     "id": 115941,
+     "join": "",
+     "name": "Charlie Wilson",
+     "resource_url": "https://api.discogs.com/artists/115941",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Simmons",
+     "id": 131656,
+     "join": "",
+     "name": "Lonnie Simmons",
+     "resource_url": "https://api.discogs.com/artists/131656",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 85115,
+     "join": "",
+     "name": "Robert Wilson",
+     "resource_url": "https://api.discogs.com/artists/85115",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Wilson",
+     "id": 192580,
+     "join": "",
+     "name": "Ronnie Wilson",
+     "resource_url": "https://api.discogs.com/artists/192580",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Taylor",
+     "id": 329988,
+     "join": "",
+     "name": "Rudy Taylor",
+     "resource_url": "https://api.discogs.com/artists/329988",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Talkin' Back",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/891348-The-Gap-Band-Gap-Band-IV",
+ "videos": [
+  {
+   "duration": 456,
+   "title": "The Gap Band - Early In The Morning (Dance Mix)",
+   "uri": "https://www.youtube.com/watch?v=7HWr25z_qE0"
+  },
+  {
+   "duration": 387,
+   "title": "The Gap Band - Early In The Morning (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=FDeFdk7k5Pg"
+  },
+  {
+   "duration": 289,
+   "title": "The Gap Band - Season's No Reason To Change (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=t49olTt-P-Y"
+  },
+  {
+   "duration": 321,
+   "title": "The Gap Band - Lonely Like Me (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=_NdJq-JCtQg"
+  },
+  {
+   "duration": 194,
+   "title": "The Gap Band - Outstanding (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=ybGM6CqE2FY"
+  },
+  {
+   "duration": 250,
+   "title": "The Gap Band - Stay With Me (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=LdT0aaxsduc"
+  },
+  {
+   "duration": 313,
+   "title": "The Gap Band - You Dropped A Bomb On Me (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=DeBpq0jsfHY"
+  },
+  {
+   "duration": 364,
+   "title": "The Gap Band - I Can't Get Over You (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=yN78Drkc-84"
+  },
+  {
+   "duration": 391,
+   "title": "The Gap Band - Talkin' Back (1982 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=is1LGhfIVKI"
+  },
+  {
+   "duration": 460,
+   "title": "The Gap Band - Early In The Morning (12\" Extended 1982)",
+   "uri": "https://www.youtube.com/watch?v=22xFo_x-sq0"
+  },
+  {
+   "duration": 391,
+   "title": "The Gap Band - Early In The Morning (1982)",
+   "uri": "https://www.youtube.com/watch?v=4PCYV-L5xwU"
+  },
+  {
+   "duration": 387,
+   "title": "Gap Band- Outstanding",
+   "uri": "https://www.youtube.com/watch?v=V7TY1QoIsbk"
+  }
+ ],
+ "year": 1982
+}

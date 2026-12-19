@@ -1,0 +1,101 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 5182895,
+   "join": "",
+   "name": "Forte (17)",
+   "resource_url": "https://api.discogs.com/artists/5182895",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Denmark",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 11017201,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/_MX4VwUB4xn0gRkjBj_6muLM6G9WuP34LBnPfmYfQg0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDE3/MjAxLTE1MDgzMTUx/NzktNzY1OS5wbmc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_MX4VwUB4xn0gRkjBj_6muLM6G9WuP34LBnPfmYfQg0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDE3/MjAxLTE1MDgzMTUx/NzktNzY1OS5wbmc.jpeg",
+   "uri150": "https://i.discogs.com/ostLS1iY-OpPZm18N6bIRq6b8kuk-oKTtEgCLElznZE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDE3/MjAxLTE1MDgzMTUx/NzktNzY1OS5wbmc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ØEN007",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1413532,
+   "name": "Øen Records",
+   "resource_url": "https://api.discogs.com/labels/1413532",
+   "thumbnail_url": "https://i.discogs.com/SsNaPC8NcI-ThMr0uepse6MQopAVsYW1PN14Rc9lZjA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0MTM1/MzItMTUzNTMzMTc2/Ny0yMjAwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Comes with an inlay ",
+ "released": "2017",
+ "styles": [
+  "House"
+ ],
+ "title": "Away EP",
+ "tracklist": [
+  {
+   "duration": "8:04",
+   "position": "A1",
+   "title": "Indu",
+   "type_": "track"
+  },
+  {
+   "duration": "6:48",
+   "position": "A2",
+   "title": "Night Bay",
+   "type_": "track"
+  },
+  {
+   "duration": "7:28",
+   "position": "B1",
+   "title": "Dancer",
+   "type_": "track"
+  },
+  {
+   "duration": "5:57",
+   "position": "B2",
+   "title": "Untamed",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/11017201-Forte-17-Away-EP",
+ "videos": [
+  {
+   "duration": 449,
+   "title": "Forte - Dancer",
+   "uri": "https://www.youtube.com/watch?v=pMVopJ1WhTs"
+  },
+  {
+   "duration": 408,
+   "title": "Forte - Night Bay",
+   "uri": "https://www.youtube.com/watch?v=CZfeo_95BGw"
+  },
+  {
+   "duration": 361,
+   "title": "Forte - Untamed",
+   "uri": "https://www.youtube.com/watch?v=OQoQnGVWCqE"
+  }
+ ],
+ "year": 2017
+}

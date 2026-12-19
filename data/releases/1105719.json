@@ -1,0 +1,96 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 5903440,
+   "join": "",
+   "name": "Ladies' Choice",
+   "resource_url": "https://api.discogs.com/artists/5903440",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Promo",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1105719,
+ "images": [
+  {
+   "height": 300,
+   "resource_url": "https://i.discogs.com/UF8f_C4IWRVdQj8uv35yDBuh2YqdlWnYTlwMp0no-WU/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU3/MTktMTIxODA1MzQz/NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/UF8f_C4IWRVdQj8uv35yDBuh2YqdlWnYTlwMp0no-WU/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU3/MTktMTIxODA1MzQz/NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/JjTn22gAjl6HGGkInrwSw5TxQrQvtXntZO3c0iwFyIg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU3/MTktMTIxODA1MzQz/NS5qcGVn.jpeg",
+   "width": 300
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SWRL 2212",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1865,
+   "name": "Streetwise",
+   "resource_url": "https://api.discogs.com/labels/1865",
+   "thumbnail_url": "https://i.discogs.com/UGRbd2rAKvo_iDFgrA_f3w5dtJS9IkUiKbSQWFKJNFs/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjUt/MTQ5MDY0NDA5OC04/MzUyLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Promotional Copy\nNot For Sale\n\nRCSongs Inc. (ASCAP)\nSonic Rock Songs, Inc. (BMI)\n© & ℗ Streetwise Records 1983",
+ "released": "1983",
+ "styles": [
+  "Electro"
+ ],
+ "title": "Girls' Night Out",
+ "tracklist": [
+  {
+   "duration": "7:33",
+   "position": "A",
+   "title": "Girls' Night Out",
+   "type_": "track"
+  },
+  {
+   "duration": "6:58",
+   "position": "B",
+   "title": "Girl's Night Out (Serious Party Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1105719-Ladies-Choice-Girls-Night-Out",
+ "videos": [
+  {
+   "duration": 449,
+   "title": "Girls Night Out - Ladies' Choice",
+   "uri": "https://www.youtube.com/watch?v=sokVB8ZV0q0"
+  },
+  {
+   "duration": 411,
+   "title": "Ladies' Choice - Girl's Night Out (Serious Party Dub)",
+   "uri": "https://www.youtube.com/watch?v=aKzkg91MWXM"
+  },
+  {
+   "duration": 447,
+   "title": "Girls Night Out",
+   "uri": "https://www.youtube.com/watch?v=TwMGI7tAXXA"
+  },
+  {
+   "duration": 409,
+   "title": "Girls Night Out (Serious Party Dub)",
+   "uri": "https://www.youtube.com/watch?v=F3plG4-1vwc"
+  }
+ ],
+ "year": 1983
+}

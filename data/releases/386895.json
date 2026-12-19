@@ -1,0 +1,116 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 45467,
+   "join": "",
+   "name": "Pink Floyd",
+   "resource_url": "https://api.discogs.com/artists/45467",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zyUnsv1bfvK-OuPqgGHpTYazY9OB1edCnmQLhPynrwc/rs:fit/g:sm/q:90/h:600/w:482/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1NDY3/LTE1NzE0OTkzMDkt/NTY1My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 386895,
+ "images": [
+  {
+   "height": 576,
+   "resource_url": "https://i.discogs.com/7ysnAUjsloV3ufUDzg1_Bmayda7oD2nIVnSAt81OuBw/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njg5/NS0xMzQzMzk5OTI3/LTU1MzUuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/7ysnAUjsloV3ufUDzg1_Bmayda7oD2nIVnSAt81OuBw/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njg5/NS0xMzQzMzk5OTI3/LTU1MzUuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/Ewd9nC0MDXpWrCQeiG5N8X3gKqN8QUIhhqJ-tXJkJHI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njg5/NS0xMzQzMzk5OTI3/LTU1MzUuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2C 068-98434",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2564,
+   "name": "Harvest",
+   "resource_url": "https://api.discogs.com/labels/2564",
+   "thumbnail_url": "https://i.discogs.com/V70cKw5XmG3aw3oTfxD39_6gXY0-bgZjFVyMQcy_kYE/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NjQt/MTY0MjU0NDU2MC02/MTMwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "© 1977 Pink Floyd Music Ltd.\n℗ 1977 Pink Floyd Music Ltd.\n\n2nd French Issue\n\nIncludes printed inner sleeve with lyrics.\nCover printed by Offset France.\nInner sleeve printed by IDN.",
+ "released": "1977",
+ "styles": [
+  "Psychedelic Rock",
+  "Prog Rock"
+ ],
+ "title": "Animals",
+ "tracklist": [
+  {
+   "duration": "1:24",
+   "position": "A1",
+   "title": "Pigs On The Wing (Part One)",
+   "type_": "track"
+  },
+  {
+   "duration": "17:01",
+   "extraartists": [
+    {
+     "anv": "Gilmour",
+     "id": 110863,
+     "join": "",
+     "name": "David Gilmour",
+     "resource_url": "https://api.discogs.com/artists/110863",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Dogs",
+   "type_": "track"
+  },
+  {
+   "duration": "11:20",
+   "position": "B1",
+   "title": "Pigs (Three Different Ones)",
+   "type_": "track"
+  },
+  {
+   "duration": "10:22",
+   "position": "B2",
+   "title": "Sheep",
+   "type_": "track"
+  },
+  {
+   "duration": "1:24",
+   "position": "B3",
+   "title": "Pigs On The Wing (Part Two)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/386895-Pink-Floyd-Animals",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Pink Floyd - 1st UK press - Animals - side 1",
+   "uri": "https://www.youtube.com/watch?v=NyM5QI4Mv0M"
+  },
+  {
+   "duration": 0,
+   "title": "Pink Floyd - 1st UK press - Animals - side 2",
+   "uri": "https://www.youtube.com/watch?v=Efe3HSX3yQ4"
+  }
+ ],
+ "year": 1977
+}

@@ -1,0 +1,304 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 66916,
+   "join": "",
+   "name": "The Alan Parsons Project",
+   "resource_url": "https://api.discogs.com/artists/66916",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/9KI64wMWFiSm4xOmDBZEk0-0okRbrHeRoa7PrBs5ZjE/rs:fit/g:sm/q:90/h:387/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY2OTE2/LTE1MTc2Njk5MDct/NTEyMS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 2795942,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/3r2tgfnoaw5KAjV4c4arux9qX0BqZniB0X4q0vWucps/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTU5/NDItMTYxNjYyOTY3/NC0zMTU4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/3r2tgfnoaw5KAjV4c4arux9qX0BqZniB0X4q0vWucps/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTU5/NDItMTYxNjYyOTY3/NC0zMTU4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/KIJ404jYty-A5YOy64aQPo-EZLHJpBl6gSM1tTwUytc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTU5/NDItMTYxNjYyOTY3/NC0zMTU4LmpwZWc.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "STEC 218",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 19855,
+   "name": "Disc'Az",
+   "resource_url": "https://api.discogs.com/labels/19855",
+   "thumbnail_url": "https://i.discogs.com/IRbVIp7suiKWSyG7Y7mo50kJfuzCcaxkuw3ab2MAIA4/rs:fit/g:sm/q:90/h:259/w:502/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5ODU1/LTExODk3NjEwNDcu/anBlZw.jpeg"
+  },
+  {
+   "catno": "STEC 218",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2350,
+   "name": "20th Century Records",
+   "resource_url": "https://api.discogs.com/labels/2350",
+   "thumbnail_url": "https://i.discogs.com/IUaK1n2-pWMl7dO141K6PNAGVgp-UaJIGtFVEDAW4-A/rs:fit/g:sm/q:90/h:557/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzNTAt/MTY0ODAwNzU4Ny03/MTI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "The album was recorded and mixed at Abbey Road Studios, London, between July 1975 and January 1976.\n\nThe Harmony Vocoder on \"The Raven\" was invented and built by EMI Central Research Laboratories, and is exclusively available at Abbey Road Studios.\n\n8 page booklet with lyrics and pictures stapled inside the gatefold.\n\nCopies can be found with an additional \"press release\" 4 page leaflet (most likely included in copies given away as promo), written in French, and presenting the musical concept and the three architects of the project : Alan Parsons, Eric Woolfson and Andrew Powell.",
+ "released": "1976",
+ "styles": [
+  "Pop Rock",
+  "Prog Rock",
+  "Symphonic Rock"
+ ],
+ "title": "Tales Of Mystery And Imagination . Edgar Allan Poe",
+ "tracklist": [
+  {
+   "duration": "3:43",
+   "position": "A1",
+   "title": "A Dream Within A Dream",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "position": "A2",
+   "title": "The Raven",
+   "type_": "track"
+  },
+  {
+   "duration": "4:42",
+   "position": "A3",
+   "title": "The Tell-tale Heart",
+   "type_": "track"
+  },
+  {
+   "duration": "4:27",
+   "position": "A4",
+   "title": "The Cask Of Amontillado",
+   "type_": "track"
+  },
+  {
+   "duration": "4:19",
+   "position": "A5",
+   "title": "(The System Of) Doctor Tarr And Professor Fether",
+   "type_": "track"
+  },
+  {
+   "duration": "15:05",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "",
+     "position": "B1-i",
+     "title": "Prelude",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1-ii",
+     "title": "Arrival",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1-iii",
+     "title": "Intermezzo",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1-iv",
+     "title": "Pavane",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "B1-v",
+     "title": "Fall",
+     "type_": "track"
+    }
+   ],
+   "title": "The Fall Of The House Of Usher",
+   "type_": "index"
+  },
+  {
+   "duration": "4:33",
+   "position": "B2",
+   "title": "To One In Paradise",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2795942-The-Alan-Parsons-Project-Tales-Of-Mystery-And-Imagination-Edgar-Allan-Poe",
+ "videos": [
+  {
+   "duration": 239,
+   "title": "The Raven",
+   "uri": "https://www.youtube.com/watch?v=_oOBt4L9ky4"
+  },
+  {
+   "duration": 222,
+   "title": "A Dream Within A Dream",
+   "uri": "https://www.youtube.com/watch?v=4ZjPmmKYB6Q"
+  },
+  {
+   "duration": 283,
+   "title": "The Tell-Tale Heart",
+   "uri": "https://www.youtube.com/watch?v=4eLE-cQLRWI"
+  },
+  {
+   "duration": 269,
+   "title": "The Cask Of Amontillado",
+   "uri": "https://www.youtube.com/watch?v=u0Mc1BV61JQ"
+  },
+  {
+   "duration": 255,
+   "title": "(The System Of) Doctor Tarr And Professor Fether",
+   "uri": "https://www.youtube.com/watch?v=IEnc5F2eHZw"
+  },
+  {
+   "duration": 353,
+   "title": "The Fall Of The House Of Usher: Prelude",
+   "uri": "https://www.youtube.com/watch?v=aA1MKGIUe50"
+  },
+  {
+   "duration": 162,
+   "title": "The Fall Of The House Of Usher: Arrival",
+   "uri": "https://www.youtube.com/watch?v=4-gG49Plljc"
+  },
+  {
+   "duration": 64,
+   "title": "The Fall Of The House Of Usher: Intermezzo",
+   "uri": "https://www.youtube.com/watch?v=2GVOUQ9KrYw"
+  },
+  {
+   "duration": 270,
+   "title": "To One In Paradise",
+   "uri": "https://www.youtube.com/watch?v=FyIlWcrsdiY"
+  },
+  {
+   "duration": 275,
+   "title": "The Fall Of The House Of Usher: Pavane",
+   "uri": "https://www.youtube.com/watch?v=SmD7p6ej-TY"
+  },
+  {
+   "duration": 53,
+   "title": "The Fall Of The House Of Usher: Fall",
+   "uri": "https://www.youtube.com/watch?v=H7SkCF0pGTs"
+  },
+  {
+   "duration": 59,
+   "title": "The Alan Parsons Project • Tales of Mystery And Imagination 🐦‍⬛ #vinyl",
+   "uri": "https://www.youtube.com/watch?v=gA2c36XBChI"
+  },
+  {
+   "duration": 238,
+   "title": "The Raven (1987 Remix)",
+   "uri": "https://www.youtube.com/watch?v=N3fHbjOsSaE"
+  },
+  {
+   "duration": 254,
+   "title": "A Dream Within A Dream (1987 Remix)",
+   "uri": "https://www.youtube.com/watch?v=J8BKQ5MTFQY"
+  },
+  {
+   "duration": 279,
+   "title": "The Tell-Tale Heart (1987 Remix)",
+   "uri": "https://www.youtube.com/watch?v=zlJt_lHulp4"
+  },
+  {
+   "duration": 274,
+   "title": "The Cask Of Amontillado (1987 Remix)",
+   "uri": "https://www.youtube.com/watch?v=vT0YZLES8DM"
+  },
+  {
+   "duration": 261,
+   "title": "[The System Of] Doctor Tarr And Professor Fether",
+   "uri": "https://www.youtube.com/watch?v=D1E9mjvGYq8"
+  },
+  {
+   "duration": 423,
+   "title": "The Fall Of The House Of Usher: Prelude (1987 Remix)",
+   "uri": "https://www.youtube.com/watch?v=dYoABkaHAzE"
+  },
+  {
+   "duration": 160,
+   "title": "The Fall Of The House Of Usher: Arrival (1987 Remix)",
+   "uri": "https://www.youtube.com/watch?v=RkhwOujwkRI"
+  },
+  {
+   "duration": 287,
+   "title": "To One In Paradise (1987 Remix)",
+   "uri": "https://www.youtube.com/watch?v=9xGWSWOXYd8"
+  },
+  {
+   "duration": 61,
+   "title": "The Fall Of The House Of Usher: Intermezzo (1987 Remix)",
+   "uri": "https://www.youtube.com/watch?v=npXR4Zy8_P8"
+  },
+  {
+   "duration": 277,
+   "title": "The Fall Of The House Of Usher: Pavane (1987 Remix)",
+   "uri": "https://www.youtube.com/watch?v=Bxrmr91Bygs"
+  },
+  {
+   "duration": 52,
+   "title": "The Fall Of The House Of Usher: Fall (1987 Remix)",
+   "uri": "https://www.youtube.com/watch?v=yIysMN95vyU"
+  },
+  {
+   "duration": 0,
+   "title": "The Alan Parsons Project - Tales of Mystery and Imagination (1976) (1994 RM, MFSL UDCD-606)",
+   "uri": "https://www.youtube.com/watch?v=y7htAlPqwBI"
+  },
+  {
+   "duration": 0,
+   "title": "Alan Parsons Project Tales of Mystery and Imagination Original 1976 Master - Side 1 HD",
+   "uri": "https://www.youtube.com/watch?v=nEJ0Bymeae0"
+  },
+  {
+   "duration": 0,
+   "title": "The Alan Parsons Project - Tales Of Mystery And Imagination (1976) Part 1 (Full Album)",
+   "uri": "https://www.youtube.com/watch?v=4jdYvydu4_g"
+  },
+  {
+   "duration": 0,
+   "title": "The Alan Parsons Project - Tales Of Mystery And Imagination (1976) Part 2 (Full Album)",
+   "uri": "https://www.youtube.com/watch?v=Gnj0yAUY6pI"
+  },
+  {
+   "duration": 252,
+   "title": "A Dream within a Dream - Alan Parsons Project",
+   "uri": "https://www.youtube.com/watch?v=VZyNKrYo9I4"
+  },
+  {
+   "duration": 260,
+   "title": "Alan Parsons - A Dream Within a Dream",
+   "uri": "https://www.youtube.com/watch?v=xO7xsBWmTuE"
+  },
+  {
+   "duration": 259,
+   "title": "The Alan Parsons Project - A Dream Within a Dream (Lyric video)",
+   "uri": "https://www.youtube.com/watch?v=P2iXm59CgWM"
+  },
+  {
+   "duration": 491,
+   "title": "The Alan Parsons Project - A Dream Within a Dream+The Raven",
+   "uri": "https://www.youtube.com/watch?v=EuGXpFQLHu8"
+  }
+ ],
+ "year": 1976
+}

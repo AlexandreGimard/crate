@@ -1,0 +1,107 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 176185,
+   "join": "",
+   "name": "Umberto Tozzi",
+   "resource_url": "https://api.discogs.com/artists/176185",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/WbGjrZPwehxgBP1Y57bFU1dOVrxIzwrOH-OGQAaIc-A/rs:fit/g:sm/q:90/h:188/w:268/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NjE4/NS0xMzU0NzMxNTU3/LTc3ODguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Paper Labels"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock"
+ ],
+ "id": 1847242,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/l9bNlwbmkXgVONKZxbHJsunfhjNHuVG5L1baBfR7FGQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDcy/NDItMTI4NDkxOTM4/MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/l9bNlwbmkXgVONKZxbHJsunfhjNHuVG5L1baBfR7FGQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDcy/NDItMTI4NDkxOTM4/MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/ixaTjUaVppADVu_bM0Ckv-FrnaNUD3CzX6kZ9RxzuS4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDcy/NDItMTI4NDkxOTM4/MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CBS 7415",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "[Back]\nUnion Studios - Monaco\nPressé en France et distribué en France par CBS Disques\n℗ 1979 CBS Inc. / © 1979 CBS Inc.\n\n[Labels]\nMADE IN FRANCE\nEd. Sugar Music\n℗ 1979 CBS INC.",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Gloria",
+ "tracklist": [
+  {
+   "duration": "4:25",
+   "position": "A",
+   "title": "Gloria",
+   "type_": "track"
+  },
+  {
+   "duration": "4:10",
+   "position": "B",
+   "title": "Aria Di Lei",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1847242-Umberto-Tozzi-Gloria",
+ "videos": [
+  {
+   "duration": 306,
+   "title": "Umberto Tozzi - Gloria (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=8Zs7VWqNGHg"
+  },
+  {
+   "duration": 240,
+   "title": "Umberto Tozzi - Tu (En español)",
+   "uri": "https://www.youtube.com/watch?v=yDD_Ik_8qZI"
+  },
+  {
+   "duration": 259,
+   "title": "Umberto Tozzi - Gloria",
+   "uri": "https://www.youtube.com/watch?v=c1P8jDSsykc"
+  },
+  {
+   "duration": 304,
+   "title": "Umberto Tozzi - Gloria (maxi)",
+   "uri": "https://www.youtube.com/watch?v=hOZh3yDePPc"
+  },
+  {
+   "duration": 432,
+   "title": "Umberto Tozzi Gloria (ORIGINAL English Ext Version)",
+   "uri": "https://www.youtube.com/watch?v=mWSvlR3igCM"
+  },
+  {
+   "duration": 530,
+   "title": "UMBERTO TOZZI - GLORIA (EN ESPAÑOL) [VERSION REMIX DISCOTHEQUE]",
+   "uri": "https://www.youtube.com/watch?v=-ZnicTi5Nkc"
+  }
+ ],
+ "year": 1979
+}

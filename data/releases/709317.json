@@ -1,0 +1,98 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 47333,
+   "join": "",
+   "name": "Fleetwood Mac",
+   "resource_url": "https://api.discogs.com/artists/47333",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/mFpLK1pH2AmmXuZiuoU81KfXGqyvlOosOTGUxPcnQRM/rs:fit/g:sm/q:90/h:600/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3MzMz/LTE1NjY1NjE1NDkt/MzM1NS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Maxi-Single",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 709317,
+ "images": [
+  {
+   "height": 471,
+   "resource_url": "https://i.discogs.com/c1b23WluVAkSAPOuwABA5CHv6ESfXbYIDIOC4DuDCqM/rs:fit/g:sm/q:90/h:471/w:473/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTMx/Ny0xNDA4OTI0NjM4/LTQ4ODIuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/c1b23WluVAkSAPOuwABA5CHv6ESfXbYIDIOC4DuDCqM/rs:fit/g:sm/q:90/h:471/w:473/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTMx/Ny0xNDA4OTI0NjM4/LTQ4ODIuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/wxKhcdad3lCsiW_secFTfPLMr0eKPzgNm5Cuxdl6Z5E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTMx/Ny0xNDA4OTI0NjM4/LTQ4ODIuanBlZw.jpeg",
+   "width": 473
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WB 26 169",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1980",
+ "styles": [
+  "Pop Rock"
+ ],
+ "title": "Sara / The Farmer's Daughter",
+ "tracklist": [
+  {
+   "duration": "7:23",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Sara (Live Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "2:12",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 189718,
+     "join": "",
+     "name": "Brian Wilson",
+     "resource_url": "https://api.discogs.com/artists/189718",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "The Farmer's Daughter",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/709317-Fleetwood-Mac-Sara-The-Farmers-Daughter",
+ "videos": [],
+ "year": 1980
+}

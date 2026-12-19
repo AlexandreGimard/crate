@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 26313,
+   "join": "",
+   "name": "Louis Benedetti",
+   "resource_url": "https://api.discogs.com/artists/26313",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/uT5fxK6gx33jHKV108Fl8T7AFouz9tbDCAc9Jprc9tI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2MzEz/LTE2NzU1MzY0NDIt/OTc0MS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 69722,
+ "images": [
+  {
+   "height": 392,
+   "resource_url": "https://i.discogs.com/Pte_1rQzU9Q_3IUC2nYwaAXADugWnYpM5oJzb8q-gZA/rs:fit/g:sm/q:90/h:392/w:392/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NzIy/LTEzMDE5NzE1OTQu/anBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Pte_1rQzU9Q_3IUC2nYwaAXADugWnYpM5oJzb8q-gZA/rs:fit/g:sm/q:90/h:392/w:392/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NzIy/LTEzMDE5NzE1OTQu/anBlZw.jpeg",
+   "uri150": "https://i.discogs.com/gEykkrEp02FgWtdfKqFrx7oyhjsnIyw-jJrFsuTTuWQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NzIy/LTEzMDE5NzE1OTQu/anBlZw.jpeg",
+   "width": 392
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SSE-002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 7576,
+   "name": "Soulful Sessions",
+   "resource_url": "https://api.discogs.com/labels/7576",
+   "thumbnail_url": "https://i.discogs.com/1nTkZI4zPJWff-0VFKavRHO7E7i1jE2f89APpScYPWI/rs:fit/g:sm/q:90/h:99/w:397/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1NzYt/MTUzNzUyMzYzMS0z/Mzc2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2001",
+ "styles": [
+  "House",
+  "Disco"
+ ],
+ "title": "Flaked",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Flaked (Main Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Flaked (Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/69722-Louis-Benedetti-Flaked",
+ "videos": [
+  {
+   "duration": 571,
+   "title": "Louis Benedetti - Flaked (Main Mix)",
+   "uri": "https://www.youtube.com/watch?v=ZEfPfVGSCjE"
+  },
+  {
+   "duration": 596,
+   "title": "Louis Benedetti - Flaked (Dub Mix)",
+   "uri": "https://www.youtube.com/watch?v=raSONP5DIgM"
+  }
+ ],
+ "year": 2001
+}

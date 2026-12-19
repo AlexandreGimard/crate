@@ -1,0 +1,598 @@
+{
+ "artists": [
+  {
+   "anv": "Ashford And Simpson",
+   "id": 15875,
+   "join": "",
+   "name": "Ashford & Simpson",
+   "resource_url": "https://api.discogs.com/artists/15875",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/6VXTbvzSpT7VwFDN8rCPofLvNvjq7pxZs3vGFJTTMuc/rs:fit/g:sm/q:90/h:600/w:492/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1ODc1/LTE2NjUwNjM1OTkt/NDk3Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 2137610,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/RNfzdSQHu8GgQ7yV_lGiAjJT_vvrPoYRhm89npgfCwM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzc2/MTAtMTI2NjI0Mjcy/Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/RNfzdSQHu8GgQ7yV_lGiAjJT_vvrPoYRhm89npgfCwM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzc2/MTAtMTI2NjI0Mjcy/Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/zMGnaT8KJmtrrVihGIztb9AbJUUmEGQ5vd6gAqp4ZrE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzc2/MTAtMTI2NjI0Mjcy/Ni5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ST-12282",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 654,
+   "name": "Capitol Records",
+   "resource_url": "https://api.discogs.com/labels/654",
+   "thumbnail_url": "https://i.discogs.com/jOm50Ncnop3VOhKg0rYbdvq7epxn5mnXdOWfVQNjOBg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1NC0x/NzgxODU0Mzk3LTU2/MzcuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Recorded at Penny Lane Studios\r\nMixed at Sigma Sound Studios N.Y.\r\nMastered at Frankford/Wayne Studios\r\n\r\nManufactured and distributed in Canada under license by Capitol Records-EMI Of Canada Limited.\r\n\r\nLabel reads: Ashford And Simpson.\r\nCover & spine read: Ashford & Simpson.\r\n\r\nThis pressing was released with printed inner lyrics-sleeve\n",
+ "released": "1983",
+ "styles": [
+  "Disco"
+ ],
+ "title": "High-Rise",
+ "tracklist": [
+  {
+   "duration": "5:35",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 211613,
+     "join": "",
+     "name": "Vivian Cherry",
+     "resource_url": "https://api.discogs.com/artists/211613",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 238357,
+     "join": "",
+     "name": "Yogi Horton",
+     "resource_url": "https://api.discogs.com/artists/238357",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 245039,
+     "join": "",
+     "name": "Ray Chew",
+     "resource_url": "https://api.discogs.com/artists/245039",
+     "role": "Electric Piano [Yamaha], Vibraphone [Vibe Solo]",
+     "tracks": ""
+    },
+    {
+     "anv": "Sidney McGinnis",
+     "id": 341047,
+     "join": "",
+     "name": "Sid McGinnis",
+     "resource_url": "https://api.discogs.com/artists/341047",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Errol Crusher Bennett",
+     "id": 382990,
+     "join": "",
+     "name": "'Crusher' Bennett",
+     "resource_url": "https://api.discogs.com/artists/382990",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 284717,
+     "join": "",
+     "name": "Ed Walsh",
+     "resource_url": "https://api.discogs.com/artists/284717",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "Pete Cannarozzi",
+     "id": 318626,
+     "join": "",
+     "name": "Peter Cannarozzi",
+     "resource_url": "https://api.discogs.com/artists/318626",
+     "role": "Synthesizer",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "High-Rise",
+   "type_": "track"
+  },
+  {
+   "duration": "4:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 255791,
+     "join": "",
+     "name": "Ullanda McCullough",
+     "resource_url": "https://api.discogs.com/artists/255791",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 238357,
+     "join": "",
+     "name": "Yogi Horton",
+     "resource_url": "https://api.discogs.com/artists/238357",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 245039,
+     "join": "",
+     "name": "Ray Chew",
+     "resource_url": "https://api.discogs.com/artists/245039",
+     "role": "Electric Piano [Yamaha]",
+     "tracks": ""
+    },
+    {
+     "anv": "Sidney McGinnis",
+     "id": 341047,
+     "join": "",
+     "name": "Sid McGinnis",
+     "resource_url": "https://api.discogs.com/artists/341047",
+     "role": "Guitar, Effects [Side]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 264569,
+     "join": "",
+     "name": "George Young (2)",
+     "resource_url": "https://api.discogs.com/artists/264569",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 136198,
+     "join": "",
+     "name": "Ralph MacDonald",
+     "resource_url": "https://api.discogs.com/artists/136198",
+     "role": "Percussion",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Side Effect",
+   "type_": "track"
+  },
+  {
+   "duration": "4:38",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 258118,
+     "join": "",
+     "name": "Steve Gadd",
+     "resource_url": "https://api.discogs.com/artists/258118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 245039,
+     "join": "",
+     "name": "Ray Chew",
+     "resource_url": "https://api.discogs.com/artists/245039",
+     "role": "Electric Piano [Yamaha]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 53666,
+     "join": "",
+     "name": "Leon Pendarvis",
+     "resource_url": "https://api.discogs.com/artists/53666",
+     "role": "Horns, Strings",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 136198,
+     "join": "",
+     "name": "Ralph MacDonald",
+     "resource_url": "https://api.discogs.com/artists/136198",
+     "role": "Percussion",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Experience (Love Had No Face)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:06",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 211613,
+     "join": "",
+     "name": "Vivian Cherry",
+     "resource_url": "https://api.discogs.com/artists/211613",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 238357,
+     "join": "",
+     "name": "Yogi Horton",
+     "resource_url": "https://api.discogs.com/artists/238357",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 245039,
+     "join": "",
+     "name": "Ray Chew",
+     "resource_url": "https://api.discogs.com/artists/245039",
+     "role": "Electric Piano [Yamaha]",
+     "tracks": ""
+    },
+    {
+     "anv": "Sidney McGinnis",
+     "id": 341047,
+     "join": "",
+     "name": "Sid McGinnis",
+     "resource_url": "https://api.discogs.com/artists/341047",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Errol Crusher Bennett",
+     "id": 382990,
+     "join": "",
+     "name": "'Crusher' Bennett",
+     "resource_url": "https://api.discogs.com/artists/382990",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 284717,
+     "join": "",
+     "name": "Ed Walsh",
+     "resource_url": "https://api.discogs.com/artists/284717",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "Pete Cannarozzi",
+     "id": 318626,
+     "join": "",
+     "name": "Peter Cannarozzi",
+     "resource_url": "https://api.discogs.com/artists/318626",
+     "role": "Synthesizer [Bass Line]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 245039,
+     "join": "",
+     "name": "Ray Chew",
+     "resource_url": "https://api.discogs.com/artists/245039",
+     "role": "Synthesizer [Obx]",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "It's A Rush",
+   "type_": "track"
+  },
+  {
+   "duration": "3:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 255791,
+     "join": "",
+     "name": "Ullanda McCullough",
+     "resource_url": "https://api.discogs.com/artists/255791",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258118,
+     "join": "",
+     "name": "Steve Gadd",
+     "resource_url": "https://api.discogs.com/artists/258118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 245039,
+     "join": "",
+     "name": "Ray Chew",
+     "resource_url": "https://api.discogs.com/artists/245039",
+     "role": "Electric Piano [Yamaha]",
+     "tracks": ""
+    },
+    {
+     "anv": "Sidney McGinnis",
+     "id": 341047,
+     "join": "",
+     "name": "Sid McGinnis",
+     "resource_url": "https://api.discogs.com/artists/341047",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 264569,
+     "join": "",
+     "name": "George Young (2)",
+     "resource_url": "https://api.discogs.com/artists/264569",
+     "role": "Horns, Horns [Solo]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 136198,
+     "join": "",
+     "name": "Ralph MacDonald",
+     "resource_url": "https://api.discogs.com/artists/136198",
+     "role": "Percussion",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "My Kinda Pick Me Up",
+   "type_": "track"
+  },
+  {
+   "duration": "4:34",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 255791,
+     "join": "",
+     "name": "Ullanda McCullough",
+     "resource_url": "https://api.discogs.com/artists/255791",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 238357,
+     "join": "",
+     "name": "Yogi Horton",
+     "resource_url": "https://api.discogs.com/artists/238357",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 245039,
+     "join": "",
+     "name": "Ray Chew",
+     "resource_url": "https://api.discogs.com/artists/245039",
+     "role": "Electric Piano [Fender Rhodes], Horns, Strings",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 136198,
+     "join": "",
+     "name": "Ralph MacDonald",
+     "resource_url": "https://api.discogs.com/artists/136198",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "Pete Cannarozzi",
+     "id": 318626,
+     "join": "",
+     "name": "Peter Cannarozzi",
+     "resource_url": "https://api.discogs.com/artists/318626",
+     "role": "Synthesizer",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "I'm Not That Tough",
+   "type_": "track"
+  },
+  {
+   "duration": "6:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 211613,
+     "join": "",
+     "name": "Vivian Cherry",
+     "resource_url": "https://api.discogs.com/artists/211613",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258118,
+     "join": "",
+     "name": "Steve Gadd",
+     "resource_url": "https://api.discogs.com/artists/258118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 268169,
+     "join": "",
+     "name": "Valerie Simpson",
+     "resource_url": "https://api.discogs.com/artists/268169",
+     "role": "Electric Piano [Yamaha]",
+     "tracks": ""
+    },
+    {
+     "anv": "Sidney McGinnis",
+     "id": 341047,
+     "join": "",
+     "name": "Sid McGinnis",
+     "resource_url": "https://api.discogs.com/artists/341047",
+     "role": "Guitar [Solo]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 136198,
+     "join": "",
+     "name": "Ralph MacDonald",
+     "resource_url": "https://api.discogs.com/artists/136198",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "Pete Cannarozzi",
+     "id": 318626,
+     "join": "",
+     "name": "Peter Cannarozzi",
+     "resource_url": "https://api.discogs.com/artists/318626",
+     "role": "Synthesizer",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "It's Much Deeper",
+   "type_": "track"
+  },
+  {
+   "duration": "5:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 255791,
+     "join": "",
+     "name": "Ullanda McCullough",
+     "resource_url": "https://api.discogs.com/artists/255791",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 238357,
+     "join": "",
+     "name": "Yogi Horton",
+     "resource_url": "https://api.discogs.com/artists/238357",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 245039,
+     "join": "",
+     "name": "Ray Chew",
+     "resource_url": "https://api.discogs.com/artists/245039",
+     "role": "Electric Piano [Yamaha]",
+     "tracks": ""
+    },
+    {
+     "anv": "Sidney McGinnis",
+     "id": 341047,
+     "join": "",
+     "name": "Sid McGinnis",
+     "resource_url": "https://api.discogs.com/artists/341047",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267899,
+     "join": "",
+     "name": "Paul Riser",
+     "resource_url": "https://api.discogs.com/artists/267899",
+     "role": "Horns, Strings",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 136198,
+     "join": "",
+     "name": "Ralph MacDonald",
+     "resource_url": "https://api.discogs.com/artists/136198",
+     "role": "Percussion",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Still Such A Thing",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2137610-Ashford-And-Simpson-High-Rise",
+ "videos": [
+  {
+   "duration": 337,
+   "title": "Ashford & Simpson - High Rise (1983) - A1 - High-Rise",
+   "uri": "https://www.youtube.com/watch?v=rA_KPS8KYlg"
+  },
+  {
+   "duration": 250,
+   "title": "Ashford & Simpson - High Rise (1983) - A2 - Side Effect",
+   "uri": "https://www.youtube.com/watch?v=-NplErRsVk0"
+  },
+  {
+   "duration": 280,
+   "title": "Ashford & Simpson - High Rise (1983) - A3 - Experience (Love Had No Face)",
+   "uri": "https://www.youtube.com/watch?v=7jVfIw4CCHc"
+  },
+  {
+   "duration": 286,
+   "title": "Ashford & Simpson - High Rise (1983) - A4 - It's A Rush",
+   "uri": "https://www.youtube.com/watch?v=V-82Rb7HSQs"
+  },
+  {
+   "duration": 193,
+   "title": "Ashford & Simpson - High Rise (1983) - B1 - My Kinda Pick Me Up",
+   "uri": "https://www.youtube.com/watch?v=0hUQ7EkDoBQ"
+  },
+  {
+   "duration": 278,
+   "title": "Ashford & Simpson - High Rise (1983) - B2 - I'm Not That Tough",
+   "uri": "https://www.youtube.com/watch?v=XrcOZai9m-I"
+  },
+  {
+   "duration": 395,
+   "title": "Ashford & Simpson - High Rise (1983) - B3 - It's Much Deeper",
+   "uri": "https://www.youtube.com/watch?v=kAOxBKfQSW0"
+  },
+  {
+   "duration": 314,
+   "title": "Ashford & Simpson - High Rise (1983) - B4 - Still Such A Thing",
+   "uri": "https://www.youtube.com/watch?v=FtLHo918BN4"
+  }
+ ],
+ "year": 1983
+}

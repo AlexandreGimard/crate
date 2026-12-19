@@ -1,0 +1,102 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 76656,
+   "join": "",
+   "name": "Patrick Hernandez",
+   "resource_url": "https://api.discogs.com/artists/76656",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/GkL5LczHg48J28etY52kyzMMrAjheYUZIkijRBf-F6Q/rs:fit/g:sm/q:90/h:350/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc2NjU2/LTEzMzAwOTY0NjUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Maxi-Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1660587,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/NLFByrMfuZFQvglzMEeNT-4QlphAEfk88eKE9PyQ46Q/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjA1/ODctMTQ5MzA0Mzg5/Mi02NjE3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/NLFByrMfuZFQvglzMEeNT-4QlphAEfk88eKE9PyQ46Q/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjA1/ODctMTQ5MzA0Mzg5/Mi02NjE3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/FZ-aWv5c6F6XqHNfg7W43JGhSx8bfzCDB2GMN7cK0aU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjA1/ODctMTQ5MzA0Mzg5/Mi02NjE3LmpwZWc.jpeg",
+   "width": 584
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CL 715",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 141399,
+   "name": "Clover",
+   "resource_url": "https://api.discogs.com/labels/141399",
+   "thumbnail_url": "https://i.discogs.com/RXF-WG4s2oybztqHdoyEXocQGbMEGK0SCLia8y_Q24I/rs:fit/g:sm/q:90/h:102/w:318/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0MTM5/OS0xMjM1MjAyMjA3/LnBuZw.jpeg"
+  }
+ ],
+ "notes": "Made in Italy",
+ "released": "1981",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Good Bye",
+ "tracklist": [
+  {
+   "duration": "4:03",
+   "position": "A",
+   "title": "Good Bye",
+   "type_": "track"
+  },
+  {
+   "duration": "2:43",
+   "position": "B",
+   "title": "Someone's Stepping On My Mushrooms",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1660587-Patrick-Hernandez-Good-Bye",
+ "videos": [
+  {
+   "duration": 244,
+   "title": "Patrick Hernandez - Goodbye (extended version)",
+   "uri": "https://www.youtube.com/watch?v=t37WfBLPTFc"
+  },
+  {
+   "duration": 188,
+   "title": "PATRICK  HERNANDEZ   -   Goodbye",
+   "uri": "https://www.youtube.com/watch?v=yNuqjJTKbG8"
+  },
+  {
+   "duration": 167,
+   "title": "Patrick Hernandez - Someone's Stepping On My Mushrooms",
+   "uri": "https://www.youtube.com/watch?v=hpPEtntEoTk"
+  },
+  {
+   "duration": 204,
+   "title": "Patrick Hernandez - Can't keep it up (1980)",
+   "uri": "https://www.youtube.com/watch?v=V6MUDxSqyRE"
+  },
+  {
+   "duration": 187,
+   "title": "Patrick Hernandez - Goodbye",
+   "uri": "https://www.youtube.com/watch?v=YdvwL5rDYj0"
+  }
+ ],
+ "year": 1981
+}

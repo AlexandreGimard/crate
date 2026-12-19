@@ -1,0 +1,140 @@
+{
+ "artists": [
+  {
+   "anv": "Santa Esmeralda II",
+   "id": 60916,
+   "join": "",
+   "name": "Santa Esmeralda",
+   "resource_url": "https://api.discogs.com/artists/60916",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/EGb1MH0JFujqS4oZhaR6ITF-lYFiChdVl0rEqxwYLbA/rs:fit/g:sm/q:90/h:600/w:543/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYwOTE2/LTEzNDUzMDA5MzMt/MTIzMS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 4598496,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/3tqp2iqvjXYLE66-sQb2z_xt0OAwH9sXIAW5HM-xo0I/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTg0/OTYtMTY4MzkwMDQ3/NC04OTk3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/3tqp2iqvjXYLE66-sQb2z_xt0OAwH9sXIAW5HM-xo0I/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTg0/OTYtMTY4MzkwMDQ3/NC04OTk3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/lYp1NmRM4R3DCLMpEQxC9lw-s0qHi0_-Y3km-Nc_Eo4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTg0/OTYtMTY4MzkwMDQ3/NC04OTk3LmpwZWc.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6172 086",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 7704,
+   "name": "Philips",
+   "resource_url": "https://api.discogs.com/labels/7704",
+   "thumbnail_url": "https://i.discogs.com/BY7mNngwEuD3bNOAGPUYtjO9qCpDys2iwpP8hwhnWLk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc3MDQt/MTU5Njc0Mjg3Mi0y/MzQ1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Made and printed in France.\nSame release as [r2513545], however with a sleeve variation.",
+ "released": "1977",
+ "styles": [
+  "Disco"
+ ],
+ "title": "The House Of The Rising Sun",
+ "tracklist": [
+  {
+   "duration": "3:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 283847,
+     "join": "",
+     "name": "Alan Price",
+     "resource_url": "https://api.discogs.com/artists/283847",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "The House Of The Rising Sun + Quasimodo Suite",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "extraartists": [
+    {
+     "anv": "Ellis",
+     "id": 2265225,
+     "join": "",
+     "name": "Carole J. Ellis",
+     "resource_url": "https://api.discogs.com/artists/2265225",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Scarano",
+     "id": 210783,
+     "join": "",
+     "name": "Jean-Manuel de Scarano",
+     "resource_url": "https://api.discogs.com/artists/210783",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Skorsky",
+     "id": 42981,
+     "join": "",
+     "name": "Nicolas Skorsky",
+     "resource_url": "https://api.discogs.com/artists/42981",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Nothing Else Matters",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4598496-Santa-Esmeralda-II-The-House-Of-The-Rising-Sun",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Santa Esmeralda The House Of The Rising Sun",
+   "uri": "https://www.youtube.com/watch?v=CkgIlXqIfzk"
+  },
+  {
+   "duration": 244,
+   "title": "Santa Esmeralda & Jimmy Goings   -   House of the Rising Sun (1977)",
+   "uri": "https://www.youtube.com/watch?v=IoXpo1r1MDw"
+  },
+  {
+   "duration": 430,
+   "title": "Santa Esmeralda 2 - Dance You Down Tonight (original 12'' vinyl rip) (1978)",
+   "uri": "https://www.youtube.com/watch?v=RB6Gw583A4o"
+  },
+  {
+   "duration": 400,
+   "title": "Santa Esmeralda 2 - Nothing Else Matters (original 12'' vinyl rip) (1978)",
+   "uri": "https://www.youtube.com/watch?v=ME0TxQ2-BbA"
+  },
+  {
+   "duration": 203,
+   "title": "Santa Esmeralda 2 - Hey! Gip (original 12'' vinyl rip) (1978)",
+   "uri": "https://www.youtube.com/watch?v=ceZNx4G1Bns"
+  }
+ ],
+ "year": 1977
+}

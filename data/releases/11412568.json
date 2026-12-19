@@ -1,0 +1,317 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Funk / Soul",
+  "Pop",
+  "Folk, World, & Country"
+ ],
+ "id": 11412568,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/-CyWE2uBENOi8bUESP3DuqV6ByDUfAwCT1gv821U36M/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDEy/NTY4LTE1MzQ2MDQ0/MjUtOTgyMi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/-CyWE2uBENOi8bUESP3DuqV6ByDUfAwCT1gv821U36M/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDEy/NTY4LTE1MzQ2MDQ0/MjUtOTgyMi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/-O6JRgZEu10WlMyjpe42eGNArak02gtr5ijNGJUesn0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDEy/NTY4LTE1MzQ2MDQ0/MjUtOTgyMi5qcGVn.jpeg",
+   "width": 592
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2C 062-14212",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 70230,
+   "name": "Pathé",
+   "resource_url": "https://api.discogs.com/labels/70230",
+   "thumbnail_url": "https://i.discogs.com/2qtXRC0dKo6Fp7dSk5P21JMy9cc_stKS-_EmW3nJYCM/rs:fit/g:sm/q:90/h:232/w:290/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwMjMw/LTExODk5MzQzNDcu/anBlZw.jpeg"
+  },
+  {
+   "catno": "2C 062-14.212",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 70230,
+   "name": "Pathé",
+   "resource_url": "https://api.discogs.com/labels/70230",
+   "thumbnail_url": "https://i.discogs.com/2qtXRC0dKo6Fp7dSk5P21JMy9cc_stKS-_EmW3nJYCM/rs:fit/g:sm/q:90/h:232/w:290/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwMjMw/LTExODk5MzQzNDcu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "℗ 1975 on labels and back cover",
+ "released": "1975",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Palmarès Au Soleil",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1677206,
+     "join": "",
+     "name": "Il Était Une Fois",
+     "resource_url": "https://api.discogs.com/artists/1677206",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:43",
+   "position": "A1",
+   "title": "J'ai Encore Revé D'elle",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 420011,
+     "join": "",
+     "name": "Julien Clerc",
+     "resource_url": "https://api.discogs.com/artists/420011",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:06",
+   "position": "A2",
+   "title": "Ballade Pour Un Fou",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 319972,
+     "join": "",
+     "name": "Mina (3)",
+     "resource_url": "https://api.discogs.com/artists/319972",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:09",
+   "position": "A3",
+   "title": "Pour En Finir Comment Faire?",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1458344,
+     "join": "",
+     "name": "Gwendal",
+     "resource_url": "https://api.discogs.com/artists/1458344",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:50",
+   "position": "A4",
+   "title": "Joe Cant's Reel",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Salvatore Adamo",
+     "id": 313665,
+     "join": "",
+     "name": "Adamo",
+     "resource_url": "https://api.discogs.com/artists/313665",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:30",
+   "position": "A5",
+   "title": "C'est Ma Vie",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 647099,
+     "join": "",
+     "name": "Beau Dommage",
+     "resource_url": "https://api.discogs.com/artists/647099",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "5:15",
+   "position": "A6",
+   "title": " La Complainte Du Phoque En Alaska",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 345832,
+     "join": "",
+     "name": "Bimbo Jet",
+     "resource_url": "https://api.discogs.com/artists/345832",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:35",
+   "position": "A7",
+   "title": "La Balanga",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 477455,
+     "join": "",
+     "name": "Gérard Manset",
+     "resource_url": "https://api.discogs.com/artists/477455",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:58",
+   "position": "B1",
+   "title": "Il Voyage En Solitaire",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Anne-Marie B.",
+     "id": 2209943,
+     "join": "",
+     "name": "Anne Marie Besse",
+     "resource_url": "https://api.discogs.com/artists/2209943",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:47",
+   "position": "B2",
+   "title": "Je M'aime",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 468102,
+     "join": "",
+     "name": "Nicolas Peyrac",
+     "resource_url": "https://api.discogs.com/artists/468102",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:10",
+   "position": "B3",
+   "title": "So Far Away From L.A",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 182283,
+     "join": "",
+     "name": "Idir",
+     "resource_url": "https://api.discogs.com/artists/182283",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:30",
+   "position": "B4",
+   "title": "A Vava Inou Va",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Gilbert Becaud",
+     "id": 282608,
+     "join": "",
+     "name": "Gilbert Bécaud",
+     "resource_url": "https://api.discogs.com/artists/282608",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:16",
+   "position": "B5",
+   "title": "Laissez Aller",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Gérard Entremont And Co",
+     "id": 6243014,
+     "join": "",
+     "name": "Gérard Entremont & Co",
+     "resource_url": "https://api.discogs.com/artists/6243014",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:00",
+   "position": "B6",
+   "title": "Fais Comme Un Rat",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1585916,
+     "join": "",
+     "name": "Kinkies",
+     "resource_url": "https://api.discogs.com/artists/1585916",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:50",
+   "position": "B7",
+   "title": "Okilele",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/11412568-Various-Palmarès-Au-Soleil",
+ "videos": [
+  {
+   "duration": 180,
+   "title": "Gérard ENTREMONT & CO - Fais comme un rat (1975)",
+   "uri": "https://www.youtube.com/watch?v=DrIJfoOXcuc"
+  }
+ ],
+ "year": 1975
+}

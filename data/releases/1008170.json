@@ -1,0 +1,200 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17641,
+   "join": "",
+   "name": "Wham!",
+   "resource_url": "https://api.discogs.com/artists/17641",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3SSDOQlEaCSdfYr8GQjyZTkyLE2KIwphK-qJEe33Pss/rs:fit/g:sm/q:90/h:469/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NjQx/LTE0MzM5ODQyMjct/Mjk5My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1008170,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/k2ckFZ6Y316nNunAGrWnTC7v2FI7Oqy2AVPTB1Wjt1o/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDgx/NzAtMTY2OTM3NTUw/Mi0xOTQwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/k2ckFZ6Y316nNunAGrWnTC7v2FI7Oqy2AVPTB1Wjt1o/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDgx/NzAtMTY2OTM3NTUw/Mi0xOTQwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/njMNf9UnyM9_qjLsLczRmECQpfvZnCJnpduGGmt1Qcc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDgx/NzAtMTY2OTM3NTUw/Mi0xOTQwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPCA 3613",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "A 3613",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "EPCA 3613",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 137715,
+   "name": "Innervision Records (2)",
+   "resource_url": "https://api.discogs.com/labels/137715",
+   "thumbnail_url": "https://i.discogs.com/r2Sn0vwHVq0rkX3lEesOXHY9bEpTNaFih1R2yqZfexY/rs:fit/g:sm/q:90/h:359/w:359/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNzcx/NS0xNjY3OTU3MDg3/LTg0OTQuanBlZw.jpeg"
+  },
+  {
+   "catno": "A 3613",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 137715,
+   "name": "Innervision Records (2)",
+   "resource_url": "https://api.discogs.com/labels/137715",
+   "thumbnail_url": "https://i.discogs.com/r2Sn0vwHVq0rkX3lEesOXHY9bEpTNaFih1R2yqZfexY/rs:fit/g:sm/q:90/h:359/w:359/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNzcx/NS0xNjY3OTU3MDg3/LTg0OTQuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Made in Holland\n© 1983 CBS Records\n℗ 1983 Innervision Records\nDistriboué en France par CBS Disques\n\nSide B is listed as \"Blue\" on the vinyl label and as \"Blue (Armed With Love)\" on the sleeve.\n",
+ "released": "1983",
+ "styles": [
+  "Synth-pop",
+  "Soul"
+ ],
+ "title": "Club Tropicana",
+ "tracklist": [
+  {
+   "duration": "4:25",
+   "extraartists": [
+    {
+     "anv": "Tony Tavener",
+     "id": 129757,
+     "join": "",
+     "name": "Tony Taverner",
+     "resource_url": "https://api.discogs.com/artists/129757",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 129633,
+     "join": "",
+     "name": "Steve Brown",
+     "resource_url": "https://api.discogs.com/artists/129633",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "Andrew Ridgely",
+     "id": 479358,
+     "join": "",
+     "name": "Andrew Ridgeley",
+     "resource_url": "https://api.discogs.com/artists/479358",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Club Tropicana",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 84779,
+     "join": "",
+     "name": "Chris Porter",
+     "resource_url": "https://api.discogs.com/artists/84779",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Blue",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1008170-Wham-Club-Tropicana",
+ "videos": [
+  {
+   "duration": 225,
+   "title": "Wham! - Club Tropicana (Official 4K Video - Alternative Edit)",
+   "uri": "https://www.youtube.com/watch?v=a-J7FHEddQQ"
+  },
+  {
+   "duration": 236,
+   "title": "Wham! - Blue (Armed with Love) (Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=9fR7Rtqn5yI"
+  },
+  {
+   "duration": 266,
+   "title": "Wham! - Club Tropicana (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=WYX0sjP6Za8"
+  },
+  {
+   "duration": 212,
+   "title": "Wham! - Club Tropicana (Instrumental - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=ZlTYgKbORhE"
+  }
+ ],
+ "year": 1983
+}

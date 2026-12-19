@@ -1,0 +1,124 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 47742,
+   "join": "&",
+   "name": "Diana Ross",
+   "resource_url": "https://api.discogs.com/artists/47742",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/2IVOEwnDKF5Frptyjz8yAHsvsqviRUpXJs485W2lEpw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3NzQy/LTE2NDkxOTc3MDMt/NjA0MC5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 69722,
+   "join": "",
+   "name": "Lionel Richie",
+   "resource_url": "https://api.discogs.com/artists/69722",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/D8CAH6BUpCgeFFZm6-ZzTf4Z_bAJyGJ9z8HdsCzmHkw/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY5NzIy/LTE3MTYxOTIyNzct/MjE5MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul",
+  "Stage & Screen"
+ ],
+ "id": 1001080,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/255MpYCGYrZ6cp-lST6iytxinZNum1KK8LG6Wh6QO1M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDEw/ODAtMTE4MjY3MzIw/OC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/255MpYCGYrZ6cp-lST6iytxinZNum1KK8LG6Wh6QO1M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDEw/ODAtMTE4MjY3MzIw/OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/KDEBs0FkdXMT4j2Z7kHIFe6dIGM97CDagIcm5iX_drM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDEw/ODAtMTE4MjY3MzIw/OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "101540",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": "This release has a big rounded opening unlike [r=30562888] which has a smaller one.\n\nFrom the original motion picture soundtrack\nExtrait de la bande originale du film\n[r=6133676]\n",
+ "released": "1981",
+ "styles": [
+  "Soul",
+  "Soundtrack",
+  "Vocal"
+ ],
+ "title": "Endless Love",
+ "tracklist": [
+  {
+   "duration": "4:26",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 72440,
+     "join": "",
+     "name": "Gene Page",
+     "resource_url": "https://api.discogs.com/artists/72440",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 69722,
+     "join": "",
+     "name": "Lionel Richie",
+     "resource_url": "https://api.discogs.com/artists/69722",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Endless Love (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "2:45",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 298609,
+     "join": "",
+     "name": "Jonathan Tunick",
+     "resource_url": "https://api.discogs.com/artists/298609",
+     "role": "Producer, Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Endless Love (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1001080-Diana-Ross-Lionel-Richie-Endless-Love",
+ "videos": [
+  {
+   "duration": 266,
+   "title": "Lionel Richie & Diana Ross   Endless Love   1982   (Audio Remastered)",
+   "uri": "https://www.youtube.com/watch?v=UsqDoz2Co4o"
+  }
+ ],
+ "year": 1981
+}

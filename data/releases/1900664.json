@@ -1,0 +1,304 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 125989,
+   "join": "",
+   "name": "Steve Hackett",
+   "resource_url": "https://api.discogs.com/artists/125989",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zp6YcEl9i31y69mJS4LjZ4HmgwXVx_f9Y8gtPHw9j8U/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNTk4/OS0xNDM2Mjg0MDA5/LTY5ODcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1900664,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/6pxnxPReyb24fgrFzoDzHIVMyHjtZKB2FoHFLWEKEuI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDA2/NjQtMTcwODE3OTQ1/OC01Nzc4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/6pxnxPReyb24fgrFzoDzHIVMyHjtZKB2FoHFLWEKEuI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDA2/NjQtMTcwODE3OTQ1/OC01Nzc4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/2GB--ij_918JV26Ke5tnQB2ttGyT8Vi3mxYO8Lv_DX4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDA2/NjQtMTcwODE3OTQ1/OC01Nzc4LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "9103 122",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3109,
+   "name": "Charisma",
+   "resource_url": "https://api.discogs.com/labels/3109",
+   "thumbnail_url": "https://i.discogs.com/xdXicj-QfyH-4lFVjrsR2vmkUdyh03Zm8Z33V9ui65E/rs:fit/g:sm/q:90/h:477/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMDkt/MTM1NDY1MzA1My0z/NTk3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Recorded at Cherokee Studios, Kingsway Studios, Record Plant & De Lane Lea Studios between November 1977 and February 1978.\n\nTrack A1 based on the childrenbook <EM>\"The Lion, The Witch & The Wardrobe\" by C.S. Lewis</EM>.\n\nTrack B3: <EM>For maximum effect this track should be listened to as loudly as possible with as much treble and bass as your system can muster - not to be played to people with heart conditions or those in severely hallucinogenic states of mind.</EM>\n\nMade and printed in France JAT CHATILLON 92\nc'est une publication phonogram\nLyrics on inner sleeve b/w 'Slides contact sheet'\nPrinted in France - Grimoffset - 94400, Vitry",
+ "released": "1978",
+ "styles": [
+  "Art Rock"
+ ],
+ "title": "Please Don't Touch!",
+ "tracklist": [
+  {
+   "duration": "3:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 94848,
+     "join": "",
+     "name": "Steve Walsh",
+     "resource_url": "https://api.discogs.com/artists/94848",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Narnia",
+   "type_": "track"
+  },
+  {
+   "duration": "3:03",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Carry On Up The Vicarage (A Musical Tribute To Agatha Christie)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:53",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 94848,
+     "join": "",
+     "name": "Steve Walsh",
+     "resource_url": "https://api.discogs.com/artists/94848",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Racing In A",
+   "type_": "track"
+  },
+  {
+   "duration": "2:06",
+   "position": "A4",
+   "title": "Kim",
+   "type_": "track"
+  },
+  {
+   "duration": "4:28",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 34524,
+     "join": "",
+     "name": "Richie Havens",
+     "resource_url": "https://api.discogs.com/artists/34524",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "How Can I?",
+   "type_": "track"
+  },
+  {
+   "duration": "4:04",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 673461,
+     "join": "",
+     "name": "Maria Bonvino",
+     "resource_url": "https://api.discogs.com/artists/673461",
+     "role": "Guest, Soprano Vocals, Keyboards [EMU Keyboard Systems]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 56799,
+     "join": "",
+     "name": "Randy Crawford",
+     "resource_url": "https://api.discogs.com/artists/56799",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Hoping Love Will Last",
+   "type_": "track"
+  },
+  {
+   "duration": "1:40",
+   "position": "B2",
+   "title": "Land Of A Thousand Autumns",
+   "type_": "track"
+  },
+  {
+   "duration": "3:32",
+   "position": "B3",
+   "title": "Please Don't Touch",
+   "type_": "track"
+  },
+  {
+   "duration": "3:04",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "The Voice Of Necam",
+   "type_": "track"
+  },
+  {
+   "duration": "6:06",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 445555,
+     "join": "",
+     "name": "Dale Newman",
+     "resource_url": "https://api.discogs.com/artists/445555",
+     "role": "Guest, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1056636,
+     "join": "",
+     "name": "Dan Owen",
+     "resource_url": "https://api.discogs.com/artists/1056636",
+     "role": "Guest, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 34524,
+     "join": "",
+     "name": "Richie Havens",
+     "resource_url": "https://api.discogs.com/artists/34524",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 125989,
+     "join": "",
+     "name": "Steve Hackett",
+     "resource_url": "https://api.discogs.com/artists/125989",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Icarus Ascending",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1900664-Steve-Hackett-Please-Dont-Touch",
+ "videos": [
+  {
+   "duration": 133,
+   "title": "Kim (Remastered 2005)",
+   "uri": "https://www.youtube.com/watch?v=AOFD3N6oIfo"
+  },
+  {
+   "duration": 279,
+   "title": "How Can I? (Remastered 2005)",
+   "uri": "https://www.youtube.com/watch?v=rn5J7sxWY9M"
+  },
+  {
+   "duration": 263,
+   "title": "Hoping Love Will Last (Remastered 2005)",
+   "uri": "https://www.youtube.com/watch?v=tWw047dHr4g"
+  },
+  {
+   "duration": 271,
+   "title": "Narnia (Steve Walsh Vocal Version / 2005 Digital Remaster)",
+   "uri": "https://www.youtube.com/watch?v=l_eXWOiCtjM"
+  },
+  {
+   "duration": 191,
+   "title": "Carry On Up The Vicarage (Remastered 2005)",
+   "uri": "https://www.youtube.com/watch?v=Q5ji1OfSCLU"
+  },
+  {
+   "duration": 307,
+   "title": "Racing In A (Remastered 2005)",
+   "uri": "https://www.youtube.com/watch?v=cMOdvHI7QPo"
+  },
+  {
+   "duration": 473,
+   "title": "Land Of A Thousand Autumns / Please Don't Touch (Remastered 2005)",
+   "uri": "https://www.youtube.com/watch?v=H3Gr_smudE4"
+  },
+  {
+   "duration": 219,
+   "title": "Please Don't Touch (2005 Digital Remaster)",
+   "uri": "https://www.youtube.com/watch?v=uNfcerx_b-k"
+  },
+  {
+   "duration": 191,
+   "title": "The Voice Of Necam (Remastered 2005)",
+   "uri": "https://www.youtube.com/watch?v=ME4tI0Llr-Q"
+  },
+  {
+   "duration": 387,
+   "title": "Icarus Ascending (Remastered 2005)",
+   "uri": "https://www.youtube.com/watch?v=caQJzFI7TyM"
+  }
+ ],
+ "year": 1978
+}

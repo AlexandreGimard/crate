@@ -1,0 +1,117 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 7515,
+   "join": "",
+   "name": "Woolph",
+   "resource_url": "https://api.discogs.com/artists/7515",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 17547,
+ "images": [
+  {
+   "height": 505,
+   "resource_url": "https://i.discogs.com/lvUNwWRSlKmHieyoAGtd4fa3L-Gs2g8YSaSGQUyI338/rs:fit/g:sm/q:90/h:505/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTQ3/LTEyNzc2MzQ4MTcu/anBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/lvUNwWRSlKmHieyoAGtd4fa3L-Gs2g8YSaSGQUyI338/rs:fit/g:sm/q:90/h:505/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTQ3/LTEyNzc2MzQ4MTcu/anBlZw.jpeg",
+   "uri150": "https://i.discogs.com/NJ-smNBKb85ek3DVFzlKAKiLiMs-sJe__8vEk5vXC4k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTQ3/LTEyNzc2MzQ4MTcu/anBlZw.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CMC67",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 221,
+   "name": "Classic",
+   "resource_url": "https://api.discogs.com/labels/221",
+   "thumbnail_url": "https://i.discogs.com/MpgjmXaR0EKMGXTyS6NBUzlKIfoeeF3iJ8s6-b6mWFE/rs:fit/g:sm/q:90/h:600/w:512/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyMS0x/MzcwODg3NTU3LTgw/MjEuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Woolph whistles: A.J., Alex Attias, Patrick Forge, Ross Allen, and all those who wear sheep's clothing.\n\nMade in England.",
+ "released": "2000-10-20",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "The Woolph EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Shin Kan Sen",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5826,
+     "join": "",
+     "name": "Nathan Haines",
+     "resource_url": "https://api.discogs.com/artists/5826",
+     "role": "Flute",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Jangmeen",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "AA1",
+   "title": "UME2ME",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/17547-Woolph-The-Woolph-EP",
+ "videos": [
+  {
+   "duration": 389,
+   "title": "Woolph - Shin Kan Sen",
+   "uri": "https://www.youtube.com/watch?v=4hu2Cj4EmWU"
+  },
+  {
+   "duration": 461,
+   "title": "Woolph - Jangmeen",
+   "uri": "https://www.youtube.com/watch?v=cKW_SkM7Vx4"
+  },
+  {
+   "duration": 556,
+   "title": "Woolph - UME2ME",
+   "uri": "https://www.youtube.com/watch?v=aOI8dnBHdms"
+  },
+  {
+   "duration": 0,
+   "title": "Classic Records - The Woolph EP - 2000 House Music",
+   "uri": "https://www.youtube.com/watch?v=0TpAzgs95b4"
+  },
+  {
+   "duration": 559,
+   "title": "Ume2Me (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=r_JzJs5CplI"
+  }
+ ],
+ "year": 2000
+}

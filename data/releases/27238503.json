@@ -1,0 +1,90 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1098715,
+   "join": "",
+   "name": "DJ Nature",
+   "resource_url": "https://api.discogs.com/artists/1098715",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qhWgW2cOqQT0zVeEahANsEtVL2GLWASmU9usdeDSslU/rs:fit/g:sm/q:90/h:600/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwOTg3/MTUtMTM3MjcyNTIz/Ny03Njg3LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 27238503,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/h3i53TUlSefK7lmSaXEhBZlastTVJeBNxSviFhQ-2fg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjM4/NTAzLTE2ODk1NDI2/OTYtMzMxMi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/h3i53TUlSefK7lmSaXEhBZlastTVJeBNxSviFhQ-2fg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjM4/NTAzLTE2ODk1NDI2/OTYtMzMxMi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/fh0_3XWeOTUBPW6tHNwx5Nr5PDu3DlyglV5uZcavVH8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjM4/NTAzLTE2ODk1NDI2/OTYtMzMxMi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "NATURE001HBR",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2751017,
+   "name": "Hot Biscuit Recordings",
+   "resource_url": "https://api.discogs.com/labels/2751017",
+   "thumbnail_url": "https://i.discogs.com/Am1E7okiBHWDCow8PHr1MAByMmsrrhnO0VRy5J9BMLk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3NTEw/MTctMTY2MjkzMjM4/My0xMDkxLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2023-01-00",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Versions (Part One)",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Feel Dub",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Disco Power",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Midnite Freak",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C",
+   "title": "Want Your Loving",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D",
+   "title": "Chi-Town Theme",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/27238503-DJ-Nature-Versions-Part-One",
+ "videos": [],
+ "year": 2023
+}

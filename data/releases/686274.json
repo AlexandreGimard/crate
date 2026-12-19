@@ -1,0 +1,78 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 513647,
+   "join": "",
+   "name": "Linda Ransom",
+   "resource_url": "https://api.discogs.com/artists/513647",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 686274,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/qTLJROcfhLFqTrKpQjgNkBGt4ET4xjpxFaz5fn8VO7w/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NjI3/NC0xMzM1NzMxMjc0/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/qTLJROcfhLFqTrKpQjgNkBGt4ET4xjpxFaz5fn8VO7w/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NjI3/NC0xMzM1NzMxMjc0/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/WACWeG73FXA8AfUSESEqRf40HzZLTMZUqmW45NrFfok/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NjI3/NC0xMzM1NzMxMjc0/LmpwZWc.jpeg",
+   "width": 596
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MK-002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 62905,
+   "name": "Marrakech Records",
+   "resource_url": "https://api.discogs.com/labels/62905"
+  }
+ ],
+ "notes": null,
+ "released": "1983",
+ "styles": [
+  "Electro",
+  "Disco"
+ ],
+ "title": "Na Na Hey Hey Kiss Her Goodbye",
+ "tracklist": [
+  {
+   "duration": "14:45",
+   "position": "A",
+   "title": "Na Na Hey Hey Kiss Her Goodbye",
+   "type_": "track"
+  },
+  {
+   "duration": "5:05",
+   "position": "B",
+   "title": "Na Na Hey Hey Kiss Her Goodbye (Radio Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/686274-Linda-Ransom-Na-Na-Hey-Hey-Kiss-Her-Goodbye",
+ "videos": [
+  {
+   "duration": 871,
+   "title": "Linda Ransom - Na Na Hey Hey",
+   "uri": "https://www.youtube.com/watch?v=4JvbLKbJ8fs"
+  }
+ ],
+ "year": 1983
+}

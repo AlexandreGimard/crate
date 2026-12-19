@@ -1,0 +1,114 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3594,
+   "join": "",
+   "name": "Daniel Wang",
+   "resource_url": "https://api.discogs.com/artists/3594",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ZkoCH1UwDOFt7MkyHgHV7z--hlCSLLC4wqslm8MvO_M/rs:fit/g:sm/q:90/h:600/w:389/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1OTQt/MTQwNzYxNzM1My0y/Njk0LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "EP",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 16224,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/Iv_ivm_1WgPQDre4P6rr3aIBdxVTbF3aPr00rkvrX4I/rs:fit/g:sm/q:90/h:598/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjI0/LTEyMTI2NzMwMTEu/anBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Iv_ivm_1WgPQDre4P6rr3aIBdxVTbF3aPr00rkvrX4I/rs:fit/g:sm/q:90/h:598/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjI0/LTEyMTI2NzMwMTEu/anBlZw.jpeg",
+   "uri150": "https://i.discogs.com/QelIowsXxUprFur7T8X-Qm4rovUifxw4-t2O0YnRKOw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjI0/LTEyMTI2NzMwMTEu/anBlZw.jpeg",
+   "width": 596
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BALIHU 001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 127470,
+   "name": "Balihu Records",
+   "resource_url": "https://api.discogs.com/labels/127470",
+   "thumbnail_url": "https://i.discogs.com/jIAYMMzLHAP_OZ4WqMRsYu4T2Zq71_4fbec6saxVB4c/rs:fit/g:sm/q:90/h:190/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyNzQ3/MC0xMzU1MDcwMjMz/LTQ3NjUuanBlZw.jpeg"
+  }
+ ],
+ "notes": "MYSTERIES OF HOUSE, PART ONE\r\n1. Where is the origina L.I.T.M. organ solo?\r\n2. What was Arthur Russell really saying?\r\n3. Are Paul Simpson and Pablovia RaBaN in fact ... the same person?\r\nBONUS: name all samples on this record and win a trip to Paris... OR maybe BAL-002 test pressings!\r\n\r\nMastered at Frankford/Wayne. Runout etchings:\r\nF/W RCE LOW-001 A \r\nF/W RCE LOW-001 B\r\n\r\nVocal on \"Like Some Dream...\" samples Sleeque's \"[url=http://www.discogs.com/release/70143]One For The Money[/url]\" on Easy Street.  \r\nLoop on \"Like Some Dream...\" sampled from Eddy Rosemond's \"[url=http://www.discogs.com/Eddy-Rosemond-Wake-Up-And-Move-Funky-Between-Two-Memories/release/1331290](Wake Up And Move) Funky[/url]\" on Flarenasch, Carrere.\r\nTrack B1 is a rework of Coachouse Rhythm Section [url=http://www.discogs.com/release/752391]Time Warp[/url] on Ice Records\r\n\r\nRepressed in 2007 with [url=http://www.discogs.com/Daniel-Wang-The-Look-Ma-No-Drum-Machine-EP/release/1359371]yellowish background with red artwork and red text on labels[/url].\r\n",
+ "released": "1993",
+ "styles": [
+  "Deep House",
+  "Disco"
+ ],
+ "title": "The Look Ma No Drum Machine EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Like Some Dream I Can't Stop Dreaming (Break Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Like Some Dream I Can't Stop Dreaming (No Break Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Warped",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Gotta Get Up",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Twitchy & Scratchy",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/16224-Daniel-Wang-The-Look-Ma-No-Drum-Machine-EP",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Daniel Wang ‎– The Look Ma No Drum Machine (Baluhu Records, 1993)",
+   "uri": "https://www.youtube.com/watch?v=T2Q7lhfLsf8"
+  },
+  {
+   "duration": 310,
+   "title": "THE LOOK MA NO DRUM MACHINE EP - DANIEL WANG - WARPED",
+   "uri": "https://www.youtube.com/watch?v=94Xp3XVp3M4"
+  },
+  {
+   "duration": 241,
+   "title": "Daniel Wang (Twitchy & Scratchy) 1993",
+   "uri": "https://www.youtube.com/watch?v=GtNGVy2WkNc"
+  },
+  {
+   "duration": 399,
+   "title": "Like Some Dream (I Can't Stop Dreaming)",
+   "uri": "https://www.youtube.com/watch?v=dUEN36YZXd0"
+  }
+ ],
+ "year": 1993
+}

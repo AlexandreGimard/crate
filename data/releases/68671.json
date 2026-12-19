@@ -1,0 +1,196 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8485,
+   "join": "",
+   "name": "Chicken Lips",
+   "resource_url": "https://api.discogs.com/artists/8485",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/-4r3AlsGkP2hIQrl-3YompwrGJccWzEVi6CqivSwxfI/rs:fit/g:sm/q:90/h:461/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg0ODUt/MTczMDA2MTA4MC02/MTk2LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 68671,
+ "images": [
+  {
+   "height": 586,
+   "resource_url": "https://i.discogs.com/Hj2qukeo-0aBZX_JI4uE16YpAM56SWdUFMQ322fWG4g/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4Njcx/LTEyNTIxNjAxMzUu/anBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Hj2qukeo-0aBZX_JI4uE16YpAM56SWdUFMQ322fWG4g/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4Njcx/LTEyNTIxNjAxMzUu/anBlZw.jpeg",
+   "uri150": "https://i.discogs.com/2ynkdhyO2bTDQwDcuzACrFl4pQLy8aAhrOv1H0G6xsI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4Njcx/LTEyNTIxNjAxMzUu/anBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "KS62",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3520,
+   "name": "Kingsize",
+   "resource_url": "https://api.discogs.com/labels/3520",
+   "thumbnail_url": "https://i.discogs.com/BRI49ZBy8aAU-agmfjxwXFHCaiah16yj7OKS7b4yq50/rs:fit/g:sm/q:90/h:339/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM1MjAt/MTI3NDk5Njk0NC5q/cGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2000",
+ "styles": [
+  "Electro",
+  "House",
+  "Minimal"
+ ],
+ "title": "He Not In",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "He Not In",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Wind Ya Neck In",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/68671-Chicken-Lips-He-Not-In",
+ "videos": [
+  {
+   "duration": 509,
+   "title": "Chicken lips -He not in (STANTON WARRIORS REMIX)",
+   "uri": "https://www.youtube.com/watch?v=crrxZs770S8"
+  },
+  {
+   "duration": 507,
+   "title": "Chicken Lips – He Not In (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=jCd0fnpvEQM"
+  },
+  {
+   "duration": 419,
+   "title": "Chicken Lips – He Not In (Stanton Warriors - She Not In Edit)",
+   "uri": "https://www.youtube.com/watch?v=X7pacpXyTOM"
+  },
+  {
+   "duration": 344,
+   "title": "Chicken Lips – He Not In (Stanton Warriors - Or Is She Edit)",
+   "uri": "https://www.youtube.com/watch?v=TnHG5O1cG3w"
+  },
+  {
+   "duration": 406,
+   "title": "Chicken Lips 'He Not In;' (Straight Down La Brea Remix)",
+   "uri": "https://www.youtube.com/watch?v=onuPsnOQIWc"
+  },
+  {
+   "duration": 512,
+   "title": "Chicken Lips 'He Not In'",
+   "uri": "https://www.youtube.com/watch?v=gHc55BhxOyg"
+  },
+  {
+   "duration": 393,
+   "title": "Chicken Lips - He Not In (Vandalism Remix)",
+   "uri": "https://www.youtube.com/watch?v=kyBxRwljkgI"
+  },
+  {
+   "duration": 398,
+   "title": "Chicken Lips - He Not In (Noir's Personal Edit)",
+   "uri": "https://www.youtube.com/watch?v=L1DFwZZTWSI"
+  },
+  {
+   "duration": 440,
+   "title": "Chicken Lips - He Not In (Eats Everything's Chicken Tits Rewix)",
+   "uri": "https://www.youtube.com/watch?v=qxdy0mhASoA"
+  },
+  {
+   "duration": 288,
+   "title": "Chicken Lips : He Not In (Vandalism Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=kYCKh_M4Jlw"
+  },
+  {
+   "duration": 316,
+   "title": "Nu-Disco/ Chicken Lips - Wind Ya Neck In",
+   "uri": "https://www.youtube.com/watch?v=gOvIRWZq-NQ"
+  },
+  {
+   "duration": 210,
+   "title": "He Not In (Edit)",
+   "uri": "https://www.youtube.com/watch?v=_KdV_NLos-Y"
+  },
+  {
+   "duration": 417,
+   "title": "He Not In (Stanton Warriors She Not In Edit)",
+   "uri": "https://www.youtube.com/watch?v=nfef09esfJY"
+  },
+  {
+   "duration": 460,
+   "title": "Chicken Lips 'He Not In' (Groove Armada's Dub Reconstruction)",
+   "uri": "https://www.youtube.com/watch?v=IGux7pwn2B8"
+  },
+  {
+   "duration": 395,
+   "title": "He Not In (Mutiny's Real Life Mix)",
+   "uri": "https://www.youtube.com/watch?v=S5948gMDm20"
+  },
+  {
+   "duration": 395,
+   "title": "Chicken Lips - He not in (Vocal Extended Mix)",
+   "uri": "https://www.youtube.com/watch?v=EktrJZNuM9g"
+  },
+  {
+   "duration": 420,
+   "title": "Chicken Lips - He Not In (Stanton Warriors - She Not In Edit)",
+   "uri": "https://www.youtube.com/watch?v=-Zb8KHi6OAQ"
+  },
+  {
+   "duration": 512,
+   "title": "Chicken Lips - He Not In (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=bFPym1Jq2_8"
+  },
+  {
+   "duration": 351,
+   "title": "Chicken Lips -  He Not In (Stanton Warriors - Or Is She Edit)",
+   "uri": "https://www.youtube.com/watch?v=MpT3HdtmShI"
+  },
+  {
+   "duration": 158,
+   "title": "Chicken Lips - He Not In 'Defected Mix'",
+   "uri": "https://www.youtube.com/watch?v=bNUiFpTUga4"
+  },
+  {
+   "duration": 458,
+   "title": "Chicken Lips - He Not In (Groove Armada's Dub Reconstruction)",
+   "uri": "https://www.youtube.com/watch?v=F4zp1IDpt3k"
+  },
+  {
+   "duration": 219,
+   "title": "Chicken Lips - He Not In",
+   "uri": "https://www.youtube.com/watch?v=YkF-fSjYX2k"
+  },
+  {
+   "duration": 499,
+   "title": "CHICKEN LIPS - HE NOT IN",
+   "uri": "https://www.youtube.com/watch?v=6qI2W-cLRI8"
+  },
+  {
+   "duration": 395,
+   "title": "Chicken Lips 'He Not In' (Mutiny's Real Life Mix)",
+   "uri": "https://www.youtube.com/watch?v=27si-0D21tg"
+  }
+ ],
+ "year": 2000
+}

@@ -1,0 +1,161 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 146284,
+   "join": "",
+   "name": "Deniece Williams",
+   "resource_url": "https://api.discogs.com/artists/146284",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RVpbpxyf6kF-UCn-uawctSkZBfcNK-0EK7jGJEV_0QI/rs:fit/g:sm/q:90/h:600/w:402/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0NjI4/NC0xNjQ5NTE5NzI2/LTQ1NDYuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 633217,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/3BJM2rGXQvVDxL6uL9xrA3Fs7Y6ql0-52ZKjRgG3x3A/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzIx/Ny0xMzgzMzIxODI1/LTI1MDkuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/3BJM2rGXQvVDxL6uL9xrA3Fs7Y6ql0-52ZKjRgG3x3A/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzIx/Ny0xMzgzMzIxODI1/LTI1MDkuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/oJsj00MHq8G6GQOVAVmVhCS-VJepMFbPLvuR2LQJD6s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzIx/Ny0xMzgzMzIxODI1/LTI1MDkuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "43-11141",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 61010,
+   "name": "ARC (3)",
+   "resource_url": "https://api.discogs.com/labels/61010",
+   "thumbnail_url": "https://i.discogs.com/0nJHT5RSTRkwWzYdAvNb66w6R9P5x21hwfvMBfJmdt8/rs:fit/g:sm/q:90/h:329/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYxMDEw/LTEzMzY5ODI5NjQt/ODI2OC5qcGVn.jpeg"
+  },
+  {
+   "catno": "43-11141",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1979",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "I Found Love / Are You Thinking?",
+ "tracklist": [
+  {
+   "duration": "6:38",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 169574,
+     "join": "",
+     "name": "Ray Parker Jr.",
+     "resource_url": "https://api.discogs.com/artists/169574",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "R. Nichols",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "J.D. Williams",
+     "id": 146284,
+     "join": "",
+     "name": "Deniece Williams",
+     "resource_url": "https://api.discogs.com/artists/146284",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 662440,
+     "join": "",
+     "name": "Fritz Baskett",
+     "resource_url": "https://api.discogs.com/artists/662440",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "I Found Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 79751,
+     "join": "",
+     "name": "David Foster",
+     "resource_url": "https://api.discogs.com/artists/79751",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "R. Taylor",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "J.D. Williams",
+     "id": 146284,
+     "join": "",
+     "name": "Deniece Williams",
+     "resource_url": "https://api.discogs.com/artists/146284",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Are You Thinking?",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/633217-Deniece-Williams-I-Found-Love-Are-You-Thinking",
+ "videos": [
+  {
+   "duration": 414,
+   "title": "I Found Love (12\" Disco Mix)",
+   "uri": "https://www.youtube.com/watch?v=Eby4iP_CIN0"
+  },
+  {
+   "duration": 258,
+   "title": "Are You Thinking?",
+   "uri": "https://www.youtube.com/watch?v=d7pI9G5EoY4"
+  }
+ ],
+ "year": 1979
+}

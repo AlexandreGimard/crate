@@ -1,0 +1,155 @@
+{
+ "artists": [
+  {
+   "anv": "Hendrix",
+   "id": 110593,
+   "join": "",
+   "name": "Jimi Hendrix",
+   "resource_url": "https://api.discogs.com/artists/110593",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/eR02W9AOuhqh_WOarGAy1802Ib7OSWvR4J_zU_pCG84/rs:fit/g:sm/q:90/h:600/w:519/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMDU5/My0xNDQ5NTc4NDMw/LTY4MDcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition",
+    "Reissue",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Red, 180 Gram, Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 2053177,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/pq6CQGUNliT8ETNcUzkwalckDA2oKVwpNM1t6zTcv6E/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTMx/NzctMTU4OTU1NzQ2/My00OTgwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/pq6CQGUNliT8ETNcUzkwalckDA2oKVwpNM1t6zTcv6E/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTMx/NzctMTU4OTU1NzQ2/My00OTgwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/1GSDvEeZClTwaM5NwQV_1aYtT8nfUQxJVhmDI1RinaI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTMx/NzctMTU4OTU1NzQ2/My00OTgwLmpwZWc.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "STAO-472",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 654,
+   "name": "Capitol Records",
+   "resource_url": "https://api.discogs.com/labels/654",
+   "thumbnail_url": "https://i.discogs.com/jOm50Ncnop3VOhKg0rYbdvq7epxn5mnXdOWfVQNjOBg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1NC0x/NzgxODU0Mzk3LTU2/MzcuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Cat# 'STAO-472' on front cover, spine and labels.\n\nOn front sticker:\nFrom the Capitol Vaults\nSpecial Edition Red Vinyl\n180 Gram Vinyl\nAudiophile Quality\nLimited Edition\n\nOn back cover:\nRecorded Live-New Year's Eve 69-70 at Fillmore East In New York\nAll Hendrix songs published by Bella Godiva Music Inc. - ASCAP\nBuddy Miles songs published by Miles Ahead Music Inc. - ASCAP\nManufactured by Capitol Records, Inc., A Subsidiary of Capitol Industries, Inc., USA.\n\nOn labels:\nMfd. by Capitol Records, Inc., A Subsidiary of Capitol Industries, Inc., USA. [...) U.S. Pat. No. 2,631,859\n\nRunout details: everything is hand written except 'MASTERED BY CAPITOL' which is stamped on each side.\n\n180 gram red transparent vinyl housed in a gatefold jacket with a white paper inner sleeve (without holes and with cut corners).\nBarcode sticker on the shrink wrap at the bottom of the back cover.\n\n",
+ "released": "2008-09-00",
+ "styles": [
+  "Blues Rock",
+  "Psychedelic Rock"
+ ],
+ "title": "Band Of Gypsys",
+ "tracklist": [
+  {
+   "duration": "9:34",
+   "position": "A1",
+   "title": "Who Knows",
+   "type_": "track"
+  },
+  {
+   "duration": "12:38",
+   "position": "A2",
+   "title": "Machine Gun",
+   "type_": "track"
+  },
+  {
+   "duration": "5:11",
+   "extraartists": [
+    {
+     "anv": "B. Miles",
+     "id": 254578,
+     "join": "",
+     "name": "Buddy Miles",
+     "resource_url": "https://api.discogs.com/artists/254578",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Changes",
+   "type_": "track"
+  },
+  {
+   "duration": "6:55",
+   "position": "B2",
+   "title": "Power To Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:24",
+   "position": "B3",
+   "title": "Message Of Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:51",
+   "extraartists": [
+    {
+     "anv": "B. Miles",
+     "id": 254578,
+     "join": "",
+     "name": "Buddy Miles",
+     "resource_url": "https://api.discogs.com/artists/254578",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "We Gotta Live Together",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2053177-Hendrix-Band-Of-Gypsys",
+ "videos": [
+  {
+   "duration": 579,
+   "title": "Who Knows (Live)",
+   "uri": "https://www.youtube.com/watch?v=kYm3dSXKloA"
+  },
+  {
+   "duration": 0,
+   "title": "Machine Gun (Live)",
+   "uri": "https://www.youtube.com/watch?v=Lw2L_vGUMtE"
+  },
+  {
+   "duration": 315,
+   "title": "Changes (Live)",
+   "uri": "https://www.youtube.com/watch?v=BHU5Le-2d6k"
+  },
+  {
+   "duration": 419,
+   "title": "Power To Love (Live)",
+   "uri": "https://www.youtube.com/watch?v=-k-9Hb7RdgY"
+  },
+  {
+   "duration": 326,
+   "title": "Message To Love (Live)",
+   "uri": "https://www.youtube.com/watch?v=2KzHTrUzEGA"
+  },
+  {
+   "duration": 350,
+   "title": "We Gotta Live Together",
+   "uri": "https://www.youtube.com/watch?v=OOIuSsA72nM"
+  }
+ ],
+ "year": 2008
+}

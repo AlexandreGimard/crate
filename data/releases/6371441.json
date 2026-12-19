@@ -1,0 +1,126 @@
+{
+ "artists": [
+  {
+   "anv": "Will",
+   "id": 2224581,
+   "join": "&",
+   "name": "Willie Burns",
+   "resource_url": "https://api.discogs.com/artists/2224581",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/CEui9aZlgR1UFeUGHF2Fnd5CfWzR62r9PmDblD1x2_8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyMjQ1/ODEtMTMzMzc0NTc4/MC5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "Florian",
+   "id": 3207569,
+   "join": "",
+   "name": "Florian Kupfer",
+   "resource_url": "https://api.discogs.com/artists/3207569",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/vUCF0MhzxObrzJn2SCXsxCKwk27U7nz5XgdRL-_gCGE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMyMDc1/NjktMTQ2ODM0NDg0/Ni0yMjE4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 6371441,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/wHxaYgdkil6GfFwdTGX_6_v671cHvavBFKzTcA22tV8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNzE0/NDEtMTQxNzc5ODMw/NS0yNzk2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/wHxaYgdkil6GfFwdTGX_6_v671cHvavBFKzTcA22tV8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNzE0/NDEtMTQxNzc5ODMw/NS0yNzk2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/jfyZ-FRKJBfRtVGrfVWhVYeDec538Rb480r_QKwMxM4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNzE0/NDEtMTQxNzc5ODMw/NS0yNzk2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RHD-018WAF",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2299708,
+   "name": "No 'Label' (2)",
+   "resource_url": "https://api.discogs.com/labels/2299708"
+  }
+ ],
+ "notes": null,
+ "released": "2014-12-00",
+ "styles": [
+  "House",
+  "Techno"
+ ],
+ "title": "Untitled",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Hanging Lights",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Worked Out",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Pierce Through The Soul",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "I Think That's How Roaches Sound ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Sound Of Reptilians",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6371441-Will-Florian-Untitled",
+ "videos": [
+  {
+   "duration": 345,
+   "title": "Will & Florian - Hanging Lights",
+   "uri": "https://www.youtube.com/watch?v=8UHBZkWInYI"
+  },
+  {
+   "duration": 395,
+   "title": "Will & Florian - Worked Out",
+   "uri": "https://www.youtube.com/watch?v=n8fJsnK8cQg"
+  },
+  {
+   "duration": 386,
+   "title": "Will & Florian - Pierce Through The Soul",
+   "uri": "https://www.youtube.com/watch?v=IglOd6KhAro"
+  },
+  {
+   "duration": 362,
+   "title": "Willie Burns & Florian Kupfer - I Think That's How Roaches Sound",
+   "uri": "https://www.youtube.com/watch?v=zsd-V0e7QcI"
+  },
+  {
+   "duration": 574,
+   "title": "Will & Florian - Sound of Reptilians",
+   "uri": "https://www.youtube.com/watch?v=6bbPosz2JTE"
+  }
+ ],
+ "year": 2014
+}

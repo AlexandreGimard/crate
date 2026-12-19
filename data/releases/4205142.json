@@ -1,0 +1,472 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17640,
+   "join": "",
+   "name": "Level 42",
+   "resource_url": "https://api.discogs.com/artists/17640",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/7lhjfHD-6aaQoRNyA8Tr00Fki9gaJMoizEGMG71z95w/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NjQw/LTE1MDU4NDE4MDYt/Mjk0Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Injection Mould"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 4205142,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/YWmCmF22c0q_IZiWxZbfwuNnfjD-7wcQssw8ksbfqcE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMDUx/NDItMTQxNzE5NDUw/OC0zOTkyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/YWmCmF22c0q_IZiWxZbfwuNnfjD-7wcQssw8ksbfqcE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMDUx/NDItMTQxNzE5NDUw/OC0zOTkyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/xRDEezMlRA18rbqriNC-KV-Rj7X-XXNDeohvWFq8o7Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMDUx/NDItMTQxNzE5NDUw/OC0zOTkyLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2383 649",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Produced for Handle Artists. Original sound recording made by Polydor Ltd. (London)\nRecorded at Eden, Battery, Vineyard, Basing Street, Chipping Norton, Red Bus and Maison Rouge Studios\nMixed at Red Bus, Maison Rouge and Livingston Studios\n\n℗ 1982 POLYDOR LTD. (LONDON)\n\nOn labels:\nMade in West Germany\n\nSome copies have a removable [Deutschland Tour] sticker with the German tourdates of 1982 on front cover",
+ "released": "1982",
+ "styles": [
+  "Synth-pop",
+  "Funk",
+  "Disco"
+ ],
+ "title": "The Pursuit Of Accidents",
+ "tracklist": [
+  {
+   "duration": "5:27",
+   "extraartists": [
+    {
+     "anv": "M. King",
+     "id": 98904,
+     "join": "",
+     "name": "Mark King",
+     "resource_url": "https://api.discogs.com/artists/98904",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Lindup",
+     "id": 115535,
+     "join": "",
+     "name": "Mike Lindup",
+     "resource_url": "https://api.discogs.com/artists/115535",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Gould",
+     "id": 282896,
+     "join": "",
+     "name": "Phil Gould",
+     "resource_url": "https://api.discogs.com/artists/282896",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Weave Your Spell",
+   "type_": "track"
+  },
+  {
+   "duration": "7:42",
+   "extraartists": [
+    {
+     "anv": "Nick Laurnay",
+     "id": 107218,
+     "join": "",
+     "name": "Nick Launay",
+     "resource_url": "https://api.discogs.com/artists/107218",
+     "role": "Recorded By [Rhythm Track]",
+     "tracks": ""
+    },
+    {
+     "anv": "M. King",
+     "id": 98904,
+     "join": "",
+     "name": "Mark King",
+     "resource_url": "https://api.discogs.com/artists/98904",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Lindup",
+     "id": 115535,
+     "join": "",
+     "name": "Mike Lindup",
+     "resource_url": "https://api.discogs.com/artists/115535",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Gould",
+     "id": 282896,
+     "join": "",
+     "name": "Phil Gould",
+     "resource_url": "https://api.discogs.com/artists/282896",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "W. Badarou",
+     "id": 9051,
+     "join": "",
+     "name": "Wally Badarou",
+     "resource_url": "https://api.discogs.com/artists/9051",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "The Pursuit Of Accidents",
+   "type_": "track"
+  },
+  {
+   "duration": "4:29",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 271452,
+     "join": "",
+     "name": "Dick Plant",
+     "resource_url": "https://api.discogs.com/artists/271452",
+     "role": "Recorded By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 217451,
+     "join": "",
+     "name": "Pete Jacobson",
+     "resource_url": "https://api.discogs.com/artists/217451",
+     "role": "Synthesizer [Jupiter 4]",
+     "tracks": ""
+    },
+    {
+     "anv": "M. King",
+     "id": 98904,
+     "join": "",
+     "name": "Mark King",
+     "resource_url": "https://api.discogs.com/artists/98904",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Lindup",
+     "id": 115535,
+     "join": "",
+     "name": "Mike Lindup",
+     "resource_url": "https://api.discogs.com/artists/115535",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Gould",
+     "id": 282896,
+     "join": "",
+     "name": "Phil Gould",
+     "resource_url": "https://api.discogs.com/artists/282896",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Last Chance",
+   "type_": "track"
+  },
+  {
+   "duration": "4:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 132152,
+     "join": "",
+     "name": "Pete Wingfield",
+     "resource_url": "https://api.discogs.com/artists/132152",
+     "role": "Clavinet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 271452,
+     "join": "",
+     "name": "Dick Plant",
+     "resource_url": "https://api.discogs.com/artists/271452",
+     "role": "Recorded By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Gould",
+     "id": 362586,
+     "join": "",
+     "name": "Boon Gould",
+     "resource_url": "https://api.discogs.com/artists/362586",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. King",
+     "id": 98904,
+     "join": "",
+     "name": "Mark King",
+     "resource_url": "https://api.discogs.com/artists/98904",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Gould",
+     "id": 282896,
+     "join": "",
+     "name": "Phil Gould",
+     "resource_url": "https://api.discogs.com/artists/282896",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Are You Hearing (What I Hear)?",
+   "type_": "track"
+  },
+  {
+   "duration": "5:04",
+   "extraartists": [
+    {
+     "anv": "M. King",
+     "id": 98904,
+     "join": "",
+     "name": "Mark King",
+     "resource_url": "https://api.discogs.com/artists/98904",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Gould",
+     "id": 282896,
+     "join": "",
+     "name": "Phil Gould",
+     "resource_url": "https://api.discogs.com/artists/282896",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "W. Badarou",
+     "id": 9051,
+     "join": "",
+     "name": "Wally Badarou",
+     "resource_url": "https://api.discogs.com/artists/9051",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "You Can't Blame Louis",
+   "type_": "track"
+  },
+  {
+   "duration": "5:56",
+   "extraartists": [
+    {
+     "anv": "R. Gould",
+     "id": 362586,
+     "join": "",
+     "name": "Boon Gould",
+     "resource_url": "https://api.discogs.com/artists/362586",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. King",
+     "id": 98904,
+     "join": "",
+     "name": "Mark King",
+     "resource_url": "https://api.discogs.com/artists/98904",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Lindup",
+     "id": 115535,
+     "join": "",
+     "name": "Mike Lindup",
+     "resource_url": "https://api.discogs.com/artists/115535",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Gould",
+     "id": 282896,
+     "join": "",
+     "name": "Phil Gould",
+     "resource_url": "https://api.discogs.com/artists/282896",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Eyes Waterfalling (The Prodigy)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:05",
+   "extraartists": [
+    {
+     "anv": "M. King",
+     "id": 98904,
+     "join": "",
+     "name": "Mark King",
+     "resource_url": "https://api.discogs.com/artists/98904",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Shapeshifter",
+   "type_": "track"
+  },
+  {
+   "duration": "5:51",
+   "extraartists": [
+    {
+     "anv": "M. King",
+     "id": 98904,
+     "join": "",
+     "name": "Mark King",
+     "resource_url": "https://api.discogs.com/artists/98904",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Gould",
+     "id": 282896,
+     "join": "",
+     "name": "Phil Gould",
+     "resource_url": "https://api.discogs.com/artists/282896",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "W. Badarou",
+     "id": 9051,
+     "join": "",
+     "name": "Wally Badarou",
+     "resource_url": "https://api.discogs.com/artists/9051",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "The Chinese Way",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4205142-Level-42-The-Pursuit-Of-Accidents",
+ "videos": [
+  {
+   "duration": 330,
+   "title": "Weave Your Spell",
+   "uri": "https://www.youtube.com/watch?v=BF3dbOS_Rcw"
+  },
+  {
+   "duration": 463,
+   "title": "The Pursuit Of Accidents",
+   "uri": "https://www.youtube.com/watch?v=NaCeiK9fESM"
+  },
+  {
+   "duration": 270,
+   "title": "Last Chance",
+   "uri": "https://www.youtube.com/watch?v=4c_336BbJiY"
+  },
+  {
+   "duration": 298,
+   "title": "Are You Hearing (What I Hear) ?",
+   "uri": "https://www.youtube.com/watch?v=OeWx2Xde-nU"
+  },
+  {
+   "duration": 306,
+   "title": "You Can't Blame Louis",
+   "uri": "https://www.youtube.com/watch?v=cTfaRLn0DU4"
+  },
+  {
+   "duration": 359,
+   "title": "Eyes Waterfalling",
+   "uri": "https://www.youtube.com/watch?v=4OEC_LS7FVk"
+  },
+  {
+   "duration": 309,
+   "title": "Shapeshifter",
+   "uri": "https://www.youtube.com/watch?v=D7c-q5aCsbQ"
+  },
+  {
+   "duration": 355,
+   "title": "The Chinese Way",
+   "uri": "https://www.youtube.com/watch?v=-oW00CiXRR0"
+  },
+  {
+   "duration": 333,
+   "title": "Level 42 - The Persuit Of Accidents (1982) - A1 - Weave Your Spell",
+   "uri": "https://www.youtube.com/watch?v=XZMAQsCAP3Y"
+  },
+  {
+   "duration": 462,
+   "title": "Level 42 - The Persuit Of Accidents (1982) - A2 - The Pursuit Of Accidents",
+   "uri": "https://www.youtube.com/watch?v=Q8R_uBZt9l0"
+  },
+  {
+   "duration": 273,
+   "title": "Level 42 - The Persuit Of Accidents (1982) - A3 - Last Chance",
+   "uri": "https://www.youtube.com/watch?v=oXoz9HTYY0w"
+  },
+  {
+   "duration": 298,
+   "title": "Level 42 - The Persuit Of Accidents (1982) - A4 - Are You Hearing (What I Hear)?",
+   "uri": "https://www.youtube.com/watch?v=SBWN1lL7Kbg"
+  },
+  {
+   "duration": 307,
+   "title": "Level 42 - The Persuit Of Accidents (1982) - B1 - You Can't Blame Louis",
+   "uri": "https://www.youtube.com/watch?v=O17VylatAJc"
+  },
+  {
+   "duration": 360,
+   "title": "Level 42 - The Persuit Of Accidents (1982) - B2 - Eyes Waterfalling (The Prodigy)",
+   "uri": "https://www.youtube.com/watch?v=bbkzRVflaBg"
+  },
+  {
+   "duration": 310,
+   "title": "Level 42 - The Persuit Of Accidents (1982) - B3 - Shapeshifter",
+   "uri": "https://www.youtube.com/watch?v=nuF2GQQRJnc"
+  },
+  {
+   "duration": 354,
+   "title": "Level 42 - The Persuit Of Accidents (1982) - B4 - The Chinese Way",
+   "uri": "https://www.youtube.com/watch?v=UlwJAZX3l_g"
+  }
+ ],
+ "year": 1982
+}

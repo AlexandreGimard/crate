@@ -1,0 +1,104 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1844953,
+   "join": "",
+   "name": "Bnjmn",
+   "resource_url": "https://api.discogs.com/artists/1844953",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/QmvTkjzbFRgZ0mtZbuVHtnK0GYFC66EwakkiZyq0pUs/rs:fit/g:sm/q:90/h:425/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4NDQ5/NTMtMTYzNDI0NTE5/OS01NDYxLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 4792763,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/mdeuBpqJRMoH61zNWGJslfvgk7g08l89oYi_4wzDSDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTI3/NjMtMTY1OTkwNDAz/Mi0zMDUzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/mdeuBpqJRMoH61zNWGJslfvgk7g08l89oYi_4wzDSDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTI3/NjMtMTY1OTkwNDAz/Mi0zMDUzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/W7R-dGKLIpIs6AhX6jKltJUiAMu9KA2xDam39o9TvJU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTI3/NjMtMTY1OTkwNDAz/Mi0zMDUzLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RHM 005",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1643995,
+   "name": "Rush Hour (4)",
+   "resource_url": "https://api.discogs.com/labels/1643995",
+   "thumbnail_url": "https://i.discogs.com/joTM7Wrv_zjY1AMpauYT392vsX6IDc4ezGLd37SlRMI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2NDM5/OTUtMTU3MTI0OTk3/OC0xNjg2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2013-08-01",
+ "styles": [
+  "Techno",
+  "House"
+ ],
+ "title": "Hummingbird EP",
+ "tracklist": [
+  {
+   "duration": "5:33",
+   "position": "A1",
+   "title": "Hummingbird",
+   "type_": "track"
+  },
+  {
+   "duration": "4:39",
+   "position": "A2",
+   "title": "Slowwave",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "position": "B1",
+   "title": "CRVD",
+   "type_": "track"
+  },
+  {
+   "duration": "7:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 2789218,
+     "join": "",
+     "name": "Xamiga",
+     "resource_url": "https://api.discogs.com/artists/2789218",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Hummingbird (Xamiga Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4792763-Bnjmn-Hummingbird-EP",
+ "videos": [
+  {
+   "duration": 433,
+   "title": "BNJMN - Hummingbird (Xamiga Remix)",
+   "uri": "https://www.youtube.com/watch?v=Rvbga2k1BJ0"
+  }
+ ],
+ "year": 2013
+}

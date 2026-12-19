@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10012471,
+   "join": "",
+   "name": "Jambonne",
+   "resource_url": "https://api.discogs.com/artists/10012471",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 29442130,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/GLcY45-4h9O64SZ--oYfOU2XQIRVmQ29GCw9ae1lQ2o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDQy/MTMwLTE3MDUzMjI5/MDUtNzAwNC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/GLcY45-4h9O64SZ--oYfOU2XQIRVmQ29GCw9ae1lQ2o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDQy/MTMwLTE3MDUzMjI5/MDUtNzAwNC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/pFGkZzUXY32uqFvkh5Avho3tyX0BaEhY7cZJ14QKkkc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDQy/MTMwLTE3MDUzMjI5/MDUtNzAwNC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SGP003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1934211,
+   "name": "Space Grapes",
+   "resource_url": "https://api.discogs.com/labels/1934211",
+   "thumbnail_url": "https://i.discogs.com/euUBcUj0v1nqNG-1vYx1ziqqvnXmd4Jwr_brTPk5ss4/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MzQy/MTEtMTY4MzgzMjky/My04NTIyLnBuZw.jpeg"
+  }
+ ],
+ "notes": "\"Prod. by Another Taste\" written on label",
+ "released": "2024-01-00",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Carpet Ride / Touch Down",
+ "tracklist": [
+  {
+   "duration": "3:50",
+   "position": "A",
+   "title": "Carpet Ride",
+   "type_": "track"
+  },
+  {
+   "duration": "3:49",
+   "position": "B",
+   "title": "Touch Down",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/29442130-Jambonne-Carpet-Ride-Touch-Down",
+ "videos": [
+  {
+   "duration": 235,
+   "title": "Jambonne - Carpet Ride",
+   "uri": "https://www.youtube.com/watch?v=FKZhbiR1Ns4"
+  },
+  {
+   "duration": 230,
+   "title": "Jambonne - Touch Down",
+   "uri": "https://www.youtube.com/watch?v=vH6FJVJfScI"
+  }
+ ],
+ "year": 2024
+}

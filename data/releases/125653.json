@@ -1,0 +1,197 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 27043,
+   "join": "",
+   "name": "Musique",
+   "resource_url": "https://api.discogs.com/artists/27043",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ljReUOUyya_vEqF1k-ozKq0FErc63SoBArjuKImP-qo/rs:fit/g:sm/q:90/h:344/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI3MDQz/LTExNTA3Mjk0MTEu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 125653,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/e7xL1xftLOym2n5ErFaJCcM8-J9phnzee1G1YSx8ZZo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTY1/My0xNDE1Mzk5MDcz/LTgwNTUuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/e7xL1xftLOym2n5ErFaJCcM8-J9phnzee1G1YSx8ZZo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTY1/My0xNDE1Mzk5MDcz/LTgwNTUuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/FchgULvbyU3SslZr5CVjRDCoPwZPSzvcQKnww6VQMrY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTY1/My0xNDE1Mzk5MDcz/LTgwNTUuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PRL 12158",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4081,
+   "name": "Prelude Records",
+   "resource_url": "https://api.discogs.com/labels/4081",
+   "thumbnail_url": "https://i.discogs.com/2f9P6ENEFTRZp6Y0kHev8iG0DXjxXIzsFv2izoWKC9A/rs:fit/g:sm/q:90/h:358/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwODEt/MTI4MDAzNjQ2Ni5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Photographed at Sigma Sound Studios, Inc.\r\n℗ 1978 Prelude Records \r\n© 1978 Prelude Records\r\n\r\nThere is another version of this release in the database with a different label layout here: [r2716372]",
+ "released": "1978",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Keep On Jumpin'",
+ "tracklist": [
+  {
+   "duration": "6:56",
+   "extraartists": [
+    {
+     "anv": "K. Morris",
+     "id": 128816,
+     "join": "",
+     "name": "Ken Morris",
+     "resource_url": "https://api.discogs.com/artists/128816",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Adams",
+     "id": 28602,
+     "join": "",
+     "name": "Patrick Adams",
+     "resource_url": "https://api.discogs.com/artists/28602",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Keep On Jumpin'",
+   "type_": "track"
+  },
+  {
+   "duration": "6:17",
+   "extraartists": [
+    {
+     "anv": "C. Wiltshire",
+     "id": 178790,
+     "join": "",
+     "name": "Christine Wiltshire",
+     "resource_url": "https://api.discogs.com/artists/178790",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Adams",
+     "id": 28602,
+     "join": "",
+     "name": "Patrick Adams",
+     "resource_url": "https://api.discogs.com/artists/28602",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Summer Love",
+   "type_": "track"
+  },
+  {
+   "duration": "8:20",
+   "extraartists": [
+    {
+     "anv": "P. Adams",
+     "id": 28602,
+     "join": "",
+     "name": "Patrick Adams",
+     "resource_url": "https://api.discogs.com/artists/28602",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Cooper",
+     "id": 499747,
+     "join": "",
+     "name": "Sandy Cooper",
+     "resource_url": "https://api.discogs.com/artists/499747",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "In The Bush",
+   "type_": "track"
+  },
+  {
+   "duration": "8:00",
+   "extraartists": [
+    {
+     "anv": "C. Wiltshire",
+     "id": 178790,
+     "join": "",
+     "name": "Christine Wiltshire",
+     "resource_url": "https://api.discogs.com/artists/178790",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Adams",
+     "id": 28602,
+     "join": "",
+     "name": "Patrick Adams",
+     "resource_url": "https://api.discogs.com/artists/28602",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Summer Love Theme",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/125653-Musique-Keep-On-Jumpin",
+ "videos": [
+  {
+   "duration": 340,
+   "title": "Musique - Keep On Jumpin'",
+   "uri": "https://www.youtube.com/watch?v=mtX6tnewbgg"
+  },
+  {
+   "duration": 428,
+   "title": "Musique - Keep On Jumpin' (A Francois Kevorkian Extended Remix)",
+   "uri": "https://www.youtube.com/watch?v=eh5Jo6t0614"
+  },
+  {
+   "duration": 479,
+   "title": "Musique - Summer Love Theme",
+   "uri": "https://www.youtube.com/watch?v=tZnrzdgNBFo"
+  },
+  {
+   "duration": 0,
+   "title": "Musique / Keep On Jumpin' / Full Album",
+   "uri": "https://www.youtube.com/watch?v=MRxXRXw6fuk"
+  },
+  {
+   "duration": 470,
+   "title": "Musique - Summer Love",
+   "uri": "https://www.youtube.com/watch?v=j16HrmzKw8U"
+  },
+  {
+   "duration": 486,
+   "title": "Musique - In The Bush",
+   "uri": "https://www.youtube.com/watch?v=lvhok_wzASs"
+  }
+ ],
+ "year": 1978
+}

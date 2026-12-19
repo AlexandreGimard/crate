@@ -1,0 +1,374 @@
+{
+ "artists": [
+  {
+   "anv": "Annabella",
+   "id": 45938,
+   "join": "",
+   "name": "Annabella Lwin",
+   "resource_url": "https://api.discogs.com/artists/45938",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/5voKdA1n8eFq7BBQDU_WUnuejUgD3Xd5k4Nu-Q_nd9w/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1OTM4/LTE0NzYzNzczODgt/ODc4Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 27681351,
+ "images": [
+  {
+   "height": 591,
+   "resource_url": "https://i.discogs.com/FoRnz3xGFJ8RaB8-5yVvZX4AhsFak69Ol3_Y89-sZ4M/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Njgx/MzUxLTE2ODk1MTg1/MDgtMTkxOC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/FoRnz3xGFJ8RaB8-5yVvZX4AhsFak69Ol3_Y89-sZ4M/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Njgx/MzUxLTE2ODk1MTg1/MDgtMTkxOC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/hAKYUGVciAeFKSL6wwY4Y5eD-MgtCETI60x2NRkA10s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Njgx/MzUxLTE2ODk1MTg1/MDgtMTkxOC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PL70890",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 895,
+   "name": "RCA",
+   "resource_url": "https://api.discogs.com/labels/895",
+   "thumbnail_url": "https://i.discogs.com/q-zL2IXAAZL18V9Ova8MTy7NXCoGMloDEKM1yaHpays/rs:fit/g:sm/q:90/h:287/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5NS0x/NzY4MDgxMjYxLTMw/NDIuanBlZw.jpeg"
+  },
+  {
+   "catno": "PL70890-8",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 895,
+   "name": "RCA",
+   "resource_url": "https://api.discogs.com/labels/895",
+   "thumbnail_url": "https://i.discogs.com/q-zL2IXAAZL18V9Ova8MTy7NXCoGMloDEKM1yaHpays/rs:fit/g:sm/q:90/h:287/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5NS0x/NzY4MDgxMjYxLTMw/NDIuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Laminated cover\n\"Imprimé en Allemagne\" : 3/86\n\"Fabriqué en Allemagne\"\n\"Distribué en Europe par RCA/ARIOLA\"\n\nComes with an inner sleeve with lyrics and credits\n[Inner sleeve]\nRef n°: PL70890-8\n\n[Label]\nRim text in English & French\n\nNo timing\n\n[Runouts]\nEngraved data, 020 TimTom is etched",
+ "released": "1986",
+ "styles": [
+  "Synth-pop",
+  "Pop Rock"
+ ],
+ "title": "Fever",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 392350,
+     "join": "",
+     "name": "Mark Berry",
+     "resource_url": "https://api.discogs.com/artists/392350",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "Paul A. Rodriguez",
+     "id": 48685,
+     "join": "",
+     "name": "Raul A. Rodriguez",
+     "resource_url": "https://api.discogs.com/artists/48685",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 23679,
+     "join": "",
+     "name": "John Robie",
+     "resource_url": "https://api.discogs.com/artists/23679",
+     "role": "Producer, Keyboards",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "War Boys",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13783,
+     "join": "",
+     "name": "The System",
+     "resource_url": "https://api.discogs.com/artists/13783",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "High Powered Girl",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Martyn Broad",
+     "id": 1706181,
+     "join": "",
+     "name": "Martin Broad",
+     "resource_url": "https://api.discogs.com/artists/1706181",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 138855,
+     "join": "",
+     "name": "Jim Lea",
+     "resource_url": "https://api.discogs.com/artists/138855",
+     "role": "Producer, Instruments [All]",
+     "tracks": ""
+    },
+    {
+     "anv": "E. Cooley",
+     "id": 600558,
+     "join": "",
+     "name": "Eddie Cooley",
+     "resource_url": "https://api.discogs.com/artists/600558",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Davenport",
+     "id": 389336,
+     "join": "",
+     "name": "John Davenport",
+     "resource_url": "https://api.discogs.com/artists/389336",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Fever",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 58521,
+     "join": "",
+     "name": "Greg Walsh",
+     "resource_url": "https://api.discogs.com/artists/58521",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Marry For Love",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 138856,
+     "join": "",
+     "name": "Julia Downes",
+     "resource_url": "https://api.discogs.com/artists/138856",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Wild In Me",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 418007,
+     "join": "",
+     "name": "Frank Lea",
+     "resource_url": "https://api.discogs.com/artists/418007",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 138855,
+     "join": "",
+     "name": "Jim Lea",
+     "resource_url": "https://api.discogs.com/artists/138855",
+     "role": "Producer, Instruments [All]",
+     "tracks": ""
+    },
+    {
+     "anv": "A. Cooper",
+     "id": 463597,
+     "join": "",
+     "name": "Alice Cooper (2)",
+     "resource_url": "https://api.discogs.com/artists/463597",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Bruce",
+     "id": 449839,
+     "join": "",
+     "name": "Michael Bruce",
+     "resource_url": "https://api.discogs.com/artists/449839",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "School's Out",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 55503,
+     "join": "",
+     "name": "Zeus B. Held",
+     "resource_url": "https://api.discogs.com/artists/55503",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Under The Gun",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Martyn Broad",
+     "id": 1706181,
+     "join": "",
+     "name": "Martin Broad",
+     "resource_url": "https://api.discogs.com/artists/1706181",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 138856,
+     "join": "",
+     "name": "Julia Downes",
+     "resource_url": "https://api.discogs.com/artists/138856",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Desire",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 58521,
+     "join": "",
+     "name": "Greg Walsh",
+     "resource_url": "https://api.discogs.com/artists/58521",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Nightmare",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 58521,
+     "join": "",
+     "name": "Greg Walsh",
+     "resource_url": "https://api.discogs.com/artists/58521",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Magdalen",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/27681351-Annabella-Fever",
+ "videos": [
+  {
+   "duration": 282,
+   "title": "Annabella - War Boys",
+   "uri": "https://www.youtube.com/watch?v=gTB6kM7KGc4"
+  },
+  {
+   "duration": 187,
+   "title": "Bow Wow Wow - Fever (Annabella)",
+   "uri": "https://www.youtube.com/watch?v=w4i2NL0gga0"
+  },
+  {
+   "duration": 182,
+   "title": "Fever",
+   "uri": "https://www.youtube.com/watch?v=IQW1S_SYJZM"
+  },
+  {
+   "duration": 219,
+   "title": "Annabella - School's Out (Alice Cooper Cover)",
+   "uri": "https://www.youtube.com/watch?v=v9wKFcDxdBA"
+  },
+  {
+   "duration": 270,
+   "title": "Annabella - Desire",
+   "uri": "https://www.youtube.com/watch?v=DcfP0wK2v_s"
+  },
+  {
+   "duration": 257,
+   "title": "ANNABELLA - MAGDALEN",
+   "uri": "https://www.youtube.com/watch?v=7tnTylcFbQ0"
+  },
+  {
+   "duration": 306,
+   "title": "Annabella - Nightmare (1986) Cassette Audio",
+   "uri": "https://www.youtube.com/watch?v=yXn7kc_Euxs"
+  },
+  {
+   "duration": 226,
+   "title": "Annabella - High Powered Girl",
+   "uri": "https://www.youtube.com/watch?v=Xejr2FtLwNI"
+  },
+  {
+   "duration": 259,
+   "title": "Annabella - Marry for Love",
+   "uri": "https://www.youtube.com/watch?v=MQfwCIrkUXs"
+  },
+  {
+   "duration": 221,
+   "title": "Annabella - Wild in Me",
+   "uri": "https://www.youtube.com/watch?v=Df8sFsMcyno"
+  }
+ ],
+ "year": 1986
+}

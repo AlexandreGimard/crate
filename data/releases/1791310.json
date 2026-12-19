@@ -1,0 +1,86 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 128720,
+   "join": "",
+   "name": "Vernon Burch",
+   "resource_url": "https://api.discogs.com/artists/128720",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/cYd64kYxfCAYXroIZFqsGndkHJTNqJZSdkkaIFVftuc/rs:fit/g:sm/q:90/h:270/w:360/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyODcy/MC0xMzU1MTY3Njk5/LTc3OTMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single Sided",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1791310,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/sYkZVQ-_uPRbR__XilAbfk-MtPJTdV7HgqtWKQOJO2k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTEz/MTAtMTI3MzYwMTg0/Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/sYkZVQ-_uPRbR__XilAbfk-MtPJTdV7HgqtWKQOJO2k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTEz/MTAtMTI3MzYwMTg0/Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/eVjNJpUVH8rMHt8gGNHmV5qKJUyMg7tRWX-faNJ3p3k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTEz/MTAtMTI3MzYwMTg0/Ni5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CCD 20015 DJ",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12913,
+   "name": "Chocolate City",
+   "resource_url": "https://api.discogs.com/labels/12913",
+   "thumbnail_url": "https://i.discogs.com/6q3nBhxRQ0RI-5Cho2yWjTNE5lmOy4H-k6Ay82Onn0E/rs:fit/g:sm/q:90/h:232/w:374/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyOTEz/LTEzMDU5Mjg1Njku/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Special One-Sided Record.\r\n\r\nPromotional Copy - Not For Sale",
+ "released": "1978",
+ "styles": [
+  "Funk",
+  "Disco"
+ ],
+ "title": "Brighter Days",
+ "tracklist": [
+  {
+   "duration": "5:52",
+   "position": "A",
+   "title": "Brighter Days",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1791310-Vernon-Burch-Brighter-Days",
+ "videos": [
+  {
+   "duration": 354,
+   "title": "Vernon Burch Brighter Days.wmv",
+   "uri": "https://www.youtube.com/watch?v=zotlhacGLps"
+  },
+  {
+   "duration": 233,
+   "title": "Brighter Days (45 edit) ~ Vernon Burch",
+   "uri": "https://www.youtube.com/watch?v=MlIqEmRhiLg"
+  },
+  {
+   "duration": 246,
+   "title": "Vernon Burch  - Love-A-Thon (1978)",
+   "uri": "https://www.youtube.com/watch?v=_WCo0V-v7JQ"
+  }
+ ],
+ "year": 1978
+}

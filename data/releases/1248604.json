@@ -1,0 +1,95 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 31546,
+   "join": "",
+   "name": "Heatwave",
+   "resource_url": "https://api.discogs.com/artists/31546",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/96HIIfBukSngM_wvQo-T3HYXpUAN1PORVd8wmOtVfT4/rs:fit/g:sm/q:90/h:407/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMxNTQ2/LTE1MzMxNzQwMTYt/MTk2Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1248604,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/7uu2RrkI_tklsYJ1z31xWGEExN-njYhyNXoWfuZTEZc/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDg2/MDQtMTI3MzA2ODk0/Mi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/7uu2RrkI_tklsYJ1z31xWGEExN-njYhyNXoWfuZTEZc/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDg2/MDQtMTI3MzA2ODk0/Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/SbWrbErYfbqHSzD6kwFwYxKlu-sO3GuWmfhuT7XxsO4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDg2/MDQtMTI3MzA2ODk0/Mi5qcGVn.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "28-50541",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "This release has the standard Epic blue labels.",
+ "released": "1978",
+ "styles": [
+  "Downtempo",
+  "Soul",
+  "Funk",
+  "Disco"
+ ],
+ "title": "The Groove Line / Always And Forever",
+ "tracklist": [
+  {
+   "duration": "7:28",
+   "position": "A",
+   "title": "The Groove Line",
+   "type_": "track"
+  },
+  {
+   "duration": "6:14",
+   "position": "B",
+   "title": "Always And Forever",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1248604-Heatwave-The-Groove-Line-Always-And-Forever",
+ "videos": [
+  {
+   "duration": 452,
+   "title": "Heatwave - The Groove Line (Epic Records 1978)",
+   "uri": "https://www.youtube.com/watch?v=GuJvyVUPpqI"
+  },
+  {
+   "duration": 376,
+   "title": "Heatwave - Always & Forever",
+   "uri": "https://www.youtube.com/watch?v=7ZEfyBuWU_A"
+  },
+  {
+   "duration": 256,
+   "title": "Heatwave - The Groove Line (Best Version & HQ)",
+   "uri": "https://www.youtube.com/watch?v=JmlAJAOtAls"
+  }
+ ],
+ "year": 1978
+}

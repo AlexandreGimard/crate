@@ -1,0 +1,329 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17641,
+   "join": "",
+   "name": "Wham!",
+   "resource_url": "https://api.discogs.com/artists/17641",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3SSDOQlEaCSdfYr8GQjyZTkyLE2KIwphK-qJEe33Pss/rs:fit/g:sm/q:90/h:469/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NjQx/LTE0MzM5ODQyMjct/Mjk5My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 345059,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/BWp2Kqwxoxhb7-2Dx5LVsbjnixQ1UqgqKLic5pY1WdU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTA1/OS0xMTc0MDAyNTEw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/BWp2Kqwxoxhb7-2Dx5LVsbjnixQ1UqgqKLic5pY1WdU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTA1/OS0xMTc0MDAyNTEw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/E3NM3ru9zZWDEMR30kP2ittSB4RrCdwlykXMUfGBV8Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTA1/OS0xMTc0MDAyNTEw/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPC 86311",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "86311",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Issued with a printed inner sleeve and insert with lyrics and credits. Some copies come with an advertisement 12\" promo flyer for their debut LP [m=102713], with manufacturing code 0108631120 on the botom left corner. Copies can have a hype sticker on front or rear sleeve, either green (advertising \"Careless Whisper\", \"Wake Me Up Before You Go-Go\" and \"Freedom\") or white (also advertising \"Everything She Wants\"). Copies can have an elevated 1,5 cm. outer pressing ring, or can be without.\n\nFirst catalogue number on spine, labels and insert; second on rear sleeve. Text on the rear sleeve is printed upside down, except for the identifiers.\n\nRunouts are stamped.\n\n- On rear sleeve - \n℗ 1984 CBS Records / © 1984 CBS Records / /EPIC® & [EPIC logo] are trademarks of CBS Inc./Made in Holland in Holland. Distribution CBS Records / CBS Disques S.A.\n\n- On labels -\n℗ 1984 CBS Records\nMade in Holland\n\n- On insert - \nAll track published by Morrison Leahy Music Ltd. except If You Were There published by Carlin Music Corporation.\nOriginal sound recordings made by CBS Records.\n\nMake It Big was recorded in the sunny south of France,\nmixed at Marcadet Studios in Paris, and Good Earth Studios London during July, August and September of 1984.\n\nOur special thanks go as ever to both of our families and all of our friends,\nespecially to [url=https://www.discogs.com/artist/63077-Pepsi-Shirlie]Shirlie, Pepsi[/url], Pat and Cheryl, David, [a303104] and also to Dave and John, and Michael Mole.\n\nWe'd also like to thank Simon and Jazz and everybody else at Nomis Management\nespecially Siobhan without whom we would be lost.\n\nThank you to Dick and Bryan for al their help in the past year and lastly our thanks to Chris and Paul\nfor being wonderful to work with and to everyone who played on the album and made MAKE IT BIG such a pleasure to do.",
+ "released": "1984",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Make It Big",
+ "tracklist": [
+  {
+   "duration": "3:49",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Wake Me Up Before You Go-Go",
+   "type_": "track"
+  },
+  {
+   "duration": "5:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Everything She Wants",
+   "type_": "track"
+  },
+  {
+   "duration": "4:42",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Heartbeat",
+   "type_": "track"
+  },
+  {
+   "duration": "4:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Like A Baby",
+   "type_": "track"
+  },
+  {
+   "duration": "5:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Freedom",
+   "type_": "track"
+  },
+  {
+   "duration": "3:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 47512,
+     "join": "",
+     "name": "The Isley Brothers",
+     "resource_url": "https://api.discogs.com/artists/47512",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "If You Were There",
+   "type_": "track"
+  },
+  {
+   "duration": "5:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Credit Card Baby",
+   "type_": "track"
+  },
+  {
+   "duration": "6:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 69318,
+     "join": "",
+     "name": "Andy Richards",
+     "resource_url": "https://api.discogs.com/artists/69318",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 297217,
+     "join": "",
+     "name": "Steve Gregory",
+     "resource_url": "https://api.discogs.com/artists/297217",
+     "role": "Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 479358,
+     "join": "",
+     "name": "Andrew Ridgeley",
+     "resource_url": "https://api.discogs.com/artists/479358",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Careless Whisper",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/345059-Wham-Make-It-Big",
+ "videos": [
+  {
+   "duration": 234,
+   "title": "Wham! - Wake Me Up Before You Go-Go (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=pIgZ7gMze7A"
+  },
+  {
+   "duration": 285,
+   "title": "Wham! - Heartbeat (Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=FnyNwXepzSc"
+  },
+  {
+   "duration": 231,
+   "title": "Wake Me Up Before You Go Go | Wham! | Make It Big | 1984 Columbia LP",
+   "uri": "https://www.youtube.com/watch?v=hEIiwFPHqEg"
+  },
+  {
+   "duration": 398,
+   "title": "Wham! - Everything She Wants (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=Yf_Lwe6p-Cg"
+  },
+  {
+   "duration": 254,
+   "title": "Wham! - Like A Baby (Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=aAStPIRNDGo"
+  },
+  {
+   "duration": 303,
+   "title": "Everything She Wants | Wham! | Make It Big | 1984 Columbia LP",
+   "uri": "https://www.youtube.com/watch?v=ZrJe4_7PmME"
+  },
+  {
+   "duration": 397,
+   "title": "Wham! - Everything She Wants",
+   "uri": "https://www.youtube.com/watch?v=C8xt5BGegj8"
+  },
+  {
+   "duration": 395,
+   "title": "Wham! - Freedom (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=BFwOs-jy53A"
+  },
+  {
+   "duration": 218,
+   "title": "Wham! - If You Were There (Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=yzgwJ5fs9V8"
+  },
+  {
+   "duration": 286,
+   "title": "Wham! - Heartbeat (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=Bub_h4LkTJk"
+  },
+  {
+   "duration": 309,
+   "title": "Wham! - Credit Card Baby (Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=mPbHUPaGzbk"
+  },
+  {
+   "duration": 257,
+   "title": "Wham! - Like a Baby (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=us26y64h4Rk"
+  },
+  {
+   "duration": 301,
+   "title": "George Michael - Careless Whisper (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=izGwDsrQ1eQ"
+  },
+  {
+   "duration": 221,
+   "title": "Wham! - If You Were There (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=nMRoM3xCV28"
+  },
+  {
+   "duration": 312,
+   "title": "Wham! - Credit Card Baby (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=jYrXilpovVc"
+  }
+ ],
+ "year": 1984
+}

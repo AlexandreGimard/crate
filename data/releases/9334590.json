@@ -1,0 +1,106 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3482,
+   "join": "",
+   "name": "Danny Krivit",
+   "resource_url": "https://api.discogs.com/artists/3482",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/A3Y9RxqAzkLfTr7_JBeeEJIZgwNaFAZUPoImu8usAyM/rs:fit/g:sm/q:90/h:600/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0ODIt/MTU0MzQzNDQ3NS03/MjUwLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 9334590,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/yBupnLQ08LwAPtvEQm-jQvfiPpKMsGf6aP0GzPrFe3I/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzQ1/OTAtMTQ3ODg3NzI5/OC01NzU3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/yBupnLQ08LwAPtvEQm-jQvfiPpKMsGf6aP0GzPrFe3I/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzQ1/OTAtMTQ3ODg3NzI5/OC01NzU3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/PlRpFpi4SgnNje3aacwYktVRgs431Liky0XOqSP1XP8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzQ1/OTAtMTQ3ODg3NzI5/OC01NzU3LmpwZWc.jpeg",
+   "width": 596
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TKD-13065",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6310,
+   "name": "T.K. Disco",
+   "resource_url": "https://api.discogs.com/labels/6310",
+   "thumbnail_url": "https://i.discogs.com/IK5c1eE_HJ3tthgeF2o7ekwZDjI5DWN5FV4bgT253og/rs:fit/g:sm/q:90/h:121/w:368/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYzMTAt/MTM2OTc0MTgzMi01/OTIxLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2016-11-11",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Special Disco Edits Vol. 2",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 64664,
+     "join": "",
+     "name": "KC & The Sunshine Band",
+     "resource_url": "https://api.discogs.com/artists/64664",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A",
+   "title": "Let It Go (Danny Krivit Edit)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 177651,
+     "join": "",
+     "name": "Gwen McCrae",
+     "resource_url": "https://api.discogs.com/artists/177651",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B",
+   "title": "Move Me Baby (Danny Krivit Edit)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9334590-Danny-Krivit-Special-Disco-Edits-Vol-2",
+ "videos": [
+  {
+   "duration": 439,
+   "title": "Danny Krivit - Let it Go (KC & The Sunshine Band)",
+   "uri": "https://www.youtube.com/watch?v=OukoBtx2bAA"
+  },
+  {
+   "duration": 93,
+   "title": "Gwen McCrae - Move Me Baby (Danny Krivit Edit) -SNIPPET-",
+   "uri": "https://www.youtube.com/watch?v=zIvf_Qc11ag"
+  }
+ ],
+ "year": 2016
+}

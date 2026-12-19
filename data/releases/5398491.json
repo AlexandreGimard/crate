@@ -1,0 +1,128 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2062,
+   "join": "Featuring",
+   "name": "Vincent Floyd",
+   "resource_url": "https://api.discogs.com/artists/2062",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/B3YsJZ7vmt-ct4XDPbuEr7AJcdaTxI6uLa1KIazOnVA/rs:fit/g:sm/q:90/h:330/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwNjIt/MTQxNzc4MDUyOS02/MzM3LmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 92285,
+   "join": "",
+   "name": "Chan",
+   "resource_url": "https://api.discogs.com/artists/92285",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Reissue",
+    "45 RPM",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 5398491,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/JjDRqWvLaZOpR_cOHt07wkpse6nRpafqTol9hU7nNiA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTg0/OTEtMTM5Njg3MDI1/NC03MzkzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/JjDRqWvLaZOpR_cOHt07wkpse6nRpafqTol9hU7nNiA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTg0/OTEtMTM5Njg3MDI1/NC03MzkzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/bklLJjc7BtvpjvMgLbJbCyFsFPx_JGgtAkHo13EYVRM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTg0/OTEtMTM5Njg3MDI1/NC03MzkzLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RH RSS 10",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1643995,
+   "name": "Rush Hour (4)",
+   "resource_url": "https://api.discogs.com/labels/1643995",
+   "thumbnail_url": "https://i.discogs.com/joTM7Wrv_zjY1AMpauYT392vsX6IDc4ezGLd37SlRMI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2NDM5/OTUtMTU3MTI0OTk3/OC0xNjg2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Side A plays at 45 RPM\r\nSide B plays at 33 1/3 RPM",
+ "released": "2014-02-12",
+ "styles": [
+  "Acid House",
+  "Deep House"
+ ],
+ "title": "Your Eyes",
+ "tracklist": [
+  {
+   "duration": "6:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 92285,
+     "join": "",
+     "name": "Chan",
+     "resource_url": "https://api.discogs.com/artists/92285",
+     "role": "Vocals [Featuring]",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Your Eyes (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:50",
+   "position": "B1",
+   "title": "Your Eyes (Instrumental)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:08",
+   "position": "B2",
+   "title": "I'm So Deep",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5398491-Vincent-Floyd-Featuring-Chan-Your-Eyes",
+ "videos": [
+  {
+   "duration": 372,
+   "title": "Vincent Floyd Feat Chan - Your Eyes",
+   "uri": "https://www.youtube.com/watch?v=geXukqfx-54"
+  },
+  {
+   "duration": 294,
+   "title": "Vincent Floyd. Feat. Chan - Your Eyes  (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=XLqkYvekes0"
+  },
+  {
+   "duration": 342,
+   "title": "Vincent Floyd - Technology",
+   "uri": "https://www.youtube.com/watch?v=0Ijxb9ZEJ_0"
+  },
+  {
+   "duration": 269,
+   "title": "Vincent Floyd Featuring Chan ‎– Carnival",
+   "uri": "https://www.youtube.com/watch?v=HeQYBCwwGuM"
+  },
+  {
+   "duration": 431,
+   "title": "Vincent Floyd. Feat. Chan - I'm So Deep",
+   "uri": "https://www.youtube.com/watch?v=lad9vvqOKnA"
+  }
+ ],
+ "year": 2014
+}

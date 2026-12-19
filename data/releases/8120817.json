@@ -1,0 +1,117 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 79095,
+   "join": "/",
+   "name": "Bruni Pagan",
+   "resource_url": "https://api.discogs.com/artists/79095",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/2bqQVOteZzMUDUUYEhs-TTzm1tNEZnHP7exw7a_JSkk/rs:fit/g:sm/q:90/h:569/w:271/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc5MDk1/LTEzNDMyMzY5NDEt/Mjk2MC5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 147751,
+   "join": "",
+   "name": "Asha Puthli",
+   "resource_url": "https://api.discogs.com/artists/147751",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ahLVuLCJj7m3MV-KxUiF5q34RAaxOg69v0-FYWsCA1s/rs:fit/g:sm/q:90/h:368/w:258/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0Nzc1/MS0xMzcxNTE3NDc3/LTg5MjQucG5n.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Promo",
+    "Unofficial Release"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 8120817,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/NSkmzpPsgylbJK4V1AfUByotVIgBaIWairnSFiAnflc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMjA4/MTctMTYyODg1NDcz/OS01NzcyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/NSkmzpPsgylbJK4V1AfUByotVIgBaIWairnSFiAnflc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMjA4/MTctMTYyODg1NDcz/OS01NzcyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/XqjA35zkuWQLL5I6sz1AdFdVmu9In400UoBnkFPccwc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMjA4/MTctMTYyODg1NDcz/OS01NzcyLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DD38",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 95590,
+   "name": "Disco Deviance",
+   "resource_url": "https://api.discogs.com/labels/95590",
+   "thumbnail_url": "https://i.discogs.com/2mH9K6rERqyHYI0_dr9vUDXzTa1Uk38MMobHABrN87Y/rs:fit/g:sm/q:90/h:303/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk1NTkw/LTEyOTg2MTcyNjAu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "For DJ Use & Promo Only\n\n\"World Of Make Believe\" is an edit of [m186676].\n\"Sequence Of Movement\" is an edit of [m262471].\n\nOriginal artists not listed on labels.",
+ "released": "2016-02-00",
+ "styles": [
+  "Disco"
+ ],
+ "title": "World Of Make Believe / Sequence Of Movement",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 79095,
+     "join": "",
+     "name": "Bruni Pagan",
+     "resource_url": "https://api.discogs.com/artists/79095",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A",
+   "title": "World Of Make Believe (Frank Booker Edit)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 147751,
+     "join": "",
+     "name": "Asha Puthli",
+     "resource_url": "https://api.discogs.com/artists/147751",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B",
+   "title": "Sequence Of Movement (Frank Booker Edit)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8120817-Bruni-Pagan-Asha-Puthli-World-Of-Make-Believe-Sequence-Of-Movement",
+ "videos": [
+  {
+   "duration": 410,
+   "title": "Frank Booker - Sequence Of Movement (Edits)",
+   "uri": "https://www.youtube.com/watch?v=9vsY2Q8Qghk"
+  },
+  {
+   "duration": 338,
+   "title": "Frank Booker - World Of Make Believe (Edits)",
+   "uri": "https://www.youtube.com/watch?v=KMnyGmrIaMo"
+  }
+ ],
+ "year": 2016
+}

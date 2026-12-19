@@ -1,0 +1,1172 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 13735,
+   "join": "",
+   "name": "Stevie Nicks",
+   "resource_url": "https://api.discogs.com/artists/13735",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/G_EFCaEXgu4208Gi-LZdqVaUfPOKNN9mfsbvl14TN1w/rs:fit/g:sm/q:90/h:600/w:473/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNzM1/LTE0MjcxNTc2Mjgt/NDkxNy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 10735691,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/-n84L4Iz9Oo6U9jV02gptR81SPVghw9csEC-VJl15SU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzM1/NjkxLTE1Njk3NzQz/ODUtOTMyMy5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/-n84L4Iz9Oo6U9jV02gptR81SPVghw9csEC-VJl15SU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzM1/NjkxLTE1Njk3NzQz/ODUtOTMyMy5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/o5wf-0ngx8ADaZOqQVDOHhjV9X1CLo0_j_vVLj_EEu0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzM1/NjkxLTE1Njk3NzQz/ODUtOTMyMy5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "25-0071-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 40396,
+   "name": "WEA",
+   "resource_url": "https://api.discogs.com/labels/40396",
+   "thumbnail_url": "https://i.discogs.com/OlLwGisPXDEwA1k8-419CIjQres0mcFeQEIN2MlsKi8/rs:fit/g:sm/q:90/h:235/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwMzk2/LTE1ODgyNjc2MTMt/OTY0Mi5qcGVn.jpeg"
+  },
+  {
+   "catno": "25-0071-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 40865,
+   "name": "Modern Records",
+   "resource_url": "https://api.discogs.com/labels/40865",
+   "thumbnail_url": "https://i.discogs.com/trZgycuTmi5LFpxE7isQvbEU6kb1Lq_S6wjggAj3Rbk/rs:fit/g:sm/q:90/h:116/w:266/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwODY1/LTEyNzcwNzU3MjAu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Don't blame it on me... \nAnd... \n\"Just like the white winged dove\" \nThis music is dedicated to Robin - for her brave, wild heart \nAnd to the gypsies - that remain \n\nRecorded at A&R Recording, N.Y.; Goodnight, Dallas; Record Plant, L.A.; Record Plant, N.Y. & Studio 55, L.A. \nMixed at Rumbo Recorders except \nA4 & B5 - The Hit Factory, N.Y. \nMastered at Precision Lacquer. \n\nManufactured in Germany by Record Service GmbH, Alsdorf ∙ Pressé en Allemagne par Record Service GmbH, Alsdorf\nBelgique/Belgie: Distributed by WEA Records S.A./N.V.\nDeutschland: Vertrieb durch WEA Records GmbH\nEngland: Distributed by WEA Records Ltd.\nEspaña: Edita WEA Records S.A.\nFrance: Distribué par WEA/Filipacchi Music, Paris\nIreland: Distributed by WEA Rercords Ltd.\nItalia: Distributed by WEA Italiana S.P.A.\nNederland: Distributed by WEA Records B.V.\nÖsterreich: Vertrieb durch WEA Music Ges.m.b.H.\nSverige: Distributed by WEA Metronome Records AB\n\nThis 3rd Variant has slightly different matrix runouts to those previously submitted whereas all other details remain the same.\nSide 1 Stamped R / S Alsdorf 250071-1 A5 X  50  (with etched 50) and lacquer makers mark etched 'D' followed by 'three wavy horizontal lines'.\nSide 2 Stamped R / S Alsdorf 250021-1 B (scratched through), followed by 250071-1 B  60 (with etched 60) and lacquer makers mark etched either ornate 'H' or 'Je'\n \n\n℗ 1983 Modern Records, Inc. © 1983 Modern Records, Inc.\nAll Rights Reserved, Unauthorized duplicatioin is a violation of applicable laws. ",
+ "released": null,
+ "styles": [
+  "Classic Rock"
+ ],
+ "title": "The Wild Heart",
+ "tracklist": [
+  {
+   "duration": "6:08",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 335934,
+     "join": "",
+     "name": "Roger Tausz",
+     "resource_url": "https://api.discogs.com/artists/335934",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 190890,
+     "join": "",
+     "name": "Brad Smith",
+     "resource_url": "https://api.discogs.com/artists/190890",
+     "role": "Drums, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 636682,
+     "join": "",
+     "name": "Tom \"Gordo\" Gondolf",
+     "resource_url": "https://api.discogs.com/artists/636682",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 580254,
+     "join": "",
+     "name": "David Monday",
+     "resource_url": "https://api.discogs.com/artists/580254",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253490,
+     "join": "",
+     "name": "Dean Parks",
+     "resource_url": "https://api.discogs.com/artists/253490",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 273556,
+     "join": "",
+     "name": "Greg Edward",
+     "resource_url": "https://api.discogs.com/artists/273556",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 766792,
+     "join": "",
+     "name": "Lori Perry (2)",
+     "resource_url": "https://api.discogs.com/artists/766792",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255464,
+     "join": "",
+     "name": "Shelly Yakus",
+     "resource_url": "https://api.discogs.com/artists/255464",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 304145,
+     "join": "",
+     "name": "Gordon Perry",
+     "resource_url": "https://api.discogs.com/artists/304145",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 307750,
+     "join": "",
+     "name": "Sandy Stewart",
+     "resource_url": "https://api.discogs.com/artists/307750",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Nicks",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Wild Heart",
+   "type_": "track"
+  },
+  {
+   "duration": "4:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 480788,
+     "join": "",
+     "name": "Carolyn Brooks",
+     "resource_url": "https://api.discogs.com/artists/480788",
+     "role": "Backing Vocals [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 260499,
+     "join": "",
+     "name": "Bob Glaub",
+     "resource_url": "https://api.discogs.com/artists/260499",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 274132,
+     "join": "",
+     "name": "Russ Kunkel",
+     "resource_url": "https://api.discogs.com/artists/274132",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258154,
+     "join": "",
+     "name": "Waddy Wachtel",
+     "resource_url": "https://api.discogs.com/artists/258154",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259384,
+     "join": "",
+     "name": "Bobbye Hall",
+     "resource_url": "https://api.discogs.com/artists/259384",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 254878,
+     "join": "",
+     "name": "Roy Bittan",
+     "resource_url": "https://api.discogs.com/artists/254878",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Stewart",
+     "id": 307750,
+     "join": "",
+     "name": "Sandy Stewart",
+     "resource_url": "https://api.discogs.com/artists/307750",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Nicks",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "If Anyone Falls",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 190890,
+     "join": "",
+     "name": "Brad Smith",
+     "resource_url": "https://api.discogs.com/artists/190890",
+     "role": "Drums, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 636682,
+     "join": "",
+     "name": "Tom \"Gordo\" Gondolf",
+     "resource_url": "https://api.discogs.com/artists/636682",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 580254,
+     "join": "",
+     "name": "David Monday",
+     "resource_url": "https://api.discogs.com/artists/580254",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258154,
+     "join": "",
+     "name": "Waddy Wachtel",
+     "resource_url": "https://api.discogs.com/artists/258154",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 307750,
+     "join": "",
+     "name": "Sandy Stewart",
+     "resource_url": "https://api.discogs.com/artists/307750",
+     "role": "Keyboards, Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 273556,
+     "join": "",
+     "name": "Greg Edward",
+     "resource_url": "https://api.discogs.com/artists/273556",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 766792,
+     "join": "",
+     "name": "Lori Perry (2)",
+     "resource_url": "https://api.discogs.com/artists/766792",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255464,
+     "join": "",
+     "name": "Shelly Yakus",
+     "resource_url": "https://api.discogs.com/artists/255464",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 304145,
+     "join": "",
+     "name": "Gordon Perry",
+     "resource_url": "https://api.discogs.com/artists/304145",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Nicks",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Gate And Garden",
+   "type_": "track"
+  },
+  {
+   "duration": "3:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 260499,
+     "join": "",
+     "name": "Bob Glaub",
+     "resource_url": "https://api.discogs.com/artists/260499",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 274132,
+     "join": "",
+     "name": "Russ Kunkel",
+     "resource_url": "https://api.discogs.com/artists/274132",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258154,
+     "join": "",
+     "name": "Waddy Wachtel",
+     "resource_url": "https://api.discogs.com/artists/258154",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259384,
+     "join": "",
+     "name": "Bobbye Hall",
+     "resource_url": "https://api.discogs.com/artists/259384",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 254878,
+     "join": "",
+     "name": "Roy Bittan",
+     "resource_url": "https://api.discogs.com/artists/254878",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Nicks",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Enchanted",
+   "type_": "track"
+  },
+  {
+   "duration": "4:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 307750,
+     "join": "",
+     "name": "Sandy Stewart",
+     "resource_url": "https://api.discogs.com/artists/307750",
+     "role": "Backing Vocals [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 427323,
+     "join": "",
+     "name": "Kenny Edwards",
+     "resource_url": "https://api.discogs.com/artists/427323",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 480787,
+     "join": "",
+     "name": "Marvin Caruso",
+     "resource_url": "https://api.discogs.com/artists/480787",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 782797,
+     "join": "",
+     "name": "Chet McCracken",
+     "resource_url": "https://api.discogs.com/artists/782797",
+     "role": "Drums [Overdub]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258154,
+     "join": "",
+     "name": "Waddy Wachtel",
+     "resource_url": "https://api.discogs.com/artists/258154",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 79751,
+     "join": "",
+     "name": "David Foster",
+     "resource_url": "https://api.discogs.com/artists/79751",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 480791,
+     "join": "",
+     "name": "David Bluefield",
+     "resource_url": "https://api.discogs.com/artists/480791",
+     "role": "Programmed By [Obx-a], Drum Programming [Dmx Drum Machine]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 307750,
+     "join": "",
+     "name": "Sandy Stewart",
+     "resource_url": "https://api.discogs.com/artists/307750",
+     "role": "Synthesizer, Vocals, Piano [Solo]",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Stewart",
+     "id": 307750,
+     "join": "",
+     "name": "Sandy Stewart",
+     "resource_url": "https://api.discogs.com/artists/307750",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Nicks",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Nightbird",
+   "type_": "track"
+  },
+  {
+   "duration": "4:47",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 480787,
+     "join": "",
+     "name": "Marvin Caruso",
+     "resource_url": "https://api.discogs.com/artists/480787",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 274132,
+     "join": "",
+     "name": "Russ Kunkel",
+     "resource_url": "https://api.discogs.com/artists/274132",
+     "role": "Drums [Drum Overdubs]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 457690,
+     "join": "",
+     "name": "David Williams (4)",
+     "resource_url": "https://api.discogs.com/artists/457690",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 272796,
+     "join": "",
+     "name": "Steve Lukather",
+     "resource_url": "https://api.discogs.com/artists/272796",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258154,
+     "join": "",
+     "name": "Waddy Wachtel",
+     "resource_url": "https://api.discogs.com/artists/258154",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259384,
+     "join": "",
+     "name": "Bobbye Hall",
+     "resource_url": "https://api.discogs.com/artists/259384",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 337085,
+     "join": "",
+     "name": "Ian Wallace",
+     "resource_url": "https://api.discogs.com/artists/337085",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 480791,
+     "join": "",
+     "name": "David Bluefield",
+     "resource_url": "https://api.discogs.com/artists/480791",
+     "role": "Programmed By [Obx-a], Drum Programming [Dmx Drum Machine]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 307750,
+     "join": "",
+     "name": "Sandy Stewart",
+     "resource_url": "https://api.discogs.com/artists/307750",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Nicks",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Stand Back",
+   "type_": "track"
+  },
+  {
+   "duration": "3:21",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 260570,
+     "join": "",
+     "name": "Howie Epstein",
+     "resource_url": "https://api.discogs.com/artists/260570",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292784,
+     "join": "",
+     "name": "Stan Lynch",
+     "resource_url": "https://api.discogs.com/artists/292784",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 269534,
+     "join": "",
+     "name": "Tom Petty And The Heartbreakers",
+     "resource_url": "https://api.discogs.com/artists/269534",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 173104,
+     "join": "",
+     "name": "Mike Campbell",
+     "resource_url": "https://api.discogs.com/artists/173104",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 260575,
+     "join": "",
+     "name": "Tom Petty",
+     "resource_url": "https://api.discogs.com/artists/260575",
+     "role": "Guitar, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 260575,
+     "join": "",
+     "name": "Tom Petty",
+     "resource_url": "https://api.discogs.com/artists/260575",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Petty",
+     "id": 260575,
+     "join": "",
+     "name": "Tom Petty",
+     "resource_url": "https://api.discogs.com/artists/260575",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "I Will Run To You",
+   "type_": "track"
+  },
+  {
+   "duration": "4:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 260499,
+     "join": "",
+     "name": "Bob Glaub",
+     "resource_url": "https://api.discogs.com/artists/260499",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 274132,
+     "join": "",
+     "name": "Russ Kunkel",
+     "resource_url": "https://api.discogs.com/artists/274132",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 311300,
+     "join": "",
+     "name": "Don Felder",
+     "resource_url": "https://api.discogs.com/artists/311300",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259384,
+     "join": "",
+     "name": "Bobbye Hall",
+     "resource_url": "https://api.discogs.com/artists/259384",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 254878,
+     "join": "",
+     "name": "Roy Bittan",
+     "resource_url": "https://api.discogs.com/artists/254878",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 336057,
+     "join": "",
+     "name": "Phil Kenzie",
+     "resource_url": "https://api.discogs.com/artists/336057",
+     "role": "Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 307750,
+     "join": "",
+     "name": "Sandy Stewart",
+     "resource_url": "https://api.discogs.com/artists/307750",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Stewart",
+     "id": 307750,
+     "join": "",
+     "name": "Sandy Stewart",
+     "resource_url": "https://api.discogs.com/artists/307750",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Nicks",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Nothing Ever Changes",
+   "type_": "track"
+  },
+  {
+   "duration": "4:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 427323,
+     "join": "",
+     "name": "Kenny Edwards",
+     "resource_url": "https://api.discogs.com/artists/427323",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 273841,
+     "join": "",
+     "name": "Mick Fleetwood",
+     "resource_url": "https://api.discogs.com/artists/273841",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258154,
+     "join": "",
+     "name": "Waddy Wachtel",
+     "resource_url": "https://api.discogs.com/artists/258154",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 254878,
+     "join": "",
+     "name": "Roy Bittan",
+     "resource_url": "https://api.discogs.com/artists/254878",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 307750,
+     "join": "",
+     "name": "Sandy Stewart",
+     "resource_url": "https://api.discogs.com/artists/307750",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Nicks",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Sable On Blond",
+   "type_": "track"
+  },
+  {
+   "duration": "6:02",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 480790,
+     "join": "",
+     "name": "Kenneth Whitfield",
+     "resource_url": "https://api.discogs.com/artists/480790",
+     "role": "Arranged By [Strings]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 289733,
+     "join": "",
+     "name": "Paul Buckmaster",
+     "resource_url": "https://api.discogs.com/artists/289733",
+     "role": "Arranged By [Strings]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 480788,
+     "join": "",
+     "name": "Carolyn Brooks",
+     "resource_url": "https://api.discogs.com/artists/480788",
+     "role": "Backing Vocals [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "Frederick Zlotkin",
+     "id": 328533,
+     "join": "",
+     "name": "Fred Zlotkin",
+     "resource_url": "https://api.discogs.com/artists/328533",
+     "role": "Cello",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292826,
+     "join": "",
+     "name": "Jesse Levy",
+     "resource_url": "https://api.discogs.com/artists/292826",
+     "role": "Cello",
+     "tracks": ""
+    },
+    {
+     "anv": "Jon Abramowitz*",
+     "id": 292827,
+     "join": "",
+     "name": "Jonathan Abramowitz",
+     "resource_url": "https://api.discogs.com/artists/292827",
+     "role": "Cello",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 274990,
+     "join": "",
+     "name": "Seymour Barab",
+     "resource_url": "https://api.discogs.com/artists/274990",
+     "role": "Cello",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 289733,
+     "join": "",
+     "name": "Paul Buckmaster",
+     "resource_url": "https://api.discogs.com/artists/289733",
+     "role": "Conductor",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 380673,
+     "join": "",
+     "name": "Gene Bianco",
+     "resource_url": "https://api.discogs.com/artists/380673",
+     "role": "Harp",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 361091,
+     "join": "",
+     "name": "Harry Zaratzian",
+     "resource_url": "https://api.discogs.com/artists/361091",
+     "role": "Viola",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 403236,
+     "join": "",
+     "name": "Jesse Levine",
+     "resource_url": "https://api.discogs.com/artists/403236",
+     "role": "Viola",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 272746,
+     "join": "",
+     "name": "Julien Barber",
+     "resource_url": "https://api.discogs.com/artists/272746",
+     "role": "Viola",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 345037,
+     "join": "",
+     "name": "Theodore Israel",
+     "resource_url": "https://api.discogs.com/artists/345037",
+     "role": "Viola",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 200773,
+     "join": "",
+     "name": "Harry Cykman",
+     "resource_url": "https://api.discogs.com/artists/200773",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 277679,
+     "join": "",
+     "name": "Harry Glickman",
+     "resource_url": "https://api.discogs.com/artists/277679",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 372039,
+     "join": "",
+     "name": "Herbert Sorkin",
+     "resource_url": "https://api.discogs.com/artists/372039",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 474299,
+     "join": "",
+     "name": "John Pintavalle",
+     "resource_url": "https://api.discogs.com/artists/474299",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 200777,
+     "join": "",
+     "name": "Lewis Eley",
+     "resource_url": "https://api.discogs.com/artists/200777",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292810,
+     "join": "",
+     "name": "Marvin Morgenstern",
+     "resource_url": "https://api.discogs.com/artists/292810",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 200782,
+     "join": "",
+     "name": "Matthew Raimondi",
+     "resource_url": "https://api.discogs.com/artists/200782",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 200770,
+     "join": "",
+     "name": "Max Ellen",
+     "resource_url": "https://api.discogs.com/artists/200770",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 270858,
+     "join": "",
+     "name": "Paul Gershman",
+     "resource_url": "https://api.discogs.com/artists/270858",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 296478,
+     "join": "",
+     "name": "Paul Winter",
+     "resource_url": "https://api.discogs.com/artists/296478",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 354638,
+     "join": "",
+     "name": "Peter Dimitriades",
+     "resource_url": "https://api.discogs.com/artists/354638",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 956881,
+     "join": "",
+     "name": "Raymond Kunicki",
+     "resource_url": "https://api.discogs.com/artists/956881",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "Regis Eandiorio",
+     "id": 292820,
+     "join": "",
+     "name": "Regis Iandiorio",
+     "resource_url": "https://api.discogs.com/artists/292820",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 563322,
+     "join": "",
+     "name": "Ruth Waterman",
+     "resource_url": "https://api.discogs.com/artists/563322",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Nicks",
+     "id": 13735,
+     "join": "",
+     "name": "Stevie Nicks",
+     "resource_url": "https://api.discogs.com/artists/13735",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Beauty And The Beast",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/10735691-Stevie-Nicks-The-Wild-Heart",
+ "videos": [
+  {
+   "duration": 260,
+   "title": "Stevie Nicks - Stand Back (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=gwS9BIqbffU"
+  },
+  {
+   "duration": 370,
+   "title": "Wild Heart (2016 Remaster) (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=sVz1e6gzH3Q"
+  },
+  {
+   "duration": 250,
+   "title": "If Anyone Falls (2016 Remaster) (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=Dz8ylO5nSpI"
+  },
+  {
+   "duration": 247,
+   "title": "Gate and Garden (2016 Remaster) (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=1LpFXsais8g"
+  },
+  {
+   "duration": 292,
+   "title": "Stand Back (2016 Remaster) (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=q3jrhQvoCSc"
+  },
+  {
+   "duration": 202,
+   "title": "I Will Run to You (2016 Remaster) (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=amOdiSljZa0"
+  },
+  {
+   "duration": 256,
+   "title": "Sable on Blond (2016 Remaster) (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=_3WQmvI-9Ok"
+  },
+  {
+   "duration": 365,
+   "title": "Beauty and the Beast (2016 Remaster) (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=cyuyW6YaZZY"
+  }
+ ],
+ "year": 0
+}

@@ -1,0 +1,272 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 70828,
+   "join": "",
+   "name": "King Crimson",
+   "resource_url": "https://api.discogs.com/artists/70828",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/v3MaD3V7IrdpdHpqUU2bqQV_y8Ow9sPOPzxfCGmhOBI/rs:fit/g:sm/q:90/h:600/w:438/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcwODI4/LTE0NTE2MTA2Mjct/NzI2OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1168806,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/YSZmPAVJMhORKXyrUSGfiuWqXDfBrkCLqP6pkdPsr98/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjg4/MDYtMTQyMjMyMjcy/Ni00MjA0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/YSZmPAVJMhORKXyrUSGfiuWqXDfBrkCLqP6pkdPsr98/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjg4/MDYtMTQyMjMyMjcy/Ni00MjA0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/pvNqLCWBvHEoeogyH-SnHWINhEwJdNpZaxhN9R9que0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjg4/MDYtMTQyMjMyMjcy/Ni00MjA0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "9101 628",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8377,
+   "name": "Island Records",
+   "resource_url": "https://api.discogs.com/labels/8377",
+   "thumbnail_url": "https://i.discogs.com/Fxrre24n1gnsNRrmjrwjMC79o2Sp-rGzcuYQ-yqUyUU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzNzct/MTYzNjU4Mjc0NC04/MDg5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Studio: Wessex Sound, London.\nProduced for E.G. Records\nAll songs published by E.G. Music Ltd ©\n\nImprimé en France\n\n℗ 1970\nMade in France\n\nPink rimed Island labels with SACEM logo.\nPlain white paper inner sleeve.\n\n",
+ "released": "1974",
+ "styles": [
+  "Prog Rock"
+ ],
+ "title": "In The Wake Of Poseidon",
+ "tracklist": [
+  {
+   "duration": "0:37",
+   "extraartists": [
+    {
+     "anv": "Sinfield",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Peace - The Beginning",
+   "type_": "track"
+  },
+  {
+   "duration": "8:12",
+   "extraartists": [
+    {
+     "anv": "Sinfield",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Pictures Of A City (Including 42nd At Treadmill)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:32",
+   "extraartists": [
+    {
+     "anv": "Sinfield",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Cadence And Cascade",
+   "type_": "track"
+  },
+  {
+   "duration": "8:26",
+   "extraartists": [
+    {
+     "anv": "Sinfield",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "In The Wake Of Poseidon (Including Libra's Theme)",
+   "type_": "track"
+  },
+  {
+   "duration": "1:14",
+   "position": "B1",
+   "title": "Peace - A Theme",
+   "type_": "track"
+  },
+  {
+   "duration": "4:52",
+   "extraartists": [
+    {
+     "anv": "McDonald",
+     "id": 259119,
+     "join": "",
+     "name": "Ian McDonald",
+     "resource_url": "https://api.discogs.com/artists/259119",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Sinfield",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Cat Food",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "3:48",
+     "position": "B3a",
+     "title": "The Devil's Triangle",
+     "type_": "track"
+    },
+    {
+     "duration": "3:11",
+     "position": "B3b",
+     "title": "Merday Morn",
+     "type_": "track"
+    },
+    {
+     "duration": "0:49",
+     "position": "B3c",
+     "title": "Hand Of Sceiron",
+     "type_": "track"
+    },
+    {
+     "duration": "3:37",
+     "position": "B3d",
+     "title": "Garden Of Worm",
+     "type_": "track"
+    }
+   ],
+   "title": "The Devil's Triangle",
+   "type_": "index"
+  },
+  {
+   "duration": "1:58",
+   "extraartists": [
+    {
+     "anv": "Sinfield",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Peace - An End",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1168806-King-Crimson-In-The-Wake-Of-Poseidon",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "King Crimson - In The Wake Of Poseidon (Album Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=clx1rI3qeQo"
+  }
+ ],
+ "year": 1974
+}

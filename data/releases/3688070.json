@@ -1,0 +1,142 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 9707,
+   "join": "",
+   "name": "War",
+   "resource_url": "https://api.discogs.com/artists/9707",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/dkqqifv3PqxH77SFO0h0R4WonrLiFrjrVxAGk3PAvAo/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk3MDct/MTU4NjMyMDk4MS01/MjEwLnBuZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Terre Haute Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 3688070,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/IsRS1OgkJjOp7rZ6BKNkrs4XpGFnRNEC9XWs3kuQ534/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODgw/NzAtMTY2NTg1NDcz/Ni0yNTk5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/IsRS1OgkJjOp7rZ6BKNkrs4XpGFnRNEC9XWs3kuQ534/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODgw/NzAtMTY2NTg1NDcz/Ni0yNTk5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/S4ruxnoHCwDKLBfrqO3BrmBT1WUDt0z8VBP1GQqON7g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODgw/NzAtMTY2NTg1NDcz/Ni0yNTk5LmpwZWc.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "UAS 5546",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4898,
+   "name": "United Artists Records",
+   "resource_url": "https://api.discogs.com/labels/4898",
+   "thumbnail_url": "https://i.discogs.com/dHyVAaNn4b_Gbv05fR1JFDZYAmyzXHpIy7G-AQmCdto/rs:fit/g:sm/q:90/h:600/w:561/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4OTgt/MTQxNDA0NDQ3MC0x/NjY3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Pressing variation with different texture of paper, soft matte type of label. \n\nRecorded at Wally Heider Recording, S.F. & L.A. / Crystal Studio, L.A. and on location with the Far Out remote unit. \nTrack B3 recorded live June 30, 1971 at the \"United Artists $0.99 Spectacular\" Hollywood Bowl.\n\nMade in U.S.A. \n\nIncludes poster.\n\nMatrix/Runouts are etched, ex. \"F\" (Side A) and \"D\" (Side B).\n",
+ "released": "1971",
+ "styles": [
+  "Rhythm & Blues",
+  "Funk"
+ ],
+ "title": "All Day Music",
+ "tracklist": [
+  {
+   "duration": "4:04",
+   "position": "A1",
+   "title": "All Day Music",
+   "type_": "track"
+  },
+  {
+   "duration": "4:29",
+   "position": "A2",
+   "title": "Get Down",
+   "type_": "track"
+  },
+  {
+   "duration": "7:17",
+   "position": "A3",
+   "title": "That's What Love Will Do",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "position": "A4",
+   "title": "There Must Be A Reason",
+   "type_": "track"
+  },
+  {
+   "duration": "6:05",
+   "position": "B1",
+   "title": "Nappy Head (Theme From \"Ghetto Man\")",
+   "type_": "track"
+  },
+  {
+   "duration": "7:00",
+   "position": "B2",
+   "title": "Slippin' Into Darkness",
+   "type_": "track"
+  },
+  {
+   "duration": "7:38",
+   "position": "B3",
+   "title": "Baby Brother",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3688070-War-All-Day-Music",
+ "videos": [
+  {
+   "duration": 420,
+   "title": "Slippin' Into Darkness",
+   "uri": "https://www.youtube.com/watch?v=pBNZevgJH1g"
+  },
+  {
+   "duration": 249,
+   "title": "All Day Music",
+   "uri": "https://www.youtube.com/watch?v=U5pX4mRQcFo"
+  },
+  {
+   "duration": 270,
+   "title": "Get Down",
+   "uri": "https://www.youtube.com/watch?v=EYxNfxK6ngQ"
+  },
+  {
+   "duration": 436,
+   "title": "That's What Love Will Do",
+   "uri": "https://www.youtube.com/watch?v=Qnp4iVL1q9s"
+  },
+  {
+   "duration": 196,
+   "title": "There Must Be A Reason",
+   "uri": "https://www.youtube.com/watch?v=7xxraSJgiAg"
+  },
+  {
+   "duration": 367,
+   "title": "Nappy Head (Theme From Ghetto Man)",
+   "uri": "https://www.youtube.com/watch?v=CKt1MWPadrs"
+  },
+  {
+   "duration": 461,
+   "title": "Baby Brother",
+   "uri": "https://www.youtube.com/watch?v=swUP5Whs97I"
+  }
+ ],
+ "year": 1971
+}

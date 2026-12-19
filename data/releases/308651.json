@@ -1,0 +1,113 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 31546,
+   "join": "",
+   "name": "Heatwave",
+   "resource_url": "https://api.discogs.com/artists/31546",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/96HIIfBukSngM_wvQo-T3HYXpUAN1PORVd8wmOtVfT4/rs:fit/g:sm/q:90/h:407/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMxNTQ2/LTE1MzMxNzQwMTYt/MTk2Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Terre Haute Press"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 308651,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/KHbxZhq5jmaDvFwXhZ5XTij__VKWb2vO7GPDC93Fbvk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODY1/MS0xNTUwNDQ0MDE5/LTYyOTIuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/KHbxZhq5jmaDvFwXhZ5XTij__VKWb2vO7GPDC93Fbvk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODY1/MS0xNTUwNDQ0MDE5/LTYyOTIuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/4xYxUr530h6XpPCeWHCg76NAMdshYXXVrbaZvcA8wDs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODY1/MS0xNTUwNDQ0MDE5/LTYyOTIuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "28-50371",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "[l=Columbia Records Pressing Plant, Terre Haute] pressing denoted by \"T1\" and \"1T\" etches in runouts.\n\nSide A Special Disco Version from the Epic single 8-50370",
+ "released": "1976",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Boogie Nights",
+ "tracklist": [
+  {
+   "duration": "4:49",
+   "extraartists": [
+    {
+     "anv": "R. Temperton",
+     "id": 148175,
+     "join": "",
+     "name": "Rod Temperton",
+     "resource_url": "https://api.discogs.com/artists/148175",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Boogie Nights",
+   "type_": "track"
+  },
+  {
+   "duration": "3:48",
+   "extraartists": [
+    {
+     "anv": "R. Temperton",
+     "id": 148175,
+     "join": "",
+     "name": "Rod Temperton",
+     "resource_url": "https://api.discogs.com/artists/148175",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Too Hot To Handle",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/308651-Heatwave-Boogie-Nights",
+ "videos": [
+  {
+   "duration": 301,
+   "title": "HEATWAVE. \"Boogie Nights\". 1976. vinyl full track lp \"Too hot to handle\".",
+   "uri": "https://www.youtube.com/watch?v=gk2BCmgBxRM"
+  },
+  {
+   "duration": 219,
+   "title": "Heatwave - Too Hot To Handle",
+   "uri": "https://www.youtube.com/watch?v=jpSsbljDam8"
+  },
+  {
+   "duration": 308,
+   "title": "Heatwave - Boogie Nights (Epic Records 1976)",
+   "uri": "https://www.youtube.com/watch?v=hsCu4RbRoM0"
+  }
+ ],
+ "year": 1976
+}

@@ -1,0 +1,96 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 54913,
+   "join": "",
+   "name": "Funk Machine",
+   "resource_url": "https://api.discogs.com/artists/54913",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 145174,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/wCvJwJcT8y6h9dVau9fhY352IsqFueVHu2bkOlFxcfA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTE3/NC0xNTc3ODk2MDEw/LTE5OTcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/wCvJwJcT8y6h9dVau9fhY352IsqFueVHu2bkOlFxcfA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTE3/NC0xNTc3ODk2MDEw/LTE5OTcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/QpMTh3A1rWGhRuiYFKLncnsohnY51306aWBoe89LoVg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTE3/NC0xNTc3ODk2MDEw/LTE5OTcuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FLY 038",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2466,
+   "name": "Flying Records",
+   "resource_url": "https://api.discogs.com/labels/2466",
+   "thumbnail_url": "https://i.discogs.com/_yhHylQn-lL-hOCMfNxiEIEN4EX8tQy95iLNfgEE4J4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0NjYt/MTY4NzM3MjA4MC00/NjU3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Made in Italy ",
+ "released": "1990",
+ "styles": [
+  "Italo House",
+  "Breakbeat"
+ ],
+ "title": "Message From Our Sponsor",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Message From Our Sponsor (Message Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Message From Our Sponsor (Club Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Message From Our Sponsor (Impact Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Message From Our Sponsor (Piano Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/145174-Funk-Machine-Message-From-Our-Sponsor",
+ "videos": [
+  {
+   "duration": 397,
+   "title": "Funk Machine  \"Message from our sponsor\" 1990",
+   "uri": "https://www.youtube.com/watch?v=hrq0gx3YJY8"
+  },
+  {
+   "duration": 397,
+   "title": "Funk Machine - Message From Our Sponsor",
+   "uri": "https://www.youtube.com/watch?v=SWTjgw6upkI"
+  }
+ ],
+ "year": 1990
+}

@@ -1,0 +1,317 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 177651,
+   "join": "",
+   "name": "Gwen McCrae",
+   "resource_url": "https://api.discogs.com/artists/177651",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Zywf2opxRv__qu2kchf7K99SPp716C8DbSdfAsJu__s/rs:fit/g:sm/q:90/h:588/w:537/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NzY1/MS0xNDk2NjcxMzI5/LTcyMTcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "SP"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 791481,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/__iIADOxIt7TjPup66sjvsgUSmLqZmlfmb--u-BzVcc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MTQ4/MS0xNTQ5MTMzODU1/LTkzMDYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/__iIADOxIt7TjPup66sjvsgUSmLqZmlfmb--u-BzVcc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MTQ4/MS0xNTQ5MTMzODU1/LTkzMDYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/IvFIAEi5__k5CXxvsKSKbBj5bTSxDOPkvm0ltB-y7Jk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MTQ4/MS0xNTQ5MTMzODU1/LTkzMDYuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SD 19308",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": "Published by Kenix Music, Inc., ASCAP\nRecorded at Atlantic Studios, N.Y.C.\nMixed at Right Track Studios, N.Y.C. & Blank Tapes Inc., N.Y.C.\nMastered at Frankford/Wayne Mastering Labs, N.Y.C.\nProduced for Kenix Productions L.T.D.\nPrinted in U.S.A.\n℗ © 1981 Atlantic Recording Corporation\n",
+ "released": "1981",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "Gwen McCrae",
+ "tracklist": [
+  {
+   "duration": "6:35",
+   "position": "A1",
+   "title": "Funky Sensation",
+   "type_": "track"
+  },
+  {
+   "duration": "5:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 300385,
+     "join": "",
+     "name": "Brenda Hilliard",
+     "resource_url": "https://api.discogs.com/artists/300385",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 861815,
+     "join": "",
+     "name": "Deborah McGriff",
+     "resource_url": "https://api.discogs.com/artists/861815",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 345111,
+     "join": "",
+     "name": "Rita Saunders",
+     "resource_url": "https://api.discogs.com/artists/345111",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 177651,
+     "join": "",
+     "name": "Gwen McCrae",
+     "resource_url": "https://api.discogs.com/artists/177651",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Poyson",
+   "type_": "track"
+  },
+  {
+   "duration": "5:38",
+   "position": "A3",
+   "title": "Feel So Good",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 956883,
+     "join": "",
+     "name": "Deidre Nix",
+     "resource_url": "https://api.discogs.com/artists/956883",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "All My Love",
+   "type_": "track"
+  },
+  {
+   "duration": "3:42",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 183954,
+     "join": "",
+     "name": "Henry Batts",
+     "resource_url": "https://api.discogs.com/artists/183954",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Stood The Test",
+   "type_": "track"
+  },
+  {
+   "duration": "5:49",
+   "position": "B3",
+   "title": "Do You Wanna Be Mine",
+   "type_": "track"
+  },
+  {
+   "duration": "4:18",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 82188,
+     "join": "",
+     "name": "Bert Reid",
+     "resource_url": "https://api.discogs.com/artists/82188",
+     "role": "Arranged By [Backing Vocals]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 300385,
+     "join": "",
+     "name": "Brenda Hilliard",
+     "resource_url": "https://api.discogs.com/artists/300385",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 861815,
+     "join": "",
+     "name": "Deborah McGriff",
+     "resource_url": "https://api.discogs.com/artists/861815",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 345111,
+     "join": "",
+     "name": "Rita Saunders",
+     "resource_url": "https://api.discogs.com/artists/345111",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 956883,
+     "join": "",
+     "name": "Deidre Nix",
+     "resource_url": "https://api.discogs.com/artists/956883",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "No Deposit/No Return",
+   "type_": "track"
+  },
+  {
+   "duration": "4:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 82188,
+     "join": "",
+     "name": "Bert Reid",
+     "resource_url": "https://api.discogs.com/artists/82188",
+     "role": "Arranged By [Backing Vocals]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 300385,
+     "join": "",
+     "name": "Brenda Hilliard",
+     "resource_url": "https://api.discogs.com/artists/300385",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 861815,
+     "join": "",
+     "name": "Deborah McGriff",
+     "resource_url": "https://api.discogs.com/artists/861815",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 345111,
+     "join": "",
+     "name": "Rita Saunders",
+     "resource_url": "https://api.discogs.com/artists/345111",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "G. Nix",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Have A Good Time",
+   "type_": "track"
+  },
+  {
+   "duration": "1:54",
+   "position": "B6",
+   "title": "Movement",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/791481-Gwen-McCrae-Gwen-McCrae",
+ "videos": [
+  {
+   "duration": 397,
+   "title": "Gwen McCrae - Gwen McCrae (1981) - A1 - Funky Sensation",
+   "uri": "https://www.youtube.com/watch?v=PdmD6-WSptg"
+  },
+  {
+   "duration": 312,
+   "title": "Gwen McCrae - Gwen McCrae (1981) - A2 - Poyson",
+   "uri": "https://www.youtube.com/watch?v=cPCuq4nPabg"
+  },
+  {
+   "duration": 339,
+   "title": "Gwen McCrae - Gwen McCrae (1981) - A3 - Feel So Good",
+   "uri": "https://www.youtube.com/watch?v=HCS1aAI2kwM"
+  },
+  {
+   "duration": 306,
+   "title": "Gwen McCrae - Gwen McCrae (1981) - B1 - All My Love",
+   "uri": "https://www.youtube.com/watch?v=ShU7VRfrivw"
+  },
+  {
+   "duration": 222,
+   "title": "Gwen McCrae - Gwen McCrae (1981) - B2 - Stood The Test",
+   "uri": "https://www.youtube.com/watch?v=ovLHvM1Vq3o"
+  },
+  {
+   "duration": 352,
+   "title": "Gwen McCrae - Gwen McCrae (1981) - B3 - Do You Wanna Be Mine",
+   "uri": "https://www.youtube.com/watch?v=R-jKtB7kFOI"
+  },
+  {
+   "duration": 262,
+   "title": "Gwen McCrae - Gwen McCrae (1981) - B4 - No Deposit/No Return",
+   "uri": "https://www.youtube.com/watch?v=Wku41dvyFkI"
+  },
+  {
+   "duration": 257,
+   "title": "Gwen McCrae - Gwen McCrae (1981) - B5 - Have A Good Time",
+   "uri": "https://www.youtube.com/watch?v=RzFXO4LtHIs"
+  },
+  {
+   "duration": 232,
+   "title": "Gwen McCrae - Gwen McCrae (1981) - B6 - Movement",
+   "uri": "https://www.youtube.com/watch?v=_PA0D1GbeLs"
+  }
+ ],
+ "year": 1981
+}

@@ -1,0 +1,305 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 16655,
+   "join": "",
+   "name": "Blondie",
+   "resource_url": "https://api.discogs.com/artists/16655",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/8QHyYu8pMiapuEBAXWxZBLtG2wJqnhUJwQFJQj4hrhc/rs:fit/g:sm/q:90/h:478/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2NjU1/LTE1MTA5MjAzNTMt/MTQ0MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Blue Injection Moulded Label"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Funk / Soul"
+ ],
+ "id": 480023,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/9MXTNyziZeVoTKHONEeHounqTglNanlI0bhg0Aqz1xo/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MDAy/My0xNDcyODM4ODkz/LTY2MTYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/9MXTNyziZeVoTKHONEeHounqTglNanlI0bhg0Aqz1xo/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MDAy/My0xNDcyODM4ODkz/LTY2MTYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/XY5AQBjNUaxZq-eQgBWrj4a7Q_-kIF23YNTRHsHbHFA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MDAy/My0xNDcyODM4ODkz/LTY2MTYuanBlZw.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6172 676",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3198,
+   "name": "Chrysalis",
+   "resource_url": "https://api.discogs.com/labels/3198",
+   "thumbnail_url": "https://i.discogs.com/4R9zV_8WYdi_hDTzFDEooGSsS0H_A0-g_2JpPMuInA0/rs:fit/g:sm/q:90/h:600/w:495/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxOTgt/MTYzOTI2NzA5NS0y/MTA1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "French reissue with sole price code PG 100.\n[url=/release/4491914]Original 1978 French issue[/url] has also earlier price code EC.\n\nOn back cover:\nc'est une publication phonogram\nMontreuil Offset Imprimé en France\nFor a version printed by [l268474], see [r=4080612].\nFor a version printed by [l264723], see [r=4491914].\nFor a version printed by [l264723] with sole price code EC, see [r=21881818].\n\nOn centre labels:\n\"Ext. LP N° 6307 632\" ([r9847809])\n℗ 1978 Chrysalis\nMade in France\n\nAdditional runout information:\n- Variant 3: stamped data, 'B' is etched",
+ "released": "1979-01-03",
+ "styles": [
+  "Disco",
+  "New Wave"
+ ],
+ "title": "Heart Of Glass",
+ "tracklist": [
+  {
+   "duration": "3:54",
+   "extraartists": [
+    {
+     "anv": "C. Stein",
+     "id": 79326,
+     "join": "",
+     "name": "Chris Stein",
+     "resource_url": "https://api.discogs.com/artists/79326",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Harry",
+     "id": 57477,
+     "join": "",
+     "name": "Deborah Harry",
+     "resource_url": "https://api.discogs.com/artists/57477",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Heart Of Glass",
+   "type_": "track"
+  },
+  {
+   "duration": "3:57",
+   "extraartists": [
+    {
+     "anv": "C. Stein",
+     "id": 79326,
+     "join": "",
+     "name": "Chris Stein",
+     "resource_url": "https://api.discogs.com/artists/79326",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Fade Away (And Radiate)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/480023-Blondie-Heart-Of-Glass",
+ "videos": [
+  {
+   "duration": 22,
+   "title": "Blondie 1979 Heart Of Glass & Fade Away ( And Radiate ) Plak Unboxing",
+   "uri": "https://www.youtube.com/watch?v=0y9fW03D70Q"
+  },
+  {
+   "duration": 427,
+   "title": "Blondie - Heart of Glass [retouchXtended]",
+   "uri": "https://www.youtube.com/watch?v=eWsHRGtMy5k"
+  },
+  {
+   "duration": 223,
+   "title": "Blondie - Heart Of Glass",
+   "uri": "https://www.youtube.com/watch?v=WGU_4-5RaxU"
+  },
+  {
+   "duration": 447,
+   "title": "Heart Of Glass (Diddy's Adorable Illusion Mix)",
+   "uri": "https://www.youtube.com/watch?v=S5i_aUUBPNQ"
+  },
+  {
+   "duration": 349,
+   "title": "Heart Of Glass (Disco Version)",
+   "uri": "https://www.youtube.com/watch?v=pNeCMEESdn0"
+  },
+  {
+   "duration": 239,
+   "title": "Once I Had A Love (AKA The Disco Song) (1975 Version / Remastered 2001)",
+   "uri": "https://www.youtube.com/watch?v=M6bsNGBGhNE"
+  },
+  {
+   "duration": 350,
+   "title": "Blondie - Heart Of Glass (maxi)",
+   "uri": "https://www.youtube.com/watch?v=VPGNWvyI1rU"
+  },
+  {
+   "duration": 186,
+   "title": "Sunday Girl (Remastered 2001)",
+   "uri": "https://www.youtube.com/watch?v=EwiPL408AVE"
+  },
+  {
+   "duration": 525,
+   "title": "Heart Of Glass (Richie Jones Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=CXmHCel7WCc"
+  },
+  {
+   "duration": 379,
+   "title": "Blondie – Heart Of Glass (House Mix) [2005] | House",
+   "uri": "https://www.youtube.com/watch?v=WJoTHZ47c6A"
+  },
+  {
+   "duration": 222,
+   "title": "Rifle Range (Remastered 2001)",
+   "uri": "https://www.youtube.com/watch?v=_AuTJfsNim8"
+  },
+  {
+   "duration": 424,
+   "title": "Blondie - Call Me (E-Smoove's Beat Vocal Mix)",
+   "uri": "https://www.youtube.com/watch?v=DHSH80pe8es"
+  },
+  {
+   "duration": 374,
+   "title": "Blondie - Heart Of Glass (Moreno J Remix)",
+   "uri": "https://www.youtube.com/watch?v=j01OvE52Q-o"
+  },
+  {
+   "duration": 351,
+   "title": "Heart Of Glass (12\" Version)",
+   "uri": "https://www.youtube.com/watch?v=VtEu_SKE1Gc"
+  },
+  {
+   "duration": 316,
+   "title": "Heart Of Glass (Original 12'' Instrumental Version)",
+   "uri": "https://www.youtube.com/watch?v=7LvvTxae1k4"
+  },
+  {
+   "duration": 194,
+   "title": "Once I Had A Love (AKA The Disco Song) (1978 Version)",
+   "uri": "https://www.youtube.com/watch?v=f2zR-BcF6VM"
+  },
+  {
+   "duration": 550,
+   "title": "Blondie - Heart Of Glass (Italian 12\" Mix)",
+   "uri": "https://www.youtube.com/watch?v=VmbLbb7CrlM"
+  },
+  {
+   "duration": 412,
+   "title": "Blondie - Heart Of Glass (Shep Pettibone Mix) 1988",
+   "uri": "https://www.youtube.com/watch?v=LCXjDlzh290"
+  },
+  {
+   "duration": 412,
+   "title": "Blondie - Heart of Glass ‘88 (remix by Shep Pettibone)",
+   "uri": "https://www.youtube.com/watch?v=2h4C8kszr5U"
+  },
+  {
+   "duration": 412,
+   "title": "Blondie - Heart Of Glass (Shep Pettibone Mix)",
+   "uri": "https://www.youtube.com/watch?v=isg-7eD8oeY"
+  },
+  {
+   "duration": 412,
+   "title": "Heart of Glass (Shep Pettibone Remix) - Blondie | 80s Dance Music | 80s Club Mixes | 80s Club Music",
+   "uri": "https://www.youtube.com/watch?v=nvoGDq4rdYI"
+  },
+  {
+   "duration": 234,
+   "title": "\"Heart of Glass\" (Single Edit) - Blondie [Chrysalis, 1979] 45 RPM Vinyl rip",
+   "uri": "https://www.youtube.com/watch?v=z-1GA-G3wXA"
+  },
+  {
+   "duration": 212,
+   "title": "Blondie - 11.59 ( Vinyl 45 ) From 1979 .",
+   "uri": "https://www.youtube.com/watch?v=sZf1FzHhmMo"
+  },
+  {
+   "duration": 205,
+   "title": "1979 HITS ARCHIVE: Heart Of Glass - Blondie (a #1 record--stereo 45 U.S. single version)",
+   "uri": "https://www.youtube.com/watch?v=6JB5fCiH5tc"
+  },
+  {
+   "duration": 204,
+   "title": "1979 Blondie - Heart Of Glass  (mono radio promo 45)",
+   "uri": "https://www.youtube.com/watch?v=pXpkZp71-og"
+  },
+  {
+   "duration": 435,
+   "title": "Blondie - Heart Of Glass [MK Remix]",
+   "uri": "https://www.youtube.com/watch?v=Wq-T8gIHsv4"
+  },
+  {
+   "duration": 436,
+   "title": "Heart Of Glass (MK 12\" Mix)",
+   "uri": "https://www.youtube.com/watch?v=uwUBge5Umkc"
+  },
+  {
+   "duration": 442,
+   "title": "Blondie - 07 - Heart of Glass (M.K. 12\" Mix)",
+   "uri": "https://www.youtube.com/watch?v=usSgv_oVgNY"
+  },
+  {
+   "duration": 526,
+   "title": "Blondie - Heart Of Glass (Richie Jones Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=cd8hxCv5jV8"
+  },
+  {
+   "duration": 246,
+   "title": "Blondie - Heart Of Glass (Richie Jones Club Mix Edit)",
+   "uri": "https://www.youtube.com/watch?v=yWl8dSfkt4s"
+  },
+  {
+   "duration": 525,
+   "title": "Heart of Glass ~ Blondie -  Richie Jones Club Mix",
+   "uri": "https://www.youtube.com/watch?v=VnDHljJqYeM"
+  },
+  {
+   "duration": 517,
+   "title": "Blondie-Heart Of Glass-Richie Jones Club Mix",
+   "uri": "https://www.youtube.com/watch?v=qxt9yoe-F9M"
+  },
+  {
+   "duration": 525,
+   "title": "Blondie - Heart of Glass - Richie Jones - club-mix #DANCING#QUALITY#MUSIC",
+   "uri": "https://www.youtube.com/watch?v=Ifm9-kjL3cM"
+  },
+  {
+   "duration": 525,
+   "title": "Heart Of Glass (Richie Jones Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=ND56zs1wAL0"
+  },
+  {
+   "duration": 522,
+   "title": "Blondie - Heart Of Glass (12\" Richie Jones Club Mix) 1995",
+   "uri": "https://www.youtube.com/watch?v=z_T94CRzgYY"
+  },
+  {
+   "duration": 448,
+   "title": "Blondie - Heart Of Glass (Diddy's Adorable Illusion Mix)",
+   "uri": "https://www.youtube.com/watch?v=XGvP7_U8hxA"
+  },
+  {
+   "duration": 453,
+   "title": "Blondie - Heart of Glass (Diddy's Adorable Illusion Mix)",
+   "uri": "https://www.youtube.com/watch?v=y28xtKabap4"
+  },
+  {
+   "duration": 0,
+   "title": "Blondie - Heart Of Glass (Remixes and Original)",
+   "uri": "https://www.youtube.com/watch?v=4ufyDyN7JTg"
+  },
+  {
+   "duration": 324,
+   "title": "Heart Of Glass (Karaoke Version)",
+   "uri": "https://www.youtube.com/watch?v=rbWXI1gcj9E"
+  }
+ ],
+ "year": 1979
+}

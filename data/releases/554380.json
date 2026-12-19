@@ -1,0 +1,357 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 81138,
+   "join": "",
+   "name": "Ike & Tina Turner",
+   "resource_url": "https://api.discogs.com/artists/81138",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/tcrRz5o_PhRQkCU3hHMbZjYyu0TwFNzw6JbrDILDqH8/rs:fit/g:sm/q:90/h:250/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgxMTM4/LTExMjI3NDQzODMu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 554380,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/NyzEOaikmsU-UXWBoH-v82ybehSAQTm3cBKjl-cQQro/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NDM4/MC0xMjkzMDM4MTg3/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/NyzEOaikmsU-UXWBoH-v82ybehSAQTm3cBKjl-cQQro/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NDM4/MC0xMjkzMDM4MTg3/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/bC1STqPawaBraVhdEU1p79hmYUP6wdvWF9Ae6DbcNm4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NDM4/MC0xMjkzMDM4MTg3/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SPR 8548",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 51366,
+   "name": "Spot Records (2)",
+   "resource_url": "https://api.discogs.com/labels/51366",
+   "thumbnail_url": "https://i.discogs.com/VEj9aVeYVGFR_Kq1mlcImeIb60gGdgiiHq7aD209kJY/rs:fit/g:sm/q:90/h:177/w:153/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUxMzY2/LTE3MTIwNzgwNTMt/OTUxNS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Track publishers:\nA1, A6: Leiber Stoller Songs\nA2: Carlin Music Corp.\nA3: Jobete Music (UK)\nA4: Jewel Music\nA5, B2, B3, B5: Fanfare Music\nB1: United Partnership Ltd.\nB4: Shapiro Bernstein\nB6: Ben-Ghazi Music Enterprises Inc. (MCPS)\n\nRunouts are etched.\n\n[Front sleeve:]\nAn historic recording by Phil Spector\n\n[Rear sleeve:]\nThis album is dedicated to the beautiful memory of Mac Mashourian\nA product of Pickwick International Inc. (GB) Ltd. The Hyde Industrial Estate, The Hyde, London NW9 6JU.\n© 1984 Pickwick International · Country of manufacture of record as stated on record label · Printed in England.\nLicensed from A&M Records Ltd.\n\n[Labels:]\n℗ 1966 A&M Records Inc.\nMade in England",
+ "released": "1984",
+ "styles": [
+  "Soul",
+  "Rhythm & Blues"
+ ],
+ "title": "River Deep – Mountain High",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "P. Spector - J.Barry - E. Greenwich",
+     "id": 746605,
+     "join": "",
+     "name": "Spector, Greenwich & Barry",
+     "resource_url": "https://api.discogs.com/artists/746605",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "River Deep - Mountain High",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 261803,
+     "join": "",
+     "name": "Doc Pomus",
+     "resource_url": "https://api.discogs.com/artists/261803",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 261801,
+     "join": "",
+     "name": "Mort Shuman",
+     "resource_url": "https://api.discogs.com/artists/261801",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Save The Last Dance For Me",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 476910,
+     "join": "",
+     "name": "Holland-Dozier-Holland",
+     "resource_url": "https://api.discogs.com/artists/476910",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "A Love Like Yours (Don't Come Knocking Every Day)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 238213,
+     "join": "",
+     "name": "Ike Turner",
+     "resource_url": "https://api.discogs.com/artists/238213",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "A Fool In Love",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 238213,
+     "join": "",
+     "name": "Ike Turner",
+     "resource_url": "https://api.discogs.com/artists/238213",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Make 'Em Wait",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "P. Spector - J.Barry - E. Greenwich",
+     "id": 746605,
+     "join": "",
+     "name": "Spector, Greenwich & Barry",
+     "resource_url": "https://api.discogs.com/artists/746605",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Hold On Baby",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "P. Spector - J.Barry - E. Greenwich",
+     "id": 746605,
+     "join": "",
+     "name": "Spector, Greenwich & Barry",
+     "resource_url": "https://api.discogs.com/artists/746605",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "I'll Never Need More Than This",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 238213,
+     "join": "",
+     "name": "Ike Turner",
+     "resource_url": "https://api.discogs.com/artists/238213",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "I Idolize You",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 727512,
+     "join": "",
+     "name": "Kent Harris",
+     "resource_url": "https://api.discogs.com/artists/727512",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Oh Baby!",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 73062,
+     "join": "",
+     "name": "Arthur Alexander",
+     "resource_url": "https://api.discogs.com/artists/73062",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Every Day I Have To Cry",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 238213,
+     "join": "",
+     "name": "Ike Turner",
+     "resource_url": "https://api.discogs.com/artists/238213",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Such A Fool For You",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "J. Lee",
+     "id": 849414,
+     "join": "",
+     "name": "J. Micheal Lee",
+     "resource_url": "https://api.discogs.com/artists/849414",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Seneca",
+     "id": 813094,
+     "join": "",
+     "name": "Joe Seneca",
+     "resource_url": "https://api.discogs.com/artists/813094",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "It's Gonna Work Out Fine",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/554380-Ike-Tina-Turner-River-Deep-Mountain-High",
+ "videos": [
+  {
+   "duration": 142,
+   "title": "Ike & Tina Turner - River Deep Mountain High (original 1966 promo, edited)",
+   "uri": "https://www.youtube.com/watch?v=uj0wPrN_Y_4"
+  },
+  {
+   "duration": 220,
+   "title": "River Deep - Mountain High",
+   "uri": "https://www.youtube.com/watch?v=zmS-jjVwvmQ"
+  },
+  {
+   "duration": 272,
+   "title": "Ike & Tina Turner - River Deep Mountain High 1971 (including intro)",
+   "uri": "https://www.youtube.com/watch?v=jhkIh4x4mmM"
+  },
+  {
+   "duration": 134,
+   "title": "Make 'Em Wait",
+   "uri": "https://www.youtube.com/watch?v=_kNVQVuhsZc"
+  },
+  {
+   "duration": 174,
+   "title": "Hold On Baby",
+   "uri": "https://www.youtube.com/watch?v=FEE_L1z7f1Q"
+  },
+  {
+   "duration": 188,
+   "title": "A Fool In Love",
+   "uri": "https://www.youtube.com/watch?v=B4RcQmXNDOw"
+  },
+  {
+   "duration": 187,
+   "title": "It's Gonna Work Out Fine",
+   "uri": "https://www.youtube.com/watch?v=XfVS13-Thik"
+  },
+  {
+   "duration": 152,
+   "title": "Every Day I Have To Cry",
+   "uri": "https://www.youtube.com/watch?v=aBA5xxuVLGs"
+  },
+  {
+   "duration": 161,
+   "title": "Oh Baby! (Things Ain't What They Used To Be)",
+   "uri": "https://www.youtube.com/watch?v=Surjo2h_EFI"
+  },
+  {
+   "duration": 160,
+   "title": "Every Day I Have To Cry",
+   "uri": "https://www.youtube.com/watch?v=LWUgSnSeOs8"
+  },
+  {
+   "duration": 161,
+   "title": "Such A Fool For You",
+   "uri": "https://www.youtube.com/watch?v=aJFwmV3ITM0"
+  },
+  {
+   "duration": 130,
+   "title": "Ike & Tina Turner Make Em Wait",
+   "uri": "https://www.youtube.com/watch?v=ImJm7Cc90-M"
+  },
+  {
+   "duration": 157,
+   "title": "Ike & Tina Turner - Oh Baby",
+   "uri": "https://www.youtube.com/watch?v=JkxTsZ9NMY4"
+  },
+  {
+   "duration": 173,
+   "title": "Ike and Tina Turner - Such A Fool For You",
+   "uri": "https://www.youtube.com/watch?v=Eyp12mvU7pg"
+  }
+ ],
+ "year": 1984
+}

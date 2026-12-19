@@ -1,0 +1,81 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 78862,
+   "join": "",
+   "name": "Osiris (2)",
+   "resource_url": "https://api.discogs.com/artists/78862",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wjtLKTwAm3DJx--PyJpb7V6ny-IqgBZUCg13dYhl5N4/rs:fit/g:sm/q:90/h:164/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc4ODYy/LTEzMTg5MTkyOTcu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1381847,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/StGLXTRuMdVeVlIbkrSdR1xy2LPOyCkW1qblHR0OVGk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODE4/NDctMTc3ODcwODQ5/Ni0yMTM1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/StGLXTRuMdVeVlIbkrSdR1xy2LPOyCkW1qblHR0OVGk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODE4/NDctMTc3ODcwODQ5/Ni0yMTM1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/ZvCevxIv4kqev8Cq-a32TNTUtts1rL4e-NoPXg62LME/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODE4/NDctMTc3ODcwODQ5/Ni0yMTM1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DJLR 0102",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 83028,
+   "name": "Jem-Rose Records",
+   "resource_url": "https://api.discogs.com/labels/83028",
+   "thumbnail_url": "https://i.discogs.com/ghexXroqBVo7MdRjh8en_wqVd3ONNJIuQ15cILn9vXI/rs:fit/g:sm/q:90/h:425/w:425/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzMDI4/LTE2OTcwNzU3MzAt/ODc4NC5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1982",
+ "styles": [
+  "Go-Go",
+  "Funk"
+ ],
+ "title": "War (On The Bull Shit!)",
+ "tracklist": [
+  {
+   "duration": "11:44",
+   "position": "A",
+   "title": "War (On The Bull Shit!)",
+   "type_": "track"
+  },
+  {
+   "duration": "11:44",
+   "position": "B",
+   "title": "War (On The Bull Shit!)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1381847-Osiris-2-War-On-The-Bull-Shit",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "OSIRIS - WAR ON THE BULLSHIT",
+   "uri": "https://www.youtube.com/watch?v=DFL1deV_5qo"
+  }
+ ],
+ "year": 1982
+}

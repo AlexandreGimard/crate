@@ -1,0 +1,276 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3844734,
+   "join": "",
+   "name": "MC Bomber",
+   "resource_url": "https://api.discogs.com/artists/3844734",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/21KGxL-XHzzYNsNOaykJOkora81GLzDqNWuRanFXfCI/rs:fit/g:sm/q:90/h:600/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM4NDQ3/MzQtMTQyMTEwMDAy/My02NDU2LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Hip Hop"
+ ],
+ "id": 8758539,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/4dozXeF8R-ZRCa6EX4ugunIbcAUBUNiUUaaOlVKD8nA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NTg1/MzktMTQ2ODE0Njk4/Ny01NTU5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/4dozXeF8R-ZRCa6EX4ugunIbcAUBUNiUUaaOlVKD8nA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NTg1/MzktMTQ2ODE0Njk4/Ny01NTU5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/CTVZHQDijDsCAn99rWg34B1-DCUER3WlaeeZcaUUFsg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NTg1/MzktMTQ2ODE0Njk4/Ny01NTU5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "No. 1000",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1008171,
+   "name": "Proletik",
+   "resource_url": "https://api.discogs.com/labels/1008171",
+   "thumbnail_url": "https://i.discogs.com/A0HYEcN92InJl1SI1SkyxVwfLzY7ybEaZPYP5PbwL_E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDgx/NzEtMTQ4Mjc1ODM4/MS02NDUzLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "180 gram vinyl version with download code",
+ "released": "2016-07-08",
+ "styles": [
+  "Boom Bap"
+ ],
+ "title": "Predigt",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Keine Wissenschaft",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3617287,
+     "join": "",
+     "name": "Karate Andi",
+     "resource_url": "https://api.discogs.com/artists/3617287",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Wer Willst Du Sein",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Feiern Und Ficken",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Gewalttinder",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Missgunst Und Neid",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4039579,
+     "join": "",
+     "name": "Shacke One",
+     "resource_url": "https://api.discogs.com/artists/4039579",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Taubensohn",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A7",
+   "title": "Hackfressen",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A8",
+   "title": "Kampfwespen",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Fette",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 242478,
+     "join": "",
+     "name": "Frauenarzt",
+     "resource_url": "https://api.discogs.com/artists/242478",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Das Ist Hip Hop",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Fleiß Bei Der Arbeit",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Berlin Holt Die Punkte",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Das Große Fressen",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3844737,
+     "join": "",
+     "name": "Tiger (26)",
+     "resource_url": "https://api.discogs.com/artists/3844737",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "Bärentöter",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B7",
+   "title": "Deutschraps Mercedes Benz",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8758539-MC-Bomber-Predigt",
+ "videos": [
+  {
+   "duration": 865,
+   "title": "MC Bomber - Predigt Box Unboxing",
+   "uri": "https://www.youtube.com/watch?v=KF08Vbk9QYk"
+  },
+  {
+   "duration": 182,
+   "title": "MC Bomber feat. Frauenarzt – Das ist HipHop // JUICE Premiere",
+   "uri": "https://www.youtube.com/watch?v=BteAYGxiZaA"
+  },
+  {
+   "duration": 178,
+   "title": "Keine Wissenschaft",
+   "uri": "https://www.youtube.com/watch?v=HatIP7hLvt4"
+  },
+  {
+   "duration": 204,
+   "title": "Wer willst du sein",
+   "uri": "https://www.youtube.com/watch?v=JgfG3Jel5Ys"
+  },
+  {
+   "duration": 252,
+   "title": "MC Bomber - Feiern und F****N",
+   "uri": "https://www.youtube.com/watch?v=W6c43B4_UAo"
+  },
+  {
+   "duration": 172,
+   "title": "Gewalttinder",
+   "uri": "https://www.youtube.com/watch?v=EcVpr_Kz1Q4"
+  },
+  {
+   "duration": 122,
+   "title": "MC Bomber - Missgunst & Neid",
+   "uri": "https://www.youtube.com/watch?v=QtJR5Bf1f9Q"
+  },
+  {
+   "duration": 187,
+   "title": "MC Bomber feat. Shacke One  - Taubensohn",
+   "uri": "https://www.youtube.com/watch?v=TxuOfyscg6w"
+  },
+  {
+   "duration": 151,
+   "title": "Hackfressen",
+   "uri": "https://www.youtube.com/watch?v=snueoHMPfcc"
+  },
+  {
+   "duration": 206,
+   "title": "Kampfwespen",
+   "uri": "https://www.youtube.com/watch?v=HGj1JMBOD8U"
+  },
+  {
+   "duration": 143,
+   "title": "Fette",
+   "uri": "https://www.youtube.com/watch?v=x1z5kemkdG4"
+  },
+  {
+   "duration": 210,
+   "title": "MC Bomber - Fleiß bei der Arbeit",
+   "uri": "https://www.youtube.com/watch?v=NKlvSPW5Myc"
+  },
+  {
+   "duration": 167,
+   "title": "MC Bomber - Berlin holt die Punkte",
+   "uri": "https://www.youtube.com/watch?v=q1ofG9tk6jk"
+  },
+  {
+   "duration": 249,
+   "title": "MC Bomber - Bärentöter feat Tiger",
+   "uri": "https://www.youtube.com/watch?v=OoKySdu-hus"
+  },
+  {
+   "duration": 272,
+   "title": "MC Bomber - Kampfwespen (Retrogott Remix)",
+   "uri": "https://www.youtube.com/watch?v=NyIThHORenI"
+  },
+  {
+   "duration": 204,
+   "title": "MC Bomber - Das Große Fressen (Tis L Remix)",
+   "uri": "https://www.youtube.com/watch?v=tzZXX1rJSWY"
+  }
+ ],
+ "year": 2016
+}

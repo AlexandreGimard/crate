@@ -1,0 +1,301 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 349249,
+   "join": "",
+   "name": "Francis Cabrel",
+   "resource_url": "https://api.discogs.com/artists/349249",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/9-ieuY995Y1HAxgP6MLqKRG9PQtO8ZaQUhrT5FgpS4U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0OTI0/OS0xNzQzMzczMzY5/LTEwOTQuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "January 1979 Plating"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Blues",
+  "Pop",
+  "Folk, World, & Country"
+ ],
+ "id": 1173168,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/fvMFcPqlEK2O6pAWHVr_C-xeAOB-5ol5PF_e0QDYYuI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzMx/NjgtMTE5ODE2NzA0/OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/fvMFcPqlEK2O6pAWHVr_C-xeAOB-5ol5PF_e0QDYYuI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzMx/NjgtMTE5ODE2NzA0/OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/tRvMmrgaAMK5t-uzMcF4tw60QGij9KAyquqTzC2udEs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzMx/NjgtMTE5ODE2NzA0/OS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CBS 83433",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Recorded at Studio CBE, Paris.\nMade in France.\nImprimé en France\nTotal running time: 0h33:06\nPressé en France et distribué en France par CBS Disques, 3 rue Freycinet, 75748 Paris Cedex 16\n℗ & © 1979 CBS Inc.\n\nThe uncredited pressing company is derived from the marks ‘agi’ of the group [l=AGI] / Audio Graphic Industries we can find on the run-out grooves. Disco France was the pressing plant of this group.\n\nComes with lyrics on inner sleeve. Some copies carry a CBS price code sticker. Some copies were issued with a blue (rounded or oval) sticker on front sleeve.\n\nMastered At Disco France stands for a Plated At role. Here, this job was done in January 1979, as opposed to a very similar pressing which was [url=https://www.discogs.com/release/14914521]plated in November 1979[/url] by the same company.",
+ "released": "1979",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Les Chemins De Traverse",
+ "tracklist": [
+  {
+   "duration": "3:26",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 349249,
+     "join": "",
+     "name": "Francis Cabrel",
+     "resource_url": "https://api.discogs.com/artists/349249",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Souviens-toi De Nous",
+   "type_": "track"
+  },
+  {
+   "duration": "2:42",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 349249,
+     "join": "",
+     "name": "Francis Cabrel",
+     "resource_url": "https://api.discogs.com/artists/349249",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Je L'aime A Mourir",
+   "type_": "track"
+  },
+  {
+   "duration": "3:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 349249,
+     "join": "",
+     "name": "Francis Cabrel",
+     "resource_url": "https://api.discogs.com/artists/349249",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Les Pantins De Naphtaline",
+   "type_": "track"
+  },
+  {
+   "duration": "3:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 349249,
+     "join": "",
+     "name": "Francis Cabrel",
+     "resource_url": "https://api.discogs.com/artists/349249",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Je Rêve",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 349249,
+     "join": "",
+     "name": "Francis Cabrel",
+     "resource_url": "https://api.discogs.com/artists/349249",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Les Voisins",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 349249,
+     "join": "",
+     "name": "Francis Cabrel",
+     "resource_url": "https://api.discogs.com/artists/349249",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Les Chemins De Traverse",
+   "type_": "track"
+  },
+  {
+   "duration": "2:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 349249,
+     "join": "",
+     "name": "Francis Cabrel",
+     "resource_url": "https://api.discogs.com/artists/349249",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 604782,
+     "join": "",
+     "name": "Alain Salvati",
+     "resource_url": "https://api.discogs.com/artists/604782",
+     "role": "Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Une Star, A Sa Façon",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 349249,
+     "join": "",
+     "name": "Francis Cabrel",
+     "resource_url": "https://api.discogs.com/artists/349249",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "C'était L'hiver",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 349249,
+     "join": "",
+     "name": "Francis Cabrel",
+     "resource_url": "https://api.discogs.com/artists/349249",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Mais Le Matin",
+   "type_": "track"
+  },
+  {
+   "duration": "3:12",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 349249,
+     "join": "",
+     "name": "Francis Cabrel",
+     "resource_url": "https://api.discogs.com/artists/349249",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Monnaie Blues",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1173168-Francis-Cabrel-Les-Chemins-De-Traverse",
+ "videos": [
+  {
+   "duration": 209,
+   "title": "Souviens-toi de nous (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=lgHkQF7yyz4"
+  },
+  {
+   "duration": 164,
+   "title": "Je l'aime à mourir (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=KShjO_smijc"
+  },
+  {
+   "duration": 201,
+   "title": "Les pantins de naphtaline (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=kXxQsQ966yM"
+  },
+  {
+   "duration": 199,
+   "title": "Je rêve (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=Wxw1iUhuUW8"
+  },
+  {
+   "duration": 183,
+   "title": "Les voisins (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=s_whRNxuIhk"
+  },
+  {
+   "duration": 181,
+   "title": "Les chemins de traverse (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=_LgE0GuU7O4"
+  },
+  {
+   "duration": 175,
+   "title": "Une star à sa façon (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=iiCvuurL9gM"
+  },
+  {
+   "duration": 231,
+   "title": "C'était l'hiver (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=ceRyHMGRsdQ"
+  },
+  {
+   "duration": 254,
+   "title": "Mais le matin (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=OqJlfv4mnpg"
+  },
+  {
+   "duration": 193,
+   "title": "Monnaie blues (Remastered)",
+   "uri": "https://www.youtube.com/watch?v=r3yPyFoOX2s"
+  },
+  {
+   "duration": 181,
+   "title": "Francis Cabrel les chemins de traverses par Amo",
+   "uri": "https://www.youtube.com/watch?v=dVAU3J1LpYw"
+  }
+ ],
+ "year": 1979
+}

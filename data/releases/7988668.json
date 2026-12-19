@@ -1,0 +1,868 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 37729,
+   "join": "",
+   "name": "B.B. King",
+   "resource_url": "https://api.discogs.com/artists/37729",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/g61XJcH7I6tzhB9fgx1XSgy87qt0a8BIgUhR2eupuJU/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM3NzI5/LTE2OTY3OTMzMjEt/MTgzNy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Funk / Soul",
+  "Blues"
+ ],
+ "id": 7988668,
+ "images": [
+  {
+   "height": 593,
+   "resource_url": "https://i.discogs.com/2RuuHiT5KFHjVhdblYs_9N5GLdHQ3DY4Ow5M4FvLCu8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODg2/NjgtMTU4ODQzNzE3/MC02MjE3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/2RuuHiT5KFHjVhdblYs_9N5GLdHQ3DY4Ow5M4FvLCu8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODg2/NjgtMTU4ODQzNzE3/MC02MjE3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/lVqKyIAMIZSVszoDQLXrNSerdsALLeYJK_WmA_zIMgg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODg2/NjgtMTU4ODQzNzE3/MC02MjE3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ABCX-730",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12220,
+   "name": "ABC Records",
+   "resource_url": "https://api.discogs.com/labels/12220",
+   "thumbnail_url": "https://i.discogs.com/udS_QH1qWMk-d_ifklYNWBf1pTBet6PaHR9RcSI2Yco/rs:fit/g:sm/q:90/h:334/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMjIw/LTEyOTk5MDY0MzIu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Label rimtext reads \"ABC RECORDS INC, MCMLXXI\".\n\nRecorded at Olympic and Continental Studios in London, June 9-16, 1971, and modified at The Village Recorder and The Record Plant in Los Angeles and The Hit Factory in New York.  \nBack Cover has tracks B2 and B4 reversed.",
+ "released": "1971",
+ "styles": [
+  "Rhythm & Blues",
+  "Electric Blues"
+ ],
+ "title": "B.B. King In London",
+ "tracklist": [
+  {
+   "duration": "4:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 265387,
+     "join": "",
+     "name": "Bill Perkins",
+     "resource_url": "https://api.discogs.com/artists/265387",
+     "role": "Baritone Saxophone, Clarinet",
+     "tracks": ""
+    },
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass [Fender]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255372,
+     "join": "",
+     "name": "Jim Gordon",
+     "resource_url": "https://api.discogs.com/artists/255372",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 4294906,
+     "join": "",
+     "name": "Rick Wright (4)",
+     "resource_url": "https://api.discogs.com/artists/4294906",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 76045,
+     "join": "",
+     "name": "Peter Green (2)",
+     "resource_url": "https://api.discogs.com/artists/76045",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37729,
+     "join": "",
+     "name": "B.B. King",
+     "resource_url": "https://api.discogs.com/artists/37729",
+     "role": "Guitar, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 343288,
+     "join": "",
+     "name": "Duster Bennett",
+     "resource_url": "https://api.discogs.com/artists/343288",
+     "role": "Harmonica",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 131320,
+     "join": "",
+     "name": "Gary Wright",
+     "resource_url": "https://api.discogs.com/artists/131320",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255176,
+     "join": "",
+     "name": "Bobby Keys",
+     "resource_url": "https://api.discogs.com/artists/255176",
+     "role": "Tenor Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 280033,
+     "join": "",
+     "name": "Chuck Findley",
+     "resource_url": "https://api.discogs.com/artists/280033",
+     "role": "Trombone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 114736,
+     "join": "",
+     "name": "Jim Price",
+     "resource_url": "https://api.discogs.com/artists/114736",
+     "role": "Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 281334,
+     "join": "",
+     "name": "Ollie Mitchell",
+     "resource_url": "https://api.discogs.com/artists/281334",
+     "role": "Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Moore",
+     "id": 631836,
+     "join": "",
+     "name": "Fleecie Moore",
+     "resource_url": "https://api.discogs.com/artists/631836",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Caldonia",
+   "type_": "track"
+  },
+  {
+   "duration": "5:11",
+   "extraartists": [
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass [Fender]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 194118,
+     "join": "",
+     "name": "Jim Keltner",
+     "resource_url": "https://api.discogs.com/artists/194118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 131320,
+     "join": "",
+     "name": "Gary Wright",
+     "resource_url": "https://api.discogs.com/artists/131320",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 343293,
+     "join": "",
+     "name": "John Uribe",
+     "resource_url": "https://api.discogs.com/artists/343293",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37729,
+     "join": "",
+     "name": "B.B. King",
+     "resource_url": "https://api.discogs.com/artists/37729",
+     "role": "Guitar, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1762002,
+     "join": "",
+     "name": "The Mystery Shadow",
+     "resource_url": "https://api.discogs.com/artists/1762002",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1438837,
+     "join": "",
+     "name": "L.C. Green",
+     "resource_url": "https://api.discogs.com/artists/1438837",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Blue Shadows",
+   "type_": "track"
+  },
+  {
+   "duration": "3:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 291339,
+     "join": "",
+     "name": "Alexis Korner",
+     "resource_url": "https://api.discogs.com/artists/291339",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37729,
+     "join": "",
+     "name": "B.B. King",
+     "resource_url": "https://api.discogs.com/artists/37729",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 457041,
+     "join": "",
+     "name": "Greg Ridley",
+     "resource_url": "https://api.discogs.com/artists/457041",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 457042,
+     "join": "",
+     "name": "Jerry Shirley",
+     "resource_url": "https://api.discogs.com/artists/457042",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 272901,
+     "join": "",
+     "name": "Steve Marriott",
+     "resource_url": "https://api.discogs.com/artists/272901",
+     "role": "Harmonica",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 291339,
+     "join": "",
+     "name": "Alexis Korner",
+     "resource_url": "https://api.discogs.com/artists/291339",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Alexis' Boogie",
+   "type_": "track"
+  },
+  {
+   "duration": "4:52",
+   "extraartists": [
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 194118,
+     "join": "",
+     "name": "Jim Keltner",
+     "resource_url": "https://api.discogs.com/artists/194118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 131320,
+     "join": "",
+     "name": "Gary Wright",
+     "resource_url": "https://api.discogs.com/artists/131320",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 343293,
+     "join": "",
+     "name": "John Uribe",
+     "resource_url": "https://api.discogs.com/artists/343293",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37729,
+     "join": "",
+     "name": "B.B. King",
+     "resource_url": "https://api.discogs.com/artists/37729",
+     "role": "Guitar, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1762002,
+     "join": "",
+     "name": "The Mystery Shadow",
+     "resource_url": "https://api.discogs.com/artists/1762002",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Jordan",
+     "id": 253475,
+     "join": "",
+     "name": "Louis Jordan",
+     "resource_url": "https://api.discogs.com/artists/253475",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "W. Gray",
+     "id": 881100,
+     "join": "",
+     "name": "Wilhelmina Gray",
+     "resource_url": "https://api.discogs.com/artists/881100",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "We Can't Agree",
+   "type_": "track"
+  },
+  {
+   "duration": "5:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 252860,
+     "join": "",
+     "name": "Jimmie Haskell",
+     "resource_url": "https://api.discogs.com/artists/252860",
+     "role": "Arranged By, Conductor, Strings",
+     "tracks": ""
+    },
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255372,
+     "join": "",
+     "name": "Jim Gordon",
+     "resource_url": "https://api.discogs.com/artists/255372",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259352,
+     "join": "",
+     "name": "Ringo Starr",
+     "resource_url": "https://api.discogs.com/artists/259352",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 114736,
+     "join": "",
+     "name": "Jim Price",
+     "resource_url": "https://api.discogs.com/artists/114736",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 265807,
+     "join": "",
+     "name": "Mac Rebennack",
+     "resource_url": "https://api.discogs.com/artists/265807",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37729,
+     "join": "",
+     "name": "B.B. King",
+     "resource_url": "https://api.discogs.com/artists/37729",
+     "role": "Guitar, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 131320,
+     "join": "",
+     "name": "Gary Wright",
+     "resource_url": "https://api.discogs.com/artists/131320",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37729,
+     "join": "",
+     "name": "B.B. King",
+     "resource_url": "https://api.discogs.com/artists/37729",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Clark",
+     "id": 723512,
+     "join": "",
+     "name": "Dave Clark (8)",
+     "resource_url": "https://api.discogs.com/artists/723512",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Ghetto Woman",
+   "type_": "track"
+  },
+  {
+   "duration": "2:31",
+   "extraartists": [
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255372,
+     "join": "",
+     "name": "Jim Gordon",
+     "resource_url": "https://api.discogs.com/artists/255372",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259352,
+     "join": "",
+     "name": "Ringo Starr",
+     "resource_url": "https://api.discogs.com/artists/259352",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37729,
+     "join": "",
+     "name": "B.B. King",
+     "resource_url": "https://api.discogs.com/artists/37729",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 131320,
+     "join": "",
+     "name": "Gary Wright",
+     "resource_url": "https://api.discogs.com/artists/131320",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255176,
+     "join": "",
+     "name": "Bobby Keys",
+     "resource_url": "https://api.discogs.com/artists/255176",
+     "role": "Tenor Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 114736,
+     "join": "",
+     "name": "Jim Price",
+     "resource_url": "https://api.discogs.com/artists/114736",
+     "role": "Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 131320,
+     "join": "",
+     "name": "Gary Wright",
+     "resource_url": "https://api.discogs.com/artists/131320",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Wet Hayshark",
+   "type_": "track"
+  },
+  {
+   "duration": "3:17",
+   "extraartists": [
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass [Fender]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259352,
+     "join": "",
+     "name": "Ringo Starr",
+     "resource_url": "https://api.discogs.com/artists/259352",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37729,
+     "join": "",
+     "name": "B.B. King",
+     "resource_url": "https://api.discogs.com/artists/37729",
+     "role": "Guitar, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 131320,
+     "join": "",
+     "name": "Gary Wright",
+     "resource_url": "https://api.discogs.com/artists/131320",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255176,
+     "join": "",
+     "name": "Bobby Keys",
+     "resource_url": "https://api.discogs.com/artists/255176",
+     "role": "Tenor Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 114736,
+     "join": "",
+     "name": "Jim Price",
+     "resource_url": "https://api.discogs.com/artists/114736",
+     "role": "Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "C. Hammond",
+     "id": 406832,
+     "join": "",
+     "name": "Clay Hammond",
+     "resource_url": "https://api.discogs.com/artists/406832",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Part-Time Love",
+   "type_": "track"
+  },
+  {
+   "duration": "2:19",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 254892,
+     "join": "",
+     "name": "John Best",
+     "resource_url": "https://api.discogs.com/artists/254892",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1281429,
+     "join": "",
+     "name": "Barry Ford (2)",
+     "resource_url": "https://api.discogs.com/artists/1281429",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 949346,
+     "join": "",
+     "name": "Paul Butler (4)",
+     "resource_url": "https://api.discogs.com/artists/949346",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37729,
+     "join": "",
+     "name": "B.B. King",
+     "resource_url": "https://api.discogs.com/artists/37729",
+     "role": "Guitar, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 132152,
+     "join": "",
+     "name": "Pete Wingfield",
+     "resource_url": "https://api.discogs.com/artists/132152",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 132152,
+     "join": "",
+     "name": "Pete Wingfield",
+     "resource_url": "https://api.discogs.com/artists/132152",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Power Of The Blues",
+   "type_": "track"
+  },
+  {
+   "duration": "3:27",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 114736,
+     "join": "",
+     "name": "Jim Price",
+     "resource_url": "https://api.discogs.com/artists/114736",
+     "role": "Arranged By [Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass [Fender]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 194118,
+     "join": "",
+     "name": "Jim Keltner",
+     "resource_url": "https://api.discogs.com/artists/194118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255470,
+     "join": "",
+     "name": "David Spinozza",
+     "resource_url": "https://api.discogs.com/artists/255470",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 343293,
+     "join": "",
+     "name": "John Uribe",
+     "resource_url": "https://api.discogs.com/artists/343293",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37729,
+     "join": "",
+     "name": "B.B. King",
+     "resource_url": "https://api.discogs.com/artists/37729",
+     "role": "Guitar, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 131320,
+     "join": "",
+     "name": "Gary Wright",
+     "resource_url": "https://api.discogs.com/artists/131320",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "Dr. Ragovoy",
+     "id": 293080,
+     "join": "",
+     "name": "Jerry Ragovoy",
+     "resource_url": "https://api.discogs.com/artists/293080",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255176,
+     "join": "",
+     "name": "Bobby Keys",
+     "resource_url": "https://api.discogs.com/artists/255176",
+     "role": "Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 114736,
+     "join": "",
+     "name": "Jim Price",
+     "resource_url": "https://api.discogs.com/artists/114736",
+     "role": "Trumpet, Trombone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 305125,
+     "join": "",
+     "name": "Carl Hall",
+     "resource_url": "https://api.discogs.com/artists/305125",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Joshi Armstead",
+     "id": 381635,
+     "join": "",
+     "name": "Jo Armstead",
+     "resource_url": "https://api.discogs.com/artists/381635",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 122589,
+     "join": "",
+     "name": "Tasha Thomas",
+     "resource_url": "https://api.discogs.com/artists/122589",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Ragovoy",
+     "id": 293080,
+     "join": "",
+     "name": "Jerry Ragovoy",
+     "resource_url": "https://api.discogs.com/artists/293080",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Ain't Nobody Home",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7988668-BB-King-BB-King-In-London",
+ "videos": [
+  {
+   "duration": 319,
+   "title": "B.B. King-Ain't Nobody Home",
+   "uri": "https://www.youtube.com/watch?v=G-pTpTMuQbs"
+  },
+  {
+   "duration": 0,
+   "title": "BB king The London Sessions 1971.",
+   "uri": "https://www.youtube.com/watch?v=zwgm7gz3uzg"
+  },
+  {
+   "duration": 164,
+   "title": "BB KING CALDONIA",
+   "uri": "https://www.youtube.com/watch?v=2ASruUQfjaI"
+  },
+  {
+   "duration": 147,
+   "title": "B  B  King  The power of the blues",
+   "uri": "https://www.youtube.com/watch?v=NMN5eQcHjs0"
+  }
+ ],
+ "year": 1971
+}

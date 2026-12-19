@@ -1,0 +1,168 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6063,
+   "join": "",
+   "name": "Mike Anthony",
+   "resource_url": "https://api.discogs.com/artists/6063",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/yhASbZ1rX_BFWiNUfvZwpa9tdgK0FlQyFCQ4BQAMF88/rs:fit/g:sm/q:90/h:466/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYwNjMt/MTI5NTY4NTMzMS5q/cGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 1714847,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/b7w4BZwtTjjL-wmIMNbsw99T31e9Xt7TYbEENYJbKOU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTQ4/NDctMTUwMjc2Mzk2/OS00MzcwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/b7w4BZwtTjjL-wmIMNbsw99T31e9Xt7TYbEENYJbKOU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTQ4/NDctMTUwMjc2Mzk2/OS00MzcwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/CWxtuX_3Czrff50LQT9EoNqu9iL31s-ojMzp1-Tk224/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTQ4/NDctMTUwMjc2Mzk2/OS00MzcwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ABE-1831",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 151247,
+   "name": "Able",
+   "resource_url": "https://api.discogs.com/labels/151247",
+   "thumbnail_url": "https://i.discogs.com/IR2Cd95UA5wktmAZCecF93FEz1C8ppegCUd6P8jZJLk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1MTI0/Ny0xNTk5NTA1NjE3/LTczMjIuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Licenced from : Elver Records Int'l\n℗ 1982 Able Records",
+ "released": "1982",
+ "styles": [
+  "Disco",
+  "Synth-pop",
+  "Ballad"
+ ],
+ "title": "Why Can't We Live Together",
+ "tracklist": [
+  {
+   "duration": "3:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 32166,
+     "join": "",
+     "name": "Timmy Thomas",
+     "resource_url": "https://api.discogs.com/artists/32166",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Why Can't We Live Together",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 435148,
+     "join": "",
+     "name": "Charles Fonderson",
+     "resource_url": "https://api.discogs.com/artists/435148",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "A. Denisse - M. Hall",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "A. Denisse",
+     "id": 592492,
+     "join": "",
+     "name": "Alan Dee",
+     "resource_url": "https://api.discogs.com/artists/592492",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Hall",
+     "id": 811155,
+     "join": "",
+     "name": "Michael Hall (3)",
+     "resource_url": "https://api.discogs.com/artists/811155",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Let It Be Love",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1714847-Mike-Anthony-Why-Cant-We-Live-Together",
+ "videos": [
+  {
+   "duration": 272,
+   "title": "Mike Anthony - Let It Be Love (JaKe's Re-Edit) [94]",
+   "uri": "https://www.youtube.com/watch?v=QiH8QD5sRT0"
+  },
+  {
+   "duration": 417,
+   "title": "1982-Mike Anthony - Why Can't We Live Together (maxi)",
+   "uri": "https://www.youtube.com/watch?v=MKPyAUdkCL8"
+  },
+  {
+   "duration": 221,
+   "title": "Mike Anthony - Why Can't We Live Together",
+   "uri": "https://www.youtube.com/watch?v=VXzSG-sDTxo"
+  },
+  {
+   "duration": 447,
+   "title": "Mike Anthony - Why Can't We Live Together (Dream Version)",
+   "uri": "https://www.youtube.com/watch?v=wgT6DLqxQpc"
+  },
+  {
+   "duration": 214,
+   "title": "Mike Anthony - Why can't we live together",
+   "uri": "https://www.youtube.com/watch?v=GvIGYvxRrNw"
+  },
+  {
+   "duration": 411,
+   "title": "MIKE ANTHONY Why can’t we live together (dance version) (1982)",
+   "uri": "https://www.youtube.com/watch?v=YRc-_APM6fA"
+  },
+  {
+   "duration": 429,
+   "title": "Mike Anthony - Why Can't We Live Together (12\" Discomix 1982)",
+   "uri": "https://www.youtube.com/watch?v=wp1qz1StU2M"
+  },
+  {
+   "duration": 429,
+   "title": "Mike Anthony - Why Can't We Live Together (Dance Version)",
+   "uri": "https://www.youtube.com/watch?v=DQwPzC2cFSM"
+  }
+ ],
+ "year": 1982
+}

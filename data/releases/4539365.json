@@ -1,0 +1,211 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 19762,
+   "join": "",
+   "name": "Sabrina",
+   "resource_url": "https://api.discogs.com/artists/19762",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qERvAOpltzMnuEEUZR9An1L8L3480eY6RtpvmFBH8i0/rs:fit/g:sm/q:90/h:556/w:357/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE5NzYy/LTEyOTA1NTI2NjYu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 4539365,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/eXz4cHhf-J07YNrwx4vqJI9YOSl_t7sfkJHX6NWdVng/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Mzkz/NjUtMTQ2NDY5Nzcx/OC05MjkwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/eXz4cHhf-J07YNrwx4vqJI9YOSl_t7sfkJHX6NWdVng/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Mzkz/NjUtMTQ2NDY5Nzcx/OC05MjkwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/pbC-jF9MCI_qSPgjKP7pcrSQW2oNe6Qf6bcy1UlKAmI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Mzkz/NjUtMTQ2NDY5Nzcx/OC05MjkwLmpwZWc.jpeg",
+   "width": 593
+  }
+ ],
+ "labels": [
+  {
+   "catno": "887 141-7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6293,
+   "name": "Baby Records (2)",
+   "resource_url": "https://api.discogs.com/labels/6293",
+   "thumbnail_url": "https://i.discogs.com/8mBSdSxiRqVPyJOFY1Gv5sBVnsPiAIF4oLTLWWJ-R9A/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYyOTMt/MTM3NzI3NDYyNC03/NjM2LnBuZw.jpeg"
+  }
+ ],
+ "notes": "℗ 1987 FIVE RECORD S.R.L.\n© 1987 BABY RECORDS.\n\nMatrix / Runout:\nOn side A, code is hand-etched\nOn side B, code is machine stamped except the last A that it is hand-etched.\n\n[url=https://www.discogs.com/fr/Sabrina-Boys/release/716499]Also exists with another printing company[/url]",
+ "released": "1987",
+ "styles": [
+  "Italo-Disco"
+ ],
+ "title": "Boys",
+ "tracklist": [
+  {
+   "duration": "3:50",
+   "extraartists": [
+    {
+     "anv": "C. Cecchetto",
+     "id": 103447,
+     "join": "",
+     "name": "Claudio Cecchetto",
+     "resource_url": "https://api.discogs.com/artists/103447",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Charlton",
+     "id": 685284,
+     "join": "",
+     "name": "Malcom Charlton",
+     "resource_url": "https://api.discogs.com/artists/685284",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Bonsanto",
+     "id": 238456,
+     "join": "",
+     "name": "Matteo Bonsanto",
+     "resource_url": "https://api.discogs.com/artists/238456",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Rossi",
+     "id": 316818,
+     "join": "",
+     "name": "Roberto Rossi (2)",
+     "resource_url": "https://api.discogs.com/artists/316818",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Boys (Summertime Love)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:30",
+   "extraartists": [
+    {
+     "anv": "C. Cecchetto",
+     "id": 103447,
+     "join": "",
+     "name": "Claudio Cecchetto",
+     "resource_url": "https://api.discogs.com/artists/103447",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Charlton",
+     "id": 685284,
+     "join": "",
+     "name": "Malcom Charlton",
+     "resource_url": "https://api.discogs.com/artists/685284",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Bonsanto",
+     "id": 238456,
+     "join": "",
+     "name": "Matteo Bonsanto",
+     "resource_url": "https://api.discogs.com/artists/238456",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Rossi",
+     "id": 316818,
+     "join": "",
+     "name": "Roberto Rossi (2)",
+     "resource_url": "https://api.discogs.com/artists/316818",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Get Ready (Holiday Rock)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4539365-Sabrina-Boys",
+ "videos": [
+  {
+   "duration": 336,
+   "title": "Sabrina - Boys (Summertime Love) (maxi)",
+   "uri": "https://www.youtube.com/watch?v=pWUa4y4Wz8k"
+  },
+  {
+   "duration": 205,
+   "title": "Sabrina - Get Ready (Holiday Rock)",
+   "uri": "https://www.youtube.com/watch?v=ZniYy8nEuD0"
+  },
+  {
+   "duration": 344,
+   "title": "👉📀 Sabrina - Boys | 12'' Maxi Single Vinyl Rip 1987",
+   "uri": "https://www.youtube.com/watch?v=BGEWK0mFDTk"
+  },
+  {
+   "duration": 400,
+   "title": "Sabrina - Boys (Renegade Masters Remix) @DjMarcioDanceSjp",
+   "uri": "https://www.youtube.com/watch?v=oFjafDJrKy8"
+  },
+  {
+   "duration": 339,
+   "title": "Sabrina - Boys (Summertime Love) (Radio Lovers Remix) Boys Boys Boys (Remixes 1995)",
+   "uri": "https://www.youtube.com/watch?v=f44qJI7tWp8"
+  },
+  {
+   "duration": 311,
+   "title": "Sabrina - Boys (Doug Laurent Remix) 2009",
+   "uri": "https://www.youtube.com/watch?v=BUnMXCZoyd8"
+  },
+  {
+   "duration": 344,
+   "title": "Sabrina - Boys (Dub Version) [12'' maxi single]",
+   "uri": "https://www.youtube.com/watch?v=uu2HyEH-s68"
+  },
+  {
+   "duration": 309,
+   "title": "Sabrina - Boys (Summertime Love) (Future Shock Less Vocal Mix)",
+   "uri": "https://www.youtube.com/watch?v=2IJrXRwBeJY"
+  },
+  {
+   "duration": 235,
+   "title": "Boys (Summertime Love)",
+   "uri": "https://www.youtube.com/watch?v=_OIPDU8kCNo"
+  },
+  {
+   "duration": 423,
+   "title": "Sabrina Salerno - Boys (Pete Hammond Remix) (88)",
+   "uri": "https://www.youtube.com/watch?v=KvRjpcZkPio"
+  },
+  {
+   "duration": 526,
+   "title": "Sabrina - Boys (Summertime Love) (Remix)",
+   "uri": "https://www.youtube.com/watch?v=X-BJn2I9VMs"
+  },
+  {
+   "duration": 341,
+   "title": "Sabrina - Boys (Summertime Love) (Summertime Mix)",
+   "uri": "https://www.youtube.com/watch?v=1SQHjnMouQQ"
+  }
+ ],
+ "year": 1987
+}

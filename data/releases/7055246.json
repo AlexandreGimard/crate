@@ -1,0 +1,86 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1069519,
+   "join": "",
+   "name": "Rio Padice",
+   "resource_url": "https://api.discogs.com/artists/1069519",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/sJDfCv1SVHWiQwjwsZwGckMkZTCK_cw1VHRpppsJ1u0/rs:fit/g:sm/q:90/h:210/w:312/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNjk1/MTktMTQyMzg1MDg2/My01NTI0LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "10\"",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Coloured"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 7055246,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Yxfgq-O9uMUqHjrsCUxfJ9QotNxI1lOTZWMMMszl4QY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTUy/NDYtMTQzMjY1ODY2/NS01Mzg2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Yxfgq-O9uMUqHjrsCUxfJ9QotNxI1lOTZWMMMszl4QY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTUy/NDYtMTQzMjY1ODY2/NS01Mzg2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/X2xL9Y0KiX0I88pwBV5Kvc75IKXMau5XUTyPS3cLf30/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTUy/NDYtMTQzMjY1ODY2/NS01Mzg2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "H1002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 301026,
+   "name": "Housewax",
+   "resource_url": "https://api.discogs.com/labels/301026",
+   "thumbnail_url": "https://i.discogs.com/pTSpaoPmfj8_rYDaoaxBrt3MD0o-xPDQvTtwMfbTLds/rs:fit/g:sm/q:90/h:322/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwMTAy/Ni0xMzc0OTE1NTA0/LTYzODQuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2015-05-00",
+ "styles": [
+  "Deep House",
+  "House"
+ ],
+ "title": "Looking To The Sky / Summer Season",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Looking To The Sky",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Summer Season",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7055246-Rio-Padice-Looking-To-The-Sky-Summer-Season",
+ "videos": [
+  {
+   "duration": 277,
+   "title": "Summer Season (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=zKKz0b68ClU"
+  },
+  {
+   "duration": 340,
+   "title": "Looking to the Sky (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=1dSdvJlGu6Y"
+  }
+ ],
+ "year": 2015
+}

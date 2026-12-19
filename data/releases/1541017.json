@@ -1,0 +1,326 @@
+{
+ "artists": [
+  {
+   "anv": "Deodato",
+   "id": 83740,
+   "join": "",
+   "name": "Eumir Deodato",
+   "resource_url": "https://api.discogs.com/artists/83740",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/PBMZyfynsKXYe_EB9gG2L7ipJ19Tq2NX_FGyacK37fo/rs:fit/g:sm/q:90/h:368/w:544/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgzNzQw/LTEyMzMxNjg1MDku/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Pitman Pressing, Gatefold"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 1541017,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/SLqYBkYs4q17y35ihlOrds3219NE95tTGsoaYw1O1VU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDEw/MTctMTYxODc2ODI2/NS05NjI4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/SLqYBkYs4q17y35ihlOrds3219NE95tTGsoaYw1O1VU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDEw/MTctMTYxODc2ODI2/NS05NjI4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/CTr2RBQzv8nwuvJWsobR4BLXHTk2Q4rDgMfiIzivVE0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDEw/MTctMTYxODc2ODI2/NS05NjI4LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CTI 6021",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11717,
+   "name": "CTI Records",
+   "resource_url": "https://api.discogs.com/labels/11717",
+   "thumbnail_url": "https://i.discogs.com/2hnXrRL9iGq3iAIjGm7OrTloatb0DTvXDJ4fvhI7FZM/rs:fit/g:sm/q:90/h:504/w:545/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNzE3/LTEyNjQzNTU4NDIu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Despite the label stating \"℗ 1972\", this LP was originally released in January 1973. \r\n\r\nRecorded September 1972 at Van Gelder Studios. \r\nLaminated gatefold sleeve\r\n\"Universal Stereo\" printed on label\r\n\r\nAll selections ASCAP\r\n\r\nBilly Cobham courtesy Columbia Records\r\nRay Barretto courtesy Fania Records\r\n\r\n℗ 1972, Creed Taylor, Inc.\r\n\r\nPublishing:\r\nThree Brothers Music, Inc. - Tracks A1, B2, B3\r\nKenya Music - Tracks A2, A3\r\nFrank Music Corp. - Track B1",
+ "released": "1973-01-00",
+ "styles": [
+  "Jazz-Funk"
+ ],
+ "title": "Prelude",
+ "tracklist": [
+  {
+   "duration": "9:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 83740,
+     "join": "",
+     "name": "Eumir Deodato",
+     "resource_url": "https://api.discogs.com/artists/83740",
+     "role": "Arranged By, Adapted By",
+     "tracks": ""
+    },
+    {
+     "anv": "Stan Clarke",
+     "id": 87519,
+     "join": "",
+     "name": "Stanley Clarke",
+     "resource_url": "https://api.discogs.com/artists/87519",
+     "role": "Soloist, Electric Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 299918,
+     "join": "",
+     "name": "John Tropea",
+     "resource_url": "https://api.discogs.com/artists/299918",
+     "role": "Soloist, Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108439,
+     "join": "",
+     "name": "Richard Strauss",
+     "resource_url": "https://api.discogs.com/artists/108439",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Also Sprach Zarathustra (2001)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:04",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 61487,
+     "join": "",
+     "name": "Jay Berliner",
+     "resource_url": "https://api.discogs.com/artists/61487",
+     "role": "Soloist, Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 83740,
+     "join": "",
+     "name": "Eumir Deodato",
+     "resource_url": "https://api.discogs.com/artists/83740",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Spirit Of Summer",
+   "type_": "track"
+  },
+  {
+   "duration": "3:38",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 83740,
+     "join": "",
+     "name": "Eumir Deodato",
+     "resource_url": "https://api.discogs.com/artists/83740",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Carly & Carole",
+   "type_": "track"
+  },
+  {
+   "duration": "5:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 95088,
+     "join": "",
+     "name": "Ron Carter",
+     "resource_url": "https://api.discogs.com/artists/95088",
+     "role": "Electric Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 299918,
+     "join": "",
+     "name": "John Tropea",
+     "resource_url": "https://api.discogs.com/artists/299918",
+     "role": "Soloist, Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 638539,
+     "join": "",
+     "name": "George Forrest",
+     "resource_url": "https://api.discogs.com/artists/638539",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Robert Wright",
+     "id": 638538,
+     "join": "",
+     "name": "Robert Craig Wright",
+     "resource_url": "https://api.discogs.com/artists/638538",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Baubles, Bangles And Beads",
+   "type_": "track"
+  },
+  {
+   "duration": "5:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 83740,
+     "join": "",
+     "name": "Eumir Deodato",
+     "resource_url": "https://api.discogs.com/artists/83740",
+     "role": "Arranged By, Adapted By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 40235,
+     "join": "",
+     "name": "Hubert Laws",
+     "resource_url": "https://api.discogs.com/artists/40235",
+     "role": "Soloist, Flute",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 200772,
+     "join": "",
+     "name": "Marvin Stamm",
+     "resource_url": "https://api.discogs.com/artists/200772",
+     "role": "Soloist, Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 96123,
+     "join": "",
+     "name": "Claude Debussy",
+     "resource_url": "https://api.discogs.com/artists/96123",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Prelude To Afternoon Of A Faun",
+   "type_": "track"
+  },
+  {
+   "duration": "5:24",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 299918,
+     "join": "",
+     "name": "John Tropea",
+     "resource_url": "https://api.discogs.com/artists/299918",
+     "role": "Soloist, Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Billy Cobham, Jr.",
+     "id": 35199,
+     "join": "",
+     "name": "Billy Cobham",
+     "resource_url": "https://api.discogs.com/artists/35199",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 83740,
+     "join": "",
+     "name": "Eumir Deodato",
+     "resource_url": "https://api.discogs.com/artists/83740",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "September 13",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1541017-Deodato-Prelude",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Eumir Deodato - Prelude - 1973 - Full Album",
+   "uri": "https://www.youtube.com/watch?v=qZQ_owFdHb8"
+  },
+  {
+   "duration": 541,
+   "title": "Deodato - Also Sprach Zarathustra HQ audio",
+   "uri": "https://www.youtube.com/watch?v=qJK3eUP5Hvg"
+  },
+  {
+   "duration": 542,
+   "title": "Also sprach Zarathustra",
+   "uri": "https://www.youtube.com/watch?v=Ge0vaqnijB0"
+  },
+  {
+   "duration": 315,
+   "title": "Deodato - Prelude To Afternoon Of A Faun",
+   "uri": "https://www.youtube.com/watch?v=19o90gTeJOQ"
+  },
+  {
+   "duration": 255,
+   "title": "Spirit Of Summer",
+   "uri": "https://www.youtube.com/watch?v=9mTfud4PO5s"
+  },
+  {
+   "duration": 316,
+   "title": "Deodato - Prelude to Afternoon of a Faun -Vinyl Remaster",
+   "uri": "https://www.youtube.com/watch?v=152fZJvwj40"
+  },
+  {
+   "duration": 221,
+   "title": "Carly & Carole",
+   "uri": "https://www.youtube.com/watch?v=9Eg-8KVTO2E"
+  },
+  {
+   "duration": 321,
+   "title": "Baubles, Bangles And Beads",
+   "uri": "https://www.youtube.com/watch?v=zQC_Wv0R2SQ"
+  },
+  {
+   "duration": 314,
+   "title": "Prelude To The Afternoon Of A Faun",
+   "uri": "https://www.youtube.com/watch?v=POj1I4OzLjo"
+  },
+  {
+   "duration": 325,
+   "title": "September 13",
+   "uri": "https://www.youtube.com/watch?v=8Hg9bWxPuX0"
+  }
+ ],
+ "year": 1973
+}

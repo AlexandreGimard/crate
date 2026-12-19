@@ -1,0 +1,188 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 457235,
+   "join": "",
+   "name": "Téléphone",
+   "resource_url": "https://api.discogs.com/artists/457235",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/2LkJtcSs_GTi9clPGOfOquRT8qxN-2Vp985Jdig-FRE/rs:fit/g:sm/q:90/h:600/w:432/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1NzIz/NS0xMjg4OTc2OTUw/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1608644,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/oHhhANM6HrgjXc-1KFr1kVigj4bFTD1U1VXrSI0o5oc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDg2/NDQtMTQyNDcwMDI2/Ni02NTIzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/oHhhANM6HrgjXc-1KFr1kVigj4bFTD1U1VXrSI0o5oc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDg2/NDQtMTQyNDcwMDI2/Ni02NTIzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/QpPG8Lptd5KnqgtIxLbuZyPpdqY13dsHFcW-5571t9Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDg2/NDQtMTQyNDcwMDI2/Ni02NTIzLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2C 066-14.506",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  },
+  {
+   "catno": "2C 066 - 14.506",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "First French LP release (1977), printed by I.D.N. and with price code Ⓨ.\n\nArtist name variations:\n- On cover front: Telephone\n- On labels: Téléphone\n\nRecorded in London at Eden Studio, mixed at Advision Studio (\"Enregistré à Londres à l'Eden Studio, mixé à Advision Studio\").\n\nMade in France.\n℗ 1977\n\nRunouts stamped, except 'Blair' etched.\n\nA later issue has a round sticker with A, glued over previous Y printed price code.",
+ "released": "1977",
+ "styles": [
+  "Classic Rock",
+  "Rock & Roll"
+ ],
+ "title": "Téléphone",
+ "tracklist": [
+  {
+   "duration": "3:15",
+   "position": "A1",
+   "title": "Anna",
+   "type_": "track"
+  },
+  {
+   "duration": "4:03",
+   "position": "A2",
+   "title": "Sur La Route",
+   "type_": "track"
+  },
+  {
+   "duration": "3:28",
+   "position": "A3",
+   "title": "Dans Ton Lit",
+   "type_": "track"
+  },
+  {
+   "duration": "2:09",
+   "position": "A4",
+   "title": "Le Vaudou (Est Toujours Debout)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:37",
+   "position": "A5",
+   "title": "Téléphomme",
+   "type_": "track"
+  },
+  {
+   "duration": "2:52",
+   "position": "B1",
+   "title": "Hygiaphone",
+   "type_": "track"
+  },
+  {
+   "duration": "4:21",
+   "position": "B2",
+   "title": "Métro (C'est Trop)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:20",
+   "position": "B3",
+   "title": "Prends Ce Que Tu Veux",
+   "type_": "track"
+  },
+  {
+   "duration": "6:03",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 995396,
+     "join": "",
+     "name": "Aubertignac",
+     "resource_url": "https://api.discogs.com/artists/995396",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Flipper",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1608644-Téléphone-Téléphone",
+ "videos": [
+  {
+   "duration": 180,
+   "title": "Téléphone - Hygiaphone",
+   "uri": "https://www.youtube.com/watch?v=QwyCuY4wRFs"
+  },
+  {
+   "duration": 183,
+   "title": "TELEPHONE - Anna (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=ZnW5JpY3ko0"
+  },
+  {
+   "duration": 244,
+   "title": "TELEPHONE - Sur la route (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=aXfX0UCaMZg"
+  },
+  {
+   "duration": 211,
+   "title": "TELEPHONE - Dans ton lit (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=G4xneGA2z4k"
+  },
+  {
+   "duration": 136,
+   "title": "TELEPHONE - Le vaudou (est toujours debout) (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=MB6zc5LTQ9w"
+  },
+  {
+   "duration": 279,
+   "title": "TELEPHONE - Telephomme (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=8IPE6xulZxw"
+  },
+  {
+   "duration": 178,
+   "title": "TELEPHONE - Hygiaphone (Clip officiel) [HD]",
+   "uri": "https://www.youtube.com/watch?v=ah3ayYdRO5A"
+  },
+  {
+   "duration": 274,
+   "title": "TELEPHONE - Métro c'est trop (Clip officiel) [HD]",
+   "uri": "https://www.youtube.com/watch?v=ZnJGquPm4o0"
+  },
+  {
+   "duration": 204,
+   "title": "TELEPHONE - Prends ce que tu veux (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=v-3JUb0vNyw"
+  },
+  {
+   "duration": 366,
+   "title": "TELEPHONE - Flipper (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=YrFelkPTm7M"
+  }
+ ],
+ "year": 1977
+}

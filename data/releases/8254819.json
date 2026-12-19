@@ -1,0 +1,192 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 105453,
+   "join": "",
+   "name": "El DeBarge",
+   "resource_url": "https://api.discogs.com/artists/105453",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/IzN3AqZPwIqxz2SUJGe57Ir8sjWRREqdYHltC4lXWXA/rs:fit/g:sm/q:90/h:600/w:467/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNTQ1/My0xNjg1MzU5ODUy/LTc3MTMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "Single",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 8254819,
+ "images": [
+  {
+   "height": 581,
+   "resource_url": "https://i.discogs.com/7Oeu7Qd4-Dmmzs7TCPkMAqkjGShgu3I3nbB-tPXdb-Q/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNTQ4/MTktMTQ1ODA0NjM1/NC0xOTIxLmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/7Oeu7Qd4-Dmmzs7TCPkMAqkjGShgu3I3nbB-tPXdb-Q/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNTQ4/MTktMTQ1ODA0NjM1/NC0xOTIxLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Jg2NCG2Fr7LxG1DnB0kBGShfBWJ1AHP5-BM8NV6os8o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNTQ4/MTktMTQ1ODA0NjM1/NC0xOTIxLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "1857GF",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 21707,
+   "name": "Gordy",
+   "resource_url": "https://api.discogs.com/labels/21707",
+   "thumbnail_url": "https://i.discogs.com/5XnIxXN6OO3Esf7JIyNwkevQCSeTcnLVJ7GsxgP6rAY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxNzA3/LTE2NjE0NTUwMTUt/OTE4MS5wbmc.jpeg"
+  }
+ ],
+ "notes": "Label variant. Publishing info at the bottom instead of on the left",
+ "released": "1986",
+ "styles": [
+  "Synth-pop",
+  "Disco"
+ ],
+ "title": "Love Always",
+ "tracklist": [
+  {
+   "duration": "4:26",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3286098,
+     "join": "",
+     "name": "Tony Jones (15)",
+     "resource_url": "https://api.discogs.com/artists/3286098",
+     "role": "Executive-Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 58359,
+     "join": "",
+     "name": "Burt Bacharach",
+     "resource_url": "https://api.discogs.com/artists/58359",
+     "role": "Producer, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 169899,
+     "join": "",
+     "name": "Carole Bayer Sager",
+     "resource_url": "https://api.discogs.com/artists/169899",
+     "role": "Producer, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "B. Roberts",
+     "id": 112558,
+     "join": "",
+     "name": "Bruce Roberts",
+     "resource_url": "https://api.discogs.com/artists/112558",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "B. Bacharach",
+     "id": 58359,
+     "join": "",
+     "name": "Burt Bacharach",
+     "resource_url": "https://api.discogs.com/artists/58359",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "C. B. Sager",
+     "id": 169899,
+     "join": "",
+     "name": "Carole Bayer Sager",
+     "resource_url": "https://api.discogs.com/artists/169899",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Love Always",
+   "type_": "track"
+  },
+  {
+   "duration": "4:23",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 105453,
+     "join": "",
+     "name": "El DeBarge",
+     "resource_url": "https://api.discogs.com/artists/105453",
+     "role": "Producer, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "E. DeBarge",
+     "id": 105453,
+     "join": "",
+     "name": "El DeBarge",
+     "resource_url": "https://api.discogs.com/artists/105453",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Redic",
+     "id": 655041,
+     "join": "",
+     "name": "Tony Redic",
+     "resource_url": "https://api.discogs.com/artists/655041",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "The Walls (Came Tumbling Down)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8254819-El-DeBarge-Love-Always",
+ "videos": [
+  {
+   "duration": 274,
+   "title": "El Debarge Love Always",
+   "uri": "https://www.youtube.com/watch?v=qpzxe5CvH1I"
+  },
+  {
+   "duration": 338,
+   "title": "El Debarge-Love Always",
+   "uri": "https://www.youtube.com/watch?v=z84srp9lc_k"
+  },
+  {
+   "duration": 281,
+   "title": "El DeBarge - \"Love Always\" (1986) - MDA Telethon",
+   "uri": "https://www.youtube.com/watch?v=ES9EQbV86AQ"
+  },
+  {
+   "duration": 406,
+   "title": "Debarge - The Walls (Came Tumbling Down)",
+   "uri": "https://www.youtube.com/watch?v=28IqW5LhrLs"
+  },
+  {
+   "duration": 427,
+   "title": "DeBarge - You Wear It Well (Club Mix) (Slayd5000)",
+   "uri": "https://www.youtube.com/watch?v=qn-YSdk2glc"
+  },
+  {
+   "duration": 202,
+   "title": "El DeBarge Love Always",
+   "uri": "https://www.youtube.com/watch?v=8AQtm36NvYc"
+  }
+ ],
+ "year": 1986
+}

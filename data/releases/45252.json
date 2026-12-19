@@ -1,0 +1,123 @@
+{
+ "artists": [
+  {
+   "anv": "Idjut Boys + Laj",
+   "id": 12303,
+   "join": "",
+   "name": "Idjut Boys & Laj",
+   "resource_url": "https://api.discogs.com/artists/12303",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 45252,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/bQeeDvjQiDVTHDXxCiPQ6ln5xtaKduqxGXO5C6Z_m8I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MjUy/LTE1NDE3MTU0MjMt/NDczNy5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/bQeeDvjQiDVTHDXxCiPQ6ln5xtaKduqxGXO5C6Z_m8I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MjUy/LTE1NDE3MTU0MjMt/NDczNy5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/7dWzbstQNkVmwrYdR2AKG4-gk_AqtVun-uy1GROOZLc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MjUy/LTE1NDE3MTU0MjMt/NDczNy5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "US 007",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3240,
+   "name": "U-Star Records",
+   "resource_url": "https://api.discogs.com/labels/3240",
+   "thumbnail_url": "https://i.discogs.com/d5EOozqCgzrU_BYIiDlPx5iZJTgLzNMcXfHoodSMxjQ/rs:fit/g:sm/q:90/h:480/w:522/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMyNDAt/MTcwODg1ODY5OS0z/NzgwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1995",
+ "styles": [
+  "House"
+ ],
+ "title": "Beard Law EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Pete Z",
+     "id": 31885,
+     "join": "",
+     "name": "Pete Z.",
+     "resource_url": "https://api.discogs.com/artists/31885",
+     "role": "Keyboards [Keys]",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Handlebar",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 15091,
+     "join": "",
+     "name": "Quakerman",
+     "resource_url": "https://api.discogs.com/artists/15091",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Chin Strap (Quakerman Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "A Full Length",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Mutton Chops",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/45252-Idjut-Boys-Laj-Beard-Law-EP",
+ "videos": [
+  {
+   "duration": 361,
+   "title": "Idjut Boys & Laj (Chin Strap  Quakerman Remix) 1995",
+   "uri": "https://www.youtube.com/watch?v=Vg8Lg73iy4w"
+  },
+  {
+   "duration": 344,
+   "title": "Idjut Boys + Laj ‎– Handlebar",
+   "uri": "https://www.youtube.com/watch?v=u2N0dENwlFo"
+  },
+  {
+   "duration": 440,
+   "title": "Idjut Boys & Laj - A Full Length",
+   "uri": "https://www.youtube.com/watch?v=jxg2CCOKoRA"
+  }
+ ],
+ "year": 1995
+}

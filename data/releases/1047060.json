@@ -1,0 +1,131 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8760,
+   "join": "",
+   "name": "Madonna",
+   "resource_url": "https://api.discogs.com/artists/8760",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/D0gFYMne95Do3KzOzBUytI8RCtPbikW9QV9f0xyg3Gk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg3NjAt/MTcxMjIxNDU3OS01/ODU2LnBuZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 1047060,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/YhjUuLuk0IRCezb8G0knhlqWG1UHK8qxcc2X374mr2A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDcw/NjAtMTY4NTczNzYx/MS04Mzc5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/YhjUuLuk0IRCezb8G0knhlqWG1UHK8qxcc2X374mr2A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDcw/NjAtMTY4NTczNzYx/MS04Mzc5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/OlFgLv19BKsmS3XpjrF4RO0dK4CUlUWdhyPwpARyZWI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDcw/NjAtMTY4NTczNzYx/MS04Mzc5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "928 934-7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 27031,
+   "name": "Sire",
+   "resource_url": "https://api.discogs.com/labels/27031",
+   "thumbnail_url": "https://i.discogs.com/m5O3b7wQfWBy9at93axlAjSSe_tNiaxL11oB0773IPY/rs:fit/g:sm/q:90/h:512/w:512/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3MDMx/LTE2MDI5MjA0MDAt/MjE1NC5qcGVn.jpeg"
+  },
+  {
+   "catno": "928934-7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 27031,
+   "name": "Sire",
+   "resource_url": "https://api.discogs.com/labels/27031",
+   "thumbnail_url": "https://i.discogs.com/m5O3b7wQfWBy9at93axlAjSSe_tNiaxL11oB0773IPY/rs:fit/g:sm/q:90/h:512/w:512/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3MDMx/LTE2MDI5MjA0MDAt/MjE1NC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "'La chanson du film Recherche Susan, Désespérément'\n\n1 line for the printer see the bottom left of the back cover.\nAlso released [url=https://www.discogs.com/release/11346434]with 2 lines.[/url]\n\nTitle track from the Orion Pictures film 'Desperately Seeking Susan'\nTaken from the album '[m=18021]'\n",
+ "released": "1985-07-22",
+ "styles": [
+  "Synth-pop",
+  "Disco"
+ ],
+ "title": "Into The Groove",
+ "tracklist": [
+  {
+   "duration": "4:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 8760,
+     "join": "",
+     "name": "Madonna",
+     "resource_url": "https://api.discogs.com/artists/8760",
+     "role": "Producer, Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Steve Bray",
+     "id": 108910,
+     "join": "",
+     "name": "Stephen Bray",
+     "resource_url": "https://api.discogs.com/artists/108910",
+     "role": "Producer, Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Into The Groove",
+   "type_": "track"
+  },
+  {
+   "duration": "5:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 49758,
+     "join": "",
+     "name": "Nile Rodgers",
+     "resource_url": "https://api.discogs.com/artists/49758",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 8760,
+     "join": "",
+     "name": "Madonna",
+     "resource_url": "https://api.discogs.com/artists/8760",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Shoo-Bee-Doo",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1047060-Madonna-Into-The-Groove",
+ "videos": [
+  {
+   "duration": 507,
+   "title": "Into the Groove",
+   "uri": "https://www.youtube.com/watch?v=M9BxnApOgrQ"
+  }
+ ],
+ "year": 1985
+}

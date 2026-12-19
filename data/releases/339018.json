@@ -1,0 +1,124 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 87622,
+   "join": "",
+   "name": "Freddie James",
+   "resource_url": "https://api.discogs.com/artists/87622",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/rDsJT2NVar2XeyqkRgyO0ab2-IFp1Yj7IpEsslocGkU/rs:fit/g:sm/q:90/h:400/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg3NjIy/LTEzNzc4NzEyMzgt/NjczOS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 339018,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/DJ-YJ7KRcOB8VrbK1eo1l0q2UxWYoteB4H2t-Ut3BF8/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTAx/OC0xMTc0NzI0NTM3/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/DJ-YJ7KRcOB8VrbK1eo1l0q2UxWYoteB4H2t-Ut3BF8/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTAx/OC0xMTc0NzI0NTM3/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/t2ZHSsDhG3QImaaZaUTHSfz7mKyboXlEGvL9hFAo-rc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTAx/OC0xMTc0NzI0NTM3/LmpwZWc.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WB-17.478",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  },
+  {
+   "catno": "WB.17.478",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Get Up And Boogie",
+ "tracklist": [
+  {
+   "duration": "3:36",
+   "position": "A",
+   "title": "Get Up And Boogie",
+   "type_": "track"
+  },
+  {
+   "duration": "5:01",
+   "position": "B",
+   "title": "Get Up And Boogie (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/339018-Freddie-James-Get-Up-And-Boogie",
+ "videos": [
+  {
+   "duration": 214,
+   "title": "Freddie James - Get Up And Boogie • TopPop",
+   "uri": "https://www.youtube.com/watch?v=SYywdZvG6XY"
+  },
+  {
+   "duration": 218,
+   "title": "Freddie James - Get Up And Boogie (1979) Tv - 05.01.1980 /LowQ",
+   "uri": "https://www.youtube.com/watch?v=t5xb4-flFMQ"
+  },
+  {
+   "duration": 426,
+   "title": "Freddie James - Get Up And Boogie (ext.12 inch version) HQsound",
+   "uri": "https://www.youtube.com/watch?v=FZKSw3-5hlQ"
+  },
+  {
+   "duration": 218,
+   "title": "Freddie James - Everybody Get Up And Boogie (Radio Mix)",
+   "uri": "https://www.youtube.com/watch?v=AdMUKOsqBi8"
+  },
+  {
+   "duration": 296,
+   "title": "Freddie James - Everybody Get Up And Boogie (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=S8AY2h_OE5E"
+  },
+  {
+   "duration": 496,
+   "title": "Freddie James - Everybody Get Up & Boogie",
+   "uri": "https://www.youtube.com/watch?v=7XQKkxrHGEM"
+  },
+  {
+   "duration": 494,
+   "title": "Freddie James - Hollywood",
+   "uri": "https://www.youtube.com/watch?v=DfHJI15ZV3s"
+  },
+  {
+   "duration": 450,
+   "title": "Mighty Pope - In-A-Gadda-Da-Vida",
+   "uri": "https://www.youtube.com/watch?v=ZKVMtzHDwSk"
+  }
+ ],
+ "year": 1979
+}

@@ -1,0 +1,175 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8095,
+   "join": "",
+   "name": "Chocolate Puma",
+   "resource_url": "https://api.discogs.com/artists/8095",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/nTlKsWW5H86XaZ9dssvC4Aqelo7hlvccsG3ghyS88ZQ/rs:fit/g:sm/q:90/h:600/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgwOTUt/MTY4NTkxNDA1NS02/NTQzLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 83024,
+ "images": [
+  {
+   "height": 588,
+   "resource_url": "https://i.discogs.com/p-9oKaGm-Acgx2-Y7KoTYba_bBXgc5i2LzSkSvJs6AU/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMDI0/LTE0ODM4Mjc2OTAt/OTY3My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/p-9oKaGm-Acgx2-Y7KoTYba_bBXgc5i2LzSkSvJs6AU/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMDI0/LTE0ODM4Mjc2OTAt/OTY3My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/47i680OE4rbG66F7VB8jZjrCubPIUt1nbijpk9Ikib0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMDI0/LTE0ODM4Mjc2OTAt/OTY3My5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CREAM 13122",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11718,
+   "name": "Cream",
+   "resource_url": "https://api.discogs.com/labels/11718",
+   "thumbnail_url": "https://i.discogs.com/8B1rM06c-Rk9NSephRLUW1DrXR74mEWf3RQGGYIAsho/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNzE4/LTE1OTE4OTQyNzUt/OTQ5OC5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2001-03-12",
+ "styles": [
+  "House"
+ ],
+ "title": "I Wanna Be U",
+ "tracklist": [
+  {
+   "duration": "7:21",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13686,
+     "join": "",
+     "name": "Hydrogen Rockers",
+     "resource_url": "https://api.discogs.com/artists/13686",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "I Wanna Be U (Hydrogen Rockers Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:22",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 66301,
+     "join": "",
+     "name": "Outbound",
+     "resource_url": "https://api.discogs.com/artists/66301",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "I Wanna Be U (Outbounds Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/83024-Chocolate-Puma-I-Wanna-Be-U",
+ "videos": [
+  {
+   "duration": 223,
+   "title": "I Wanna Be U (Dirty Sneaker Remix)",
+   "uri": "https://www.youtube.com/watch?v=14mm64bvR14"
+  },
+  {
+   "duration": 481,
+   "title": "I Wanna Be U (Extended Mix)",
+   "uri": "https://www.youtube.com/watch?v=xbhOFI_5MIw"
+  },
+  {
+   "duration": 478,
+   "title": "Chocolate Puma - I Wanna Be U (Original) (2001)",
+   "uri": "https://www.youtube.com/watch?v=I-mrZhzNrvY"
+  },
+  {
+   "duration": 338,
+   "title": "I Wanna Be U (Zoom & DBX Extended Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=rNnSY5biFP8"
+  },
+  {
+   "duration": 425,
+   "title": "Chocolate Puma – I Wanna Be U (Wackside Tweaker Mix)",
+   "uri": "https://www.youtube.com/watch?v=-pMO6XjAhpk"
+  },
+  {
+   "duration": 391,
+   "title": "I Wanna Be U (Hydrogen Rockers Extended Dub)",
+   "uri": "https://www.youtube.com/watch?v=oTwEBoH6EVM"
+  },
+  {
+   "duration": 379,
+   "title": "chocolate puma i wanna be u rework",
+   "uri": "https://www.youtube.com/watch?v=c9QP39ryNZQ"
+  },
+  {
+   "duration": 460,
+   "title": "Chocolate Puma - I wanne Be U (King Unique Dark Chocolate Mix)",
+   "uri": "https://www.youtube.com/watch?v=lkKbX__L-KI"
+  },
+  {
+   "duration": 208,
+   "title": "I Wanna Be U (UK Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=7oY61LYOklQ"
+  },
+  {
+   "duration": 352,
+   "title": "I Wanna Be U (Zoom & DBX Wanna Extended Dub)",
+   "uri": "https://www.youtube.com/watch?v=FC8nr3xQAYo"
+  },
+  {
+   "duration": 426,
+   "title": "Chocolate Puma – I Wanna Be U (Wackside Tweaker Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=ADRgHtvHLIA"
+  },
+  {
+   "duration": 445,
+   "title": "I Wanna Be U (Hydrogen Rockers Extended Vocal Remix)",
+   "uri": "https://www.youtube.com/watch?v=6KuVXQ0H1-0"
+  },
+  {
+   "duration": 456,
+   "title": "Chocolate Puma – I Wanna Be U (King Unique Dark Chocolate Mix)",
+   "uri": "https://www.youtube.com/watch?v=ocUyZPiUf-E"
+  },
+  {
+   "duration": 497,
+   "title": "I Wanna Be U (Outbound Extended Dub)",
+   "uri": "https://www.youtube.com/watch?v=vjpJ7Tibhk8"
+  },
+  {
+   "duration": 305,
+   "title": "Chocolate Puma – I Wanna Be U (Wackside Percussion Dub)",
+   "uri": "https://www.youtube.com/watch?v=PfxtbFMxfRI"
+  },
+  {
+   "duration": 381,
+   "title": "I Wanna Be U (Backstepper Extended Remix)",
+   "uri": "https://www.youtube.com/watch?v=NphVOo0txhs"
+  }
+ ],
+ "year": 2001
+}

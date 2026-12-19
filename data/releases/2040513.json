@@ -1,0 +1,82 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 16158,
+   "join": "",
+   "name": "Brinton McKay",
+   "resource_url": "https://api.discogs.com/artists/16158",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/G1I1nVcRTcoNzDlOVhZrZEqx3PHjUyr9se4w1KuDZjg/rs:fit/g:sm/q:90/h:366/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2MTU4/LTExNTkwMjE1NTIu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 2040513,
+ "images": [
+  {
+   "height": 355,
+   "resource_url": "https://i.discogs.com/AmNlGewtsOoaJ5tsd7NKycq-vZEwNNrNrpNlkCk4LSU/rs:fit/g:sm/q:90/h:355/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDA1/MTMtMTI2MDI3MDQ3/Mi5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/AmNlGewtsOoaJ5tsd7NKycq-vZEwNNrNrpNlkCk4LSU/rs:fit/g:sm/q:90/h:355/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDA1/MTMtMTI2MDI3MDQ3/Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/GyqQ9mn8ENk6O2hkckddDTk4JmRlSKYHQk97NEe-h48/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDA1/MTMtMTI2MDI3MDQ3/Mi5qcGVn.jpeg",
+   "width": 350
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MMEAT 001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 174700,
+   "name": "Mystery Meat",
+   "resource_url": "https://api.discogs.com/labels/174700"
+  }
+ ],
+ "notes": null,
+ "released": "2009-10-00",
+ "styles": [
+  "House"
+ ],
+ "title": "Spindle",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Track 1",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Track 2",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2040513-Brinton-McKay-Spindle",
+ "videos": [
+  {
+   "duration": 349,
+   "title": "ACID TB-303 VS. DISCO FUNK - Brinton McKay – Spindle - (Mystery Meat RECORDS)",
+   "uri": "https://www.youtube.com/watch?v=K7PrucaYgT8"
+  },
+  {
+   "duration": 494,
+   "title": "Brinton McKay - Spindle",
+   "uri": "https://www.youtube.com/watch?v=B9TFLmHY_zw"
+  }
+ ],
+ "year": 2009
+}

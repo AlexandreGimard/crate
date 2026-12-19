@@ -1,0 +1,119 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 160145,
+   "join": "",
+   "name": "Magic Power",
+   "resource_url": "https://api.discogs.com/artists/160145",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Maxi-Single",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 211285,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/dRj_gRreZhj8YBvgN2gOMYhCttCf0odPfkSwgpHRm40/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTI4/NS0xNDU0MjQxODkw/LTI3NTkuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/dRj_gRreZhj8YBvgN2gOMYhCttCf0odPfkSwgpHRm40/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTI4/NS0xNDU0MjQxODkw/LTI3NTkuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/z6AF9JB7H0vpUng4VQ5Fa1wzPn8XF7zLgTXrH77-gS0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTI4/NS0xNDU0MjQxODkw/LTI3NTkuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GF2 3001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 19790,
+   "name": "GF2",
+   "resource_url": "https://api.discogs.com/labels/19790",
+   "thumbnail_url": "https://i.discogs.com/C73hblaB33xpH6LQ1qDHGjQg_3fkKV5QfUNEVbmRFYU/rs:fit/g:sm/q:90/h:132/w:222/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5Nzkw/LTEyMDIyNTMyNzIu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "On back cover: \"Arranged by L. Vlavianos\"\nOn labels: \"Arranged by J. Vlavianos\"",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Falling In Love While We're Dancing / Darlin' I'm On Fire",
+ "tracklist": [
+  {
+   "duration": "5:14",
+   "extraartists": [
+    {
+     "anv": "S. Koulouris",
+     "id": 485526,
+     "join": "",
+     "name": "Argiris Koulouris",
+     "resource_url": "https://api.discogs.com/artists/485526",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Zimmerman",
+     "id": 8962465,
+     "join": "",
+     "name": "Jim Zimmerman (5)",
+     "resource_url": "https://api.discogs.com/artists/8962465",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Falling In Love While We're Dancin'",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "extraartists": [
+    {
+     "anv": "S. Koulouris",
+     "id": 485526,
+     "join": "",
+     "name": "Argiris Koulouris",
+     "resource_url": "https://api.discogs.com/artists/485526",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "B. Wells",
+     "id": 1052717,
+     "join": "",
+     "name": "Brooksie Wells",
+     "resource_url": "https://api.discogs.com/artists/1052717",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Darlin' I'm On Fire",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/211285-Magic-Power-Falling-In-Love-While-Were-Dancing-Darlin-Im-On-Fire",
+ "videos": [
+  {
+   "duration": 248,
+   "title": "Magic Power \"Darlin' i'm on fire\" 1979 GF2",
+   "uri": "https://www.youtube.com/watch?v=sLDKNOQPiT8"
+  }
+ ],
+ "year": 1979
+}

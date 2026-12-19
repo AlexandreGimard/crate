@@ -1,0 +1,145 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 14295,
+   "join": "Featuring",
+   "name": "Pete Rock",
+   "resource_url": "https://api.discogs.com/artists/14295",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/-otVkd50qR-dGwG5o8UFeTsZYfouKt3IzcfJkE1rehA/rs:fit/g:sm/q:90/h:600/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0Mjk1/LTE3NDcxMjQxMTIt/NDIzNi5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "Inspektah Deck",
+   "id": 68309,
+   "join": "&",
+   "name": "Inspectah Deck",
+   "resource_url": "https://api.discogs.com/artists/68309",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/6VX1QzAyF8T9f3iszpIpySUhixXK1TA4-S9-Pya_6cs/rs:fit/g:sm/q:90/h:333/w:248/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY4MzA5/LTE1MzQ0MDA5MDYt/MjEzMy5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 66154,
+   "join": "",
+   "name": "Kurupt",
+   "resource_url": "https://api.discogs.com/artists/66154",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3YZRkmdjJ1NKOzvfCVbuuO-C1KLH26EHYW6bRbS5ME8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY2MTU0/LTE2ODU2MzM4ODgt/MTkxNC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Promo",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Hip Hop"
+ ],
+ "id": 5142131,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/KtC10kM952X5KAkTrxvsCWhwuKXRTZuGsxiE3Yupc5M/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDIx/MzEtMTM4NTYzODAy/Ni02NzM3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/KtC10kM952X5KAkTrxvsCWhwuKXRTZuGsxiE3Yupc5M/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDIx/MzEtMTM4NTYzODAy/Ni02NzM3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/0Gg3imhpFd8pSlTtIxWaJKxXuj1g7E5QS2ixJVh-hZo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDIx/MzEtMTM4NTYzODAy/Ni02NzM3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RDJ-65568-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8984,
+   "name": "Loud Records",
+   "resource_url": "https://api.discogs.com/labels/8984",
+   "thumbnail_url": "https://i.discogs.com/KKiAu4I67Gw37lLsgE4O0e2dYkNyueKHb4f7OaSm5Sc/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5ODQt/MTc5NjIzOTQzOS0y/MDg2LmpwZWc.jpeg"
+  },
+  {
+   "catno": "07863-65568-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8984,
+   "name": "Loud Records",
+   "resource_url": "https://api.discogs.com/labels/8984",
+   "thumbnail_url": "https://i.discogs.com/KKiAu4I67Gw37lLsgE4O0e2dYkNyueKHb4f7OaSm5Sc/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5ODQt/MTc5NjIzOTQzOS0y/MDg2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Made in USA\nRDJ-65568-1 on hype sticker.\nPromo sticker sleeve version of ([r218088]).\n\n",
+ "released": "1998",
+ "styles": [],
+ "title": "Tru Master",
+ "tracklist": [
+  {
+   "duration": "3:50",
+   "position": "A1",
+   "title": "Tru Master (Radio)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:33",
+   "position": "A2",
+   "title": "Tru Master (Instrumental)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "position": "B1",
+   "title": "Tru Master (Album)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:24",
+   "position": "B2",
+   "title": "Tru Master (A Cappella)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5142131-Pete-Rock-Featuring-Inspektah-Deck-Kurupt-Tru-Master",
+ "videos": [
+  {
+   "duration": 240,
+   "title": "Tru Master",
+   "uri": "https://www.youtube.com/watch?v=yLcN_rzouEI"
+  },
+  {
+   "duration": 228,
+   "title": "Pete Rock - Tru Master (Dirty) (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=NH9PPmBNvlI"
+  },
+  {
+   "duration": 232,
+   "title": "Tru Master (Radio)",
+   "uri": "https://www.youtube.com/watch?v=zCJPcnn5N8M"
+  },
+  {
+   "duration": 214,
+   "title": "Tru Master (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=AkojRXvQ1jg"
+  },
+  {
+   "duration": 206,
+   "title": "Tru Master (A Cappella)",
+   "uri": "https://www.youtube.com/watch?v=11dsBiPL1qA"
+  },
+  {
+   "duration": 228,
+   "title": "Pete Rock feat Inspectah Deck & Kurupt - tru master (1998)",
+   "uri": "https://www.youtube.com/watch?v=QGA6lNWu3L4"
+  }
+ ],
+ "year": 1998
+}

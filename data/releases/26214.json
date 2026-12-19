@@ -1,0 +1,165 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1825,
+   "join": "Featuring",
+   "name": "Joey Negro",
+   "resource_url": "https://api.discogs.com/artists/1825",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/gdZMwvwra5tjUaGtl-vJjF1ao7J8e7oSJn2BkuwODIA/rs:fit/g:sm/q:90/h:600/w:517/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4MjUt/MTU1MzA3MjE1NC0x/NzI4LmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 10504,
+   "join": "",
+   "name": "Taka Boom",
+   "resource_url": "https://api.discogs.com/artists/10504",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/oMLlFir3T29npakAsHpK4BrUiarkraviCCjeQbESgZ0/rs:fit/g:sm/q:90/h:595/w:419/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNTA0/LTEyNzMzNDAyMjUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 26214,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/duy8W30Et0FhkyvijehBhlsyi0llP8e6ius8danIpXY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjE0/LTExODQ1MjA5MzAu/anBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/duy8W30Et0FhkyvijehBhlsyi0llP8e6ius8danIpXY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjE0/LTExODQ1MjA5MzAu/anBlZw.jpeg",
+   "uri150": "https://i.discogs.com/z80PIKMDgSYKat-pz7sUDxmZFjzn6DNXZt1STqlG62c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjE0/LTExODQ1MjA5MzAu/anBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CENT4T",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3077,
+   "name": "Incentive",
+   "resource_url": "https://api.discogs.com/labels/3077",
+   "thumbnail_url": "https://i.discogs.com/BFAijab60Au4loZ-obJ1CyHRWLLvq_fWo1HSgQSAlvY/rs:fit/g:sm/q:90/h:434/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzct/MTcyMTk4ODg5Mi03/NTM3LnBuZw.jpeg"
+  }
+ ],
+ "notes": "Produced & arranged for Z Productions.\nPublished by Mega Platinum Music (ASCAP)/Copyright Control/MCA Music.\nMixed by for Platinum Audio, NYC @ Double Platinum Studios, NJ.\nAA1 Additional for Global Productions Gmbh.\n℗ 1999 Subliminal Records, Inc.\nThe copyright in this sound recording is owned by Subliminal Records, Inc. and is exclusively licensed in UK & Eire to Incentive Music Limited.\n© 1999 Subliminal Records, Inc.\nOriginally licensed from Z Records UK.\nMade in England.\nDeisgn@the-unknown.co.uk.\n\nPrinted track times:\nA1: 8:05\nAA1:6:40\nAA2: 5:06\n",
+ "released": "2000-02-07",
+ "styles": [
+  "House"
+ ],
+ "title": "Must Be The Music",
+ "tracklist": [
+  {
+   "duration": "7:56",
+   "position": "A1",
+   "title": "Must Be The Music (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:34",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 595724,
+     "join": "",
+     "name": "Antoine Konrad",
+     "resource_url": "https://api.discogs.com/artists/595724",
+     "role": "Producer [Additional Production By], Remix [Remix By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 45386,
+     "join": "",
+     "name": "Fabio Antoniali",
+     "resource_url": "https://api.discogs.com/artists/45386",
+     "role": "Producer [Additional Production By], Remix [Remix By]",
+     "tracks": ""
+    },
+    {
+     "anv": "DJ Antoine vs Mad Mark",
+     "id": 79454,
+     "join": "",
+     "name": "DJ Antoine vs. Mad Mark",
+     "resource_url": "https://api.discogs.com/artists/79454",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "AA1",
+   "title": "Must Be The Music (DJ Antoine Vs Mad Mark Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:01",
+   "position": "AA2",
+   "title": "Must Be The Music (Rodox Dub Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/26214-Joey-Negro-Featuring-Taka-Boom-Must-Be-The-Music",
+ "videos": [
+  {
+   "duration": 318,
+   "title": "Joey Negro Featuring Taka Boom \"Must Be the Music\"",
+   "uri": "https://www.youtube.com/watch?v=NpUcfUlYfuo"
+  },
+  {
+   "duration": 422,
+   "title": "Joey Negro featuring Taka Boom - Must Be The Music (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=Tsy5mO7JLbk"
+  },
+  {
+   "duration": 209,
+   "title": "Must Be The Music (JN Original House Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=_8V1euHDPC0"
+  },
+  {
+   "duration": 444,
+   "title": "Must Be The Music (The Original Disco Mix)",
+   "uri": "https://www.youtube.com/watch?v=4yATYZnBLL4"
+  },
+  {
+   "duration": 239,
+   "title": "Must Be The Music (The Original Disco Edit)",
+   "uri": "https://www.youtube.com/watch?v=xlwU0bAj0dU"
+  },
+  {
+   "duration": 366,
+   "title": "Must Be The Music (Discoboogie Dub Xtravangza)",
+   "uri": "https://www.youtube.com/watch?v=4mGxGbTQSKY"
+  },
+  {
+   "duration": 392,
+   "title": "Don't Stop The Music (Joey Negro Rodox Dub Mix)",
+   "uri": "https://www.youtube.com/watch?v=xJIYbO9nT4U"
+  },
+  {
+   "duration": 422,
+   "title": "Must Be The Music (Nicola Fasano Mix)",
+   "uri": "https://www.youtube.com/watch?v=EQzpMglrxcM"
+  },
+  {
+   "duration": 379,
+   "title": "Must Be the Music (Crazibiza Remix)",
+   "uri": "https://www.youtube.com/watch?v=mAyvNanUZd8"
+  }
+ ],
+ "year": 2000
+}

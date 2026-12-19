@@ -1,0 +1,129 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 16655,
+   "join": "",
+   "name": "Blondie",
+   "resource_url": "https://api.discogs.com/artists/16655",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/8QHyYu8pMiapuEBAXWxZBLtG2wJqnhUJwQFJQj4hrhc/rs:fit/g:sm/q:90/h:478/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2NjU1/LTE1MTA5MjAzNTMt/MTQ0MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 358850,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/GK-NRHZ0UHkEioK1I4Qd-6rgU-3nv_fuSdRFa-PSJQY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODg1/MC0xNTA4OTUzOTI1/LTE3ODkuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/GK-NRHZ0UHkEioK1I4Qd-6rgU-3nv_fuSdRFa-PSJQY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODg1/MC0xNTA4OTUzOTI1/LTE3ODkuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/IXQXxC9AxMvdPsiDA7J9QfwUYAyizfFDq2a1YMGSbnE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODg1/MC0xNTA4OTUzOTI1/LTE3ODkuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6172 673",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3198,
+   "name": "Chrysalis",
+   "resource_url": "https://api.discogs.com/labels/3198",
+   "thumbnail_url": "https://i.discogs.com/4R9zV_8WYdi_hDTzFDEooGSsS0H_A0-g_2JpPMuInA0/rs:fit/g:sm/q:90/h:600/w:495/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxOTgt/MTYzOTI2NzA5NS0y/MTA1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "c'est une publication Phonogram (on rear sleeve).\nPublication Phonogram (on labels).\n\nMade in France.\n\nRunouts are stamped.",
+ "released": "1978",
+ "styles": [
+  "Pop Rock",
+  "New Wave"
+ ],
+ "title": "Denis",
+ "tracklist": [
+  {
+   "duration": "2:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 308687,
+     "join": "",
+     "name": "Neil Levenson",
+     "resource_url": "https://api.discogs.com/artists/308687",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Denis",
+   "type_": "track"
+  },
+  {
+   "duration": "1:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 296255,
+     "join": "",
+     "name": "Jimmy Destri",
+     "resource_url": "https://api.discogs.com/artists/296255",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Contact In Red Square",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/358850-Blondie-Denis",
+ "videos": [
+  {
+   "duration": 134,
+   "title": "Blondie - Denis",
+   "uri": "https://www.youtube.com/watch?v=ahGxiSV_LH0"
+  },
+  {
+   "duration": 144,
+   "title": "Blondie - I'm On E - 7/7/1979 - Convention Hall (Official)",
+   "uri": "https://www.youtube.com/watch?v=Y0IqQwdiZVU"
+  },
+  {
+   "duration": 149,
+   "title": "Blondie - Denis (Denee),1978, Chrysalis - CHS 2204, 7\" Vinyl, 45rpm Single",
+   "uri": "https://www.youtube.com/watch?v=p9FFBLS3IIs"
+  },
+  {
+   "duration": 134,
+   "title": "Blondie - Contact In Red Square [VINYL RIP]",
+   "uri": "https://www.youtube.com/watch?v=Thk2Fs619VY"
+  },
+  {
+   "duration": 155,
+   "title": "Blondie - Kung Fu Girls (Chrysalis) 1977",
+   "uri": "https://www.youtube.com/watch?v=mrCzj1sBpLM"
+  },
+  {
+   "duration": 150,
+   "title": "Blondie - In The Flesh (1976) (HD 60fps)",
+   "uri": "https://www.youtube.com/watch?v=4R0lFTLYJhU"
+  }
+ ],
+ "year": 1978
+}

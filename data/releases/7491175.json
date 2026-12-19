@@ -1,0 +1,113 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3452,
+   "join": ",",
+   "name": "MFSB",
+   "resource_url": "https://api.discogs.com/artists/3452",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/1PY_ONrQz_mYQKAQZtGaXM8w2c2WNQ1ITfxGnrMBKDU/rs:fit/g:sm/q:90/h:481/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0NTIt/MTUzMTI1NzYxMC0z/MDE2LmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 15165,
+   "join": "",
+   "name": "Dan Hartman",
+   "resource_url": "https://api.discogs.com/artists/15165",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/D9Zj5B3b5HRa04ZLEs4mC7rGIkgeZFzngbIPnNlfmIg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1MTY1/LTExNjYwMDQ2MjUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Japan",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Compilation",
+    "Unofficial Release"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 7491175,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/qHME3AkfMHLCmr2zEVadnDIdmnfleu4CG8fcEsMbxog/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0OTEx/NzUtMTYwMjgyNjU1/NC0xMDY1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/qHME3AkfMHLCmr2zEVadnDIdmnfleu4CG8fcEsMbxog/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0OTEx/NzUtMTYwMjgyNjU1/NC0xMDY1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/MEn2Kym22dRrzXEz2VHkhbCiythCdZ2Hhed0AXTGXfw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0OTEx/NzUtMTYwMjgyNjU1/NC0xMDY1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "REMM-001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 13746,
+   "name": "Rare Classics",
+   "resource_url": "https://api.discogs.com/labels/13746",
+   "thumbnail_url": "https://i.discogs.com/rXv25-1UrmPV45TOOpfR6Nh0lAavuRDanUuoUN_ESY8/rs:fit/g:sm/q:90/h:300/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNzQ2/LTE2Nzk0ODcxMDYt/NjgwMC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "None",
+ "released": null,
+ "styles": [
+  "Disco"
+ ],
+ "title": "Love Is The Message / Relight My Fire",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3452,
+     "join": "",
+     "name": "MFSB",
+     "resource_url": "https://api.discogs.com/artists/3452",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Love Is The Message Super Edit Version",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 15165,
+     "join": "",
+     "name": "Dan Hartman",
+     "resource_url": "https://api.discogs.com/artists/15165",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "Relight  My Fire (Another  Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7491175-MFSB-Dan-Hartman-Love-Is-The-Message-Relight-My-Fire",
+ "videos": [
+  {
+   "duration": 366,
+   "title": "MFSB - Love Is The Message  ( super edit version )",
+   "uri": "https://www.youtube.com/watch?v=BsDuoWGcrko"
+  }
+ ],
+ "year": 0
+}

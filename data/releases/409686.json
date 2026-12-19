@@ -1,0 +1,95 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 216225,
+   "join": "",
+   "name": "T.Life",
+   "resource_url": "https://api.discogs.com/artists/216225",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/0-e203__wWV9AeXkSLWLiIJLczFaBH5vsQXmd5Un-P8/rs:fit/g:sm/q:90/h:500/w:395/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIxNjIy/NS0xNzAyNzI0OTIw/LTIzMzMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 409686,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/1nTpqd6TihgYNQg0mfH3KD6GjLXdt1M-6Mp-3CaIwqI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTY4/Ni0xNTY5MDU0Nzkw/LTQ2NzcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/1nTpqd6TihgYNQg0mfH3KD6GjLXdt1M-6Mp-3CaIwqI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTY4/Ni0xNTY5MDU0Nzkw/LTQ2NzcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/4vijy41_I2CfpyW-IlxbeMpBQ-Uu2zKZZOfnXxTZCeg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTY4/Ni0xNTY5MDU0Nzkw/LTQ2NzcuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "600.431",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 362,
+   "name": "Arista",
+   "resource_url": "https://api.discogs.com/labels/362",
+   "thumbnail_url": "https://i.discogs.com/LtFQ5vk9L_iX2QuscmOFE0TAcLtsQB7olAcijyQUZdA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2Mi0x/NTUwNzg3ODg4LTc0/ODguanBlZw.jpeg"
+  }
+ ],
+ "notes": "Ariola Benelux B.V. Haarlem\n℗ 1981 Arista Records, Inc.\nMade in Holland\n\nRunouts are etched",
+ "released": "1981",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Somethin' That You Do To Me (Keeps Turning Me On)",
+ "tracklist": [
+  {
+   "duration": "8:20",
+   "position": "A",
+   "title": "Somethin' That You Do To Me (Keeps Turning Me On)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "position": "B",
+   "title": "Lonely",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/409686-TLife-Somethin-That-You-Do-To-Me-Keeps-Turning-Me-On",
+ "videos": [
+  {
+   "duration": 500,
+   "title": "T. Life - Something That You Do To Me",
+   "uri": "https://www.youtube.com/watch?v=9pkL-REuBy4"
+  },
+  {
+   "duration": 303,
+   "title": "T. Life - Lonely",
+   "uri": "https://www.youtube.com/watch?v=Uy5yeXObnGY"
+  },
+  {
+   "duration": 497,
+   "title": "80's Disco Boogie - T-Life - Somethin' That You Do To Me ( it keeps turn me on) 1981",
+   "uri": "https://www.youtube.com/watch?v=xBm2RT26jG8"
+  },
+  {
+   "duration": 497,
+   "title": "T. Life - Somethin' That You Do To Me",
+   "uri": "https://www.youtube.com/watch?v=K1D_sou4wv8"
+  }
+ ],
+ "year": 1981
+}

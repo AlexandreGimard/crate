@@ -1,0 +1,542 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 32990,
+   "join": "",
+   "name": "George Michael",
+   "resource_url": "https://api.discogs.com/artists/32990",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RaEZ5_Gs_bXoA_QM8Viykl9Z4xXrwvv0nL4jFTK7_vw/rs:fit/g:sm/q:90/h:600/w:486/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMyOTkw/LTE2MDc1MDY3MTYt/NTg0My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock",
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 413315,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/sWzkNllW20g7VfSqgQrlvCTKBqt-jUoGGoUs2uNHb3M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzMx/NS0xNzM2NTEzODQ4/LTcxNTAuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/sWzkNllW20g7VfSqgQrlvCTKBqt-jUoGGoUs2uNHb3M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzMx/NS0xNzM2NTEzODQ4/LTcxNTAuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/pRYfQjO-t9j8PA_gGh5ZPzsNLt7IpVyRP6wg-b5rWUc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzMx/NS0xNzM2NTEzODQ4/LTcxNTAuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPC 460000 1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Issued with hype sticker on sleeve, printed inner sleeve and an inlay sheet with lyrics and picture of George Michael. \nThe runouts are stamped; the separate letter at the end is etched.\nFurther post-manufacturing variations:\n- there are at least three different hype-stickers in existence, please check photo gallery for details. There might be more.\n- there are copies in existence with a Not For Sale (Demonstration Only) stamp on the cover, please check photo gallery for details.\n- there are copies in existence with at least two different post-manufacturing Club Edition stickers, e.g. ID No.: EPCCL 15 727-1, and EPCCL 32 670-2. Please check photo gallery for details. There might be more.\n\n℗ 1987 CBS Records/© 1987 CBS Records\n\nOn back of sleeve:\nPrinted in Holland/Imprimé en Hollande/Distribution CBS Records/CBS Disques S.A.\n\nOn labels: Made in Holland. EPIC and Epic [logotype] ® CBS Inc.\n\nRecorded at Sarm West and Puk Studios.",
+ "released": "1987-10-30",
+ "styles": [
+  "Soft Rock",
+  "Pop Rock"
+ ],
+ "title": "Faith",
+ "tracklist": [
+  {
+   "duration": "3:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 193299,
+     "join": "",
+     "name": "Deon Estus",
+     "resource_url": "https://api.discogs.com/artists/193299",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112840,
+     "join": "",
+     "name": "Hugh Burns",
+     "resource_url": "https://api.discogs.com/artists/112840",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236396,
+     "join": "",
+     "name": "Chris Cameron",
+     "resource_url": "https://api.discogs.com/artists/236396",
+     "role": "Organ [Cathedral]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Faith",
+   "type_": "track"
+  },
+  {
+   "duration": "5:36",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 79935,
+     "join": "",
+     "name": "Shirley Lewis",
+     "resource_url": "https://api.discogs.com/artists/79935",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112840,
+     "join": "",
+     "name": "Hugh Burns",
+     "resource_url": "https://api.discogs.com/artists/112840",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 293928,
+     "join": "",
+     "name": "Betsy Cook",
+     "resource_url": "https://api.discogs.com/artists/293928",
+     "role": "Keyboards [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Vocals, Keyboards, Backing Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Father Figure",
+   "type_": "track"
+  },
+  {
+   "duration": "9:13",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "",
+     "position": "A3.1",
+     "title": "(Part 1) Rhythm 1 Lust",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "A3.2",
+     "title": "(Part 2) Rhythm 2 Brass In Love",
+     "type_": "track"
+    }
+   ],
+   "title": "I Want Your Sex",
+   "type_": "index"
+  },
+  {
+   "duration": "5:49",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 193299,
+     "join": "",
+     "name": "Deon Estus",
+     "resource_url": "https://api.discogs.com/artists/193299",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236396,
+     "join": "",
+     "name": "Chris Cameron",
+     "resource_url": "https://api.discogs.com/artists/236396",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "One More Try",
+   "type_": "track"
+  },
+  {
+   "duration": "4:47",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Vocals, Instruments [All]",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Hard Day",
+   "type_": "track"
+  },
+  {
+   "duration": "4:36",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 112840,
+     "join": "",
+     "name": "Hugh Burns",
+     "resource_url": "https://api.discogs.com/artists/112840",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 23760,
+     "join": "",
+     "name": "Andy Duncan",
+     "resource_url": "https://api.discogs.com/artists/23760",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Vocals, Bass, Keyboards",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Hand To Mouth",
+   "type_": "track"
+  },
+  {
+   "duration": "4:36",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 193299,
+     "join": "",
+     "name": "Deon Estus",
+     "resource_url": "https://api.discogs.com/artists/193299",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 257396,
+     "join": "",
+     "name": "J.J. Belle",
+     "resource_url": "https://api.discogs.com/artists/257396",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 423577,
+     "join": "",
+     "name": "Lord Monty",
+     "resource_url": "https://api.discogs.com/artists/423577",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112868,
+     "join": "",
+     "name": "Danny Schogger",
+     "resource_url": "https://api.discogs.com/artists/112868",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Vocals, Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 289104,
+     "join": "",
+     "name": "David Austin",
+     "resource_url": "https://api.discogs.com/artists/289104",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Look At Your Hands",
+   "type_": "track"
+  },
+  {
+   "duration": "5:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 321900,
+     "join": "",
+     "name": "Robert Ahwai",
+     "resource_url": "https://api.discogs.com/artists/321900",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 235504,
+     "join": "",
+     "name": "Roddy Matthews",
+     "resource_url": "https://api.discogs.com/artists/235504",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Vocals, Instruments [All Other]",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Monkey",
+   "type_": "track"
+  },
+  {
+   "duration": "4:34",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 253550,
+     "join": "",
+     "name": "Ian Thomas",
+     "resource_url": "https://api.discogs.com/artists/253550",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 112840,
+     "join": "",
+     "name": "Hugh Burns",
+     "resource_url": "https://api.discogs.com/artists/112840",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 423576,
+     "join": "",
+     "name": "Lee Fothergill",
+     "resource_url": "https://api.discogs.com/artists/423576",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 264175,
+     "join": "",
+     "name": "Jamie Talbot",
+     "resource_url": "https://api.discogs.com/artists/264175",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 332427,
+     "join": "",
+     "name": "John Altman",
+     "resource_url": "https://api.discogs.com/artists/332427",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 294583,
+     "join": "",
+     "name": "Malcolm Griffiths",
+     "resource_url": "https://api.discogs.com/artists/294583",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 423578,
+     "join": "",
+     "name": "Mark Chandler",
+     "resource_url": "https://api.discogs.com/artists/423578",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 286893,
+     "join": "",
+     "name": "Steve Waterman",
+     "resource_url": "https://api.discogs.com/artists/286893",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236396,
+     "join": "",
+     "name": "Chris Cameron",
+     "resource_url": "https://api.discogs.com/artists/236396",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Vocals, Bass",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Kissing A Fool",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/413315-George-Michael-Faith",
+ "videos": [
+  {
+   "duration": 224,
+   "title": "George Michael - Faith (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=6Cs3Pvmmv0E"
+  },
+  {
+   "duration": 0,
+   "title": "FAITH George Michael Vinyl HQ Sound Full Album",
+   "uri": "https://www.youtube.com/watch?v=W5Z1VIZ56Og"
+  },
+  {
+   "duration": 337,
+   "title": "George Michael - Father Figure (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=m_9hfHvQSNo"
+  },
+  {
+   "duration": 298,
+   "title": "George Michael - I Want Your Sex (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=r3AP26ywQsQ"
+  },
+  {
+   "duration": 558,
+   "title": "George Michael - I Want Your Sex (Pts. 1 & 2 Remastered - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=7SNxEbNE_n0"
+  },
+  {
+   "duration": 347,
+   "title": "George Michael - One More Try (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=bG5N3GC-m20"
+  },
+  {
+   "duration": 289,
+   "title": "George Michael - Hard Day (Audio)",
+   "uri": "https://www.youtube.com/watch?v=lgWzdzSQA3M"
+  },
+  {
+   "duration": 289,
+   "title": "George Michael - Hard Day (Remastered - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=7TJ8TM3R5uM"
+  },
+  {
+   "duration": 277,
+   "title": "George Michael - Hand to Mouth (Audio)",
+   "uri": "https://www.youtube.com/watch?v=G-dEqEfw1yI"
+  },
+  {
+   "duration": 276,
+   "title": "George Michael - Hand to Mouth (Remastered - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=HcqXmum5tTw"
+  },
+  {
+   "duration": 277,
+   "title": "George Michael - Look at Your Hands (Audio)",
+   "uri": "https://www.youtube.com/watch?v=uNYkkNIVRf8"
+  },
+  {
+   "duration": 279,
+   "title": "George Michael - Look at Your Hands (Remastered - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=p000IuglHAQ"
+  },
+  {
+   "duration": 287,
+   "title": "George Michael - Monkey (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=kA9NNq_6N-w"
+  },
+  {
+   "duration": 274,
+   "title": "George Michael - Kissing A Fool (Remastered) (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=omsBhh8vA7c"
+  },
+  {
+   "duration": 307,
+   "title": "George Michael - Monkey (Remastered - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=78jLuERGf_g"
+  },
+  {
+   "duration": 390,
+   "title": "George Michael - Hard Day (Shep Pettibone Remix) [Audio]",
+   "uri": "https://www.youtube.com/watch?v=zKFRiSUtK-I"
+  },
+  {
+   "duration": 230,
+   "title": "George Michael - A Last Request (I Want Your Sex) Pt. 3 [Audio]",
+   "uri": "https://www.youtube.com/watch?v=WjvkJ7a0WWM"
+  }
+ ],
+ "year": 1987
+}

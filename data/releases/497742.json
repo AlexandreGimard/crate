@@ -1,0 +1,143 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 38661,
+   "join": "",
+   "name": "Eminem",
+   "resource_url": "https://api.discogs.com/artists/38661",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/OMxoYlGYCVH5XjvvcNxFiRoTcoj4dIkM7Nzs27OLrIw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM4NjYx/LTE2NDI5Mjk5NzUt/OTQyOS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Hip Hop"
+ ],
+ "id": 497742,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/R-_B-_uyWTpaqEpRfykNW0yqHT17GPR2_hjuMdPDzUI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Nzc0/Mi0xNzUzOTQ4Njc5/LTg5NzAuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/R-_B-_uyWTpaqEpRfykNW0yqHT17GPR2_hjuMdPDzUI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Nzc0/Mi0xNzUzOTQ4Njc5/LTg5NzAuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/UD4fJui9CaioF1G2C1jE08RBLe3BiXdpgoFIIhfr2Ik/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Nzc0/Mi0xNzUzOTQ4Njc5/LTg5NzAuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "INTR-10734-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2311,
+   "name": "Interscope Records",
+   "resource_url": "https://api.discogs.com/labels/2311",
+   "thumbnail_url": "https://i.discogs.com/58MHEZ0kBRytN0Ivvqvnirp57RFfiqWh1YGJLsn62ec/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMTEt/MTUxNzAxMTEyMy00/NjEwLmpwZWc.jpeg"
+  },
+  {
+   "catno": "INTR-10734-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2310,
+   "name": "Aftermath Entertainment",
+   "resource_url": "https://api.discogs.com/labels/2310",
+   "thumbnail_url": "https://i.discogs.com/PZJDWzXrr7RV8p1VNxDDOw0_z4GgDMo75EPC5lpkc30/rs:fit/g:sm/q:90/h:462/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMTAt/MTQ4ODkxNzkxOS04/MTQxLnBuZw.jpeg"
+  },
+  {
+   "catno": "INTR-10734-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12321,
+   "name": "Shady Records",
+   "resource_url": "https://api.discogs.com/labels/12321",
+   "thumbnail_url": "https://i.discogs.com/c7HzogSkNhAzXjwEt4plfgXRJK1cEZ0Zb5CM5SgO4s8/rs:fit/g:sm/q:90/h:378/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMzIx/LTE0ODg5MjAwODgt/OTk3MS5wbmc.jpeg"
+  },
+  {
+   "catno": "INTR-10734-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 22082,
+   "name": "Web Entertainment",
+   "resource_url": "https://api.discogs.com/labels/22082",
+   "thumbnail_url": "https://i.discogs.com/uhH8baslWr78tnuDRKL2vl8ZNoukgSe2x9z2WYrliMk/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyMDgy/LTE0ODg5MjA1NjAt/MTA3NC5wbmc.jpeg"
+  }
+ ],
+ "notes": "From the forthcoming album \"[m12344]\" In store June 4th.\n\nFor promotional use only. Not for sale.",
+ "released": "2002",
+ "styles": [
+  "Pop Rap"
+ ],
+ "title": "Without Me / What You Say",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "My Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "4:20",
+   "position": "A1",
+   "title": "Without Me (Clean Radio Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:52",
+   "position": "A2",
+   "title": "Without Me (Album Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:48",
+   "position": "A3",
+   "title": "Without Me (Instrumental)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:10",
+   "position": "A4",
+   "title": "Without Me (A Cappella)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Your Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "5:13",
+   "position": "B1",
+   "title": "What You Say (Album Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:09",
+   "position": "B2",
+   "title": "What You Say (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/497742-Eminem-Without-Me-What-You-Say",
+ "videos": [
+  {
+   "duration": 298,
+   "title": "Eminem - Without Me (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=YVkUvmDQ3HY"
+  }
+ ],
+ "year": 2002
+}

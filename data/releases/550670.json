@@ -1,0 +1,290 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10960,
+   "join": "",
+   "name": "Yothu Yindi",
+   "resource_url": "https://api.discogs.com/artists/10960",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/W02khw4Bt2TX6mYRfUnmI3X_xHBJ_oqhkocVcL80B2A/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwOTYw/LTE3OTYzNDEzNDAt/OTAwMy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Single Sided",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 550670,
+ "images": [
+  {
+   "height": 588,
+   "resource_url": "https://i.discogs.com/SRLMsR6ucpjcBlvxaKe4wvEhxFTti0lRWxY-CvDITLo/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDY3/MC0xNTM5ODkzMjg3/LTIxMDYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/SRLMsR6ucpjcBlvxaKe4wvEhxFTti0lRWxY-CvDITLo/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDY3/MC0xNTM5ODkzMjg3/LTIxMDYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/sp20S0B7vJzYV8y_kw7BaCyjwUvrAGiojlnQflmDGIo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDY3/MC0xNTM5ODkzMjg3/LTIxMDYuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SAM 14",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2859,
+   "name": "Hollywood Records",
+   "resource_url": "https://api.discogs.com/labels/2859",
+   "thumbnail_url": "https://i.discogs.com/0pgSL3e5sLfivLV6fq2uTleLdSgcC5hp4V_ogAqQq6E/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTkt/MTYyNjc3NzIyOC0y/MzM1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Comes in a 'Hollywood Records' branded sleeve.\n\nSticker on sleeve:\nYOTHU YINDI\nTreaty\nThe Filthy Lucre Remix\n\"Hottest record of the moment is 'Treaty' by Yothu Yindi on Hollywood Records, the first Aboriginal record to chart in Australia and playing at a club near you. Expect a UK release shortly\" THE FACE\n\nLabels:\n℗ 1991 Hollywood Records\n© 1991 Hollywood Records\nPublished by Australian Mushroom Music\n\n\n",
+ "released": "1991",
+ "styles": [
+  "House"
+ ],
+ "title": "Treaty",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Treaty (Filthy Lucre Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/550670-Yothu-Yindi-Treaty",
+ "videos": [
+  {
+   "duration": 248,
+   "title": "Yothu Yindi - Treaty (Radio Mix) - Official Video",
+   "uri": "https://www.youtube.com/watch?v=RPmDLR_M50M"
+  },
+  {
+   "duration": 219,
+   "title": "Yothu Yindi - Treaty",
+   "uri": "https://www.youtube.com/watch?v=QagDKE_29p8"
+  },
+  {
+   "duration": 416,
+   "title": "'Treaty' - Yothu Yindi/ Filthy Lucre (original '91 master). Razor Recordings.",
+   "uri": "https://www.youtube.com/watch?v=NakFom64MuA"
+  },
+  {
+   "duration": 248,
+   "title": "Yothu Yindi - Treaty (Filthy Lucre Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=2uszdyMaC2c"
+  },
+  {
+   "duration": 424,
+   "title": "Yothu Yindi ‎– Treaty (Tribal Mix)",
+   "uri": "https://www.youtube.com/watch?v=VareZ3Ero_w"
+  },
+  {
+   "duration": 553,
+   "title": "Yothu Yindi - Treaty (Peace Division Vocal)",
+   "uri": "https://www.youtube.com/watch?v=jGVsXOOB01I"
+  },
+  {
+   "duration": 246,
+   "title": "Yothu Yindi-Treaty (Remix)",
+   "uri": "https://www.youtube.com/watch?v=Tz2ejhayehQ"
+  },
+  {
+   "duration": 475,
+   "title": "Treaty (The Journey Remix)",
+   "uri": "https://www.youtube.com/watch?v=yFl3lzuZQUI"
+  },
+  {
+   "duration": 218,
+   "title": "Yothu Yindi - Treaty",
+   "uri": "https://www.youtube.com/watch?v=S7cbkxn4G8U"
+  },
+  {
+   "duration": 277,
+   "title": "Yothu Yindi - Treaty (Guitar Mix).wmv",
+   "uri": "https://www.youtube.com/watch?v=1NDcGxDXZoQ"
+  },
+  {
+   "duration": 553,
+   "title": "Yothu Yindi - Treaty (Peace Division Dub)",
+   "uri": "https://www.youtube.com/watch?v=UlcytqefOr4"
+  },
+  {
+   "duration": 464,
+   "title": "Treaty (Carl Cox Remix)",
+   "uri": "https://www.youtube.com/watch?v=BAMIzUKJFS0"
+  },
+  {
+   "duration": 412,
+   "title": "Treaty (Filthy Lucre Remix Remastered)",
+   "uri": "https://www.youtube.com/watch?v=PUHe6VJoK-E"
+  },
+  {
+   "duration": 770,
+   "title": "yothu yindi treaty peace division remix",
+   "uri": "https://www.youtube.com/watch?v=oLvGa0dAJxs"
+  },
+  {
+   "duration": 450,
+   "title": "Yothu Yindi - Treaty (Dub)",
+   "uri": "https://www.youtube.com/watch?v=VqEY33FL4lA"
+  },
+  {
+   "duration": 244,
+   "title": "Yothu Yindi - Treaty (Radio Mix)",
+   "uri": "https://www.youtube.com/watch?v=ZAcaOr4Rvrk"
+  },
+  {
+   "duration": 320,
+   "title": "Yothu Yindi • Treaty (VCO Buzz Mix) (1992)",
+   "uri": "https://www.youtube.com/watch?v=7Y3OSNnipBQ"
+  },
+  {
+   "duration": 248,
+   "title": "Yothu Yindi - Treaty (Dance Mix)",
+   "uri": "https://www.youtube.com/watch?v=Mvk5hTMQjcA"
+  },
+  {
+   "duration": 340,
+   "title": "Treaty '18 (feat. Baker Boy)",
+   "uri": "https://www.youtube.com/watch?v=Qxpfkdhhwp0"
+  },
+  {
+   "duration": 321,
+   "title": "Treaty (VCO Buzz mix) - Yothu Yindi",
+   "uri": "https://www.youtube.com/watch?v=RA9QI0pJ2uI"
+  },
+  {
+   "duration": 217,
+   "title": "YOTHU YINDI - TREATY  (HQ)",
+   "uri": "https://www.youtube.com/watch?v=sWOUTYV7Yi8"
+  },
+  {
+   "duration": 219,
+   "title": "Yothu Yindi - Treaty (Original Version)",
+   "uri": "https://www.youtube.com/watch?v=Jf-jHCdafZY"
+  },
+  {
+   "duration": 539,
+   "title": "Yothu Yindi - Treaty (Sure is Pure Remix)",
+   "uri": "https://www.youtube.com/watch?v=JFKDEILMrI0"
+  },
+  {
+   "duration": 248,
+   "title": "Yothu Yindi - Treaty (Radio Mix)",
+   "uri": "https://www.youtube.com/watch?v=psTq_J-JwNI"
+  },
+  {
+   "duration": 441,
+   "title": "Treaty - Yothu Yindi & The Treaty Project (Live)",
+   "uri": "https://www.youtube.com/watch?v=b4ioTBkpY0s"
+  },
+  {
+   "duration": 248,
+   "title": "Yothu Yindi - Treaty (Radio Mix with LYRICS & English translation to Aboriginal lyrics)",
+   "uri": "https://www.youtube.com/watch?v=nfFOAPJE_HQ"
+  },
+  {
+   "duration": 444,
+   "title": "Yothu Yindi • Treaty (Filthy Lucre Dub) (1992)",
+   "uri": "https://www.youtube.com/watch?v=iv9vOpEqGMo"
+  },
+  {
+   "duration": 300,
+   "title": "Yothu Yindi - 'Treaty' (Live at NIMAs 2023)",
+   "uri": "https://www.youtube.com/watch?v=R-x6Wr-SsCk"
+  },
+  {
+   "duration": 217,
+   "title": "Yothu Yindi - Treaty (1991)",
+   "uri": "https://www.youtube.com/watch?v=teUoLmMU9Xg"
+  },
+  {
+   "duration": 444,
+   "title": "Yothu Yindi - TREATY \"Filthy Lucre Dub\" (1992)",
+   "uri": "https://www.youtube.com/watch?v=9o6mXvjEFlY"
+  },
+  {
+   "duration": 576,
+   "title": "Yothu Yindi ‎- Treaty (Peace Division Dub)",
+   "uri": "https://www.youtube.com/watch?v=QGplRtv3ylM"
+  },
+  {
+   "duration": 263,
+   "title": "Yothu Yindi Treaty ARIA 2012",
+   "uri": "https://www.youtube.com/watch?v=00w_JYSpc1Y"
+  },
+  {
+   "duration": 262,
+   "title": "Yothu Yindi - Treaty (Countdown, 1992)",
+   "uri": "https://www.youtube.com/watch?v=NYATOsYV4D8"
+  },
+  {
+   "duration": 240,
+   "title": "Yothu Yindi - Treaty (Belgium, 1992)",
+   "uri": "https://www.youtube.com/watch?v=ddxdVA1awho"
+  },
+  {
+   "duration": 525,
+   "title": "YOTHU YINDI - TREATY (Peace Division Dub) 2000",
+   "uri": "https://www.youtube.com/watch?v=OdVXFmZmW5w"
+  },
+  {
+   "duration": 334,
+   "title": "Yothu Yindi - Treaty(stuart Crighton mix)",
+   "uri": "https://www.youtube.com/watch?v=c-m4_ZnQwoE"
+  },
+  {
+   "duration": 255,
+   "title": "Yothu Yindi: Treaty | 2012 ARIA Awards",
+   "uri": "https://www.youtube.com/watch?v=KjTirTP6SIY"
+  },
+  {
+   "duration": 554,
+   "title": "Youthu Yindi – Treaty (Peace Division Mix)",
+   "uri": "https://www.youtube.com/watch?v=-dNnYhS1ZR8"
+  },
+  {
+   "duration": 195,
+   "title": "Midnight Oil - Treaty (Live At The Domain, Sydney) ft. Yirrmal",
+   "uri": "https://www.youtube.com/watch?v=uMRrMsUxwPI"
+  },
+  {
+   "duration": 547,
+   "title": "Yothu Yindi - Treaty (Sure Is Pure Remix) 1994",
+   "uri": "https://www.youtube.com/watch?v=zxkRF09vv_8"
+  },
+  {
+   "duration": 542,
+   "title": "Yothu Yindi - Treaty 2025",
+   "uri": "https://www.youtube.com/watch?v=SBCSZmgL2Jk"
+  },
+  {
+   "duration": 354,
+   "title": "Yothu Yindi - Treaty (Djulpan-Seven Sisters Mix)",
+   "uri": "https://www.youtube.com/watch?v=qzzSPS1HMQo"
+  },
+  {
+   "duration": 217,
+   "title": "YOTHU YINDI - Treaty (1991)",
+   "uri": "https://www.youtube.com/watch?v=wh2_Q8IVqfU"
+  },
+  {
+   "duration": 410,
+   "title": "Yothu Yindi - Treaty (Dario G Vocal Mix)",
+   "uri": "https://www.youtube.com/watch?v=Il1aL0slinc"
+  }
+ ],
+ "year": 1991
+}

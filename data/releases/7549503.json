@@ -1,0 +1,115 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2606090,
+   "join": "",
+   "name": "DKA (3)",
+   "resource_url": "https://api.discogs.com/artists/2606090",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/HDxsgJ2FAjXRE0ja0m-gtey5EgCOvjU3JufjZ5XVVZ0/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2MDYw/OTAtMTQ3MjcyNzU2/Ny0yNTE4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Belgium",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 7549503,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/OniJWlRVgelN4lItJo5LYr4zPofMj412IoHU4_J5DE4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDk1/MDMtMTQ5NDg3Nzgy/OS0zMjczLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/OniJWlRVgelN4lItJo5LYr4zPofMj412IoHU4_J5DE4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDk1/MDMtMTQ5NDg3Nzgy/OS0zMjczLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/7XOB7p990XEI8Awt3NSmkzrRSStTgahjFp_zzTMC8Go/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDk1/MDMtMTQ5NDg3Nzgy/OS0zMjczLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PLR006",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 739050,
+   "name": "Play Label Records",
+   "resource_url": "https://api.discogs.com/labels/739050",
+   "thumbnail_url": "https://i.discogs.com/V406ca2cvjlyeDEOYBBDYZyf19Lbrdsi543pbytldWs/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTczOTA1/MC0xNTM5MjQ4MDA5/LTQ2MTAucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2015-05-20",
+ "styles": [
+  "Tech House",
+  "House"
+ ],
+ "title": "Pamplemousse Bleu EP",
+ "tracklist": [
+  {
+   "duration": "9:36",
+   "position": "A1",
+   "title": "Pamplemousse Bleu",
+   "type_": "track"
+  },
+  {
+   "duration": "9:12",
+   "position": "A2",
+   "title": "Sum",
+   "type_": "track"
+  },
+  {
+   "duration": "8:21",
+   "position": "B1",
+   "title": "Landing At Night",
+   "type_": "track"
+  },
+  {
+   "duration": "8:26",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 2391992,
+     "join": "",
+     "name": "Exon Bacon",
+     "resource_url": "https://api.discogs.com/artists/2391992",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Landing At Night (Exon Bacon Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7549503-DKA-3-Pamplemousse-Bleu-EP",
+ "videos": [
+  {
+   "duration": 570,
+   "title": "DkA & Juke - Pamplemousse Bleu (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=SmSLT_4dG9g"
+  },
+  {
+   "duration": 503,
+   "title": "DkA - Landing At Night (Exon Bacon Remix)",
+   "uri": "https://www.youtube.com/watch?v=7jPivBkreDY"
+  },
+  {
+   "duration": 546,
+   "title": "DkA - Sum (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=eJF2tofb6qU"
+  }
+ ],
+ "year": 2015
+}

@@ -1,0 +1,178 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 158120,
+   "join": "",
+   "name": "Ratatat",
+   "resource_url": "https://api.discogs.com/artists/158120",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RnNfoW43osmrdFWC6-vw0RucehT9IB--PqCIXY0JUoo/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1ODEy/MC0xNTQ4NzQ4Nzg5/LTkxMjkuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK & US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock"
+ ],
+ "id": 834957,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/vU8nfqOYpJHunQy_CUTLSweEv2OaIDbi7tsaNJgKj24/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNDk1/Ny0xMjIwMjk0MTM0/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/vU8nfqOYpJHunQy_CUTLSweEv2OaIDbi7tsaNJgKj24/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNDk1/Ny0xMjIwMjk0MTM0/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/yj9uo674r59UoL5QqaS7SzqVQ8x9vJ3vwKCTppXa6is/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNDk1/Ny0xMjIwMjk0MTM0/LmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "XLLP 198",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 160,
+   "name": "XL Recordings",
+   "resource_url": "https://api.discogs.com/labels/160",
+   "thumbnail_url": "https://i.discogs.com/932wWIy-irN7e63hKJxyhvNn1NkxqiKg4vlaTd7BLcc/rs:fit/g:sm/q:90/h:434/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MC0x/NDk2MTcwNjcxLTQz/NDAucG5n.jpeg"
+  }
+ ],
+ "notes": "Recorded between November 2003 and March 2006 at Casa de Éxitos in Brooklyn and Pink Felt Studios in Upstate New York.\r\n\r\n℗ © 2006 XL Recordings Ltd\r\n\r\n",
+ "released": "2006-08-26",
+ "styles": [
+  "Electro",
+  "Indie Rock"
+ ],
+ "title": "Classics",
+ "tracklist": [
+  {
+   "duration": "5:00",
+   "position": "A1",
+   "title": "Montanita",
+   "type_": "track"
+  },
+  {
+   "duration": "4:29",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 550682,
+     "join": "",
+     "name": "Young Churf",
+     "resource_url": "https://api.discogs.com/artists/550682",
+     "role": "Harpsichord",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Lex",
+   "type_": "track"
+  },
+  {
+   "duration": "5:27",
+   "position": "A3",
+   "title": "Gettysburg",
+   "type_": "track"
+  },
+  {
+   "duration": "4:13",
+   "position": "A4",
+   "title": "Wildcat",
+   "type_": "track"
+  },
+  {
+   "duration": "4:36",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 522563,
+     "join": "",
+     "name": "Claire Bryant",
+     "resource_url": "https://api.discogs.com/artists/522563",
+     "role": "Cello",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Tropicana",
+   "type_": "track"
+  },
+  {
+   "duration": "3:46",
+   "position": "B1",
+   "title": "Loud Pipes",
+   "type_": "track"
+  },
+  {
+   "duration": "3:34",
+   "position": "B2",
+   "title": "Kennedy",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 522563,
+     "join": "",
+     "name": "Claire Bryant",
+     "resource_url": "https://api.discogs.com/artists/522563",
+     "role": "Cello",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Swisha",
+   "type_": "track"
+  },
+  {
+   "duration": "3:03",
+   "position": "B4",
+   "title": "Nostrand",
+   "type_": "track"
+  },
+  {
+   "duration": "4:26",
+   "position": "B5",
+   "title": "Tacobel Canon",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/834957-Ratatat-Classics",
+ "videos": [
+  {
+   "duration": 270,
+   "title": "Lex",
+   "uri": "https://www.youtube.com/watch?v=48yR03AX75o"
+  },
+  {
+   "duration": 328,
+   "title": "Gettysburg",
+   "uri": "https://www.youtube.com/watch?v=Q-gtqz_il-w"
+  },
+  {
+   "duration": 261,
+   "title": "Wildcat",
+   "uri": "https://www.youtube.com/watch?v=tArdmbr_znI"
+  },
+  {
+   "duration": 227,
+   "title": "Loud Pipes",
+   "uri": "https://www.youtube.com/watch?v=BcoPKWzLjrE"
+  }
+ ],
+ "year": 2006
+}

@@ -1,0 +1,156 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 408635,
+   "join": "",
+   "name": "Diane Tell",
+   "resource_url": "https://api.discogs.com/artists/408635",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/sXvO16C6souWt4b_oYHK0nybAewsu-sVg4CBEsmnly8/rs:fit/g:sm/q:90/h:339/w:317/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQwODYz/NS0xNjMzNDM2MDcw/LTgyMzAuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 9795285,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/RWURi-EnN0Mxvk-FsggHWrlZ1eOBFh5VMgk9iDlbNxo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3OTUy/ODUtMTQ4NjUwMTgx/MS03MzgzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/RWURi-EnN0Mxvk-FsggHWrlZ1eOBFh5VMgk9iDlbNxo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3OTUy/ODUtMTQ4NjUwMTgx/MS03MzgzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/muRZQPEZ6gOkjc4ZRNOQVJix51hTRbELxBm5X9ZII1U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3OTUy/ODUtMTQ4NjUwMTgx/MS03MzgzLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2424 217",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Canadian 2424 217 label variations :\n- First pressing with \"FACE 1\" in left box\n- [url=https://www.discogs.com/Diane-Tell-En-Fl%C3%A8che/release/2446722]Second pressing with \"1\" above right box[/url]\n\n℗ 1980 W.A.M. Production\n© 1980 PolyGram Inc.",
+ "released": "1980",
+ "styles": [
+  "Chanson",
+  "Soul",
+  "Funk",
+  "Soft Rock"
+ ],
+ "title": "En Flèche",
+ "tracklist": [
+  {
+   "duration": "5:13",
+   "position": "A1",
+   "title": "Interview",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "position": "A2",
+   "title": "Pauvres Gens",
+   "type_": "track"
+  },
+  {
+   "duration": "3:04",
+   "position": "A3",
+   "title": "Miami",
+   "type_": "track"
+  },
+  {
+   "duration": "3:27",
+   "position": "A4",
+   "title": "Histoire À Dormir Debout",
+   "type_": "track"
+  },
+  {
+   "duration": "4:12",
+   "position": "A5",
+   "title": "Maître En Parologie",
+   "type_": "track"
+  },
+  {
+   "duration": "4:44",
+   "position": "B1",
+   "title": "Si J'étais Un Homme",
+   "type_": "track"
+  },
+  {
+   "duration": "4:31",
+   "position": "B2",
+   "title": "Marie-Jeanne, Claire et Sophie",
+   "type_": "track"
+  },
+  {
+   "duration": "4:43",
+   "position": "B3",
+   "title": "Clic",
+   "type_": "track"
+  },
+  {
+   "duration": "5:35",
+   "position": "B4",
+   "title": "Je Suis En Amour",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9795285-Diane-Tell-En-Flèche",
+ "videos": [
+  {
+   "duration": 189,
+   "title": "Diane Tell * Miami * En Flèche",
+   "uri": "https://www.youtube.com/watch?v=Q3QcApcL8is"
+  },
+  {
+   "duration": 292,
+   "title": "Diane Tell - Interview",
+   "uri": "https://www.youtube.com/watch?v=pxupaFeA4AI"
+  },
+  {
+   "duration": 244,
+   "title": "Diane Tell - Pauvres gens",
+   "uri": "https://www.youtube.com/watch?v=9vs9M03Lbz8"
+  },
+  {
+   "duration": 213,
+   "title": "Diane Tell - Histoire à dormir debout",
+   "uri": "https://www.youtube.com/watch?v=yxWoBDsnhuM"
+  },
+  {
+   "duration": 235,
+   "title": "Diane Tell - Maître en parologie",
+   "uri": "https://www.youtube.com/watch?v=-J87JbtKfNg"
+  },
+  {
+   "duration": 278,
+   "title": "Diane Tell - Marie-Jeanne Claire et Sophie",
+   "uri": "https://www.youtube.com/watch?v=2Ghz6opvtGE"
+  },
+  {
+   "duration": 289,
+   "title": "Diane Tell - Clic",
+   "uri": "https://www.youtube.com/watch?v=x-pBx2ORVMo"
+  }
+ ],
+ "year": 1980
+}

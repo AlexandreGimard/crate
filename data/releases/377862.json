@@ -1,0 +1,76 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3477,
+   "join": "",
+   "name": "Chas Jankel",
+   "resource_url": "https://api.discogs.com/artists/3477",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/WWnPshc8CRNWkoU17cW0lq6zIeu_7AWVocG7l6LIWxw/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0Nzct/MTYwODU4NTAwMy02/NzY3LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 377862,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/z9WT13Ml_WhgIYfJjiMA3v-aI_6AW6KTNf-lcy_uHZk/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzg2/Mi0xNTI1MTQzNTA5/LTIyOTAuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/z9WT13Ml_WhgIYfJjiMA3v-aI_6AW6KTNf-lcy_uHZk/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzg2/Mi0xNTI1MTQzNTA5/LTIyOTAuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/rgJ9UUE12468BXE4bRA2HS7g6Q1BjSDs9aCviofOaww/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzg2/Mi0xNTI1MTQzNTA5/LTIyOTAuanBlZw.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SP-12047",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1981",
+ "styles": [
+  "Reggae",
+  "Funk",
+  "Boogie"
+ ],
+ "title": "109 (Give Me Something I Can Remember)",
+ "tracklist": [
+  {
+   "duration": "7:33",
+   "position": "A",
+   "title": "109 (Give Me Something I Can Remember) (Special Extended Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:53",
+   "position": "B",
+   "title": "Magic Of Music",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/377862-Chas-Jankel-109-Give-Me-Something-I-Can-Remember",
+ "videos": [],
+ "year": 1981
+}

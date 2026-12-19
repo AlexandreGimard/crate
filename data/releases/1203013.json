@@ -1,0 +1,151 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 47742,
+   "join": "",
+   "name": "Diana Ross",
+   "resource_url": "https://api.discogs.com/artists/47742",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/2IVOEwnDKF5Frptyjz8yAHsvsqviRUpXJs485W2lEpw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3NzQy/LTE2NDkxOTc3MDMt/NjA0MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1203013,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/DQPbQr7BGJgFUoIwPF2tozey6bC-JZRfi8byXL21ses/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDMw/MTMtMTcxNTg3MTU4/NC02MjA4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/DQPbQr7BGJgFUoIwPF2tozey6bC-JZRfi8byXL21ses/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDMw/MTMtMTcxNTg3MTU4/NC02MjA4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/OkmyIn2Pjer5XdqHoke9rOM5NlwiiXCABKtP-yrUirE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDMw/MTMtMTcxNTg3MTU4/NC02MjA4LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "JD-13022",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11358,
+   "name": "RCA Victor",
+   "resource_url": "https://api.discogs.com/labels/11358",
+   "thumbnail_url": "https://i.discogs.com/ZCo68cHzmhLrSleTHNX_kOp4d2Rwy6waokVzr-sHxWs/rs:fit/g:sm/q:90/h:256/w:306/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMzU4/LTE1NDgyODQ5ODMt/OTY5OS5wbmc.jpeg"
+  }
+ ],
+ "notes": "From the \"Why Do Fools Fall In Love\" album, AFL1-4153.\n\nThe runouts are stamped and etched.\n\nThe pressing plant is [l406973] as determined by the capital \"i\" in the runouts",
+ "released": "1981",
+ "styles": [],
+ "title": "Mirror, Mirror",
+ "tracklist": [
+  {
+   "duration": "6:06",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 245039,
+     "join": "",
+     "name": "Ray Chew",
+     "resource_url": "https://api.discogs.com/artists/245039",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 136916,
+     "join": "",
+     "name": "Dennis Matkosky",
+     "resource_url": "https://api.discogs.com/artists/136916",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 94940,
+     "join": "",
+     "name": "Michael Sembello",
+     "resource_url": "https://api.discogs.com/artists/94940",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Mirror, Mirror",
+   "type_": "track"
+  },
+  {
+   "duration": "2:59",
+   "extraartists": [
+    {
+     "anv": "Leon Pendarvis, Jr.",
+     "id": 53666,
+     "join": "",
+     "name": "Leon Pendarvis",
+     "resource_url": "https://api.discogs.com/artists/53666",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "Dub Allbritton",
+     "id": 1066698,
+     "join": "",
+     "name": "Dub Allbritten",
+     "resource_url": "https://api.discogs.com/artists/1066698",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 515264,
+     "join": "",
+     "name": "Ronnie Self",
+     "resource_url": "https://api.discogs.com/artists/515264",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Sweet Nothings",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1203013-Diana-Ross-Mirror-Mirror",
+ "videos": [
+  {
+   "duration": 368,
+   "title": "Mirror, Mirror",
+   "uri": "https://www.youtube.com/watch?v=RARN6IgC7zQ"
+  },
+  {
+   "duration": 369,
+   "title": "Diana Ross - Mirror, Mirror (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=0KJWU9fIWlY"
+  },
+  {
+   "duration": 370,
+   "title": "Mirror Mirror",
+   "uri": "https://www.youtube.com/watch?v=DqeQaSoEYdE"
+  },
+  {
+   "duration": 181,
+   "title": "Sweet Nothings",
+   "uri": "https://www.youtube.com/watch?v=ESgY9KcMv0Y"
+  }
+ ],
+ "year": 1981
+}

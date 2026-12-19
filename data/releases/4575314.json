@@ -1,0 +1,417 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 60450,
+   "join": "",
+   "name": "The Crusaders",
+   "resource_url": "https://api.discogs.com/artists/60450",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/m0dW5GsXP16KktCkanGOfvhWnwCsre81QL3IneQZaSA/rs:fit/g:sm/q:90/h:600/w:529/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYwNDUw/LTE1NzIzNTc0NzAt/MTQyOS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation",
+    "Reissue",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "2",
+   "text": "Single Pocket"
+  }
+ ],
+ "genres": [
+  "Jazz"
+ ],
+ "id": 4575314,
+ "images": [
+  {
+   "height": 562,
+   "resource_url": "https://i.discogs.com/6vXNIOO0LUDRxAqGUiphzG1Qmz_E9M5QscSEP0Z8l_Q/rs:fit/g:sm/q:90/h:562/w:562/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzUz/MTQtMTM2ODgzMzE0/My05NjI1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/6vXNIOO0LUDRxAqGUiphzG1Qmz_E9M5QscSEP0Z8l_Q/rs:fit/g:sm/q:90/h:562/w:562/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzUz/MTQtMTM2ODgzMzE0/My05NjI1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/AfCypMRKKMm1mP1Jx7lA2CTS2fqJu4PI16_rGhK1PHc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzUz/MTQtMTM2ODgzMzE0/My05NjI1LmpwZWc.jpeg",
+   "width": 562
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCA-6006",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  }
+ ],
+ "notes": "Early 80s MCA re-issue of [url=http://www.discogs.com/release/15102557]1976 ABC/Blue Thumb set[/url], labels have the rainbow/clouds label, and issued in a single-pocket jacket.\n\ntracks A1, B1, C3 from LP \"Crusaders 1\" (BTS-6001)\ntracks A2, A3, D2 from LP \"Southern Comfort\" (BTSY-9002/2)\ntracks A4, B2, B3 from LP \"Scratch\" (BTS-6010)\ntracks C1, D3 from LP \"2nd Crusade\" (BTS-7000)\ntrack C2 from LP \"Those Southern Knights\" (BTSD-6024)\ntracks C4, D1 from LP \"Chain Reaction\" (BTSD-6022)\n\ncat# on edge of LP sleeve \"MC2A-6006\"\n",
+ "released": "1980",
+ "styles": [
+  "Jazz-Funk",
+  "Soul-Jazz"
+ ],
+ "title": "The Best Of The Crusaders",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Put It Where You Want It",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 153470,
+     "join": "",
+     "name": "Wayne Henderson",
+     "resource_url": "https://api.discogs.com/artists/153470",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Stomp And Buck Dance",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Stix Hooper",
+     "id": 60454,
+     "join": "",
+     "name": "\"Stix\" Hooper",
+     "resource_url": "https://api.discogs.com/artists/60454",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Greasy Spoon",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 153470,
+     "join": "",
+     "name": "Wayne Henderson",
+     "resource_url": "https://api.discogs.com/artists/153470",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Scratch",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 266352,
+     "join": "",
+     "name": "Carole King",
+     "resource_url": "https://api.discogs.com/artists/266352",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "So Far Away",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 737445,
+     "join": "",
+     "name": "Paul F. Mitchell",
+     "resource_url": "https://api.discogs.com/artists/737445",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Hard Times",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 266352,
+     "join": "",
+     "name": "Carole King",
+     "resource_url": "https://api.discogs.com/artists/266352",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "So Far Away - Live",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "C1",
+   "title": "Don't Let It Get You Down",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 153470,
+     "join": "",
+     "name": "Wayne Henderson",
+     "resource_url": "https://api.discogs.com/artists/153470",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "C2",
+   "title": "Keep That Same Old Feeling",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60453,
+     "join": "",
+     "name": "Wilton Felder",
+     "resource_url": "https://api.discogs.com/artists/60453",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "C3",
+   "title": "That's How I Feel",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Stix Hooper",
+     "id": 60454,
+     "join": "",
+     "name": "\"Stix\" Hooper",
+     "resource_url": "https://api.discogs.com/artists/60454",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258119,
+     "join": "",
+     "name": "Larry Carlton",
+     "resource_url": "https://api.discogs.com/artists/258119",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 153470,
+     "join": "",
+     "name": "Wayne Henderson",
+     "resource_url": "https://api.discogs.com/artists/153470",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60453,
+     "join": "",
+     "name": "Wilton Felder",
+     "resource_url": "https://api.discogs.com/artists/60453",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60453,
+     "join": "",
+     "name": "Wilton Felder",
+     "resource_url": "https://api.discogs.com/artists/60453",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "C4",
+   "title": "Soul Caravan",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D1",
+   "title": "Chain Reaction",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D2",
+   "title": "Ballad For Joe (Louis)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D3",
+   "title": "Do You Remember When",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60453,
+     "join": "",
+     "name": "Wilton Felder",
+     "resource_url": "https://api.discogs.com/artists/60453",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D4",
+   "title": "Way Back Home",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4575314-The-Crusaders-The-Best-Of-The-Crusaders",
+ "videos": [
+  {
+   "duration": 332,
+   "title": "Put It Where You Want It - The Crusaders (1971)",
+   "uri": "https://www.youtube.com/watch?v=zPlSV5WmBfA"
+  },
+  {
+   "duration": 349,
+   "title": "Stomp And Buck Dance",
+   "uri": "https://www.youtube.com/watch?v=NIk6WI07868"
+  },
+  {
+   "duration": 240,
+   "title": "The Crusaders - Way back home",
+   "uri": "https://www.youtube.com/watch?v=3k4qWDVzxPo"
+  },
+  {
+   "duration": 192,
+   "title": "Greasy Spoon",
+   "uri": "https://www.youtube.com/watch?v=HL5GpUh-Ulw"
+  },
+  {
+   "duration": 449,
+   "title": "The Crusaders - A ballad for Joe (Louis)",
+   "uri": "https://www.youtube.com/watch?v=Ncs7W6Gkszk"
+  },
+  {
+   "duration": 330,
+   "title": "Soul Caravan",
+   "uri": "https://www.youtube.com/watch?v=xMabfzdCiwI"
+  },
+  {
+   "duration": 281,
+   "title": "Hard Times-THE CRUSADERS",
+   "uri": "https://www.youtube.com/watch?v=Jmb1I-uWDhk"
+  },
+  {
+   "duration": 718,
+   "title": "The Crusaders - So Far Away",
+   "uri": "https://www.youtube.com/watch?v=lJHr7U5QiLU"
+  },
+  {
+   "duration": 187,
+   "title": "The Crusaders Don't Let it Get You Down",
+   "uri": "https://www.youtube.com/watch?v=4g6DN1zcn9Y"
+  },
+  {
+   "duration": 502,
+   "title": "The Crusaders#That's How I Feel#1972",
+   "uri": "https://www.youtube.com/watch?v=J84IiZ6WfGI"
+  },
+  {
+   "duration": 334,
+   "title": "The Crusaders - Keep that same old feeling",
+   "uri": "https://www.youtube.com/watch?v=sgGQxnzy1Qs"
+  },
+  {
+   "duration": 310,
+   "title": "The Crusaders   Do You Remember When",
+   "uri": "https://www.youtube.com/watch?v=GW95nVOY5xk"
+  }
+ ],
+ "year": 1980
+}

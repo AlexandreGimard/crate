@@ -1,0 +1,152 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Sweden",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 11463269,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/hyAuMehyAWB6Py86_6elO7xWuw8cIq3K0uVXZRq7Hm4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDYz/MjY5LTE1MTY3NzI3/MTUtNzgxNi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/hyAuMehyAWB6Py86_6elO7xWuw8cIq3K0uVXZRq7Hm4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDYz/MjY5LTE1MTY3NzI3/MTUtNzgxNi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/kTiwn7TJ-1SuSCehdEHRxtGmvKB9fAO-ottGgxUGkyI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDYz/MjY5LTE1MTY3NzI3/MTUtNzgxNi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "LYC001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 930463,
+   "name": "Lyssna Records",
+   "resource_url": "https://api.discogs.com/labels/930463",
+   "thumbnail_url": "https://i.discogs.com/EddNnJzr2Zt_d-dRei01PDnUojAhIMz-QHD09zkIgqk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkzMDQ2/My0xNDczMzk3OTg3/LTQ2NjQuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Distributed by Juno, 300 copies.",
+ "released": "2018-01-29",
+ "styles": [
+  "House",
+  "Deep Techno",
+  "Tech House"
+ ],
+ "title": "Colours",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4542630,
+     "join": "",
+     "name": "Riciar Ghir",
+     "resource_url": "https://api.discogs.com/artists/4542630",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:17",
+   "position": "A1",
+   "title": "Cargo",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4934882,
+     "join": "",
+     "name": "Minimal Afrika",
+     "resource_url": "https://api.discogs.com/artists/4934882",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "5:25",
+   "position": "A2",
+   "title": "Drakma Queen",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2226992,
+     "join": "",
+     "name": "Robotalco",
+     "resource_url": "https://api.discogs.com/artists/2226992",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:50",
+   "position": "B1",
+   "title": "No More Disco",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5277340,
+     "join": "",
+     "name": "Klubbhuset",
+     "resource_url": "https://api.discogs.com/artists/5277340",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:12",
+   "position": "B2",
+   "title": "SS0817",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/11463269-Various-Colours",
+ "videos": [
+  {
+   "duration": 379,
+   "title": "Riciar Ghir - Cargo",
+   "uri": "https://www.youtube.com/watch?v=_OrPwn0aPzo"
+  },
+  {
+   "duration": 325,
+   "title": "Drakma Queen",
+   "uri": "https://www.youtube.com/watch?v=UfRkLMYK6CM"
+  },
+  {
+   "duration": 291,
+   "title": "Robotalco - No More Disco",
+   "uri": "https://www.youtube.com/watch?v=It7sWJ-8Ovw"
+  },
+  {
+   "duration": 373,
+   "title": "Klubbhuset - SS0817",
+   "uri": "https://www.youtube.com/watch?v=P3skic2POXo"
+  }
+ ],
+ "year": 2018
+}

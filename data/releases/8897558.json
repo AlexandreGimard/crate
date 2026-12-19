@@ -1,0 +1,257 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2246813,
+   "join": "",
+   "name": "Mo Kolours",
+   "resource_url": "https://api.discogs.com/artists/2246813",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qq98z5tqwI79wRJkHu07jz3-gYQtxIN0v9BpFtVp_uc/rs:fit/g:sm/q:90/h:375/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyNDY4/MTMtMTM2OTA4NDQy/OS05NDYwLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Hip Hop"
+ ],
+ "id": 8897558,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/4YjRcMHf_ZNPstKRAF5hQvXqDKTeaX-LAIETNtV0_t8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4OTc1/NTgtMTQ3MjU0MzY1/Ni0yODc5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/4YjRcMHf_ZNPstKRAF5hQvXqDKTeaX-LAIETNtV0_t8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4OTc1/NTgtMTQ3MjU0MzY1/Ni0yODc5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/pVHjAY6V2kI-49LFfxT804ICsEMxvXC5aUFd0-9BcYY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4OTc1/NTgtMTQ3MjU0MzY1/Ni0yODc5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "HAND12018",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 99538,
+   "name": "One-Handed Music",
+   "resource_url": "https://api.discogs.com/labels/99538",
+   "thumbnail_url": "https://i.discogs.com/QT-tcZJkMcH8Sjq7uTHpVwZ_H4mzrW1WeZH8Fr6dWw0/rs:fit/g:sm/q:90/h:282/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk5NTM4/LTE0MTE5MTI5MDct/NTUyNS5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2016-08-00",
+ "styles": [
+  "Leftfield",
+  "Dub"
+ ],
+ "title": "Version Like Sun",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2246813,
+     "join": "Feat.",
+     "name": "Mo Kolours",
+     "resource_url": "https://api.discogs.com/artists/2246813",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1907593,
+     "join": "",
+     "name": "Jonwayne",
+     "resource_url": "https://api.discogs.com/artists/1907593",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Tears, Sand & Thorns",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2246813,
+     "join": "",
+     "name": "Mo Kolours",
+     "resource_url": "https://api.discogs.com/artists/2246813",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3692394,
+     "join": "",
+     "name": "Jeen Bassa",
+     "resource_url": "https://api.discogs.com/artists/3692394",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "A Soul's Journey (Jeen Bassa Remix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2246813,
+     "join": "",
+     "name": "Mo Kolours",
+     "resource_url": "https://api.discogs.com/artists/2246813",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3845793,
+     "join": "",
+     "name": "Reginald Omas Mamode IV",
+     "resource_url": "https://api.discogs.com/artists/3845793",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Foundation (Reginald Omas Mamode IV Remix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2246813,
+     "join": "",
+     "name": "Mo Kolours",
+     "resource_url": "https://api.discogs.com/artists/2246813",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A4",
+   "title": "Daylight (Bonus Beat) ",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2246813,
+     "join": "",
+     "name": "Mo Kolours",
+     "resource_url": "https://api.discogs.com/artists/2246813",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1158290,
+     "join": "",
+     "name": "DJ Sotofett",
+     "resource_url": "https://api.discogs.com/artists/1158290",
+     "role": "Remix, Producer, Arranged By, Recorded By, Drum Programming, Effects",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 447151,
+     "join": "",
+     "name": "Vilunki 3000",
+     "resource_url": "https://api.discogs.com/artists/447151",
+     "role": "Synthesizer [Yamaha TX81Z]",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Golden Brown (Texture Like Sun) (DJ Sotofett dub mix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2246813,
+     "join": "",
+     "name": "Mo Kolours",
+     "resource_url": "https://api.discogs.com/artists/2246813",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1158290,
+     "join": "",
+     "name": "DJ Sotofett",
+     "resource_url": "https://api.discogs.com/artists/1158290",
+     "role": "Remix, Producer, Arranged By, Recorded By, Drum Programming, Effects",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 447151,
+     "join": "",
+     "name": "Vilunki 3000",
+     "resource_url": "https://api.discogs.com/artists/447151",
+     "role": "Synthesizer [Yamaha TX81Z]",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Golden Brown (Texture Like Sun) (DJ Sotofett Reprise)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8897558-Mo-Kolours-Version-Like-Sun",
+ "videos": [
+  {
+   "duration": 227,
+   "title": "Mo Kolours x Jonwayne - Tears, Sand & Thorns",
+   "uri": "https://www.youtube.com/watch?v=muaCNJQin6A"
+  },
+  {
+   "duration": 167,
+   "title": "Mo Kolours - A Soul's Journey (Jeen Bassa Version)",
+   "uri": "https://www.youtube.com/watch?v=JBnwDZ8Gqlg"
+  },
+  {
+   "duration": 295,
+   "title": "Mo Kolours - Golden Brown (Texture Like Sun) (DJ Sotofett's Dub Mix) | One-Handed Music [2016]",
+   "uri": "https://www.youtube.com/watch?v=geY7DwQJCxI"
+  },
+  {
+   "duration": 215,
+   "title": "Mo Kolours - Golden Brown (Texture Like Sun) (DJ Sotofett's Reprise) | One-Handed Music [2016]",
+   "uri": "https://www.youtube.com/watch?v=pPybAQkaqkM"
+  }
+ ],
+ "year": 2016
+}

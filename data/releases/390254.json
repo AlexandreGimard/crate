@@ -1,0 +1,150 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17641,
+   "join": "",
+   "name": "Wham!",
+   "resource_url": "https://api.discogs.com/artists/17641",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3SSDOQlEaCSdfYr8GQjyZTkyLE2KIwphK-qJEe33Pss/rs:fit/g:sm/q:90/h:469/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NjQx/LTE0MzM5ODQyMjct/Mjk5My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 390254,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Vo4xhmuMWttrEFQSX6R3eonlemR7HL0JU7b5LiFO0iI/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDI1/NC0xNTMxNjA2OTc2/LTY5NDkuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Vo4xhmuMWttrEFQSX6R3eonlemR7HL0JU7b5LiFO0iI/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDI1/NC0xNTMxNjA2OTc2/LTY5NDkuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/OzOxx4j38qmRb0KvaHVFltgb0mMZwNCTG1C7s6PZb9M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDI1/NC0xNTMxNjA2OTc2/LTY5NDkuanBlZw.jpeg",
+   "width": 587
+  }
+ ],
+ "labels": [
+  {
+   "catno": "A3143",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "EPCA 3143",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "EPCA 3143",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 137715,
+   "name": "Innervision Records (2)",
+   "resource_url": "https://api.discogs.com/labels/137715",
+   "thumbnail_url": "https://i.discogs.com/r2Sn0vwHVq0rkX3lEesOXHY9bEpTNaFih1R2yqZfexY/rs:fit/g:sm/q:90/h:359/w:359/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNzcx/NS0xNjY3OTU3MDg3/LTg0OTQuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Labels only list Steve Brown as Producer.\nA-side label incorrectly lists 'Arranged By George Taverner'\n\nMorrison Leahy Music Ltd.\n℗ 1983 Inner Vision Records / © 1983 CBS Records\nMade in Holland\nDistribué en France par CBS Disques\n",
+ "released": "1983",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Bad Boys",
+ "tracklist": [
+  {
+   "duration": "3:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Co-producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 129633,
+     "join": "",
+     "name": "Steve Brown",
+     "resource_url": "https://api.discogs.com/artists/129633",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Bad Boys",
+   "type_": "track"
+  },
+  {
+   "duration": "3:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 129633,
+     "join": "",
+     "name": "Steve Brown",
+     "resource_url": "https://api.discogs.com/artists/129633",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Bad Boys (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/390254-Wham-Bad-Boys",
+ "videos": [
+  {
+   "duration": 205,
+   "title": "Wham! - Bad Boys (Instrumental - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=IkwwqO62nKM"
+  },
+  {
+   "duration": 300,
+   "title": "Wham! - Bad Boys (12\" Extended Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=fV3y3OJ9oYg"
+  },
+  {
+   "duration": 203,
+   "title": "Wham! - Bad Boys (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=hktHI4fGydE"
+  }
+ ],
+ "year": 1983
+}

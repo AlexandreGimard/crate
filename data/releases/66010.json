@@ -1,0 +1,106 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10995,
+   "join": "",
+   "name": "Erykah Badu",
+   "resource_url": "https://api.discogs.com/artists/10995",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/eg9wzIIujCELBm8uB2nRb9F2d4dMUcNYxTgvq8i8E_8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwOTk1/LTE0NTM5ODc3NTYt/MzA5MS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 66010,
+ "images": [
+  {
+   "height": 300,
+   "resource_url": "https://i.discogs.com/VF1SYEcpww89pSpAlyDCjS6D7OCFahiuNEwyKT4AMbk/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDEw/LTEyMDgzMjUxNzYu/anBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/VF1SYEcpww89pSpAlyDCjS6D7OCFahiuNEwyKT4AMbk/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDEw/LTEyMDgzMjUxNzYu/anBlZw.jpeg",
+   "uri150": "https://i.discogs.com/i76p5jSUiNnxb89kYiHSWVr8h9KayJh_trdoRHrtiTY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDEw/LTEyMDgzMjUxNzYu/anBlZw.jpeg",
+   "width": 300
+  }
+ ],
+ "labels": [
+  {
+   "catno": "U12-56360",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": "Vocal Percussion, Vocal Bass and Vocal Effects by Rahzel\r\nExecutive Producers Kedar Massenburg and Erykah Badu\r\n",
+ "released": "1999",
+ "styles": [
+  "Neo Soul"
+ ],
+ "title": "Southern Gul",
+ "tracklist": [
+  {
+   "duration": "3:11",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 51216,
+     "join": "",
+     "name": "Rahzel",
+     "resource_url": "https://api.discogs.com/artists/51216",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Southern Gul (Radio Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "2:52",
+   "position": "A2",
+   "title": "Southern Gul (A Cappella)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:11",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 51216,
+     "join": "",
+     "name": "Rahzel",
+     "resource_url": "https://api.discogs.com/artists/51216",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Southern Gul (Radio Edit)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/66010-Erykah-Badu-Southern-Gul",
+ "videos": [
+  {
+   "duration": 199,
+   "title": "Erykah Badu-Rahzel   Southern Gul",
+   "uri": "https://www.youtube.com/watch?v=Ri7PmuVV6vI"
+  }
+ ],
+ "year": 1999
+}

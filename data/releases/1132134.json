@@ -1,0 +1,244 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 82730,
+   "join": "",
+   "name": "The Beatles",
+   "resource_url": "https://api.discogs.com/artists/82730",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/txwfZBYDvdK2_f0o4rsQXNbsGS4IQS9U0LmGybWMLh8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgyNzMw/LTE0MTk3MTQ5ODgt/OTY3NS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation",
+    "Repress"
+   ],
+   "name": "Vinyl",
+   "qty": "2",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1132134,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/ja_vZJeX8XMXM3-jvg1RtLLEY4mSMVj5PSwClvcd7gA/rs:fit/g:sm/q:90/h:597/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzIx/MzQtMTQyMjc5MzE5/NC05MTI5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ja_vZJeX8XMXM3-jvg1RtLLEY4mSMVj5PSwClvcd7gA/rs:fit/g:sm/q:90/h:597/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzIx/MzQtMTQyMjc5MzE5/NC05MTI5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/W4gkb88GW5Tj1MZP39o4yeWjIFvYzQ9jH5d57Zlyi2o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzIx/MzQtMTQyMjc5MzE5/NC05MTI5LmpwZWc.jpeg",
+   "width": 590
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2C 162-05309/10",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 25693,
+   "name": "Apple Records",
+   "resource_url": "https://api.discogs.com/labels/25693",
+   "thumbnail_url": "https://i.discogs.com/-8y5EP9e3iReEkjpgSA5UbWbIMWobsFcRpc_yX6Lczs/rs:fit/g:sm/q:90/h:253/w:245/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1Njkz/LTExMzgwMjc3MjUu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Pathé Marconi EMI on sleeve but Pathé Marconi on labels. Price Code \"Ux2\" in a circle on the back cover. First press here [r=2390841] with price code 2 x C and Old IDN logo (printer logo on backcover bottom right) and cat. number 2 C156.",
+ "released": "1973",
+ "styles": [
+  "Rock & Roll",
+  "Pop Rock",
+  "Psychedelic Rock"
+ ],
+ "title": "1967-1970",
+ "tracklist": [
+  {
+   "duration": "4:04",
+   "position": "A1",
+   "title": "Strawberry Fields Forever",
+   "type_": "track"
+  },
+  {
+   "duration": "2:58",
+   "position": "A2",
+   "title": "Penny Lane",
+   "type_": "track"
+  },
+  {
+   "duration": "2:00",
+   "position": "A3",
+   "title": "Sgt. Pepper's Lonely Hearts Club Band",
+   "type_": "track"
+  },
+  {
+   "duration": "2:46",
+   "position": "A4",
+   "title": "With A Little Help From My Friends",
+   "type_": "track"
+  },
+  {
+   "duration": "3:25",
+   "position": "A5",
+   "title": "Lucy In The Sky With Diamonds",
+   "type_": "track"
+  },
+  {
+   "duration": "4:57",
+   "position": "A6",
+   "title": "A Day In The Life",
+   "type_": "track"
+  },
+  {
+   "duration": "3:45",
+   "position": "A7",
+   "title": "All You Need Is Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:31",
+   "position": "B1",
+   "title": "I Am The Walrus",
+   "type_": "track"
+  },
+  {
+   "duration": "3:23",
+   "position": "B2",
+   "title": "Hello Goodbye",
+   "type_": "track"
+  },
+  {
+   "duration": "2:55",
+   "position": "B3",
+   "title": "The Fool On The Hill",
+   "type_": "track"
+  },
+  {
+   "duration": "2:46",
+   "position": "B4",
+   "title": "Magical Mystery Tour",
+   "type_": "track"
+  },
+  {
+   "duration": "2:14",
+   "position": "B5",
+   "title": "Lady Madonna",
+   "type_": "track"
+  },
+  {
+   "duration": "6:54",
+   "position": "B6",
+   "title": "Hey Jude",
+   "type_": "track"
+  },
+  {
+   "duration": "3:22",
+   "position": "B7",
+   "title": "Revolution",
+   "type_": "track"
+  },
+  {
+   "duration": "2:42",
+   "position": "C1",
+   "title": "Back In The U.S.S.R.",
+   "type_": "track"
+  },
+  {
+   "duration": "4:50",
+   "position": "C2",
+   "title": "While My Guitar Gently Weeps",
+   "type_": "track"
+  },
+  {
+   "duration": "3:08",
+   "position": "C3",
+   "title": "Ob-La-Di, Ob-La-Da",
+   "type_": "track"
+  },
+  {
+   "duration": "3:09",
+   "position": "C4",
+   "title": "Get Back",
+   "type_": "track"
+  },
+  {
+   "duration": "3:37",
+   "position": "C5",
+   "title": "Don't Let Me Down",
+   "type_": "track"
+  },
+  {
+   "duration": "2:58",
+   "position": "C6",
+   "title": "The Ballad Of John & Yoko",
+   "type_": "track"
+  },
+  {
+   "duration": "3:16",
+   "position": "C7",
+   "title": "Old Brown Shoe",
+   "type_": "track"
+  },
+  {
+   "duration": "3:04",
+   "position": "D1",
+   "title": "Here Comes The Sun",
+   "type_": "track"
+  },
+  {
+   "duration": "4:16",
+   "position": "D2",
+   "title": "Come Together",
+   "type_": "track"
+  },
+  {
+   "duration": "2:59",
+   "position": "D3",
+   "title": "Something",
+   "type_": "track"
+  },
+  {
+   "duration": "2:48",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 298525,
+     "join": "",
+     "name": "Richard Starkey",
+     "resource_url": "https://api.discogs.com/artists/298525",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "D4",
+   "title": "Octopus's Garden",
+   "type_": "track"
+  },
+  {
+   "duration": "4:01",
+   "position": "D5",
+   "title": "Let It Be",
+   "type_": "track"
+  },
+  {
+   "duration": "3:44",
+   "position": "D6",
+   "title": "Across The Universe",
+   "type_": "track"
+  },
+  {
+   "duration": "3:40",
+   "position": "D7",
+   "title": "The Long And Winding Road",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1132134-The-Beatles-1967-1970",
+ "videos": [],
+ "year": 1973
+}

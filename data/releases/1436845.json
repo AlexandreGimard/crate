@@ -1,0 +1,592 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 55080,
+   "join": "",
+   "name": "Ry Cooder",
+   "resource_url": "https://api.discogs.com/artists/55080",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/BhcMG1bq9GYYxz20_oEHaQswPE0R8qgYXzI6YG-AaTc/rs:fit/g:sm/q:90/h:600/w:404/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU1MDgw/LTEzOTQxOTgwNTIt/OTIxOS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Los Angeles Pressing"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1436845,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/KijTSES_RfhOkIP-_4G8GLZ4tPJ-I0JRJRgpM3D4ZL4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzY4/NDUtMTcwOTc1Njk1/My0zOTgwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/KijTSES_RfhOkIP-_4G8GLZ4tPJ-I0JRJRgpM3D4ZL4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzY4/NDUtMTcwOTc1Njk1/My0zOTgwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Oh4LfQbpmevSh2djgHJe5Q8rKjzhVKd90BYKmlJmJxA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzY4/NDUtMTcwOTc1Njk1/My0zOTgwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BSK 3358",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "On hype sticker:\nRock's First All-Digital Recording.\nOriginally in plastic inner sleeve with WB logo in blue.\n\nAlbum digitally recorded on 3-M multi-track digital equipment.\n\nThis record is essentially an exact copy of the master tape and was not treated with any equalizing or limiting during transfer to disc.\n\nAn extra comma was unknowingly placed in between \"Records\" and \"Inc.\" in the second and last mention of \"Warner Bros. Records Inc.\" It is right next to the former word.\n\nFYI, I see NO extra comma in the supplied label pictures and my variant 2 copy has NO extra comma as well. Submitter needs to clarify this comma. Thanks\n",
+ "released": "1979-07-00",
+ "styles": [
+  "Blues Rock",
+  "Rock & Roll"
+ ],
+ "title": "Bop Till You Drop",
+ "tracklist": [
+  {
+   "duration": "3:49",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 362725,
+     "join": "",
+     "name": "Bobby King",
+     "resource_url": "https://api.discogs.com/artists/362725",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 707759,
+     "join": "",
+     "name": "Herman Johnson",
+     "resource_url": "https://api.discogs.com/artists/707759",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Shuman / D. Pomus",
+     "id": 1909555,
+     "join": "",
+     "name": "Pomus-Shuman",
+     "resource_url": "https://api.discogs.com/artists/1909555",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Little Sister",
+   "type_": "track"
+  },
+  {
+   "duration": "5:10",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 362725,
+     "join": "",
+     "name": "Bobby King",
+     "resource_url": "https://api.discogs.com/artists/362725",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 707760,
+     "join": "",
+     "name": "Randy Lorenzo",
+     "resource_url": "https://api.discogs.com/artists/707760",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 266404,
+     "join": "",
+     "name": "Patrick Henderson",
+     "resource_url": "https://api.discogs.com/artists/266404",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 277686,
+     "join": "",
+     "name": "Milt Holland",
+     "resource_url": "https://api.discogs.com/artists/277686",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "A. Alexander",
+     "id": 73062,
+     "join": "",
+     "name": "Arthur Alexander",
+     "resource_url": "https://api.discogs.com/artists/73062",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Go Home, Girl",
+   "type_": "track"
+  },
+  {
+   "duration": "5:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 339709,
+     "join": "",
+     "name": "Bill Johnson (3)",
+     "resource_url": "https://api.discogs.com/artists/339709",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 362725,
+     "join": "",
+     "name": "Bobby King",
+     "resource_url": "https://api.discogs.com/artists/362725",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 273917,
+     "join": "",
+     "name": "Cliff Givens",
+     "resource_url": "https://api.discogs.com/artists/273917",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 310671,
+     "join": "",
+     "name": "Greg Prestopino",
+     "resource_url": "https://api.discogs.com/artists/310671",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 273924,
+     "join": "",
+     "name": "Jimmy Adams",
+     "resource_url": "https://api.discogs.com/artists/273924",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 273926,
+     "join": "",
+     "name": "Simon Pico Payne",
+     "resource_url": "https://api.discogs.com/artists/273926",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 277686,
+     "join": "",
+     "name": "Milt Holland",
+     "resource_url": "https://api.discogs.com/artists/277686",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Bailey",
+     "id": 1085376,
+     "join": "",
+     "name": "Sidney Bailey",
+     "resource_url": "https://api.discogs.com/artists/1085376",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "The Very Thing That Makes You Rich (Makes Me Poor)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:43",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 277686,
+     "join": "",
+     "name": "Milt Holland",
+     "resource_url": "https://api.discogs.com/artists/277686",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "R. McCoy",
+     "id": 674548,
+     "join": "",
+     "name": "Rose Marie McCoy",
+     "resource_url": "https://api.discogs.com/artists/674548",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. McKinney",
+     "id": 884157,
+     "join": "",
+     "name": "Sylvia McKinney",
+     "resource_url": "https://api.discogs.com/artists/884157",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "I Think It's Going To Work Out Fine",
+   "type_": "track"
+  },
+  {
+   "duration": "4:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 304102,
+     "join": "",
+     "name": "Ronnie Barron",
+     "resource_url": "https://api.discogs.com/artists/304102",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 277686,
+     "join": "",
+     "name": "Milt Holland",
+     "resource_url": "https://api.discogs.com/artists/277686",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 362725,
+     "join": "",
+     "name": "Bobby King",
+     "resource_url": "https://api.discogs.com/artists/362725",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 17035,
+     "join": "",
+     "name": "Chaka Khan",
+     "resource_url": "https://api.discogs.com/artists/17035",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Cooder",
+     "id": 55080,
+     "join": "",
+     "name": "Ry Cooder",
+     "resource_url": "https://api.discogs.com/artists/55080",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Drummond",
+     "id": 308194,
+     "join": "",
+     "name": "Tim Drummond",
+     "resource_url": "https://api.discogs.com/artists/308194",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Down In Hollywood",
+   "type_": "track"
+  },
+  {
+   "duration": "3:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 362725,
+     "join": "",
+     "name": "Bobby King",
+     "resource_url": "https://api.discogs.com/artists/362725",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Ragovoy",
+     "id": 293080,
+     "join": "",
+     "name": "Jerry Ragovoy",
+     "resource_url": "https://api.discogs.com/artists/293080",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Shuman",
+     "id": 261801,
+     "join": "",
+     "name": "Mort Shuman",
+     "resource_url": "https://api.discogs.com/artists/261801",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Look At Granny Run Run",
+   "type_": "track"
+  },
+  {
+   "duration": "4:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 362725,
+     "join": "",
+     "name": "Bobby King",
+     "resource_url": "https://api.discogs.com/artists/362725",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 707758,
+     "join": "",
+     "name": "George McFadden",
+     "resource_url": "https://api.discogs.com/artists/707758",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 273924,
+     "join": "",
+     "name": "Jimmy Adams",
+     "resource_url": "https://api.discogs.com/artists/273924",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 277686,
+     "join": "",
+     "name": "Milt Holland",
+     "resource_url": "https://api.discogs.com/artists/277686",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "A. Varnell",
+     "id": 814345,
+     "join": "",
+     "name": "Aaron Varnell",
+     "resource_url": "https://api.discogs.com/artists/814345",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Knight",
+     "id": 154433,
+     "join": "",
+     "name": "Frederick Knight",
+     "resource_url": "https://api.discogs.com/artists/154433",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Trouble You Can't Fool Me",
+   "type_": "track"
+  },
+  {
+   "duration": "4:08",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 304102,
+     "join": "",
+     "name": "Ronnie Barron",
+     "resource_url": "https://api.discogs.com/artists/304102",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 277686,
+     "join": "",
+     "name": "Milt Holland",
+     "resource_url": "https://api.discogs.com/artists/277686",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 17035,
+     "join": "",
+     "name": "Chaka Khan",
+     "resource_url": "https://api.discogs.com/artists/17035",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "O. Sain",
+     "id": 134288,
+     "join": "",
+     "name": "Oliver Sain",
+     "resource_url": "https://api.discogs.com/artists/134288",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Don't You Mess Me Up A Good Thing",
+   "type_": "track"
+  },
+  {
+   "duration": "4:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 707759,
+     "join": "",
+     "name": "Herman Johnson",
+     "resource_url": "https://api.discogs.com/artists/707759",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 55080,
+     "join": "",
+     "name": "Ry Cooder",
+     "resource_url": "https://api.discogs.com/artists/55080",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 362725,
+     "join": "",
+     "name": "Bobby King",
+     "resource_url": "https://api.discogs.com/artists/362725",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "C. Knight",
+     "id": 1208634,
+     "join": "",
+     "name": "Clifton Knight",
+     "resource_url": "https://api.discogs.com/artists/1208634",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Richardson",
+     "id": 1486472,
+     "join": "",
+     "name": "Dave Richardson (3)",
+     "resource_url": "https://api.discogs.com/artists/1486472",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Johnson",
+     "id": 396027,
+     "join": "",
+     "name": "Lester Johnson",
+     "resource_url": "https://api.discogs.com/artists/396027",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "I Can't Win",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1436845-Ry-Cooder-Bop-Till-You-Drop",
+ "videos": [
+  {
+   "duration": 233,
+   "title": "Little Sister",
+   "uri": "https://www.youtube.com/watch?v=zeUUye3TMhI"
+  },
+  {
+   "duration": 285,
+   "title": "I Think Its Going to Work out Fine",
+   "uri": "https://www.youtube.com/watch?v=MVEMQ_SCc6w"
+  },
+  {
+   "duration": 285,
+   "title": "Ry Cooder - I Think It's Going To Work Out Fine",
+   "uri": "https://www.youtube.com/watch?v=_oYzxkfzJZ0"
+  },
+  {
+   "duration": 260,
+   "title": "Ry Cooder - I can't win (From the Album: \"Bop 'til you drop\")",
+   "uri": "https://www.youtube.com/watch?v=EAe_3_GO9t0"
+  },
+  {
+   "duration": 197,
+   "title": "Look at Granny Run Run - Ry Cooder",
+   "uri": "https://www.youtube.com/watch?v=4uMNwfNoViE"
+  },
+  {
+   "duration": 247,
+   "title": "Ry Cooder - Dont Mess Up A Good Thing",
+   "uri": "https://www.youtube.com/watch?v=ExuqsRMMoy4"
+  },
+  {
+   "duration": 333,
+   "title": "The Very Thing That Makes You Rich (Makes Me Poor)",
+   "uri": "https://www.youtube.com/watch?v=OTJ3RQSa1PU"
+  },
+  {
+   "duration": 193,
+   "title": "Look at Granny Run Run",
+   "uri": "https://www.youtube.com/watch?v=2Mze2hcfGLI"
+  },
+  {
+   "duration": 314,
+   "title": "Go Home, Girl",
+   "uri": "https://www.youtube.com/watch?v=k63zFZn2JRE"
+  },
+  {
+   "duration": 255,
+   "title": "I Can't Win",
+   "uri": "https://www.youtube.com/watch?v=ATk47PJUbMQ"
+  },
+  {
+   "duration": 298,
+   "title": "Trouble, You Can't Fool Me",
+   "uri": "https://www.youtube.com/watch?v=QilXueoAcck"
+  },
+  {
+   "duration": 247,
+   "title": "Don't Mess up a Good Thing",
+   "uri": "https://www.youtube.com/watch?v=zVss8tMwcpg"
+  }
+ ],
+ "year": 1979
+}

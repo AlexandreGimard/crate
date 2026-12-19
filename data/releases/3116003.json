@@ -1,0 +1,152 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 13111,
+   "join": "",
+   "name": "Roman Flügel",
+   "resource_url": "https://api.discogs.com/artists/13111",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/N6glG0_pIVhfXGohXAe1pFJC4MIh9LyVfnc7yU0tSXs/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzMTEx/LTE2MTY3NzY3NTAt/ODg0Mi5wbmc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 3116003,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/is-sOVQXmXS5c7ldyn8knV6DXb4j1A2XUNOcnohHrTw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTYw/MDMtMTMxNjc4NTM2/MC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/is-sOVQXmXS5c7ldyn8knV6DXb4j1A2XUNOcnohHrTw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTYw/MDMtMTMxNjc4NTM2/MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/wn8iqm1gn7VS-63E2uHy-DT5y0zMCNJBdDXWtsNA5Is/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTYw/MDMtMTMxNjc4NTM2/MC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "Dial LP 23",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 392,
+   "name": "Dial",
+   "resource_url": "https://api.discogs.com/labels/392",
+   "thumbnail_url": "https://i.discogs.com/nKEvUTrdGH7gzjmHs3gwCFSA9YH-eEXTXBQ98G9nJ9k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5Mi0x/NDUzNTcxMjgzLTUx/NTEuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2011-09-00",
+ "styles": [
+  "House",
+  "Techno",
+  "Deep House"
+ ],
+ "title": "Fatty Folders",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Lush Life Libido",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Deo",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "The Improviser",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Krautus",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C1",
+   "title": "Rude Awakening",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C2",
+   "title": "Song With Blue",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D1",
+   "title": "Softice",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D2",
+   "title": "Don't Break My Heart",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3116003-Roman-Flügel-Fatty-Folders",
+ "videos": [
+  {
+   "duration": 323,
+   "title": "Lush Life Libido (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=xeTj6NJbMH4"
+  },
+  {
+   "duration": 402,
+   "title": "Deo (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=k5c779IvuGI"
+  },
+  {
+   "duration": 461,
+   "title": "The Improviser (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=q1ljI_jy0AY"
+  },
+  {
+   "duration": 142,
+   "title": "Krautus (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=86M1l66IBhs"
+  },
+  {
+   "duration": 438,
+   "title": "Rude Awakening (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=I3fLaF6Q66I"
+  },
+  {
+   "duration": 385,
+   "title": "Song With Blue (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=NIT0rMQXfok"
+  },
+  {
+   "duration": 389,
+   "title": "Softice (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=khQJmJyD9Mg"
+  },
+  {
+   "duration": 222,
+   "title": "Don't Break My Heart (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=BUrdDgJ1-kY"
+  }
+ ],
+ "year": 2011
+}

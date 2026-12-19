@@ -1,0 +1,144 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10263,
+   "join": "/",
+   "name": "David Bowie",
+   "resource_url": "https://api.discogs.com/artists/10263",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Nc1FSm4J27mP2ZdvaR9uluSd7T8Vhn6uf5jw2SHdI3I/rs:fit/g:sm/q:90/h:591/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMjYz/LTEzNDA4NzIyMTMt/OTc4MC5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 38210,
+   "join": "",
+   "name": "Pat Metheny Group",
+   "resource_url": "https://api.discogs.com/artists/38210",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Tps5rl-vjS7RK5XMzS5cJQK1KLeke2RGlaS-8JZQIBs/rs:fit/g:sm/q:90/h:357/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM4MjEw/LTE3MTc1MDkwODUt/ODcxNi5wbmc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Stage & Screen"
+ ],
+ "id": 347541,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/csJgLS5yXtGVKB5Y9GtqV7pe0lE5x4Y05edsh_k4eek/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzU0/MS0xNTgxMTU0MTI4/LTkyMjMuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/csJgLS5yXtGVKB5Y9GtqV7pe0lE5x4Y05edsh_k4eek/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzU0/MS0xNTgxMTU0MTI4/LTkyMjMuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/c1RzRjpARrNvrUWMi2W4EafBhv-eGWDLLOYE-5MQI4M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzU0/MS0xNTgxMTU0MTI4/LTkyMjMuanBlZw.jpeg",
+   "width": 593
+  }
+ ],
+ "labels": [
+  {
+   "catno": "1A 006-20 0482 7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5761,
+   "name": "EMI America",
+   "resource_url": "https://api.discogs.com/labels/5761",
+   "thumbnail_url": "https://i.discogs.com/iPd-1QL_dIxNAjXaGcmYtXZFCtgKHJ6CilDAIfz5hEg/rs:fit/g:sm/q:90/h:194/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3NjEt/MTA3NzU4NTU1Ni5n/aWY.jpeg"
+  },
+  {
+   "catno": "1A 006 20 0482 7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5761,
+   "name": "EMI America",
+   "resource_url": "https://api.discogs.com/labels/5761",
+   "thumbnail_url": "https://i.discogs.com/iPd-1QL_dIxNAjXaGcmYtXZFCtgKHJ6CilDAIfz5hEg/rs:fit/g:sm/q:90/h:194/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3NjEt/MTA3NzU4NTU1Ni5n/aWY.jpeg"
+  }
+ ],
+ "notes": "The theme from the motion picture \"The Falcon and the Snowman\".\n\n℗ 1985 David Bowie under license to EMI America Records, a divsion of Capitol Records, Inc. ©  1985 EMI America Records, a division of Capitol Records, Inc.\n\nPrinted in Holland by EMI Services Benelux B.V., Uden",
+ "released": "1985",
+ "styles": [
+  "Soundtrack",
+  "Downtempo",
+  "Synth-pop"
+ ],
+ "title": "This Is Not America",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 10263,
+     "join": "/",
+     "name": "David Bowie",
+     "resource_url": "https://api.discogs.com/artists/10263",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 38210,
+     "join": "",
+     "name": "Pat Metheny Group",
+     "resource_url": "https://api.discogs.com/artists/38210",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:51",
+   "position": "A",
+   "title": "This Is Not America",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 38210,
+     "join": "",
+     "name": "Pat Metheny Group",
+     "resource_url": "https://api.discogs.com/artists/38210",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:51",
+   "position": "B",
+   "title": "This Is Not America (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/347541-David-Bowie-Pat-Metheny-Group-This-Is-Not-America",
+ "videos": [
+  {
+   "duration": 228,
+   "title": "David Bowie & Pat Metheny Group - This is Not America, 1985 (HQ Instrumental) + Lyrics",
+   "uri": "https://www.youtube.com/watch?v=c9N4ckyWL0o"
+  },
+  {
+   "duration": 233,
+   "title": "David Bowie & Pat Metheny Group - This Is Not America (Theme From The Falcon And The Snowman)",
+   "uri": "https://www.youtube.com/watch?v=KJTxZHXSoLU"
+  },
+  {
+   "duration": 235,
+   "title": "David Bowie & Pat Metheny Group - This Is Not America (Motion Picture 'The Falcon And The Snowman')",
+   "uri": "https://www.youtube.com/watch?v=WmmlHNYusmk"
+  }
+ ],
+ "year": 1985
+}

@@ -1,0 +1,107 @@
+{
+ "artists": [
+  {
+   "anv": "Bohannon",
+   "id": 154434,
+   "join": "",
+   "name": "Hamilton Bohannon",
+   "resource_url": "https://api.discogs.com/artists/154434",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/1Xo9xRevnPx48PwOWdpxW5iqVc0HklW3_ZLqFI3Ktpk/rs:fit/g:sm/q:90/h:600/w:479/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1NDQz/NC0xMzYyNjAwNjA0/LTU2ODIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 500658,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/oihuW61Cxb_f1b3Llid68J7vFXsqrcSjnCVSBFmUzwE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMDY1/OC0xNzA4MjEzMDcw/LTY1MDMuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/oihuW61Cxb_f1b3Llid68J7vFXsqrcSjnCVSBFmUzwE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMDY1/OC0xNzA4MjEzMDcw/LTY1MDMuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/z9Kqc8ZfUzoMmn4BFyZ0lPvHF-WPguC8zuKtytVd8Zo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMDY1/OC0xNzA4MjEzMDcw/LTY1MDMuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "640 063",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 14624,
+   "name": "Brunswick",
+   "resource_url": "https://api.discogs.com/labels/14624",
+   "thumbnail_url": "https://i.discogs.com/7SuGVbDxuFD3DgsNSp0D4c56AT6D9jS0Ss2LeMrCS54/rs:fit/g:sm/q:90/h:191/w:524/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0NjI0/LTEyNTQ1NjIxMTYu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Made in France.\nArtist name Hamilton Bohannon on the labels.",
+ "released": "1975",
+ "styles": [
+  "Disco",
+  "Funk"
+ ],
+ "title": "Foot Stompin Music / Dance With Your Parno",
+ "tracklist": [
+  {
+   "duration": "4:30",
+   "position": "A",
+   "title": "Foot Stompin Music",
+   "type_": "track"
+  },
+  {
+   "duration": "3:57",
+   "position": "B",
+   "title": "Dance With Your Parno",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/500658-Bohannon-Foot-Stompin-Music-Dance-With-Your-Parno",
+ "videos": [
+  {
+   "duration": 436,
+   "title": "Bohannon - Foot Stompin Music",
+   "uri": "https://www.youtube.com/watch?v=FLCHN7gIT8Q"
+  },
+  {
+   "duration": 312,
+   "title": "Hamilton Bohannon  -  Disco Stomp",
+   "uri": "https://www.youtube.com/watch?v=ziwmFTixmBI"
+  },
+  {
+   "duration": 239,
+   "title": "Hamilton Bohannon - Dance With Your Parno",
+   "uri": "https://www.youtube.com/watch?v=zof_WbtBQN4"
+  },
+  {
+   "duration": 433,
+   "title": "Hamilton Bohannon   Foot Stompin Music    1975 360p",
+   "uri": "https://www.youtube.com/watch?v=R_qtzlneaBA"
+  },
+  {
+   "duration": 267,
+   "title": "HAMILTON BOHANNON \"Foot Stompin Music\"",
+   "uri": "https://www.youtube.com/watch?v=UCbGHhLbzv0"
+  },
+  {
+   "duration": 183,
+   "title": "Hamilton Bohannon - Foot Stompin Music",
+   "uri": "https://www.youtube.com/watch?v=11qAKCECZwo"
+  }
+ ],
+ "year": 1975
+}

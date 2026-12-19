@@ -1,0 +1,1243 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 83769,
+   "join": "",
+   "name": "Ney Matogrosso",
+   "resource_url": "https://api.discogs.com/artists/83769",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3D6KhBJjva26eCuzSdEWzUJg8wMeEANCssj9qBENkak/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgzNzY5/LTE1MTk2OTg5NDYt/MzkxNy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Brazil",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Latin"
+ ],
+ "id": 13940863,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/HjRDwkLsrQCPDgl69oSypcFLobsO38dgqmZHjnLFQpI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTQw/ODYzLTE1NjQ4NDIz/MzItMjgwOS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/HjRDwkLsrQCPDgl69oSypcFLobsO38dgqmZHjnLFQpI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTQw/ODYzLTE1NjQ4NDIz/MzItMjgwOS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/jINwjasHMHnaxq1iqeEphquR7s2qYD_3PQaLHKNekaI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTQw/ODYzLTE1NjQ4NDIz/MzItMjgwOS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "201.620",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5410,
+   "name": "Ariola",
+   "resource_url": "https://api.discogs.com/labels/5410",
+   "thumbnail_url": "https://i.discogs.com/-1ZfKzcCj3AOCmF3ri1qWVR90cRHzolJ-_mEHQLV6PQ/rs:fit/g:sm/q:90/h:270/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0MTAt/MTU4OTgyODU4Mi04/MDU0LnBuZw.jpeg"
+  },
+  {
+   "catno": "201 620",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5410,
+   "name": "Ariola",
+   "resource_url": "https://api.discogs.com/labels/5410",
+   "thumbnail_url": "https://i.discogs.com/-1ZfKzcCj3AOCmF3ri1qWVR90cRHzolJ-_mEHQLV6PQ/rs:fit/g:sm/q:90/h:270/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0MTAt/MTU4OTgyODU4Mi04/MDU0LnBuZw.jpeg"
+  }
+ ],
+ "notes": "Released in a single cardboard sleeve, including inner sleeve with lyrics and credits.\nCat# on cover & spine: 201.620\nCat# on labels: 201 620\n",
+ "released": "1981",
+ "styles": [
+  "MPB"
+ ],
+ "title": "Ney Matogrosso",
+ "tracklist": [
+  {
+   "duration": "3:23",
+   "extraartists": [
+    {
+     "anv": "Pedrão",
+     "id": 3204989,
+     "join": "",
+     "name": "Pedrão Baldanza",
+     "resource_url": "https://api.discogs.com/artists/3204989",
+     "role": "7-string Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Zé Carlos",
+     "id": 1373850,
+     "join": "",
+     "name": "Jose Carlos Bigorna",
+     "resource_url": "https://api.discogs.com/artists/1373850",
+     "role": "Baritone Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "Pedro Baldanza (Pedrão)",
+     "id": 3204989,
+     "join": "",
+     "name": "Pedrão Baldanza",
+     "resource_url": "https://api.discogs.com/artists/3204989",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 318928,
+     "join": "",
+     "name": "Alexandre Agra",
+     "resource_url": "https://api.discogs.com/artists/318928",
+     "role": "Body Percussion [Palmas]",
+     "tracks": ""
+    },
+    {
+     "anv": "Mazola",
+     "id": 333235,
+     "join": "",
+     "name": "Mazzola",
+     "resource_url": "https://api.discogs.com/artists/333235",
+     "role": "Body Percussion [Palmas]",
+     "tracks": ""
+    },
+    {
+     "anv": "Ney",
+     "id": 83769,
+     "join": "",
+     "name": "Ney Matogrosso",
+     "resource_url": "https://api.discogs.com/artists/83769",
+     "role": "Body Percussion [Palmas]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 6217439,
+     "join": "",
+     "name": "Sérgio Della Monica",
+     "resource_url": "https://api.discogs.com/artists/6217439",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Natan",
+     "id": 1009155,
+     "join": "",
+     "name": "Natan Marques",
+     "resource_url": "https://api.discogs.com/artists/1009155",
+     "role": "Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Pisca",
+     "id": 1535747,
+     "join": "",
+     "name": "Piska",
+     "resource_url": "https://api.discogs.com/artists/1535747",
+     "role": "Electric Guitar, Acoustic Guitar, Cavaquinho",
+     "tracks": ""
+    },
+    {
+     "anv": "César C. Mariano",
+     "id": 216815,
+     "join": "",
+     "name": "César Camargo Mariano",
+     "resource_url": "https://api.discogs.com/artists/216815",
+     "role": "Keyboards, Arranged By [Arranjo de Base], Conductor [Regência]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 629858,
+     "join": "",
+     "name": "Chacal",
+     "resource_url": "https://api.discogs.com/artists/629858",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 333237,
+     "join": "",
+     "name": "Jorginho",
+     "resource_url": "https://api.discogs.com/artists/333237",
+     "role": "Rhythm Section [Ritmos]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1294313,
+     "join": "",
+     "name": "Nô",
+     "resource_url": "https://api.discogs.com/artists/1294313",
+     "role": "Rhythm Section [Ritmos]",
+     "tracks": ""
+    },
+    {
+     "anv": "Oberdan",
+     "id": 1888001,
+     "join": "",
+     "name": "Oberdan Magalhães",
+     "resource_url": "https://api.discogs.com/artists/1888001",
+     "role": "Tenor Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "Serginho",
+     "id": 822249,
+     "join": "",
+     "name": "Serginho Do Trombone",
+     "resource_url": "https://api.discogs.com/artists/822249",
+     "role": "Trombone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 553678,
+     "join": "",
+     "name": "Bidinho",
+     "resource_url": "https://api.discogs.com/artists/553678",
+     "role": "Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 297259,
+     "join": "",
+     "name": "Marcio Montarroyos",
+     "resource_url": "https://api.discogs.com/artists/297259",
+     "role": "Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 312060,
+     "join": "",
+     "name": "Chico Buarque",
+     "resource_url": "https://api.discogs.com/artists/312060",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Deixa A Menina",
+   "type_": "track"
+  },
+  {
+   "duration": "2:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3040331,
+     "join": "",
+     "name": "Severino Araújo",
+     "resource_url": "https://api.discogs.com/artists/3040331",
+     "role": "Arranged By, Conductor [Regência]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 3040322,
+     "join": "",
+     "name": "Orquestra Tabajara",
+     "resource_url": "https://api.discogs.com/artists/3040322",
+     "role": "Guest",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 83770,
+     "join": "",
+     "name": "Gal Costa",
+     "resource_url": "https://api.discogs.com/artists/83770",
+     "role": "Guest, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 318933,
+     "join": "",
+     "name": "Fausto Nilo",
+     "resource_url": "https://api.discogs.com/artists/318933",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 3040331,
+     "join": "",
+     "name": "Severino Araújo",
+     "resource_url": "https://api.discogs.com/artists/3040331",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Espinha De Bacalhau",
+   "type_": "track"
+  },
+  {
+   "duration": "3:51",
+   "extraartists": [
+    {
+     "anv": "Mazola",
+     "id": 333235,
+     "join": "",
+     "name": "Mazzola",
+     "resource_url": "https://api.discogs.com/artists/333235",
+     "role": "Effects",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 629858,
+     "join": "",
+     "name": "Chacal",
+     "resource_url": "https://api.discogs.com/artists/629858",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "César C. Mariano",
+     "id": 216815,
+     "join": "",
+     "name": "César Camargo Mariano",
+     "resource_url": "https://api.discogs.com/artists/216815",
+     "role": "Piano, Keyboards, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "Teresa Tinoco",
+     "id": 3889895,
+     "join": "",
+     "name": "Thereza Tinoco",
+     "resource_url": "https://api.discogs.com/artists/3889895",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Viajante",
+   "type_": "track"
+  },
+  {
+   "duration": "4:29",
+   "extraartists": [
+    {
+     "anv": "Pisca",
+     "id": 1535747,
+     "join": "",
+     "name": "Piska",
+     "resource_url": "https://api.discogs.com/artists/1535747",
+     "role": "12-String Acoustic Guitar, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Natan",
+     "id": 1009155,
+     "join": "",
+     "name": "Natan Marques",
+     "resource_url": "https://api.discogs.com/artists/1009155",
+     "role": "Acoustic Guitar, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Pedrão",
+     "id": 3204989,
+     "join": "",
+     "name": "Pedrão Baldanza",
+     "resource_url": "https://api.discogs.com/artists/3204989",
+     "role": "Bass, Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "César C. Mariano",
+     "id": 216815,
+     "join": "",
+     "name": "César Camargo Mariano",
+     "resource_url": "https://api.discogs.com/artists/216815",
+     "role": "Keyboards, Arranged By, Conductor [Regência]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 629858,
+     "join": "",
+     "name": "Chacal",
+     "resource_url": "https://api.discogs.com/artists/629858",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "Jorjão",
+     "id": 1536061,
+     "join": "",
+     "name": "Jorjão Barreto",
+     "resource_url": "https://api.discogs.com/artists/1536061",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Pisca",
+     "id": 1535747,
+     "join": "",
+     "name": "Piska",
+     "resource_url": "https://api.discogs.com/artists/1535747",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 400768,
+     "join": "",
+     "name": "Raul Seixas",
+     "resource_url": "https://api.discogs.com/artists/400768",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2093828,
+     "join": "",
+     "name": "Tania Menna Barreto",
+     "resource_url": "https://api.discogs.com/artists/2093828",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Mata Virgem",
+   "type_": "track"
+  },
+  {
+   "duration": "2:57",
+   "extraartists": [
+    {
+     "anv": "Oswaldinho",
+     "id": 2100007,
+     "join": "",
+     "name": "Oswaldinho Do Acordeon",
+     "resource_url": "https://api.discogs.com/artists/2100007",
+     "role": "Accordion, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 392426,
+     "join": "",
+     "name": "Bezerra Da Silva",
+     "resource_url": "https://api.discogs.com/artists/392426",
+     "role": "Agogô",
+     "tracks": ""
+    },
+    {
+     "anv": "Pedrão",
+     "id": 3204989,
+     "join": "",
+     "name": "Pedrão Baldanza",
+     "resource_url": "https://api.discogs.com/artists/3204989",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "Gérson",
+     "id": 46719,
+     "join": "",
+     "name": "Gerson King Combo",
+     "resource_url": "https://api.discogs.com/artists/46719",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "Jorjão",
+     "id": 1536061,
+     "join": "",
+     "name": "Jorjão Barreto",
+     "resource_url": "https://api.discogs.com/artists/1536061",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "Ney",
+     "id": 83769,
+     "join": "",
+     "name": "Ney Matogrosso",
+     "resource_url": "https://api.discogs.com/artists/83769",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "Pedrão",
+     "id": 3204989,
+     "join": "",
+     "name": "Pedrão Baldanza",
+     "resource_url": "https://api.discogs.com/artists/3204989",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "Pisca",
+     "id": 1535747,
+     "join": "",
+     "name": "Piska",
+     "resource_url": "https://api.discogs.com/artists/1535747",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "Serginho Della Monica",
+     "id": 6217439,
+     "join": "",
+     "name": "Sérgio Della Monica",
+     "resource_url": "https://api.discogs.com/artists/6217439",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Pisca",
+     "id": 1535747,
+     "join": "",
+     "name": "Piska",
+     "resource_url": "https://api.discogs.com/artists/1535747",
+     "role": "Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 7545941,
+     "join": "",
+     "name": "Jorginho (11)",
+     "resource_url": "https://api.discogs.com/artists/7545941",
+     "role": "Triangle",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1677094,
+     "join": "",
+     "name": "Antonio Barros",
+     "resource_url": "https://api.discogs.com/artists/1677094",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1197894,
+     "join": "",
+     "name": "Firmino",
+     "resource_url": "https://api.discogs.com/artists/1197894",
+     "role": "Zabumba",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Homem Com H",
+   "type_": "track"
+  },
+  {
+   "duration": "4:11",
+   "extraartists": [
+    {
+     "anv": "Oberdan",
+     "id": 1888001,
+     "join": "",
+     "name": "Oberdan Magalhães",
+     "resource_url": "https://api.discogs.com/artists/1888001",
+     "role": "Alto Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 297258,
+     "join": "",
+     "name": "Lincoln Olivetti",
+     "resource_url": "https://api.discogs.com/artists/297258",
+     "role": "Arranged By, Conductor [Regência], Piano [Piano Yamaha], Synthesizer [Oberheim]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 297257,
+     "join": "",
+     "name": "Leo Gandelman",
+     "resource_url": "https://api.discogs.com/artists/297257",
+     "role": "Baritone Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "Pedrão",
+     "id": 3204989,
+     "join": "",
+     "name": "Pedrão Baldanza",
+     "resource_url": "https://api.discogs.com/artists/3204989",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "Gastão",
+     "id": 1788073,
+     "join": "",
+     "name": "Gastão Lamounier",
+     "resource_url": "https://api.discogs.com/artists/1788073",
+     "role": "Body Percussion [Palmas]",
+     "tracks": ""
+    },
+    {
+     "anv": "Gérson",
+     "id": 46719,
+     "join": "",
+     "name": "Gerson King Combo",
+     "resource_url": "https://api.discogs.com/artists/46719",
+     "role": "Body Percussion [Palmas]",
+     "tracks": ""
+    },
+    {
+     "anv": "Jorjão",
+     "id": 1536061,
+     "join": "",
+     "name": "Jorjão Barreto",
+     "resource_url": "https://api.discogs.com/artists/1536061",
+     "role": "Body Percussion [Palmas]",
+     "tracks": ""
+    },
+    {
+     "anv": "Pedrão",
+     "id": 3204989,
+     "join": "",
+     "name": "Pedrão Baldanza",
+     "resource_url": "https://api.discogs.com/artists/3204989",
+     "role": "Body Percussion [Palmas]",
+     "tracks": ""
+    },
+    {
+     "anv": "Pisca",
+     "id": 1535747,
+     "join": "",
+     "name": "Piska",
+     "resource_url": "https://api.discogs.com/artists/1535747",
+     "role": "Body Percussion [Palmas]",
+     "tracks": ""
+    },
+    {
+     "anv": "Serginho Della Monica",
+     "id": 6217439,
+     "join": "",
+     "name": "Sérgio Della Monica",
+     "resource_url": "https://api.discogs.com/artists/6217439",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 297262,
+     "join": "",
+     "name": "Robson Jorge",
+     "resource_url": "https://api.discogs.com/artists/297262",
+     "role": "Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 629858,
+     "join": "",
+     "name": "Chacal",
+     "resource_url": "https://api.discogs.com/artists/629858",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 822249,
+     "join": "",
+     "name": "Serginho Do Trombone",
+     "resource_url": "https://api.discogs.com/artists/822249",
+     "role": "Piano [Fender Piano]",
+     "tracks": ""
+    },
+    {
+     "anv": "Jorjão",
+     "id": 1536061,
+     "join": "",
+     "name": "Jorjão Barreto",
+     "resource_url": "https://api.discogs.com/artists/1536061",
+     "role": "Synthesizer [Oberheim]",
+     "tracks": ""
+    },
+    {
+     "anv": "Zé Carlos",
+     "id": 1373850,
+     "join": "",
+     "name": "Jose Carlos Bigorna",
+     "resource_url": "https://api.discogs.com/artists/1373850",
+     "role": "Tenor Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 822249,
+     "join": "",
+     "name": "Serginho Do Trombone",
+     "resource_url": "https://api.discogs.com/artists/822249",
+     "role": "Trombone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 553678,
+     "join": "",
+     "name": "Bidinho",
+     "resource_url": "https://api.discogs.com/artists/553678",
+     "role": "Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 297259,
+     "join": "",
+     "name": "Marcio Montarroyos",
+     "resource_url": "https://api.discogs.com/artists/297259",
+     "role": "Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 274890,
+     "join": "",
+     "name": "Rita Lee",
+     "resource_url": "https://api.discogs.com/artists/274890",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 318936,
+     "join": "",
+     "name": "Roberto De Carvalho",
+     "resource_url": "https://api.discogs.com/artists/318936",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Amor Objeto",
+   "type_": "track"
+  },
+  {
+   "duration": "4:22",
+   "extraartists": [
+    {
+     "anv": "Pedrão",
+     "id": 3204989,
+     "join": "",
+     "name": "Pedrão Baldanza",
+     "resource_url": "https://api.discogs.com/artists/3204989",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "Serginho Della Monica",
+     "id": 6217439,
+     "join": "",
+     "name": "Sérgio Della Monica",
+     "resource_url": "https://api.discogs.com/artists/6217439",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Natan",
+     "id": 1009155,
+     "join": "",
+     "name": "Natan Marques",
+     "resource_url": "https://api.discogs.com/artists/1009155",
+     "role": "Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Pisca",
+     "id": 1535747,
+     "join": "",
+     "name": "Piska",
+     "resource_url": "https://api.discogs.com/artists/1535747",
+     "role": "Electric Guitar, Arranged By [Arranjo Vocal], Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Cesar C. Mariano",
+     "id": 216815,
+     "join": "",
+     "name": "César Camargo Mariano",
+     "resource_url": "https://api.discogs.com/artists/216815",
+     "role": "Keyboards, Arranged By, Conductor [Regência], Arranged By [Arranjo Sopros]",
+     "tracks": ""
+    },
+    {
+     "anv": "Mazola",
+     "id": 333235,
+     "join": "",
+     "name": "Mazzola",
+     "resource_url": "https://api.discogs.com/artists/333235",
+     "role": "Pandeiro",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 629858,
+     "join": "",
+     "name": "Chacal",
+     "resource_url": "https://api.discogs.com/artists/629858",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "Zé Carlos",
+     "id": 1373850,
+     "join": "",
+     "name": "Jose Carlos Bigorna",
+     "resource_url": "https://api.discogs.com/artists/1373850",
+     "role": "Tenor Saxophone, Arranged By [Arranjo Sopros]",
+     "tracks": ""
+    },
+    {
+     "anv": "Serginho",
+     "id": 822249,
+     "join": "",
+     "name": "Serginho Do Trombone",
+     "resource_url": "https://api.discogs.com/artists/822249",
+     "role": "Trombone, Arranged By [Arranjo Sopros]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 553678,
+     "join": "",
+     "name": "Bidinho",
+     "resource_url": "https://api.discogs.com/artists/553678",
+     "role": "Trumpet, Arranged By [Arranjo Sopros]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 297259,
+     "join": "",
+     "name": "Marcio Montarroyos",
+     "resource_url": "https://api.discogs.com/artists/297259",
+     "role": "Trumpet, Arranged By [Arranjo Sopros]",
+     "tracks": ""
+    },
+    {
+     "anv": "Gérson",
+     "id": 46719,
+     "join": "",
+     "name": "Gerson King Combo",
+     "resource_url": "https://api.discogs.com/artists/46719",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Jorjão",
+     "id": 1536061,
+     "join": "",
+     "name": "Jorjão Barreto",
+     "resource_url": "https://api.discogs.com/artists/1536061",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Pedrão",
+     "id": 3204989,
+     "join": "",
+     "name": "Pedrão Baldanza",
+     "resource_url": "https://api.discogs.com/artists/3204989",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1393164,
+     "join": "",
+     "name": "Guilherme Maia",
+     "resource_url": "https://api.discogs.com/artists/1393164",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 318943,
+     "join": "",
+     "name": "Moraes Moreira",
+     "resource_url": "https://api.discogs.com/artists/318943",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 788500,
+     "join": "",
+     "name": "Zeca Barreto",
+     "resource_url": "https://api.discogs.com/artists/788500",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Vida, Vida",
+   "type_": "track"
+  },
+  {
+   "duration": "4:36",
+   "extraartists": [
+    {
+     "anv": "Natan",
+     "id": 1009155,
+     "join": "",
+     "name": "Natan Marques",
+     "resource_url": "https://api.discogs.com/artists/1009155",
+     "role": "Acoustic Guitar, 12-String Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "César C. Mariano",
+     "id": 216815,
+     "join": "",
+     "name": "César Camargo Mariano",
+     "resource_url": "https://api.discogs.com/artists/216815",
+     "role": "Arranged By, Conductor [Regência]",
+     "tracks": ""
+    },
+    {
+     "anv": "Pedrão",
+     "id": 3204989,
+     "join": "",
+     "name": "Pedrão Baldanza",
+     "resource_url": "https://api.discogs.com/artists/3204989",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "Mazola",
+     "id": 333235,
+     "join": "",
+     "name": "Mazzola",
+     "resource_url": "https://api.discogs.com/artists/333235",
+     "role": "Effects",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 297267,
+     "join": "",
+     "name": "Sergio Dias",
+     "resource_url": "https://api.discogs.com/artists/297267",
+     "role": "Electric Sitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 297258,
+     "join": "",
+     "name": "Lincoln Olivetti",
+     "resource_url": "https://api.discogs.com/artists/297258",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 629858,
+     "join": "",
+     "name": "Chacal",
+     "resource_url": "https://api.discogs.com/artists/629858",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "Lucinha",
+     "id": 2113708,
+     "join": "",
+     "name": "Lucina (2)",
+     "resource_url": "https://api.discogs.com/artists/2113708",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 530210,
+     "join": "",
+     "name": "Luli",
+     "resource_url": "https://api.discogs.com/artists/530210",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "De Marte",
+   "type_": "track"
+  },
+  {
+   "duration": "3:02",
+   "extraartists": [
+    {
+     "anv": "Néco",
+     "id": 257964,
+     "join": "",
+     "name": "Neco",
+     "resource_url": "https://api.discogs.com/artists/257964",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 695801,
+     "join": "",
+     "name": "Ivan Paulo",
+     "resource_url": "https://api.discogs.com/artists/695801",
+     "role": "Arranged By, Conductor [Regência]",
+     "tracks": ""
+    },
+    {
+     "anv": "Jorjão",
+     "id": 1536061,
+     "join": "",
+     "name": "Jorjão Barreto",
+     "resource_url": "https://api.discogs.com/artists/1536061",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2032282,
+     "join": "",
+     "name": "Biju",
+     "resource_url": "https://api.discogs.com/artists/2032282",
+     "role": "Bass Clarinet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 245816,
+     "join": "",
+     "name": "Fabiola",
+     "resource_url": "https://api.discogs.com/artists/245816",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "Esmail",
+     "id": 2547698,
+     "join": "",
+     "name": "Luiz Carlos Ismail",
+     "resource_url": "https://api.discogs.com/artists/2547698",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "Luna",
+     "id": 3299384,
+     "join": "",
+     "name": "Luna Messina",
+     "resource_url": "https://api.discogs.com/artists/3299384",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "Marcio",
+     "id": 245813,
+     "join": "",
+     "name": "Marcio Lott",
+     "resource_url": "https://api.discogs.com/artists/245813",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "Pedro Lopes",
+     "id": 4717449,
+     "join": "",
+     "name": "Pedro Lopes Filho",
+     "resource_url": "https://api.discogs.com/artists/4717449",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "Pedro Paulo",
+     "id": 1543350,
+     "join": "",
+     "name": "Pedro Paulo Castro-Neves",
+     "resource_url": "https://api.discogs.com/artists/1543350",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1077311,
+     "join": "",
+     "name": "Regininha",
+     "resource_url": "https://api.discogs.com/artists/1077311",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "Sonia Maria",
+     "id": 896179,
+     "join": "",
+     "name": "Sonia Burnier",
+     "resource_url": "https://api.discogs.com/artists/896179",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1624318,
+     "join": "",
+     "name": "Netinho (2)",
+     "resource_url": "https://api.discogs.com/artists/1624318",
+     "role": "Clarinet",
+     "tracks": ""
+    },
+    {
+     "anv": "Jurin",
+     "id": 1563772,
+     "join": "",
+     "name": "Jurim Moreira",
+     "resource_url": "https://api.discogs.com/artists/1563772",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Zé Carlos",
+     "id": 1373850,
+     "join": "",
+     "name": "Jose Carlos Bigorna",
+     "resource_url": "https://api.discogs.com/artists/1373850",
+     "role": "Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Ronald",
+     "id": 2194707,
+     "join": "",
+     "name": "Ronald Pinheiro",
+     "resource_url": "https://api.discogs.com/artists/2194707",
+     "role": "Electric Guitar [Guitarra Baiana]",
+     "tracks": ""
+    },
+    {
+     "anv": "Jorginho",
+     "id": 7036323,
+     "join": "",
+     "name": "Jorginho da Flauta",
+     "resource_url": "https://api.discogs.com/artists/7036323",
+     "role": "Flute, Piccolo Flute",
+     "tracks": ""
+    },
+    {
+     "anv": "Marçal",
+     "id": 326464,
+     "join": "",
+     "name": "Armando Marçal",
+     "resource_url": "https://api.discogs.com/artists/326464",
+     "role": "Percussion [Ritmos]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 732867,
+     "join": "",
+     "name": "Elizeu",
+     "resource_url": "https://api.discogs.com/artists/732867",
+     "role": "Percussion [Ritmos]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 333213,
+     "join": "",
+     "name": "Luna (11)",
+     "resource_url": "https://api.discogs.com/artists/333213",
+     "role": "Percussion [Ritmos]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 18377328,
+     "join": "",
+     "name": "João Luiz (13)",
+     "resource_url": "https://api.discogs.com/artists/18377328",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 722295,
+     "join": "",
+     "name": "Formiga",
+     "resource_url": "https://api.discogs.com/artists/722295",
+     "role": "Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 486463,
+     "join": "",
+     "name": "Eduardo Dusek",
+     "resource_url": "https://api.discogs.com/artists/486463",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1852411,
+     "join": "",
+     "name": "Luiz Carlos Góes",
+     "resource_url": "https://api.discogs.com/artists/1852411",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 3184195,
+     "join": "",
+     "name": "Pinduca (2)",
+     "resource_url": "https://api.discogs.com/artists/3184195",
+     "role": "Xylophone",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Folia No Matagal",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/13940863-Ney-Matogrosso-Ney-Matogrosso",
+ "videos": [
+  {
+   "duration": 216,
+   "title": "Ney Matogrosso - Homem Com H (Ao Vivo)",
+   "uri": "https://www.youtube.com/watch?v=Kw-6mm6Uu7c"
+  },
+  {
+   "duration": 204,
+   "title": "Ney Matogrosso - Deixa a Menina",
+   "uri": "https://www.youtube.com/watch?v=3DJpNxhVNmA"
+  },
+  {
+   "duration": 262,
+   "title": "Ney Matogrosso - Vida Vida",
+   "uri": "https://www.youtube.com/watch?v=AV2DvGfwKBk"
+  },
+  {
+   "duration": 232,
+   "title": "Ney Matogrosso - VIAJANTE - Teresa Tinoco - gravação de 1981",
+   "uri": "https://www.youtube.com/watch?v=oDeL4UMcBzU"
+  }
+ ],
+ "year": 1981
+}

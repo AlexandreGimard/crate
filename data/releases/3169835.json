@@ -1,0 +1,143 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2964462,
+   "join": ",",
+   "name": "The Soul Cop",
+   "resource_url": "https://api.discogs.com/artists/2964462",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/WeT7tkdMQN_BBZbdQ3_ISORp3hMuGv4AgFbXC6HmrA4/rs:fit/g:sm/q:90/h:600/w:535/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5NjQ0/NjItMTY2MTUxMDc0/Mi05NTEyLmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 3174806,
+   "join": "",
+   "name": "Oliver Christian",
+   "resource_url": "https://api.discogs.com/artists/3174806",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/vRn3e6Ssu-j8VshwVxeX9u_DOu2Rg6KaDjjMaXKd6t4/rs:fit/g:sm/q:90/h:600/w:535/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMxNzQ4/MDYtMTY2MTUxMDc1/OS01NDY4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 3169835,
+ "images": [
+  {
+   "height": 564,
+   "resource_url": "https://i.discogs.com/Fh2MKR08-GQeVbHPvObsPpmKm36jLyr0t21HQHFSHHI/rs:fit/g:sm/q:90/h:564/w:563/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjk4/MzUtMTM5MTI1Mjkx/My0zNTQyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Fh2MKR08-GQeVbHPvObsPpmKm36jLyr0t21HQHFSHHI/rs:fit/g:sm/q:90/h:564/w:563/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjk4/MzUtMTM5MTI1Mjkx/My0zNTQyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/xoRJJtfI-kLJ6FR0N1k-3zeLA_u0IUAyy2oh2_wKcBA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjk4/MzUtMTM5MTI1Mjkx/My0zNTQyLmpwZWc.jpeg",
+   "width": 563
+  }
+ ],
+ "labels": [
+  {
+   "catno": "10,003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 219749,
+   "name": "Norfolk International",
+   "resource_url": "https://api.discogs.com/labels/219749",
+   "thumbnail_url": "https://i.discogs.com/Gq0oIqmsHwBYVRfgL3DMAOJH5fLO77lveBez7x6vLDg/rs:fit/g:sm/q:90/h:90/w:274/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxOTc0/OS0xNDMxODU2ODI2/LTQ1OTAuanBlZw.jpeg"
+  }
+ ],
+ "notes": "From the LP 'Too Many Nites' The Soul Cop NIS-317\nSide A: Frank Guida Pub. Co. (BMI)\nSide B: Rockmasters, Inc. (BMI)\n\nThe Soul Cop (Oliver Christian) on front\n",
+ "released": "1976",
+ "styles": [
+  "Soul"
+ ],
+ "title": "Too Many Nites",
+ "tracklist": [
+  {
+   "duration": "3:18",
+   "extraartists": [
+    {
+     "anv": "Guida",
+     "id": 626883,
+     "join": "",
+     "name": "Frank Guida",
+     "resource_url": "https://api.discogs.com/artists/626883",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Guess",
+     "id": 258275,
+     "join": "",
+     "name": "Lenis Guess",
+     "resource_url": "https://api.discogs.com/artists/258275",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Too Many Nites",
+   "type_": "track"
+  },
+  {
+   "duration": "2:24",
+   "extraartists": [
+    {
+     "anv": "C.Guida",
+     "id": 867428,
+     "join": "",
+     "name": "Carmela Guida",
+     "resource_url": "https://api.discogs.com/artists/867428",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "F.Guida",
+     "id": 626883,
+     "join": "",
+     "name": "Frank Guida",
+     "resource_url": "https://api.discogs.com/artists/626883",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J.Royster",
+     "id": 686318,
+     "join": "",
+     "name": "Joseph Royster",
+     "resource_url": "https://api.discogs.com/artists/686318",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "If You Wanna Be Happy",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3169835-The-Soul-Cop-Oliver-Christian-Too-Many-Nites",
+ "videos": [
+  {
+   "duration": 198,
+   "title": "The Soul Cop - Too Many Nites",
+   "uri": "https://www.youtube.com/watch?v=3CpAvqLue_g"
+  },
+  {
+   "duration": 157,
+   "title": "Soul Cop Oliver Christian   If You Wanna Be Happy",
+   "uri": "https://www.youtube.com/watch?v=MYSqYTAsLc8"
+  }
+ ],
+ "year": 1976
+}

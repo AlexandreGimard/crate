@@ -1,0 +1,109 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 18956,
+   "join": "",
+   "name": "Stevie Wonder",
+   "resource_url": "https://api.discogs.com/artists/18956",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/GolFhRI2bK3Aku0pTso7W4RQoKEoKYBTXZfyEAoORIo/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4OTU2/LTE3NjQ5NDQ3MzEt/NDIxNy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 899528,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/2NH17NXDHRtxd__rfYOeBIZUeRYCBs-feLxjLYugi18/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5OTUy/OC0xMzMxMjMyODEx/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/2NH17NXDHRtxd__rfYOeBIZUeRYCBs-feLxjLYugi18/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5OTUy/OC0xMzMxMjMyODEx/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/hmHICyqJs3rSV-3T5EmCf7qLHGXDXAaWLSjGFSW2T-w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5OTUy/OC0xMzMxMjMyODEx/LmpwZWc.jpeg",
+   "width": 587
+  }
+ ],
+ "labels": [
+  {
+   "catno": "101658",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": "Side A Ⓟ&Ⓒ 1982 [url=https://www.discogs.com/fr/Stevie-Wonder-Stevie-Wonders-Original-Musiquarium-1/release/742066]Extrait de l'album 30cm \"Stevie Wonder's Musiquarium 1\" - 428009[/url]\nSide B Ⓟ&Ⓒ 1980 [url=https://www.discogs.com/fr/Stevie-Wonder-Hotter-Than-July/release/649341]Extrait de l'album 30cm \"Hotter than July\" - 519001[/url]\nGravé et Pressé en France\n\nRecorded in stereo but is not mentioned on sleeve or label\nPrinted duration side A (4:56) on label does not match the actual duration (5:01)\n\nRunouts are etched, except for M.P.P.V. which is stamped.",
+ "released": "1982",
+ "styles": [
+  "Rhythm & Blues",
+  "Soul",
+  "Disco"
+ ],
+ "title": "Do I Do",
+ "tracklist": [
+  {
+   "duration": "5:01",
+   "position": "A",
+   "title": "Do I Do",
+   "type_": "track"
+  },
+  {
+   "duration": "4:39",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 267899,
+     "join": "",
+     "name": "Paul Riser",
+     "resource_url": "https://api.discogs.com/artists/267899",
+     "role": "Arranged By [Strings]",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Rocket Love",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/899528-Stevie-Wonder-Do-I-Do",
+ "videos": [
+  {
+   "duration": 571,
+   "title": "Stevie Wonder - Do I Do",
+   "uri": "https://www.youtube.com/watch?v=c6f6BOKXXxg"
+  },
+  {
+   "duration": 429,
+   "title": "As",
+   "uri": "https://www.youtube.com/watch?v=VCgsmUNNOKM"
+  },
+  {
+   "duration": 344,
+   "title": "Stevie Wonder - Do I Do (Remix Version)",
+   "uri": "https://www.youtube.com/watch?v=S_pVTkB7fK4"
+  },
+  {
+   "duration": 502,
+   "title": "Another Star",
+   "uri": "https://www.youtube.com/watch?v=Up4FPkv2Ycc"
+  }
+ ],
+ "year": 1982
+}

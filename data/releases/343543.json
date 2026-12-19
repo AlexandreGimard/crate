@@ -1,0 +1,322 @@
+{
+ "artists": [
+  {
+   "anv": "Ananda Project",
+   "id": 1758,
+   "join": "",
+   "name": "The Ananda Project",
+   "resource_url": "https://api.discogs.com/artists/1758",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/cptbXZ8-6CBieMiTG37lipGrD12quf_ROouR7P3W7S0/rs:fit/g:sm/q:90/h:377/w:306/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NTgt/MTYzMzY2NDc5NS0y/NTM3LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 343543,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/4zRVZE5x4kQ-VnJbOtwS9Kpj-1BKg-9VXB3IoHaFD94/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MzU0/My0xMzAwMTU0OTMx/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/4zRVZE5x4kQ-VnJbOtwS9Kpj-1BKg-9VXB3IoHaFD94/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MzU0/My0xMzAwMTU0OTMx/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/BjXYLcdkufzC7wyuc-OhrwCMfzPJTpmUwD3vUPh24LM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MzU0/My0xMzAwMTU0OTMx/LmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "KNG 216",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 88,
+   "name": "Nite Grooves",
+   "resource_url": "https://api.discogs.com/labels/88",
+   "thumbnail_url": "https://i.discogs.com/KMBHeQ-ZB3HrgSYJCGxKXh5H4GIClg8Fdli4E5YVIrs/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg4LTE2/ODA0Nzk3NjAtNDU2/NS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Side A: ℗ & © 2004 Nite Grooves.\nSide B: ℗ & © 2000 & 2004 Nite Grooves.",
+ "released": "2004-10-00",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "Big Boat / Cascades Of Colour (Wally Lopez Remix)",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 62885,
+     "join": "",
+     "name": "Sylvia Gordon",
+     "resource_url": "https://api.discogs.com/artists/62885",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 344037,
+     "join": "",
+     "name": "Darryl Freeman",
+     "resource_url": "https://api.discogs.com/artists/344037",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 278643,
+     "join": "",
+     "name": "Ede Wright",
+     "resource_url": "https://api.discogs.com/artists/278643",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 698,
+     "join": "",
+     "name": "Chris Brann",
+     "resource_url": "https://api.discogs.com/artists/698",
+     "role": "Keyboards, Percussion, Programmed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 698,
+     "join": "",
+     "name": "Chris Brann",
+     "resource_url": "https://api.discogs.com/artists/698",
+     "role": "Producer [Additional Production], Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 30678,
+     "join": "",
+     "name": "Terrance Downs",
+     "resource_url": "https://api.discogs.com/artists/30678",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 698,
+     "join": "",
+     "name": "Chris Brann",
+     "resource_url": "https://api.discogs.com/artists/698",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 30678,
+     "join": "",
+     "name": "Terrance Downs",
+     "resource_url": "https://api.discogs.com/artists/30678",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Big Boat (Relight Nu Vocal Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 344037,
+     "join": "",
+     "name": "Darryl Freeman",
+     "resource_url": "https://api.discogs.com/artists/344037",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 278643,
+     "join": "",
+     "name": "Ede Wright",
+     "resource_url": "https://api.discogs.com/artists/278643",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 698,
+     "join": "",
+     "name": "Chris Brann",
+     "resource_url": "https://api.discogs.com/artists/698",
+     "role": "Keyboards, Percussion, Programmed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 698,
+     "join": "",
+     "name": "Chris Brann",
+     "resource_url": "https://api.discogs.com/artists/698",
+     "role": "Producer [Additional Production], Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 698,
+     "join": "",
+     "name": "Chris Brann",
+     "resource_url": "https://api.discogs.com/artists/698",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 30678,
+     "join": "",
+     "name": "Terrance Downs",
+     "resource_url": "https://api.discogs.com/artists/30678",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Big Boat (Relight Acoustic Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 698,
+     "join": "",
+     "name": "Chris Brann",
+     "resource_url": "https://api.discogs.com/artists/698",
+     "role": "Keyboards, Programmed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 15730,
+     "join": "",
+     "name": "Wally Lopez",
+     "resource_url": "https://api.discogs.com/artists/15730",
+     "role": "Remix, Producer [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 64616,
+     "join": "",
+     "name": "Gaelle Adisson",
+     "resource_url": "https://api.discogs.com/artists/64616",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 698,
+     "join": "",
+     "name": "Chris Brann",
+     "resource_url": "https://api.discogs.com/artists/698",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 64616,
+     "join": "",
+     "name": "Gaelle Adisson",
+     "resource_url": "https://api.discogs.com/artists/64616",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Cascades Of Colour (Weekend Vocal Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 698,
+     "join": "",
+     "name": "Chris Brann",
+     "resource_url": "https://api.discogs.com/artists/698",
+     "role": "Keyboards, Programmed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 15730,
+     "join": "",
+     "name": "Wally Lopez",
+     "resource_url": "https://api.discogs.com/artists/15730",
+     "role": "Remix, Producer [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 698,
+     "join": "",
+     "name": "Chris Brann",
+     "resource_url": "https://api.discogs.com/artists/698",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 64616,
+     "join": "",
+     "name": "Gaelle Adisson",
+     "resource_url": "https://api.discogs.com/artists/64616",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Cascades Of Colour (Weekend Dubby Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/343543-Ananda-Project-Big-Boat-Cascades-Of-Colour-Wally-Lopez-Remix",
+ "videos": [
+  {
+   "duration": 430,
+   "title": "Big Boat (Relight Nu Vocal Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=7lHHGLCv6o0"
+  },
+  {
+   "duration": 312,
+   "title": "Big Boat (Relight Acoustic Dub)",
+   "uri": "https://www.youtube.com/watch?v=-dFYbAnJN9c"
+  },
+  {
+   "duration": 370,
+   "title": "Cascades of Colour (Weekend Vocal Remix)",
+   "uri": "https://www.youtube.com/watch?v=_GS43oO91_s"
+  },
+  {
+   "duration": 372,
+   "title": "Cascades of Colour (Weekend Dubby Remix)",
+   "uri": "https://www.youtube.com/watch?v=3WY33eREpks"
+  }
+ ],
+ "year": 2004
+}

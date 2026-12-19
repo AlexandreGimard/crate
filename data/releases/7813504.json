@@ -1,0 +1,118 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 45467,
+   "join": "",
+   "name": "Pink Floyd",
+   "resource_url": "https://api.discogs.com/artists/45467",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zyUnsv1bfvK-OuPqgGHpTYazY9OB1edCnmQLhPynrwc/rs:fit/g:sm/q:90/h:600/w:482/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1NDY3/LTE1NzE0OTkzMDkt/NTY1My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 7813504,
+ "images": [
+  {
+   "height": 586,
+   "resource_url": "https://i.discogs.com/0kCDsdqhEZdxuObsfkz-IRGsaA5GWBvEw54oPapdVl0/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MTM1/MDQtMTQ0OTMyODQ3/OC00MDM5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/0kCDsdqhEZdxuObsfkz-IRGsaA5GWBvEw54oPapdVl0/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MTM1/MDQtMTQ0OTMyODQ3/OC00MDM5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/GoSbiMOBvt2CnLe_Psq6h7s3XP4OICz499xt8iiMvFw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MTM1/MDQtMTQ0OTMyODQ3/OC00MDM5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "5C062-04 917",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2564,
+   "name": "Harvest",
+   "resource_url": "https://api.discogs.com/labels/2564",
+   "thumbnail_url": "https://i.discogs.com/V70cKw5XmG3aw3oTfxD39_6gXY0-bgZjFVyMQcy_kYE/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NjQt/MTY0MjU0NDU2MC02/MTMwLmpwZWc.jpeg"
+  },
+  {
+   "catno": "5C 062-04917",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2564,
+   "name": "Harvest",
+   "resource_url": "https://api.discogs.com/labels/2564",
+   "thumbnail_url": "https://i.discogs.com/V70cKw5XmG3aw3oTfxD39_6gXY0-bgZjFVyMQcy_kYE/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NjQt/MTY0MjU0NDU2MC02/MTMwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "1st Catalog Number on the Cover, 2nd on the Label\nInterpolating \"You'll never walk alone\" by Rodgers-Hammerstein II in Fearless (track A3)\n\nAs opposed to most other releases, this one does not mention \"Side 1\" or \"Side 2\" on the labels.",
+ "released": "1971",
+ "styles": [
+  "Psychedelic Rock"
+ ],
+ "title": "Meddle",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "One Of These Days",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "A Pillow Of Winds",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Fearless",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "San Tropez",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Seamus",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Echoes",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7813504-Pink-Floyd-Meddle",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Pink Floyd - 1st UK press - Meddle  - side 1",
+   "uri": "https://www.youtube.com/watch?v=6zZM5Fgzt9g"
+  },
+  {
+   "duration": 0,
+   "title": "Pink Floyd - 1st UK press - Meddle  - side 2",
+   "uri": "https://www.youtube.com/watch?v=KNUWP0qUNaY"
+  }
+ ],
+ "year": 1971
+}

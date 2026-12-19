@@ -1,0 +1,113 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 4787629,
+   "join": "",
+   "name": "Caliban (4)",
+   "resource_url": "https://api.discogs.com/artists/4787629",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Reggae",
+  "Funk / Soul"
+ ],
+ "id": 10473185,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/zVwEY-RPoNT9HDtZ7YQOQDM5D8D626uxYAxlk0f3ZuM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDcz/MTg1LTE0OTgxNTQ0/MzctMTQ4My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/zVwEY-RPoNT9HDtZ7YQOQDM5D8D626uxYAxlk0f3ZuM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDcz/MTg1LTE0OTgxNTQ0/MzctMTQ4My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/FaGisjiXXa9Cv0MUo_jrGQ-KDkJIeJtGMepbuIHRWSA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDcz/MTg1LTE0OTgxNTQ0/MzctMTQ4My5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MFM022",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 578259,
+   "name": "Music From Memory",
+   "resource_url": "https://api.discogs.com/labels/578259",
+   "thumbnail_url": "https://i.discogs.com/EXscreKd3_tBQVQWC7wlAAHozVdZYrWtJJhQkpeWWNE/rs:fit/g:sm/q:90/h:567/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3ODI1/OS0xMzg5MzA4MTI2/LTc3NzEuanBlZw.jpeg"
+  }
+ ],
+ "notes": "1981/2017 ©℗ Music From Memory/M. Myrie",
+ "released": "2017-06-25",
+ "styles": [
+  "Reggae",
+  "Disco"
+ ],
+ "title": "Digital Reggae",
+ "tracklist": [
+  {
+   "duration": "4:01",
+   "position": "A1",
+   "title": "Digital Reggae",
+   "type_": "track"
+  },
+  {
+   "duration": "5:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1399093,
+     "join": "",
+     "name": "Tapes (2)",
+     "resource_url": "https://api.discogs.com/artists/1399093",
+     "role": "Engineer [Assistant], Effects [FX]",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Digital Reggae (Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:29",
+   "position": "B1",
+   "title": "Supernatural Magic",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/10473185-Caliban-4-Digital-Reggae",
+ "videos": [
+  {
+   "duration": 231,
+   "title": "CALIBAN - DIGITAL REGGAE",
+   "uri": "https://www.youtube.com/watch?v=LxYtK8bUH5Q"
+  },
+  {
+   "duration": 270,
+   "title": "Caliban - Supernatural Magic",
+   "uri": "https://www.youtube.com/watch?v=C87aAmf9R7s"
+  },
+  {
+   "duration": 326,
+   "title": "Digital Reggae",
+   "uri": "https://www.youtube.com/watch?v=D-L1gEl3C58"
+  },
+  {
+   "duration": 426,
+   "title": "Caliban - Digital Reggae / Open Mind [CALIBAN RECORDS]",
+   "uri": "https://www.youtube.com/watch?v=j7L4QhkxmHs"
+  }
+ ],
+ "year": 2017
+}

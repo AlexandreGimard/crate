@@ -1,0 +1,95 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 796821,
+   "join": "",
+   "name": "Jay Shepheard",
+   "resource_url": "https://api.discogs.com/artists/796821",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/6R1igwOHfrs6UzW6wsj38a3XeCxT4qKuSidGNDDG6xE/rs:fit/g:sm/q:90/h:485/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc5Njgy/MS0xMzYwMTY0MzY4/LTgyNTAuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 2263682,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/ctWYUKbsOGwqASJIOoP4bX_ZGRV1dCquLwzNxuLaEbI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjM2/ODItMTI3MzE0MTk4/Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ctWYUKbsOGwqASJIOoP4bX_ZGRV1dCquLwzNxuLaEbI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjM2/ODItMTI3MzE0MTk4/Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/hQrel1kxHTJRo40Q_zaO5rajgFceeUHJC-1IxZZUsLM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjM2/ODItMTI3MzE0MTk4/Ny5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DIRT042",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 31242,
+   "name": "Dirt Crew Recordings",
+   "resource_url": "https://api.discogs.com/labels/31242",
+   "thumbnail_url": "https://i.discogs.com/7kWdVUoakIYRT5qKhKGAEQjyWLIwDVFINhN5Y3eaYzo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMjQy/LTE0MDg0MzQ2NjYt/NDg4Mi5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2010-05-00",
+ "styles": [
+  "Deep House",
+  "Tech House"
+ ],
+ "title": "Umzug",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Umzug",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Double M’s Finest",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "City 2 City",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2263682-Jay-Shepheard-Umzug",
+ "videos": [
+  {
+   "duration": 474,
+   "title": "Umzug",
+   "uri": "https://www.youtube.com/watch?v=3nf2NszQJe4"
+  },
+  {
+   "duration": 453,
+   "title": "Double M's Finest",
+   "uri": "https://www.youtube.com/watch?v=masqOXzan9A"
+  },
+  {
+   "duration": 416,
+   "title": "City 2 City",
+   "uri": "https://www.youtube.com/watch?v=UQMZqAjOcJQ"
+  }
+ ],
+ "year": 2010
+}

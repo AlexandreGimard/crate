@@ -1,0 +1,82 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 355,
+   "join": "",
+   "name": "Unknown Artist",
+   "resource_url": "https://api.discogs.com/artists/355",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 21804301,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/J9lKbD05dIlWATskOWVLiPhtBMbG4MCFWscL2LOiIZk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODA0/MzAxLTE2NDI2MTIw/MDctMTc3NS5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/J9lKbD05dIlWATskOWVLiPhtBMbG4MCFWscL2LOiIZk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODA0/MzAxLTE2NDI2MTIw/MDctMTc3NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/vxnQxPGoHirVKHpOFgp7Fx0GQJLCi02byiBwa7ibnDw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODA0/MzAxLTE2NDI2MTIw/MDctMTc3NS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TARTAN001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2585662,
+   "name": "Tartan Records (6)",
+   "resource_url": "https://api.discogs.com/labels/2585662",
+   "thumbnail_url": "https://i.discogs.com/w6oPPu9rgXEymEvxk92cy6N9x8OQQDuvB5sQl4-8N8I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1ODU2/NjItMTY3MzAxOTcw/Ny05ODAwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2022-01-12",
+ "styles": [
+  "House"
+ ],
+ "title": "Took My Heart Away / Sun",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Took My Heart Away",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Sun",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/21804301-Unknown-Artist-Took-My-Heart-Away-Sun",
+ "videos": [
+  {
+   "duration": 403,
+   "title": "Unknown Artist - Sun [TARTAN001]",
+   "uri": "https://www.youtube.com/watch?v=fG1qSVBdRtA"
+  },
+  {
+   "duration": 390,
+   "title": "Unknown Artist - Took My Heart Away [TARTAN001]",
+   "uri": "https://www.youtube.com/watch?v=BNmGJZg3z3I"
+  }
+ ],
+ "year": 2022
+}

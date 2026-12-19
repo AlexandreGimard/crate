@@ -1,0 +1,100 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 80121,
+   "join": "",
+   "name": "Tavares",
+   "resource_url": "https://api.discogs.com/artists/80121",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/nnQF_vSayFCqAQ0PmOaz3gwZ1EfazlnB9vv5owuJEzA/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgwMTIx/LTEzOTU1ODM5Mzkt/OTYwMy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 5039809,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/o41hLdB0EdJSqFajTewAoo0D9E5AKf2dslJT8NkX5TQ/rs:fit/g:sm/q:90/h:600/w:572/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMzk4/MDktMTcyNjU5ODE1/Ny03MTgzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/o41hLdB0EdJSqFajTewAoo0D9E5AKf2dslJT8NkX5TQ/rs:fit/g:sm/q:90/h:600/w:572/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMzk4/MDktMTcyNjU5ODE1/Ny03MTgzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/XbXEh-ZCD4mqPRWG7cUAlfW30AFbG6Iu7RPh-zmZW4o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMzk4/MDktMTcyNjU5ODE1/Ny03MTgzLmpwZWc.jpeg",
+   "width": 572
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CL 16032",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 654,
+   "name": "Capitol Records",
+   "resource_url": "https://api.discogs.com/labels/654",
+   "thumbnail_url": "https://i.discogs.com/jOm50Ncnop3VOhKg0rYbdvq7epxn5mnXdOWfVQNjOBg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1NC0x/NzgxODU0Mzk3LTU2/MzcuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1978",
+ "styles": [
+  "Disco",
+  "Soul"
+ ],
+ "title": "Never Had A Love Like This Before",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Never Had A Love Like This Before",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Positive Forces",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5039809-Tavares-Never-Had-A-Love-Like-This-Before",
+ "videos": [
+  {
+   "duration": 269,
+   "title": "Tavares - Never Had A Love Like This Before",
+   "uri": "https://www.youtube.com/watch?v=AhJnQiJ6Ph0"
+  },
+  {
+   "duration": 269,
+   "title": "Tavares - Never Had A Love Like This Before",
+   "uri": "https://www.youtube.com/watch?v=7lHHEzGXk9A"
+  },
+  {
+   "duration": 355,
+   "title": "Tavares - Never Had A Love Like This Before (12 inch single)",
+   "uri": "https://www.youtube.com/watch?v=w6_5xytd0YQ"
+  },
+  {
+   "duration": 177,
+   "title": "Tavares - Positive Forces",
+   "uri": "https://www.youtube.com/watch?v=EsyiEJAMtb8"
+  },
+  {
+   "duration": 351,
+   "title": "Tavares - Never Had A Love Like This Before (Instrumental-Version) - 1979",
+   "uri": "https://www.youtube.com/watch?v=NRYtwWuGsqg"
+  }
+ ],
+ "year": 1978
+}

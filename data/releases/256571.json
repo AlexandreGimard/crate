@@ -1,0 +1,591 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 101096,
+   "join": "",
+   "name": "Peter Brown (2)",
+   "resource_url": "https://api.discogs.com/artists/101096",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/-RvrXE1gROgfvJgv8l2oTvhiH1yHiRdGdOJ_edi-wS0/rs:fit/g:sm/q:90/h:600/w:422/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMTA5/Ni0xMzI4NjIwNzA3/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Monarch Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 256571,
+ "images": [
+  {
+   "height": 550,
+   "resource_url": "https://i.discogs.com/uctNp1q0Y3p5xuZDIjNDBvf53XvRiA-MKkhLqvsksok/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjU3/MS0xNDA2Njc0MDU0/LTIzMjguanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/uctNp1q0Y3p5xuZDIjNDBvf53XvRiA-MKkhLqvsksok/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjU3/MS0xNDA2Njc0MDU0/LTIzMjguanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/9Ho4wtYVf1o65wMRa6Ae3YzA4E5eIidKMPemlL_JDCU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjU3/MS0xNDA2Njc0MDU0/LTIzMjguanBlZw.jpeg",
+   "width": 550
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DRIVE 104",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 16673,
+   "name": "Drive",
+   "resource_url": "https://api.discogs.com/labels/16673",
+   "thumbnail_url": "https://i.discogs.com/RufrXyTyUl6MOpjfRUju_oMeACD-VSbjnDuIyHH_7mI/rs:fit/g:sm/q:90/h:205/w:524/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2Njcz/LTEyOTE4MjU1NDYu/anBlZw.jpeg"
+  },
+  {
+   "catno": "104",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 16673,
+   "name": "Drive",
+   "resource_url": "https://api.discogs.com/labels/16673",
+   "thumbnail_url": "https://i.discogs.com/RufrXyTyUl6MOpjfRUju_oMeACD-VSbjnDuIyHH_7mI/rs:fit/g:sm/q:90/h:205/w:524/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2Njcz/LTEyOTE4MjU1NDYu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "[l264380] pressing denoted by (MR) stamp in runouts. Gatefold cover.\nLABEL VARIANT: green \"grass\" on outside of road image. Another Monarch pressing with yellow \"grass\" can be found at [r=9654135]\n\nDRIVE 104 on spine and cover; 104 on labels.\n\nProduced & mixed at Studio Center Sound Recordings, Inc., Miami, Florida.\nStrings recorded at Sound Mixers Studios, Inc., New York.\nMastered at Sterling Sound, New York.\n\n℗© 1977 T.K. Productions, Inc.",
+ "released": "1977-12-00",
+ "styles": [
+  "Disco"
+ ],
+ "title": "A Fantasy Love Affair",
+ "tracklist": [
+  {
+   "duration": "3:53",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 321354,
+     "join": "",
+     "name": "Tom Dziallo",
+     "resource_url": "https://api.discogs.com/artists/321354",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Synthesizer, Piano [Acoustic Piano], Drums, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Brown",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Fantasy Love Affair",
+   "type_": "track"
+  },
+  {
+   "duration": "9:13",
+   "extraartists": [
+    {
+     "anv": "Michael Smith",
+     "id": 2903318,
+     "join": "",
+     "name": "Mike Smith (62)",
+     "resource_url": "https://api.discogs.com/artists/2903318",
+     "role": "Alto Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 408433,
+     "join": "",
+     "name": "Wildflower (2)",
+     "resource_url": "https://api.discogs.com/artists/408433",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 3292708,
+     "join": "",
+     "name": "Steve Gordon (10)",
+     "resource_url": "https://api.discogs.com/artists/3292708",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 321356,
+     "join": "",
+     "name": "Robert Rans",
+     "resource_url": "https://api.discogs.com/artists/321356",
+     "role": "Piano [Acoustic Piano]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Synthesizer, Electric Piano, Piano [Acoustic Piano], Guitar, Drums, Timbales, Percussion",
+     "tracks": ""
+    }
+   ],
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "",
+     "position": "A2a",
+     "title": "Do Ya Wanna Get Funky With Me?",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "A2b",
+     "title": "Burning Love Breakdown",
+     "type_": "track"
+    }
+   ],
+   "title": "Do Ya Wanna Get Funky With Me? / Burning Love Breakdown",
+   "type_": "index"
+  },
+  {
+   "duration": "3:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 97072,
+     "join": "",
+     "name": "Betty Wright",
+     "resource_url": "https://api.discogs.com/artists/97072",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 321355,
+     "join": "",
+     "name": "Pat Hurley",
+     "resource_url": "https://api.discogs.com/artists/321355",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 408433,
+     "join": "",
+     "name": "Wildflower (2)",
+     "resource_url": "https://api.discogs.com/artists/408433",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Synthesizer, Electric Piano, Drums, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Brown",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Rans",
+     "id": 321356,
+     "join": "",
+     "name": "Robert Rans",
+     "resource_url": "https://api.discogs.com/artists/321356",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "You Should Do It",
+   "type_": "track"
+  },
+  {
+   "duration": "3:54",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 321354,
+     "join": "",
+     "name": "Tom Dziallo",
+     "resource_url": "https://api.discogs.com/artists/321354",
+     "role": "Guitar, Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Synthesizer, Electric Piano, Piano [Acoustic Piano], Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Brown",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "The Singer's Become A Dancer",
+   "type_": "track"
+  },
+  {
+   "duration": "4:17",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 321355,
+     "join": "",
+     "name": "Pat Hurley",
+     "resource_url": "https://api.discogs.com/artists/321355",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 485326,
+     "join": "",
+     "name": "Paul Ricupero",
+     "resource_url": "https://api.discogs.com/artists/485326",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 321354,
+     "join": "",
+     "name": "Tom Dziallo",
+     "resource_url": "https://api.discogs.com/artists/321354",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Synthesizer, Electric Piano, Piano [Acoustic Piano], Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Brown",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Rans",
+     "id": 321356,
+     "join": "",
+     "name": "Robert Rans",
+     "resource_url": "https://api.discogs.com/artists/321356",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "For Your Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:18",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 97072,
+     "join": "",
+     "name": "Betty Wright",
+     "resource_url": "https://api.discogs.com/artists/97072",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 321355,
+     "join": "",
+     "name": "Pat Hurley",
+     "resource_url": "https://api.discogs.com/artists/321355",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 408433,
+     "join": "",
+     "name": "Wildflower (2)",
+     "resource_url": "https://api.discogs.com/artists/408433",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 321354,
+     "join": "",
+     "name": "Tom Dziallo",
+     "resource_url": "https://api.discogs.com/artists/321354",
+     "role": "Guitar, Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 321356,
+     "join": "",
+     "name": "Robert Rans",
+     "resource_url": "https://api.discogs.com/artists/321356",
+     "role": "Piano, Soloist [Solo Piano]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Synthesizer, Electric Piano, Piano [Acoustic Piano], Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Brown",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Rans",
+     "id": 321356,
+     "join": "",
+     "name": "Robert Rans",
+     "resource_url": "https://api.discogs.com/artists/321356",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Dance With Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 321354,
+     "join": "",
+     "name": "Tom Dziallo",
+     "resource_url": "https://api.discogs.com/artists/321354",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 485326,
+     "join": "",
+     "name": "Paul Ricupero",
+     "resource_url": "https://api.discogs.com/artists/485326",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Synthesizer, Piano [Acoustic Piano], Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Brown",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Rans",
+     "id": 321356,
+     "join": "",
+     "name": "Robert Rans",
+     "resource_url": "https://api.discogs.com/artists/321356",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "It's True What They Say About Love",
+   "type_": "track"
+  },
+  {
+   "duration": "3:12",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 611869,
+     "join": "",
+     "name": "Valerie Von Pechy",
+     "resource_url": "https://api.discogs.com/artists/611869",
+     "role": "Harp",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Synthesizer, Electric Piano, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 321355,
+     "join": "",
+     "name": "Pat Hurley",
+     "resource_url": "https://api.discogs.com/artists/321355",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Brown",
+     "id": 101096,
+     "join": "",
+     "name": "Peter Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/101096",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Without Love",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/256571-Peter-Brown-2-A-Fantasy-Love-Affair",
+ "videos": [
+  {
+   "duration": 235,
+   "title": "Fantasy Love Affair",
+   "uri": "https://www.youtube.com/watch?v=mUdHAvlskI8"
+  },
+  {
+   "duration": 221,
+   "title": "It's True What They Say About Love",
+   "uri": "https://www.youtube.com/watch?v=6spKvBdIRtQ"
+  },
+  {
+   "duration": 548,
+   "title": "Do Ya Wanna Get Funky with Me? / Burning Love Breakdown",
+   "uri": "https://www.youtube.com/watch?v=chRr9kGM3lY"
+  },
+  {
+   "duration": 222,
+   "title": "Peter Brown - Do You Wanna Get Funky With Me? (1978) - B4 - It's True What They Say About Love",
+   "uri": "https://www.youtube.com/watch?v=8kUtPZfan0w"
+  },
+  {
+   "duration": 231,
+   "title": "You Should Do It",
+   "uri": "https://www.youtube.com/watch?v=UbVbqZkvR8k"
+  },
+  {
+   "duration": 235,
+   "title": "The Singer's Become a Dancer",
+   "uri": "https://www.youtube.com/watch?v=ijaBJNa310g"
+  },
+  {
+   "duration": 259,
+   "title": "For Your Love",
+   "uri": "https://www.youtube.com/watch?v=xNjM5NYh1Io"
+  },
+  {
+   "duration": 320,
+   "title": "Dance with Me",
+   "uri": "https://www.youtube.com/watch?v=K6_X-OQb2r4"
+  },
+  {
+   "duration": 198,
+   "title": "Without Love",
+   "uri": "https://www.youtube.com/watch?v=jIBrbjYJA6s"
+  },
+  {
+   "duration": 234,
+   "title": "Peter Brown - Do You Wanna Get Funky With Me? (1978) - A1 - Fantasy Love Affair",
+   "uri": "https://www.youtube.com/watch?v=w4EEB_KDKy4"
+  },
+  {
+   "duration": 541,
+   "title": "Peter Brown - Do You Wanna Get Funky With Me? (1978) - A2 - Do Ya Wanna Get Funky With Me? / Burning",
+   "uri": "https://www.youtube.com/watch?v=w1nXXv_h2So"
+  },
+  {
+   "duration": 236,
+   "title": "Peter Brown - Do You Wanna Get Funky With Me? (1978) - A3 - You Should Do It",
+   "uri": "https://www.youtube.com/watch?v=9ifl26pnTLw"
+  },
+  {
+   "duration": 236,
+   "title": "Peter Brown - Do You Wanna Get Funky With Me? (1978) - B1 - The Singer's Become A Dancer",
+   "uri": "https://www.youtube.com/watch?v=rH6Il7mRURY"
+  },
+  {
+   "duration": 259,
+   "title": "Peter Brown - Do You Wanna Get Funky With Me? (1978) - B2 - For Your Love",
+   "uri": "https://www.youtube.com/watch?v=sDR1NNJid24"
+  },
+  {
+   "duration": 320,
+   "title": "Peter Brown - Do You Wanna Get Funky With Me? (1978) - B3 - Dance With Me",
+   "uri": "https://www.youtube.com/watch?v=lnqrpQ_I1yc"
+  },
+  {
+   "duration": 181,
+   "title": "Peter Brown - Do You Wanna Get Funky With Me? (1978) - B5 - Without Love",
+   "uri": "https://www.youtube.com/watch?v=85msuNhkVhU"
+  }
+ ],
+ "year": 1977
+}

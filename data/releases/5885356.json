@@ -1,0 +1,441 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1573214,
+   "join": "",
+   "name": "Zackey Force Funk",
+   "resource_url": "https://api.discogs.com/artists/1573214",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/lFTUDzfjR_tPB63gef-h7ci8ga9iXn0EGvfrzDmpRFI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1NzMy/MTQtMTcyMDYyMDQ2/Ny02ODk4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Green Marbled"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 5885356,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/IgSIQuGrVPM4txauD6GVHcT8yfRcklw7iqWy3Giwo54/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4ODUz/NTYtMTQwNTM5OTA5/NC0zNzE5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/IgSIQuGrVPM4txauD6GVHcT8yfRcklw7iqWy3Giwo54/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4ODUz/NTYtMTQwNTM5OTA5/NC0zNzE5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/1GoIqWM0ZjYntdv8-M1uS_Es5-tMo-F1TagG4B7YLKA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4ODUz/NTYtMTQwNTM5OTA5/NC0zNzE5LmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "HNR40",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 176771,
+   "name": "Hit+Run",
+   "resource_url": "https://api.discogs.com/labels/176771",
+   "thumbnail_url": "https://i.discogs.com/TPSHkfBIsN-qOStkrQy3wwH5E7J-ZFSOj97X6z3YKGQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3Njc3/MS0xNTI4MjIzNzQ0/LTUxNDYuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Screen printed jacket by HIT+RUN Crew - 1st Press. \nEdition of 1000 copies.",
+ "released": "2014-07-15",
+ "styles": [
+  "Funk"
+ ],
+ "title": "Money Green Viper",
+ "tracklist": [
+  {
+   "duration": "3:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1590302,
+     "join": "",
+     "name": "Inkswel",
+     "resource_url": "https://api.discogs.com/artists/1590302",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Habib",
+     "id": 3948058,
+     "join": "",
+     "name": "Jules Habib",
+     "resource_url": "https://api.discogs.com/artists/3948058",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Glass Tear Groove",
+   "type_": "track"
+  },
+  {
+   "duration": "3:58",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 2198941,
+     "join": "",
+     "name": "Eddy Funkster",
+     "resource_url": "https://api.discogs.com/artists/2198941",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 528282,
+     "join": "",
+     "name": "XL Middleton",
+     "resource_url": "https://api.discogs.com/artists/528282",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "A. Zapanta",
+     "id": 3431347,
+     "join": "",
+     "name": "Albert Zapanta",
+     "resource_url": "https://api.discogs.com/artists/3431347",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Hudgins",
+     "id": 3431326,
+     "join": "",
+     "name": "Matthew Hudgins",
+     "resource_url": "https://api.discogs.com/artists/3431326",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Press Play",
+   "type_": "track"
+  },
+  {
+   "duration": "3:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1457957,
+     "join": "",
+     "name": "Tom Noble (3)",
+     "resource_url": "https://api.discogs.com/artists/1457957",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Whitaker",
+     "id": 3948056,
+     "join": "",
+     "name": "Lipton Whitaker",
+     "resource_url": "https://api.discogs.com/artists/3948056",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Cocaine Lady",
+   "type_": "track"
+  },
+  {
+   "duration": "2:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1814316,
+     "join": "",
+     "name": "Reggie Blount",
+     "resource_url": "https://api.discogs.com/artists/1814316",
+     "role": "Featuring, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Druckman",
+     "id": 3948059,
+     "join": "",
+     "name": "David Druckman",
+     "resource_url": "https://api.discogs.com/artists/3948059",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Where Buffalo Roam",
+   "type_": "track"
+  },
+  {
+   "duration": "2:29",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 273252,
+     "join": "",
+     "name": "Mike Gao",
+     "resource_url": "https://api.discogs.com/artists/273252",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Gao",
+     "id": 273252,
+     "join": "",
+     "name": "Mike Gao",
+     "resource_url": "https://api.discogs.com/artists/273252",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Yo Bael",
+   "type_": "track"
+  },
+  {
+   "duration": "2:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1281462,
+     "join": "",
+     "name": "Cupp Cave",
+     "resource_url": "https://api.discogs.com/artists/1281462",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Boulanger",
+     "id": 3948057,
+     "join": "",
+     "name": "François Boulanger (2)",
+     "resource_url": "https://api.discogs.com/artists/3948057",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Dream Shine Cola",
+   "type_": "track"
+  },
+  {
+   "duration": "1:47",
+   "position": "B1",
+   "title": "Montego Bay ",
+   "type_": "track"
+  },
+  {
+   "duration": "2:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1281462,
+     "join": "",
+     "name": "Cupp Cave",
+     "resource_url": "https://api.discogs.com/artists/1281462",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Boulanger",
+     "id": 3948057,
+     "join": "",
+     "name": "François Boulanger (2)",
+     "resource_url": "https://api.discogs.com/artists/3948057",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "A$$$low",
+   "type_": "track"
+  },
+  {
+   "duration": "1:51",
+   "position": "B3",
+   "title": "Zackey Can't Rap ",
+   "type_": "track"
+  },
+  {
+   "duration": "3:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 331032,
+     "join": "",
+     "name": "Teeko",
+     "resource_url": "https://api.discogs.com/artists/331032",
+     "role": "Featuring, Talkbox [Talk Box]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 943494,
+     "join": "",
+     "name": "Max Kane",
+     "resource_url": "https://api.discogs.com/artists/943494",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Kane",
+     "id": 943494,
+     "join": "",
+     "name": "Max Kane",
+     "resource_url": "https://api.discogs.com/artists/943494",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Out My Mind",
+   "type_": "track"
+  },
+  {
+   "duration": "2:29",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3948055,
+     "join": "",
+     "name": "Josh Jetson",
+     "resource_url": "https://api.discogs.com/artists/3948055",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1268329,
+     "join": "",
+     "name": "J. Ramirez",
+     "resource_url": "https://api.discogs.com/artists/1268329",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Gunny Peace",
+   "type_": "track"
+  },
+  {
+   "duration": "1:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 611841,
+     "join": "",
+     "name": "Roch",
+     "resource_url": "https://api.discogs.com/artists/611841",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "J. Mirabeau",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "R. Mirabeau",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "Roch",
+   "type_": "track"
+  },
+  {
+   "duration": "1:44",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1814319,
+     "join": "",
+     "name": "Jellphonic",
+     "resource_url": "https://api.discogs.com/artists/1814319",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Unkovich",
+     "id": 3948054,
+     "join": "",
+     "name": "Jeremy Unkovich",
+     "resource_url": "https://api.discogs.com/artists/3948054",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B7",
+   "title": "Write Her Name",
+   "type_": "track"
+  },
+  {
+   "duration": "2:01",
+   "position": "B8",
+   "title": "Fuck Your Fire",
+   "type_": "track"
+  },
+  {
+   "duration": "1:56",
+   "position": "B9",
+   "title": "Suicide",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5885356-Zackey-Force-Funk-Money-Green-Viper",
+ "videos": [
+  {
+   "duration": 214,
+   "title": "ZACKEY FORCE FUNK \"Cocaine Lady\"",
+   "uri": "https://www.youtube.com/watch?v=90x8VHz8beE"
+  },
+  {
+   "duration": 151,
+   "title": "ZACKEY FORCE FUNK \"Yo Bael\"",
+   "uri": "https://www.youtube.com/watch?v=paw9uGTVrns"
+  },
+  {
+   "duration": 241,
+   "title": "ZACKEY FORCE FUNK \"Press Play\"",
+   "uri": "https://www.youtube.com/watch?v=PIBeby42rTo"
+  },
+  {
+   "duration": 241,
+   "title": "ZACKEY FORCE FUNK \"Glass Tear Groove\"",
+   "uri": "https://www.youtube.com/watch?v=mg4y7-ZcEoc"
+  },
+  {
+   "duration": 106,
+   "title": "Write Her Name - Zackey Force Funk",
+   "uri": "https://www.youtube.com/watch?v=s7VBEKaPgHA"
+  },
+  {
+   "duration": 163,
+   "title": "ZACKEY FORCE FUNK \"Where Buffalo Roam\"",
+   "uri": "https://www.youtube.com/watch?v=pJBx36EukOA"
+  }
+ ],
+ "year": 2014
+}

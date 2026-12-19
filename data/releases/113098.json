@@ -1,0 +1,98 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 88739,
+   "join": "",
+   "name": "Fantasy's Dream",
+   "resource_url": "https://api.discogs.com/artists/88739",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 113098,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/2HSt5_4WAw78kAsEVUnXsWJWtYiOaGphvDon073Kjms/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzA5/OC0xNDM3MzMzNTcw/LTQ4NjYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/2HSt5_4WAw78kAsEVUnXsWJWtYiOaGphvDon073Kjms/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzA5/OC0xNDM3MzMzNTcw/LTQ4NjYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/PbIggWLDuqJsNyv4QiTTDGGCM7uC1l0Lyf10S5FKi08/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzA5/OC0xNDM3MzMzNTcw/LTQ4NjYuanBlZw.jpeg",
+   "width": 597
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SM 602",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11652,
+   "name": "Sweet Mountain Records",
+   "resource_url": "https://api.discogs.com/labels/11652",
+   "thumbnail_url": "https://i.discogs.com/eKssSbRUE_0E2a1gHBq8b-3SqauXr-ZU1m8R-sxtgBM/rs:fit/g:sm/q:90/h:176/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNjUy/LTExMDgzMjAxMTku/anBn.jpeg"
+  }
+ ],
+ "notes": "(p)(c)1981 Sweet Mountain Records\r\nA Division of Sugar Hill Records Ltd.\r\n96 West st., Englewood, N.J. 07631",
+ "released": "1982",
+ "styles": [
+  "Funk"
+ ],
+ "title": "Vacation",
+ "tracklist": [
+  {
+   "duration": "6:03",
+   "position": "A",
+   "title": "Vacation",
+   "type_": "track"
+  },
+  {
+   "duration": "6:03",
+   "position": "B",
+   "title": "Vacation (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/113098-Fantasys-Dream-Vacation",
+ "videos": [
+  {
+   "duration": 301,
+   "title": "146. Fantasy's Dream - vacation 12 inch mix",
+   "uri": "https://www.youtube.com/watch?v=Pi_B0MxNJVU"
+  },
+  {
+   "duration": 355,
+   "title": "Fantasy's Dream - Vacation (12\" Version)",
+   "uri": "https://www.youtube.com/watch?v=PXTBl-F-dI4"
+  },
+  {
+   "duration": 355,
+   "title": "Fantasy's Dream ‎1982 Vacation",
+   "uri": "https://www.youtube.com/watch?v=ttEBrEkANOI"
+  },
+  {
+   "duration": 354,
+   "title": "FANTASY'S DREAM MAXI 82 - VACATION",
+   "uri": "https://www.youtube.com/watch?v=SBLlYa-BGus"
+  },
+  {
+   "duration": 549,
+   "title": "Fantasys Dream Vacation",
+   "uri": "https://www.youtube.com/watch?v=_myq-6s7CR8"
+  }
+ ],
+ "year": 1982
+}

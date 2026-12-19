@@ -1,0 +1,97 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 75,
+   "join": "",
+   "name": "Daddy's Favourite",
+   "resource_url": "https://api.discogs.com/artists/75",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 519281,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/DsrrhO0HTZkp7Z2oDdOIRbHzWHHPDUU0GAkvZ9dlwfw/rs:fit/g:sm/q:90/h:600/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxOTI4/MS0xNTU3MjY3ODU2/LTU2OTAuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/DsrrhO0HTZkp7Z2oDdOIRbHzWHHPDUU0GAkvZ9dlwfw/rs:fit/g:sm/q:90/h:600/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxOTI4/MS0xNTU3MjY3ODU2/LTU2OTAuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/tIQUwNTFmgncEir4yWffhjhugn6DE0s10FJLZj4gFQM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxOTI4/MS0xNTU3MjY3ODU2/LTU2OTAuanBlZw.jpeg",
+   "width": 582
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TD 0000001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 35319,
+   "name": "Tax Disc",
+   "resource_url": "https://api.discogs.com/labels/35319",
+   "thumbnail_url": "https://i.discogs.com/SiTiHjOPZxeg9fxHoswFclE-C9b1Cpst2N9ivbtvcEQ/rs:fit/g:sm/q:90/h:600/w:291/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM1MzE5/LTE1NTcyNjY2ODgt/NDYyMC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "DISTRIBUTION \nTEL: 0141 401 4640\nFAX: 0141 401 4641\n\nSide A is a rework of Plunky & The Oneness Of JuJu's \"Every Way But Loose.\" \nSide B is a rework of Bohannon's \"Foot-Stompin’ Music.\"",
+ "released": "1999-01-31",
+ "styles": [
+  "House",
+  "Tech House",
+  "Disco"
+ ],
+ "title": "Turn It Loose / Footstomp",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "Logo Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Turn It Loose",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "This Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Footstomp",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/519281-Daddys-Favourite-Turn-It-Loose-Footstomp",
+ "videos": [
+  {
+   "duration": 367,
+   "title": "Daddy's Favourite - Footstomp",
+   "uri": "https://www.youtube.com/watch?v=gVwOfK_bBAg"
+  },
+  {
+   "duration": 224,
+   "title": "Daddy's Favourite - Tur It Loose (Original 12 Mix)  | Rocks – The Real Dance Club",
+   "uri": "https://www.youtube.com/watch?v=KS15aIkNz80"
+  }
+ ],
+ "year": 1999
+}

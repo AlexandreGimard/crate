@@ -1,0 +1,85 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 947416,
+   "join": "",
+   "name": "Jamie 3:26",
+   "resource_url": "https://api.discogs.com/artists/947416",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/33-0ggwny899lLvFtlWuUOuuNxKLL9E9kTfkw66d7aQ/rs:fit/g:sm/q:90/h:561/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk0NzQx/Ni0xNzAyNTU3MzI0/LTY3NzIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Repress"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 13632586,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/_yh_-XcirAdv4BTnbKTxvxblEHhf__mr2GZweISYfVY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjMy/NTg2LTE1OTI0OTAx/NzAtNzIzNS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_yh_-XcirAdv4BTnbKTxvxblEHhf__mr2GZweISYfVY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjMy/NTg2LTE1OTI0OTAx/NzAtNzIzNS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Ux7qAo1UqHl5e9YEPCSIB2hRE0nRFWFYSPf2AseEZUE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjMy/NTg2LTE1OTI0OTAx/NzAtNzIzNS5qcGVn.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "326002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1126452,
+   "name": "3:26 Records",
+   "resource_url": "https://api.discogs.com/labels/1126452",
+   "thumbnail_url": "https://i.discogs.com/N0q_hMUZoa-S5CHzbgYHGduM1uHedGvzi_WzvDpnGSo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMjY0/NTItMTcwMjU1NjM2/OC01NjYzLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2019-05-00",
+ "styles": [
+  "Disco",
+  "Acid House"
+ ],
+ "title": "Basement Edits 2",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Acid Whump",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Bostitch Time",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/13632586-Jamie-326-Basement-Edits-2",
+ "videos": [
+  {
+   "duration": 363,
+   "title": "Jamie 3:26 - Acid Whump",
+   "uri": "https://www.youtube.com/watch?v=n_v7-5rA_YQ"
+  },
+  {
+   "duration": 510,
+   "title": "Jamie 3:26 - Bostich Time",
+   "uri": "https://www.youtube.com/watch?v=zKwNnE-quVA"
+  }
+ ],
+ "year": 2019
+}

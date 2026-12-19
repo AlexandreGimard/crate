@@ -1,0 +1,924 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 306466,
+   "join": "",
+   "name": "Jacques Higelin",
+   "resource_url": "https://api.discogs.com/artists/306466",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/pyH0KWwcC4TU1sfHtLCQB911dfvggsA-Yuj_cDf2lN0/rs:fit/g:sm/q:90/h:333/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwNjQ2/Ni0xNjAzMDI0ODc0/LTc2NjcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  },
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 869143,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/MDxdfYPRL-Ln9gQhj0qfWyJdV7pdcaf8Ka1K9vr_LOg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2OTE0/My0xMjExMjE3NzUw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/MDxdfYPRL-Ln9gQhj0qfWyJdV7pdcaf8Ka1K9vr_LOg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2OTE0/My0xMjExMjE3NzUw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/wVnxwyYySh2weUJb1xTbn8KaY6xbsmEIjxSZ5UgLK4o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2OTE0/My0xMjExMjE3NzUw/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2 C 170-72636/7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 70230,
+   "name": "Pathé",
+   "resource_url": "https://api.discogs.com/labels/70230",
+   "thumbnail_url": "https://i.discogs.com/2qtXRC0dKo6Fp7dSk5P21JMy9cc_stKS-_EmW3nJYCM/rs:fit/g:sm/q:90/h:232/w:290/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwMjMw/LTExODk5MzQzNDcu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Made in France\n\nSupervision : Claude DEJACQUES (on each label)",
+ "released": "1982",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Higelin 82",
+ "tracklist": [
+  {
+   "duration": "5:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 77986,
+     "join": "",
+     "name": "Eric Serra",
+     "resource_url": "https://api.discogs.com/artists/77986",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 280424,
+     "join": "",
+     "name": "Denis Van Hecke",
+     "resource_url": "https://api.discogs.com/artists/280424",
+     "role": "Cello [Electric]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 558358,
+     "join": "",
+     "name": "Michel Santangeli",
+     "resource_url": "https://api.discogs.com/artists/558358",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Micky Finn",
+     "id": 175996,
+     "join": "",
+     "name": "Mickey Finn",
+     "resource_url": "https://api.discogs.com/artists/175996",
+     "role": "Guitar [Electric]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 513624,
+     "join": "",
+     "name": "Simon Boissezon",
+     "resource_url": "https://api.discogs.com/artists/513624",
+     "role": "Guitar [Rhythm]",
+     "tracks": ""
+    },
+    {
+     "anv": "Franck Wuyts",
+     "id": 280426,
+     "join": "",
+     "name": "Frank Wuyts",
+     "resource_url": "https://api.discogs.com/artists/280426",
+     "role": "Melodica, Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 708595,
+     "join": "",
+     "name": "Sam Ateba",
+     "resource_url": "https://api.discogs.com/artists/708595",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368248,
+     "join": "",
+     "name": "Alain Guillard",
+     "resource_url": "https://api.discogs.com/artists/368248",
+     "role": "Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "Higelin",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Songwriter",
+     "tracks": ""
+    },
+    {
+     "anv": "Micky Finn",
+     "id": 175996,
+     "join": "",
+     "name": "Mickey Finn",
+     "resource_url": "https://api.discogs.com/artists/175996",
+     "role": "Songwriter",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368243,
+     "join": "",
+     "name": "Yvon Guillard",
+     "resource_url": "https://api.discogs.com/artists/368243",
+     "role": "Trumpet",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Encore Une Journée D'Foutue",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 513624,
+     "join": "",
+     "name": "Simon Boissezon",
+     "resource_url": "https://api.discogs.com/artists/513624",
+     "role": "Banjo, Acoustic Guitar [12 String]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 77986,
+     "join": "",
+     "name": "Eric Serra",
+     "resource_url": "https://api.discogs.com/artists/77986",
+     "role": "Cello",
+     "tracks": ""
+    },
+    {
+     "anv": "Franck Wuyts",
+     "id": 280426,
+     "join": "",
+     "name": "Frank Wuyts",
+     "resource_url": "https://api.discogs.com/artists/280426",
+     "role": "Clavinet, Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "Benoît Charvey",
+     "id": 549308,
+     "join": "",
+     "name": "Benoît Charvet",
+     "resource_url": "https://api.discogs.com/artists/549308",
+     "role": "Double Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 280424,
+     "join": "",
+     "name": "Denis Van Hecke",
+     "resource_url": "https://api.discogs.com/artists/280424",
+     "role": "Double Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 558358,
+     "join": "",
+     "name": "Michel Santangeli",
+     "resource_url": "https://api.discogs.com/artists/558358",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Harmonica, Mandolin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 708595,
+     "join": "",
+     "name": "Sam Ateba",
+     "resource_url": "https://api.discogs.com/artists/708595",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368248,
+     "join": "",
+     "name": "Alain Guillard",
+     "resource_url": "https://api.discogs.com/artists/368248",
+     "role": "Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "Higelin",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Songwriter",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368243,
+     "join": "",
+     "name": "Yvon Guillard",
+     "resource_url": "https://api.discogs.com/artists/368243",
+     "role": "Trumpet, Arranged By [Brass]",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Jack Au Banjo",
+   "type_": "track"
+  },
+  {
+   "duration": "7:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 77986,
+     "join": "",
+     "name": "Eric Serra",
+     "resource_url": "https://api.discogs.com/artists/77986",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 280424,
+     "join": "",
+     "name": "Denis Van Hecke",
+     "resource_url": "https://api.discogs.com/artists/280424",
+     "role": "Cello",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 708598,
+     "join": "",
+     "name": "Isabelle Perrin",
+     "resource_url": "https://api.discogs.com/artists/708598",
+     "role": "Choir [Bethsabée]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 708594,
+     "join": "",
+     "name": "Blaise Ekodo",
+     "resource_url": "https://api.discogs.com/artists/708594",
+     "role": "Choir [Nascimo]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 403966,
+     "join": "",
+     "name": "Michel Zacha",
+     "resource_url": "https://api.discogs.com/artists/403966",
+     "role": "Choir [Nascimo]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 558358,
+     "join": "",
+     "name": "Michel Santangeli",
+     "resource_url": "https://api.discogs.com/artists/558358",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Franck Wuyts",
+     "id": 280426,
+     "join": "",
+     "name": "Frank Wuyts",
+     "resource_url": "https://api.discogs.com/artists/280426",
+     "role": "Electric Piano [Fender], Clavinet",
+     "tracks": ""
+    },
+    {
+     "anv": "Micky Finn",
+     "id": 175996,
+     "join": "",
+     "name": "Mickey Finn",
+     "resource_url": "https://api.discogs.com/artists/175996",
+     "role": "Guitar [Electric]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 513624,
+     "join": "",
+     "name": "Simon Boissezon",
+     "resource_url": "https://api.discogs.com/artists/513624",
+     "role": "Guitar [Rhythm]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 708595,
+     "join": "",
+     "name": "Sam Ateba",
+     "resource_url": "https://api.discogs.com/artists/708595",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Piano [Piano Punaisé]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368248,
+     "join": "",
+     "name": "Alain Guillard",
+     "resource_url": "https://api.discogs.com/artists/368248",
+     "role": "Saxophone, Arranged By [Brass]",
+     "tracks": ""
+    },
+    {
+     "anv": "Higelin",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Songwriter",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368243,
+     "join": "",
+     "name": "Yvon Guillard",
+     "resource_url": "https://api.discogs.com/artists/368243",
+     "role": "Trumpet",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Nascimo",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 77986,
+     "join": "",
+     "name": "Eric Serra",
+     "resource_url": "https://api.discogs.com/artists/77986",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "Michaël Suchorsky",
+     "id": 527729,
+     "join": "",
+     "name": "Michael Suchorsky",
+     "resource_url": "https://api.discogs.com/artists/527729",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 513624,
+     "join": "",
+     "name": "Simon Boissezon",
+     "resource_url": "https://api.discogs.com/artists/513624",
+     "role": "Guitar [Electric]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 457234,
+     "join": "",
+     "name": "Louis Bertignac",
+     "resource_url": "https://api.discogs.com/artists/457234",
+     "role": "Guitar [Lead]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 701380,
+     "join": "",
+     "name": "Pierre Chérèze",
+     "resource_url": "https://api.discogs.com/artists/701380",
+     "role": "Guitar [Solo]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 77986,
+     "join": "",
+     "name": "Eric Serra",
+     "resource_url": "https://api.discogs.com/artists/77986",
+     "role": "Percussion [Snare Drums]",
+     "tracks": ""
+    },
+    {
+     "anv": "Michaël Suchorsky",
+     "id": 527729,
+     "join": "",
+     "name": "Michael Suchorsky",
+     "resource_url": "https://api.discogs.com/artists/527729",
+     "role": "Percussion [Snare Drums]",
+     "tracks": ""
+    },
+    {
+     "anv": "Patrice Kramer",
+     "id": 543381,
+     "join": "",
+     "name": "Patrice Cramer",
+     "resource_url": "https://api.discogs.com/artists/543381",
+     "role": "Percussion [Snare Drums]",
+     "tracks": ""
+    },
+    {
+     "anv": "Higelin",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Songwriter",
+     "tracks": ""
+    },
+    {
+     "anv": "Boissezon",
+     "id": 513624,
+     "join": "",
+     "name": "Simon Boissezon",
+     "resource_url": "https://api.discogs.com/artists/513624",
+     "role": "Songwriter",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Boogie Rouillé",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 77986,
+     "join": "",
+     "name": "Eric Serra",
+     "resource_url": "https://api.discogs.com/artists/77986",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 280424,
+     "join": "",
+     "name": "Denis Van Hecke",
+     "resource_url": "https://api.discogs.com/artists/280424",
+     "role": "Cello",
+     "tracks": ""
+    },
+    {
+     "anv": "Michaël Suchorsky",
+     "id": 527729,
+     "join": "",
+     "name": "Michael Suchorsky",
+     "resource_url": "https://api.discogs.com/artists/527729",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Franck Wuyts",
+     "id": 280426,
+     "join": "",
+     "name": "Frank Wuyts",
+     "resource_url": "https://api.discogs.com/artists/280426",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368248,
+     "join": "",
+     "name": "Alain Guillard",
+     "resource_url": "https://api.discogs.com/artists/368248",
+     "role": "Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 77986,
+     "join": "",
+     "name": "Eric Serra",
+     "resource_url": "https://api.discogs.com/artists/77986",
+     "role": "Songwriter",
+     "tracks": ""
+    },
+    {
+     "anv": "Higelin",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Songwriter",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368243,
+     "join": "",
+     "name": "Yvon Guillard",
+     "resource_url": "https://api.discogs.com/artists/368243",
+     "role": "Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 325794,
+     "join": "",
+     "name": "Mimi Perrin",
+     "resource_url": "https://api.discogs.com/artists/325794",
+     "role": "Voice [Wonderful Women]",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Manque De Classe",
+   "type_": "track"
+  },
+  {
+   "duration": "3:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 77986,
+     "join": "",
+     "name": "Eric Serra",
+     "resource_url": "https://api.discogs.com/artists/77986",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "Michaël Suchorsky",
+     "id": 527729,
+     "join": "",
+     "name": "Michael Suchorsky",
+     "resource_url": "https://api.discogs.com/artists/527729",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 457234,
+     "join": "",
+     "name": "Louis Bertignac",
+     "resource_url": "https://api.discogs.com/artists/457234",
+     "role": "Guitar [Lead & Rhythm]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Guitar [Rhythm]",
+     "tracks": ""
+    },
+    {
+     "anv": "Micky Finn",
+     "id": 175996,
+     "join": "",
+     "name": "Mickey Finn",
+     "resource_url": "https://api.discogs.com/artists/175996",
+     "role": "Guitar [Rhythm]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368248,
+     "join": "",
+     "name": "Alain Guillard",
+     "resource_url": "https://api.discogs.com/artists/368248",
+     "role": "Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "Higelin",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Songwriter",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Lobotomie / Autonomie",
+   "type_": "track"
+  },
+  {
+   "duration": "4:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 513624,
+     "join": "",
+     "name": "Simon Boissezon",
+     "resource_url": "https://api.discogs.com/artists/513624",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 77986,
+     "join": "",
+     "name": "Eric Serra",
+     "resource_url": "https://api.discogs.com/artists/77986",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 280424,
+     "join": "",
+     "name": "Denis Van Hecke",
+     "resource_url": "https://api.discogs.com/artists/280424",
+     "role": "Cello",
+     "tracks": ""
+    },
+    {
+     "anv": "Michaël Suchorsky",
+     "id": 527729,
+     "join": "",
+     "name": "Michael Suchorsky",
+     "resource_url": "https://api.discogs.com/artists/527729",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Micky Finn",
+     "id": 175996,
+     "join": "",
+     "name": "Mickey Finn",
+     "resource_url": "https://api.discogs.com/artists/175996",
+     "role": "Guitar [Electric]",
+     "tracks": ""
+    },
+    {
+     "anv": "Higelin",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Songwriter",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 513624,
+     "join": "",
+     "name": "Simon Boissezon",
+     "resource_url": "https://api.discogs.com/artists/513624",
+     "role": "Songwriter",
+     "tracks": ""
+    },
+    {
+     "anv": "Franck Wuyts",
+     "id": 280426,
+     "join": "",
+     "name": "Frank Wuyts",
+     "resource_url": "https://api.discogs.com/artists/280426",
+     "role": "Synthesizer, Piano, Melodica",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "La Ballade De Chez Tao",
+   "type_": "track"
+  },
+  {
+   "duration": "5:10",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 77986,
+     "join": "",
+     "name": "Eric Serra",
+     "resource_url": "https://api.discogs.com/artists/77986",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368248,
+     "join": "",
+     "name": "Alain Guillard",
+     "resource_url": "https://api.discogs.com/artists/368248",
+     "role": "Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "Higelin",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Songwriter",
+     "tracks": ""
+    }
+   ],
+   "position": "C",
+   "title": "La Putain Vierge",
+   "type_": "track"
+  },
+  {
+   "duration": "10:52",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 77986,
+     "join": "",
+     "name": "Eric Serra",
+     "resource_url": "https://api.discogs.com/artists/77986",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368248,
+     "join": "",
+     "name": "Alain Guillard",
+     "resource_url": "https://api.discogs.com/artists/368248",
+     "role": "Brass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 368243,
+     "join": "",
+     "name": "Yvon Guillard",
+     "resource_url": "https://api.discogs.com/artists/368243",
+     "role": "Brass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 280424,
+     "join": "",
+     "name": "Denis Van Hecke",
+     "resource_url": "https://api.discogs.com/artists/280424",
+     "role": "Cello [Electric]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Guitar [Rhythm]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 708595,
+     "join": "",
+     "name": "Sam Ateba",
+     "resource_url": "https://api.discogs.com/artists/708595",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "Higelin",
+     "id": 306466,
+     "join": "",
+     "name": "Jacques Higelin",
+     "resource_url": "https://api.discogs.com/artists/306466",
+     "role": "Songwriter",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 708594,
+     "join": "",
+     "name": "Blaise Ekodo",
+     "resource_url": "https://api.discogs.com/artists/708594",
+     "role": "Vocals, Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 708596,
+     "join": "",
+     "name": "Maryline Casimir",
+     "resource_url": "https://api.discogs.com/artists/708596",
+     "role": "Vocals, Choir",
+     "tracks": ""
+    }
+   ],
+   "position": "D",
+   "title": "Beauté Crachée",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/869143-Jacques-Higelin-Higelin-82",
+ "videos": [
+  {
+   "duration": 279,
+   "title": "Jacques Higelin & Mimi Perrin – Manque De Classe",
+   "uri": "https://www.youtube.com/watch?v=edVF5GYnbfQ"
+  },
+  {
+   "duration": 279,
+   "title": "Jacques Higelin – Jack Au Banjo",
+   "uri": "https://www.youtube.com/watch?v=PW-HrTMRzT0"
+  },
+  {
+   "duration": 302,
+   "title": "Encore une journée d'foutue",
+   "uri": "https://www.youtube.com/watch?v=3mpGt050Oj4"
+  },
+  {
+   "duration": 238,
+   "title": "Jacques Higelin - Nascimo (1982)",
+   "uri": "https://www.youtube.com/watch?v=R_2Ybd7VCUk"
+  },
+  {
+   "duration": 189,
+   "title": "Boogie rouille",
+   "uri": "https://www.youtube.com/watch?v=J_tjT__1ThA"
+  },
+  {
+   "duration": 303,
+   "title": "La ballade de chez Tao",
+   "uri": "https://www.youtube.com/watch?v=dblnp0WWV5A"
+  },
+  {
+   "duration": 315,
+   "title": "La putain de vierge",
+   "uri": "https://www.youtube.com/watch?v=I5RfF2ulFZk"
+  }
+ ],
+ "year": 1982
+}

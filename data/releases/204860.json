@@ -1,0 +1,117 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 39771,
+   "join": "",
+   "name": "The Jets",
+   "resource_url": "https://api.discogs.com/artists/39771",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zJbCI1xDLKLYZEZcIlqfnttIV1dvqHP5OuqQNDv3nPg/rs:fit/g:sm/q:90/h:373/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM5Nzcx/LTE1NTg0NTgyMDct/ODA3My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gloversville Pressing"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 204860,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/4SNBwoa_wQoQqinaMmEBthGoEfWiQX156koUNkmTLfQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDg2/MC0xNTc5NjM1MTc4/LTY3MjguanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/4SNBwoa_wQoQqinaMmEBthGoEfWiQX156koUNkmTLfQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDg2/MC0xNTc5NjM1MTc4/LTY3MjguanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/ZuGptZlcZwaPi3Ff_WZs4GeIK-wdMQMwrmVhcbDUxXo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDg2/MC0xNTc5NjM1MTc4/LTY3MjguanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCA-23822",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  }
+ ],
+ "notes": "Original version appears on the MCA LP, MCA-42085,\r\n\"[url=http://www.discogs.com/Jets-Magic/master/164412]Magic[/url]\"\r\n\r\nA US label variant can be founded here [r6046362]",
+ "released": "1988-01-04",
+ "styles": [
+  "House",
+  "Soul",
+  "Disco"
+ ],
+ "title": "Rocket 2 U",
+ "tracklist": [
+  {
+   "duration": "9:30",
+   "position": "A",
+   "title": "Rocket 2 U (Extended Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:27",
+   "position": "B1",
+   "title": "Rocket 2 U (Radio Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:36",
+   "position": "B2",
+   "title": "Rocket 2 U (Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:21",
+   "position": "B3",
+   "title": "Rocket 2 U (Percapella)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/204860-The-Jets-Rocket-2-U",
+ "videos": [
+  {
+   "duration": 567,
+   "title": "The Jets - Rocket 2U (12\" Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=aYX_YUvZrD8"
+  },
+  {
+   "duration": 210,
+   "title": "The Jets - Our Only Chance",
+   "uri": "https://www.youtube.com/watch?v=I7UqfKTMOdA"
+  },
+  {
+   "duration": 328,
+   "title": "The Jets - Rocket 2 U (Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=1pkQwUPIfEs"
+  },
+  {
+   "duration": 516,
+   "title": "The Jets - Rocket 2 U (Dub) [MCA, 1988]",
+   "uri": "https://www.youtube.com/watch?v=XaU3CkEaKF4"
+  },
+  {
+   "duration": 255,
+   "title": "The Jets-Rocket 2 U (Percapella)",
+   "uri": "https://www.youtube.com/watch?v=vwdPJJpDH4c"
+  }
+ ],
+ "year": 1988
+}

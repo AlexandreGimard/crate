@@ -1,0 +1,189 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 73202,
+   "join": "",
+   "name": "Evelyn King",
+   "resource_url": "https://api.discogs.com/artists/73202",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/jBm9Td57SWxeRXMfdGE8Iy0amB2x92Zhzt10dL75Ggg/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTczMjAy/LTE2MDg3OTgxNDgt/NDc0MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 90356,
+ "images": [
+  {
+   "height": 387,
+   "resource_url": "https://i.discogs.com/-r-Dz7ZAW4k7GJc60fiGezMqZlTkE9KDg31yszPu934/rs:fit/g:sm/q:90/h:387/w:385/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMzU2/LTAwMS5qcGc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/-r-Dz7ZAW4k7GJc60fiGezMqZlTkE9KDg31yszPu934/rs:fit/g:sm/q:90/h:387/w:385/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMzU2/LTAwMS5qcGc.jpeg",
+   "uri150": "https://i.discogs.com/-y7-EaJW3WDzo9Cm1-sxJ1evwNmV9xyXzZZ0rqdStkE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMzU2/LTAwMS5qcGc.jpeg",
+   "width": 385
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PD-13274",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 33414,
+   "name": "RCA Special Products",
+   "resource_url": "https://api.discogs.com/labels/33414",
+   "thumbnail_url": "https://i.discogs.com/QvZohwbloF8HYBvP9lbijR1LbxYC-nDM0eH0d-27jjM/rs:fit/g:sm/q:90/h:102/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzNDE0/LTEyNzIwNDY5Mzku/anBlZw.jpeg"
+  }
+ ],
+ "notes": "From the 'Get Loose' album, AFL1-4337",
+ "released": "1982",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Love Come Down",
+ "tracklist": [
+  {
+   "duration": "6:16",
+   "position": "A",
+   "title": "Love Come Down (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:56",
+   "position": "B",
+   "title": "Love Come Down (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/90356-Evelyn-King-Love-Come-Down",
+ "videos": [
+  {
+   "duration": 381,
+   "title": "Evelyn King - Love Come Down",
+   "uri": "https://www.youtube.com/watch?v=t3xCzeiySEA"
+  },
+  {
+   "duration": 213,
+   "title": "Evelyn \"Champagne\" King - Love Come Down",
+   "uri": "https://www.youtube.com/watch?v=ASiqxSwHpQ8"
+  },
+  {
+   "duration": 461,
+   "title": "Love Come Down (Ezel & DJ Spen Reproduction) Evelyn \"Champagne\" King, Ezel, DJ Spen",
+   "uri": "https://www.youtube.com/watch?v=ZiCZCXOcm5c"
+  },
+  {
+   "duration": 366,
+   "title": "Love Come Down",
+   "uri": "https://www.youtube.com/watch?v=7CoL4820A_I"
+  },
+  {
+   "duration": 371,
+   "title": "EVELYN KING * LOVE COME DOWN (KASHIF)",
+   "uri": "https://www.youtube.com/watch?v=hkaP8KzZSfU"
+  },
+  {
+   "duration": 246,
+   "title": "Love Come Down (Ezel & DJ Spen Reproduction) Evelyn \"Champagne\" King, Ezel, DJ Spen",
+   "uri": "https://www.youtube.com/watch?v=Ly3eu_FdXIc"
+  },
+  {
+   "duration": 353,
+   "title": "Love Come Down (12\" Instrumental Mix)",
+   "uri": "https://www.youtube.com/watch?v=2gf3DF_0T7g"
+  },
+  {
+   "duration": 273,
+   "title": "Evelyn \"Champagne\" King - Don't Hide Our Love",
+   "uri": "https://www.youtube.com/watch?v=BWg3Q9mmXDY"
+  },
+  {
+   "duration": 457,
+   "title": "Love Come Down (Ezel & DJ Spen Reproduction)",
+   "uri": "https://www.youtube.com/watch?v=8OtmzMjc0S4"
+  },
+  {
+   "duration": 263,
+   "title": "Love Come Down (Ezel & DJ Spen R&B Reproduction)",
+   "uri": "https://www.youtube.com/watch?v=VhbPxItFnzU"
+  },
+  {
+   "duration": 240,
+   "title": "Love Come Down Ezel & DJ Spen Reproduction Evelyn Champagne King, Ezel, DJ Spen",
+   "uri": "https://www.youtube.com/watch?v=tHOTPL1iajo"
+  },
+  {
+   "duration": 457,
+   "title": "Evelyn \"Champagne\" King - Love Come Down (Ezel & DJ Spen Reproduction)",
+   "uri": "https://www.youtube.com/watch?v=Vfm1PzSfLqI"
+  },
+  {
+   "duration": 246,
+   "title": "Love Come Down (Ezel & DJ Spen Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=Itiehlsu2QY"
+  },
+  {
+   "duration": 457,
+   "title": "Evelyn Champagne King - Love Come Down (Ezel & DJ Spen Reproduction)",
+   "uri": "https://www.youtube.com/watch?v=a_OGzxBiQ5A"
+  },
+  {
+   "duration": 457,
+   "title": "Evelyn \"Champagne\" King - Love Come Down (Ezel & DJ Spen Reproduction)",
+   "uri": "https://www.youtube.com/watch?v=1ZvBCI1EJas"
+  },
+  {
+   "duration": 457,
+   "title": "Evelyn Champagne King - Love Come Down (Ezel & DJ Spen Reproduction)",
+   "uri": "https://www.youtube.com/watch?v=iXyobJ23PNg"
+  },
+  {
+   "duration": 456,
+   "title": "Evelyn Champagne King - Love Come Down [ ezel & dj spen reproduction ]  dez24´",
+   "uri": "https://www.youtube.com/watch?v=RYwpSs2ZviM"
+  },
+  {
+   "duration": 457,
+   "title": "Love Come Down (Ezel & DJ Spen Instrumental Reproduction)",
+   "uri": "https://www.youtube.com/watch?v=05yKrloru4c"
+  },
+  {
+   "duration": 462,
+   "title": "Evelyn \"Champagne\" King · Ezel · DJ Spen - Love Come Down (Ezel & DJ Spen Reproduction)",
+   "uri": "https://www.youtube.com/watch?v=_tLNpOTxcdQ"
+  },
+  {
+   "duration": 461,
+   "title": "Evelyn ''Champagne'' King - Love Come Down (Ezel & DJ Spen Reproduction)",
+   "uri": "https://www.youtube.com/watch?v=E9MkVHGyNvw"
+  },
+  {
+   "duration": 457,
+   "title": "Evelyn “Champagne” King - Love Come Down (Ezel & DJ Spen Instrumental Reproduction)",
+   "uri": "https://www.youtube.com/watch?v=yYlfCOm1GIs"
+  },
+  {
+   "duration": 381,
+   "title": "Evelyn King - Love Come Down (Ezel & Dj Spen' R&B Reproduction)",
+   "uri": "https://www.youtube.com/watch?v=lfDi4ZV7J1I"
+  },
+  {
+   "duration": 379,
+   "title": "Evelyn King - Love Come Down (Ezel & Dj Spen' R&B Reproduction Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=r0gt7QkrJ0o"
+  }
+ ],
+ "year": 1982
+}

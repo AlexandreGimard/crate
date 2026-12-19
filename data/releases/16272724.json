@@ -1,0 +1,116 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3594,
+   "join": "",
+   "name": "Daniel Wang",
+   "resource_url": "https://api.discogs.com/artists/3594",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ZkoCH1UwDOFt7MkyHgHV7z--hlCSLLC4wqslm8MvO_M/rs:fit/g:sm/q:90/h:600/w:389/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1OTQt/MTQwNzYxNzM1My0y/Njk0LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Reissue",
+    "Remastered"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 16272724,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/9AmoOPjGoLrVbXQQ8M3Yq61nkWKIIMDxRV7IDb6QaEI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Mjcy/NzI0LTE3NzI1NjYw/MzItNjg5NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/9AmoOPjGoLrVbXQQ8M3Yq61nkWKIIMDxRV7IDb6QaEI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Mjcy/NzI0LTE3NzI1NjYw/MzItNjg5NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/ATkXO_LAJdRAIXd3utkIvYEfEdUiD2INNBDe-OS2ORU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Mjcy/NzI0LTE3NzI1NjYw/MzItNjg5NS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BAL-001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 127470,
+   "name": "Balihu Records",
+   "resource_url": "https://api.discogs.com/labels/127470",
+   "thumbnail_url": "https://i.discogs.com/jIAYMMzLHAP_OZ4WqMRsYu4T2Zq71_4fbec6saxVB4c/rs:fit/g:sm/q:90/h:190/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyNzQ3/MC0xMzU1MDcwMjMz/LTQ3NjUuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Remastered from the original DATs.",
+ "released": "2020-12-00",
+ "styles": [
+  "House",
+  "Deep House",
+  "Disco"
+ ],
+ "title": "Look Ma, No Drum Machine!",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Like Some Dream (I Can't Stop Dreaming)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Like Some Dream (Without Timbales)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Warped",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Gotta Get Up",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Get Up, Get Up",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/16272724-Daniel-Wang-Look-Ma-No-Drum-Machine",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Daniel Wang ‎– The Look Ma No Drum Machine (Baluhu Records, 1993)",
+   "uri": "https://www.youtube.com/watch?v=T2Q7lhfLsf8"
+  },
+  {
+   "duration": 310,
+   "title": "THE LOOK MA NO DRUM MACHINE EP - DANIEL WANG - WARPED",
+   "uri": "https://www.youtube.com/watch?v=94Xp3XVp3M4"
+  },
+  {
+   "duration": 241,
+   "title": "Daniel Wang (Twitchy & Scratchy) 1993",
+   "uri": "https://www.youtube.com/watch?v=GtNGVy2WkNc"
+  },
+  {
+   "duration": 399,
+   "title": "Like Some Dream (I Can't Stop Dreaming)",
+   "uri": "https://www.youtube.com/watch?v=dUEN36YZXd0"
+  }
+ ],
+ "year": 2020
+}

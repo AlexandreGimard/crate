@@ -1,0 +1,157 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 37046,
+   "join": "",
+   "name": "Monyaka",
+   "resource_url": "https://api.discogs.com/artists/37046",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/10pnw5CPf6yUpB5ehZ6JZG5xhXYLG1dPXf-VkMJn5rU/rs:fit/g:sm/q:90/h:390/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM3MDQ2/LTEyNTU2MTgyMTYu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Reggae"
+ ],
+ "id": 376676,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/HjggJzOX8ikg2ivai-NInNRFKo6E7pdwmhFbviseiAQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjY3/Ni0xNDQ5MzE2MzYz/LTg4ODkuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/HjggJzOX8ikg2ivai-NInNRFKo6E7pdwmhFbviseiAQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjY3/Ni0xNDQ5MzE2MzYz/LTg4ODkuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/w5rdezldwwZAa93bFVC4qto0ivo_-G1akp75Tq5zYKA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjY3/Ni0xNDQ5MzE2MzYz/LTg4ODkuanBlZw.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EZS-7502",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2118,
+   "name": "Easy Street Records",
+   "resource_url": "https://api.discogs.com/labels/2118",
+   "thumbnail_url": "https://i.discogs.com/rXPJ0eCV8QBftnBFTf8BLuKLCSMVk9hgbdqxM5ef7SQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxMTgt/MTU3ODg0NTEwNi00/NzA1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "An M & M Mix",
+ "released": "1983",
+ "styles": [
+  "Reggae",
+  "Dub",
+  "Disco"
+ ],
+ "title": "Go Deh Yaka (Go To The Top)",
+ "tracklist": [
+  {
+   "duration": "6:32",
+   "position": "A",
+   "title": "Go Deh Yaka (Go To The Top) (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:47",
+   "position": "B",
+   "title": "Go Deh Yaka (Go To The Top) (Instrumental/Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/376676-Monyaka-Go-Deh-Yaka-Go-To-The-Top",
+ "videos": [
+  {
+   "duration": 392,
+   "title": "Monyaka - Go Deh Yaka Go (To The Top) (1983)",
+   "uri": "https://www.youtube.com/watch?v=J6_HGlRGR5w"
+  },
+  {
+   "duration": 399,
+   "title": "Monyaka - Go Deh Yaka (Go To The Top)  (1983).wmv",
+   "uri": "https://www.youtube.com/watch?v=zhnSNRP1KDs"
+  },
+  {
+   "duration": 391,
+   "title": "Monyaka- Go Deh Yaka (Go to the Top)  Club Mix  1983",
+   "uri": "https://www.youtube.com/watch?v=vGwH8k5xRa0"
+  },
+  {
+   "duration": 229,
+   "title": "Monyaka - Go Deh Yaka (Go To The Top) (Remastered Video) (1983)",
+   "uri": "https://www.youtube.com/watch?v=U6GhFWRJcNs"
+  },
+  {
+   "duration": 719,
+   "title": "Monyaka   \"Go Deh Yaka (Go To The Top)\" Club Mix & Dub",
+   "uri": "https://www.youtube.com/watch?v=FnkjNItIYPA"
+  },
+  {
+   "duration": 233,
+   "title": "Monyaka - Go Deh Yaka (Go To The Top)",
+   "uri": "https://www.youtube.com/watch?v=xhgcONBaUUo"
+  },
+  {
+   "duration": 399,
+   "title": "Monyaka ‎– Go Deh Yaka (Go To The Top) 1983",
+   "uri": "https://www.youtube.com/watch?v=ru4Fcxj29RQ"
+  },
+  {
+   "duration": 235,
+   "title": "Monyaka   Go Deh Yaka",
+   "uri": "https://www.youtube.com/watch?v=SKQKGvzoTiA"
+  },
+  {
+   "duration": 120,
+   "title": "monyaka-Go Deh Yaka HQ",
+   "uri": "https://www.youtube.com/watch?v=LQNJB3iuN5g"
+  },
+  {
+   "duration": 347,
+   "title": "Monyaka - Go Deh Yaka (Dub Instr.) (F)",
+   "uri": "https://www.youtube.com/watch?v=bdl_IlMQI10"
+  },
+  {
+   "duration": 393,
+   "title": "Go Deh Yaka (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=tN0aH1UV7PQ"
+  },
+  {
+   "duration": 348,
+   "title": "Go Deh Yaka (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=ka4Jw8Cb614"
+  },
+  {
+   "duration": 396,
+   "title": "Go Deh Yaka (1986 Stylee)",
+   "uri": "https://www.youtube.com/watch?v=LJodiV58F4s"
+  },
+  {
+   "duration": 391,
+   "title": "Go Deh Yaka (1986 Dub-Wise Stylee Remix)",
+   "uri": "https://www.youtube.com/watch?v=t_cOOsVBU-U"
+  },
+  {
+   "duration": 238,
+   "title": "Go Deh Yaka",
+   "uri": "https://www.youtube.com/watch?v=dZTCeoetnQE"
+  },
+  {
+   "duration": 346,
+   "title": "Monyaka ‎–Go Deh Yaka (Go To The Top) (Instrumental/Dub)",
+   "uri": "https://www.youtube.com/watch?v=zVfl3VLeyo4"
+  }
+ ],
+ "year": 1983
+}

@@ -1,0 +1,107 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 128718,
+   "join": "",
+   "name": "West Phillips",
+   "resource_url": "https://api.discogs.com/artists/128718",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/YsJKcc0blKICEpj2aynmaV4PSjODl4aEmia50iG6Hzo/rs:fit/g:sm/q:90/h:546/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyODcx/OC0xNDExMzg1NjA1/LTI5OTEuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 397631,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/eGM9jvPTfPT1TsNlld2sZg5QP_YHwcpGo_xqd2093S0/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzYz/MS0xNTY2NzM5NTYw/LTcwMzMuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/eGM9jvPTfPT1TsNlld2sZg5QP_YHwcpGo_xqd2093S0/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzYz/MS0xNTY2NzM5NTYw/LTcwMzMuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/hz96yAhz9s1v6aNQbcFAdXWF2EsZLTu_gWpQiTXNipU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzYz/MS0xNTY2NzM5NTYw/LTcwMzMuanBlZw.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "QUS 053",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 23316,
+   "name": "Quality",
+   "resource_url": "https://api.discogs.com/labels/23316",
+   "thumbnail_url": "https://i.discogs.com/7UjXSxjx5K4RO8vt-uRqdROKKWcbnKzBhjv18tlzNL8/rs:fit/g:sm/q:90/h:185/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMzE2/LTEzOTg3NzczMDQt/NTAxOC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Produced & Arranged by Larry Williams/West Phillips for World Record Productions\r\n℗ 1983 - Quality Records\r\n",
+ "released": "1983",
+ "styles": [
+  "Disco",
+  "Boogie",
+  "Electro"
+ ],
+ "title": "(I'm Just A) Sucker For A Pretty Face",
+ "tracklist": [
+  {
+   "duration": "6:36",
+   "position": "A",
+   "title": "(I'm Just A) Sucker For A Pretty Face (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:24",
+   "position": "B",
+   "title": "(I'm Just A) Sucker For A Pretty Face (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/397631-West-Phillips-Im-Just-A-Sucker-For-A-Pretty-Face",
+ "videos": [
+  {
+   "duration": 382,
+   "title": "West Phillips  -  I'm Just A Sucker For A Pretty Face",
+   "uri": "https://www.youtube.com/watch?v=h7zKL5sp92U"
+  },
+  {
+   "duration": 282,
+   "title": "West Phillips - (I'm Just A) Sucker For A Pretty Face (Alternate Version)",
+   "uri": "https://www.youtube.com/watch?v=byq4fYOqNT0"
+  },
+  {
+   "duration": 433,
+   "title": "[I'm just a] Sucker For A Pretty Face (Faze Action Remix)",
+   "uri": "https://www.youtube.com/watch?v=66JDmBBuMo4"
+  },
+  {
+   "duration": 560,
+   "title": "[I'm just a] Sucker For A Pretty Face (Ray Mang Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=6ZBAOxghvQY"
+  },
+  {
+   "duration": 233,
+   "title": "[I'm just a] Sucker For A Pretty Face (Ray Mang Remix)",
+   "uri": "https://www.youtube.com/watch?v=07tGB3yl2K0"
+  },
+  {
+   "duration": 267,
+   "title": "[I'm just a] Sucker For A Pretty Face (Surrender! Remix)",
+   "uri": "https://www.youtube.com/watch?v=lb1Pf-s_dH4"
+  }
+ ],
+ "year": 1983
+}

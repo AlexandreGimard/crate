@@ -1,0 +1,200 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 92051,
+   "join": "",
+   "name": "Chuck Mangione",
+   "resource_url": "https://api.discogs.com/artists/92051",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/PfWLt6G9XowCdOzlIqn6Bf9QW4VwFmXFUmkiy9KIMQU/rs:fit/g:sm/q:90/h:237/w:356/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTkyMDUx/LTExNTIwOTYzOTQu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz"
+ ],
+ "id": 1580156,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/pIsvH8d-5JYA5ZUpZbNIfKpwNApcp1TJrdqFYe2hyFs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODAx/NTYtMTMwODg1MjY0/NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/pIsvH8d-5JYA5ZUpZbNIfKpwNApcp1TJrdqFYe2hyFs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODAx/NTYtMTMwODg1MjY0/NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/-4Y0hi3ESRMMl1HrpNCiVvv3p0l0XPdBGyxTvjEdb34/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODAx/NTYtMTMwODg1MjY0/NS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SP 4612",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": "Recorded at Electric Lady Studios, Media Sound &  P.C.I. Rose Bud.\r\nManufactured and distributed by A&M Records Of Canada, Ltd.\r\n",
+ "released": "1976",
+ "styles": [],
+ "title": "Main Squeeze",
+ "tracklist": [
+  {
+   "duration": "8:01",
+   "position": "A1",
+   "title": "(The Day After) Our First Night Together",
+   "type_": "track"
+  },
+  {
+   "duration": "7:55",
+   "position": "A2",
+   "title": "If You Know Me Any Longer Than Tomorrow",
+   "type_": "track"
+  },
+  {
+   "duration": "4:44",
+   "position": "A3",
+   "title": "Love The Feelin'",
+   "type_": "track"
+  },
+  {
+   "duration": "4:24",
+   "position": "B1",
+   "title": "I Get Crazy (When Your Eyes Touch Mine)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:05",
+   "position": "B2",
+   "title": "Doin' Everything With You",
+   "type_": "track"
+  },
+  {
+   "duration": "5:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 375340,
+     "join": "",
+     "name": "Bob Mann",
+     "resource_url": "https://api.discogs.com/artists/375340",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258110,
+     "join": "",
+     "name": "Don Grolnick",
+     "resource_url": "https://api.discogs.com/artists/258110",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 299918,
+     "join": "",
+     "name": "John Tropea",
+     "resource_url": "https://api.discogs.com/artists/299918",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 136198,
+     "join": "",
+     "name": "Ralph MacDonald",
+     "resource_url": "https://api.discogs.com/artists/136198",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255276,
+     "join": "",
+     "name": "Richard Tee",
+     "resource_url": "https://api.discogs.com/artists/255276",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 257972,
+     "join": "",
+     "name": "Rubens Bassini",
+     "resource_url": "https://api.discogs.com/artists/257972",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258118,
+     "join": "",
+     "name": "Steve Gadd",
+     "resource_url": "https://api.discogs.com/artists/258118",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 256225,
+     "join": "",
+     "name": "Tony Levin",
+     "resource_url": "https://api.discogs.com/artists/256225",
+     "role": "Composed By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Main Squeeze",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1580156-Chuck-Mangione-Main-Squeeze",
+ "videos": [
+  {
+   "duration": 481,
+   "title": "Chuck Mangione (The Day After) \"Our First Night Together\" Main Squeeze  (1976)",
+   "uri": "https://www.youtube.com/watch?v=Nvao6OIetFI"
+  },
+  {
+   "duration": 482,
+   "title": "If You Know Me Any Longer Than Tomorrow",
+   "uri": "https://www.youtube.com/watch?v=e4JWgULtYyA"
+  },
+  {
+   "duration": 284,
+   "title": "Chuck Mangione \"Love The Feelin' \" Main Squeeze (1976)",
+   "uri": "https://www.youtube.com/watch?v=ZzqEsnAfY9o"
+  },
+  {
+   "duration": 264,
+   "title": "Chuck Mangione \"I Get Crazy\" (When Your Eyes Touch Mine) Main Squeeze (1976)",
+   "uri": "https://www.youtube.com/watch?v=QdnrYywO77Y"
+  },
+  {
+   "duration": 423,
+   "title": "Doin' Everything With You",
+   "uri": "https://www.youtube.com/watch?v=JLOcXpDvbWw"
+  },
+  {
+   "duration": 330,
+   "title": "Main Squeeze",
+   "uri": "https://www.youtube.com/watch?v=cLu8jABaza4"
+  }
+ ],
+ "year": 1976
+}

@@ -1,0 +1,203 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 14882373,
+   "join": "",
+   "name": "Calabra",
+   "resource_url": "https://api.discogs.com/artists/14882373",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 31314270,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/MFt3HVR6nazdLZCHy9b7w9kPcQDwDZQBmbqbJkGCAlM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzE0/MjcwLTE3MzYzMjcy/NDctMTY4OC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/MFt3HVR6nazdLZCHy9b7w9kPcQDwDZQBmbqbJkGCAlM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzE0/MjcwLTE3MzYzMjcy/NDctMTY4OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/3vnbwpH6zK66XYtoxsj4oi2btcd9IOACEkwM_Y8CFsg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzE0/MjcwLTE3MzYzMjcy/NDctMTY4OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "IFEEL086",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 167008,
+   "name": "International Feel Recordings",
+   "resource_url": "https://api.discogs.com/labels/167008",
+   "thumbnail_url": "https://i.discogs.com/-dg8toMnLXPqxYcxWHZgTSQYHChXS9ISyb4gb8v5H0M/rs:fit/g:sm/q:90/h:522/w:522/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2NzAw/OC0xNTUzMjk5ODkw/LTM2MDUuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2024-07-00",
+ "styles": [
+  "Ambient",
+  "Beatdown",
+  "Balearic",
+  "Downtempo",
+  "Nu-Disco",
+  "Deep House"
+ ],
+ "title": "Mazzara Return EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Neil Simons",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Mazzara Return",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Neil Simons",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Half Baked",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Neil Simons",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Hustle",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 14882376,
+     "join": "",
+     "name": "Penelope Rossano",
+     "resource_url": "https://api.discogs.com/artists/14882376",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Neil Simons",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Penelope Rossano",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Respiro",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Neil Simons",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Penelope Rossano",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Respiro (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/31314270-Calabra-Mazzara-Return-EP",
+ "videos": [
+  {
+   "duration": 248,
+   "title": "Mazzara Return (Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=X2JbHo0jMFg"
+  },
+  {
+   "duration": 369,
+   "title": "Half Baked",
+   "uri": "https://www.youtube.com/watch?v=3nxSlxi10fM"
+  },
+  {
+   "duration": 304,
+   "title": "Hustle",
+   "uri": "https://www.youtube.com/watch?v=gD6XAyG-uv4"
+  },
+  {
+   "duration": 279,
+   "title": "Respiro",
+   "uri": "https://www.youtube.com/watch?v=nS-YbeEvTz4"
+  },
+  {
+   "duration": 282,
+   "title": "Respiro (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=IOzyNCV0Nkk"
+  }
+ ],
+ "year": 2024
+}

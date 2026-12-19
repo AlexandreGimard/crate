@@ -1,0 +1,288 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 4228546,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/n_9MseyQtTgnQPqyIMKXl7qrweSwvQpg7y9VI3FJDLY/rs:fit/g:sm/q:90/h:500/w:507/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjg1/NDYtMTQ4NzYwNTkw/My03NDQ2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/n_9MseyQtTgnQPqyIMKXl7qrweSwvQpg7y9VI3FJDLY/rs:fit/g:sm/q:90/h:500/w:507/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjg1/NDYtMTQ4NzYwNTkw/My03NDQ2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/rB9Nt9NPZL6GvrUR5rOOZTClcwTBqEkotwXXHFFU-dc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjg1/NDYtMTQ4NzYwNTkw/My03NDQ2LmpwZWc.jpeg",
+   "width": 507
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SCGLP3",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 125478,
+   "name": "SCG (Stone Cold Gentleman) Records",
+   "resource_url": "https://api.discogs.com/labels/125478",
+   "thumbnail_url": "https://i.discogs.com/mcLv6V8ZZFB2jYMTgVwqztGXYxRJNDQ8EbX1IpAJ8D8/rs:fit/g:sm/q:90/h:108/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyNTQ3/OC0xNjgyOTY3ODYy/LTcyMjAuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": null,
+ "styles": [
+  "RnB/Swing",
+  "Soul",
+  "UK Street Soul"
+ ],
+ "title": "Soul On The Streets Volume 2",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1944290,
+     "join": "",
+     "name": "Sunai",
+     "resource_url": "https://api.discogs.com/artists/1944290",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Gonna Take My Chances",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Jones Girls",
+     "id": 85863,
+     "join": "",
+     "name": "The Jones Girls",
+     "resource_url": "https://api.discogs.com/artists/85863",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A2",
+   "title": "Good To Be Back",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Nu-Vision",
+     "id": 512534,
+     "join": "",
+     "name": "Nu-Vizion",
+     "resource_url": "https://api.discogs.com/artists/512534",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A3",
+   "title": "What You Won't Do For Love",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2250357,
+     "join": "Featuring",
+     "name": "Spirit Level (6)",
+     "resource_url": "https://api.discogs.com/artists/2250357",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1380947,
+     "join": "",
+     "name": "Dan-elle",
+     "resource_url": "https://api.discogs.com/artists/1380947",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A4",
+   "title": "You Told Me",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2145850,
+     "join": "",
+     "name": "Wayne Marshall (3)",
+     "resource_url": "https://api.discogs.com/artists/2145850",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A5",
+   "title": "Caress",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 242239,
+     "join": "",
+     "name": "The Affair (3)",
+     "resource_url": "https://api.discogs.com/artists/242239",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "New Life",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 341030,
+     "join": "",
+     "name": "Glen Goldsmith",
+     "resource_url": "https://api.discogs.com/artists/341030",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "Go With The Flow",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 188436,
+     "join": "",
+     "name": "Shirley Jones",
+     "resource_url": "https://api.discogs.com/artists/188436",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B3",
+   "title": "Come Closer",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2250313,
+     "join": "",
+     "name": "Zene (2)",
+     "resource_url": "https://api.discogs.com/artists/2250313",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B4",
+   "title": "I Will See  You Right",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 346822,
+     "join": "",
+     "name": "Trevor Walters",
+     "resource_url": "https://api.discogs.com/artists/346822",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B5",
+   "title": "Sapphire Song",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4228546-Various-Soul-On-The-Streets-Volume-2",
+ "videos": [
+  {
+   "duration": 298,
+   "title": "The Affair - New Life (Remix)",
+   "uri": "https://www.youtube.com/watch?v=hgD3WSz2VNE"
+  },
+  {
+   "duration": 237,
+   "title": "Sunai - Gonna Take My Chances",
+   "uri": "https://www.youtube.com/watch?v=2yp9lSAOgc0"
+  },
+  {
+   "duration": 322,
+   "title": "The Jones Girls     Good To Be Back",
+   "uri": "https://www.youtube.com/watch?v=v6gW-EajJzo"
+  },
+  {
+   "duration": 304,
+   "title": "nu vizion what you won't do for love",
+   "uri": "https://www.youtube.com/watch?v=Dwf0qRlcTrk"
+  },
+  {
+   "duration": 256,
+   "title": "Spirit Level, Danielle - You Told Me",
+   "uri": "https://www.youtube.com/watch?v=lmgRSw5atcA"
+  },
+  {
+   "duration": 219,
+   "title": "Wayne Marshall -  Caress",
+   "uri": "https://www.youtube.com/watch?v=c1uEhQP-IKc"
+  },
+  {
+   "duration": 280,
+   "title": "The Affair - New Life",
+   "uri": "https://www.youtube.com/watch?v=5IY2etUJmWA"
+  },
+  {
+   "duration": 277,
+   "title": "\"GLEN GOLDSMITH \" GO WITH THE FLOW\"",
+   "uri": "https://www.youtube.com/watch?v=KvFt70Bgymc"
+  },
+  {
+   "duration": 288,
+   "title": "Shirley Jones / Come closer",
+   "uri": "https://www.youtube.com/watch?v=OfAC9YF6DRM"
+  }
+ ],
+ "year": 0
+}

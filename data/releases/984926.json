@@ -1,0 +1,451 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Compilation",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 984926,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/kKqoxE3Zaozqanlm1lDmDsBACsnRvoPWuUUyZ0YigIg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDky/Ni0xNjY2ODE4MDUy/LTgwNDAuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/kKqoxE3Zaozqanlm1lDmDsBACsnRvoPWuUUyZ0YigIg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDky/Ni0xNjY2ODE4MDUy/LTgwNDAuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/fHRKl-LRdnyRWOAivGRDMnuHXV681ApPYRBjGiaGPEI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDky/Ni0xNjY2ODE4MDUy/LTgwNDAuanBlZw.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MINUS 402",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 246,
+   "name": "M_nus",
+   "resource_url": "https://api.discogs.com/labels/246",
+   "thumbnail_url": "https://i.discogs.com/VooDwMzpilo9OiPyHmknDvV2jAikeOEI1khxu3rOKAo/rs:fit/g:sm/q:90/h:427/w:427/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0Ni0x/NDQ1MzUwNzYxLTgy/NjAuanBlZw.jpeg"
+  }
+ ],
+ "notes": "C Published by Copyright Control and EMI Music Publishing LTD.\nD1 Recorded in Berlin\nD2 Recorded at Open Studios 2004 Vancouver, B.C. Canada\n(P) & (C) 2006 Minus Inc.\nPublished by Minus Inc. (SOCAN)\n",
+ "released": "2007-05-29",
+ "styles": [
+  "Techno",
+  "Minimal"
+ ],
+ "title": "min2MAX Part 2",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 51967,
+     "join": "",
+     "name": "Loco Dice",
+     "resource_url": "https://api.discogs.com/artists/51967",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 51967,
+     "join": "",
+     "name": "Loco Dice",
+     "resource_url": "https://api.discogs.com/artists/51967",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 12995,
+     "join": "",
+     "name": "Martin Buttrich",
+     "resource_url": "https://api.discogs.com/artists/12995",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "C",
+   "title": "Orchidee",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 184778,
+     "join": "",
+     "name": "Magda",
+     "resource_url": "https://api.discogs.com/artists/184778",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 184778,
+     "join": "",
+     "name": "Magda",
+     "resource_url": "https://api.discogs.com/artists/184778",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "D1",
+   "title": "Staring Contest",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 72007,
+     "join": "",
+     "name": "Konrad Black",
+     "resource_url": "https://api.discogs.com/artists/72007",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 72007,
+     "join": "",
+     "name": "Konrad Black",
+     "resource_url": "https://api.discogs.com/artists/72007",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "D2",
+   "title": "Ginkgankgonk",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/984926-Various-min2MAX-Part-2",
+ "videos": [
+  {
+   "duration": 369,
+   "title": "Baby Kate",
+   "uri": "https://www.youtube.com/watch?v=gT42fM94qvE"
+  },
+  {
+   "duration": 305,
+   "title": "F2 - JPLS - Twilite 7",
+   "uri": "https://www.youtube.com/watch?v=50iFdbQJVgE"
+  },
+  {
+   "duration": 319,
+   "title": "Simpler",
+   "uri": "https://www.youtube.com/watch?v=AxOhxRsYpLw"
+  },
+  {
+   "duration": 395,
+   "title": "Opal (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=y0adbd8FAFM"
+  },
+  {
+   "duration": 588,
+   "title": "Have To Get Back (Non Vox Version)",
+   "uri": "https://www.youtube.com/watch?v=tF1XsoBEgaI"
+  },
+  {
+   "duration": 374,
+   "title": "Victoria Station (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=RfBl8NmA_C4"
+  },
+  {
+   "duration": 0,
+   "title": "Orchidee",
+   "uri": "https://www.youtube.com/watch?v=bu2N4ORVALM"
+  },
+  {
+   "duration": 433,
+   "title": "Bathe (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=HjnbdTdQw3U"
+  },
+  {
+   "duration": 381,
+   "title": "Staring Contest",
+   "uri": "https://www.youtube.com/watch?v=rACOq5ZQDNc"
+  },
+  {
+   "duration": 3158,
+   "title": "min2MAX 2006 North American Bus Tour",
+   "uri": "https://www.youtube.com/watch?v=gKUZ0rjFy_Y"
+  },
+  {
+   "duration": 280,
+   "title": "Ginkgankgonk",
+   "uri": "https://www.youtube.com/watch?v=QfteIgIfKa8"
+  },
+  {
+   "duration": 247,
+   "title": "Tractile live at min2MAX Detroit May 27, 2006",
+   "uri": "https://www.youtube.com/watch?v=VBc8OKGYaKM"
+  },
+  {
+   "duration": 363,
+   "title": "Scatter",
+   "uri": "https://www.youtube.com/watch?v=J05OCp1TV5U"
+  },
+  {
+   "duration": 91,
+   "title": "min2MAX London 2006-04-16",
+   "uri": "https://www.youtube.com/watch?v=-d03Jh16W4k"
+  },
+  {
+   "duration": 377,
+   "title": "GRVL",
+   "uri": "https://www.youtube.com/watch?v=PVrTr3ycqyE"
+  },
+  {
+   "duration": 58,
+   "title": "min2MAX (Richie Hawtin & Troy Pierce) @ GOA, Rome",
+   "uri": "https://www.youtube.com/watch?v=cuIdJSkTY9Q"
+  },
+  {
+   "duration": 361,
+   "title": "Unquenchable",
+   "uri": "https://www.youtube.com/watch?v=WUl3d07Wf2M"
+  },
+  {
+   "duration": 56,
+   "title": "Min2Max Results NewYork",
+   "uri": "https://www.youtube.com/watch?v=JcnoKRVDluk"
+  },
+  {
+   "duration": 322,
+   "title": "Twilite07",
+   "uri": "https://www.youtube.com/watch?v=IRqkW5DlBhQ"
+  },
+  {
+   "duration": 40,
+   "title": "min2MAX (Richie Hawtin & Troy Pierce) @ GOA, Rome",
+   "uri": "https://www.youtube.com/watch?v=kZ69aUOElYo"
+  },
+  {
+   "duration": 389,
+   "title": "Barem - Opal",
+   "uri": "https://www.youtube.com/watch?v=bbz2-sS7doY"
+  },
+  {
+   "duration": 13,
+   "title": "min2MAX Detroit (Richie Hawtin)",
+   "uri": "https://www.youtube.com/watch?v=c2HFpmVx4oo"
+  },
+  {
+   "duration": 327,
+   "title": "z.B.",
+   "uri": "https://www.youtube.com/watch?v=-_lfKehFfto"
+  },
+  {
+   "duration": 369,
+   "title": "Heartthrob - Baby Kate",
+   "uri": "https://www.youtube.com/watch?v=I62tmyorlek"
+  },
+  {
+   "duration": 374,
+   "title": "Berg Nixon - Victoria station",
+   "uri": "https://www.youtube.com/watch?v=ufr8j2wR7bo"
+  },
+  {
+   "duration": 308,
+   "title": "Marc Houle-Simpler",
+   "uri": "https://www.youtube.com/watch?v=fTFFpQBqNy8"
+  },
+  {
+   "duration": 357,
+   "title": "Magda - Staring Contest 0001",
+   "uri": "https://www.youtube.com/watch?v=XAn6se4yiZE"
+  },
+  {
+   "duration": 351,
+   "title": "Magda - Staring Contest",
+   "uri": "https://www.youtube.com/watch?v=cDkwSKk5Y6g"
+  },
+  {
+   "duration": 359,
+   "title": "A1 - Heartthrob - Baby Kate",
+   "uri": "https://www.youtube.com/watch?v=PKejtGazsaM"
+  },
+  {
+   "duration": 377,
+   "title": "Troy Pierce - GRVL",
+   "uri": "https://www.youtube.com/watch?v=dBWaE1I3S7Q"
+  },
+  {
+   "duration": 319,
+   "title": "Marc Houle - Simpler",
+   "uri": "https://www.youtube.com/watch?v=I66dnxD5Ju0"
+  },
+  {
+   "duration": 361,
+   "title": "Tractile - Unquenchable - at the BUNNY and RIFLE Chanel",
+   "uri": "https://www.youtube.com/watch?v=NtMjm_leh_g"
+  },
+  {
+   "duration": 309,
+   "title": "A2 - Marc Houle - Simpler",
+   "uri": "https://www.youtube.com/watch?v=V0dRFA9lZj8"
+  },
+  {
+   "duration": 321,
+   "title": "JPLS - Twilite Pt. 7",
+   "uri": "https://www.youtube.com/watch?v=AYfnAFJMTHY"
+  },
+  {
+   "duration": 588,
+   "title": "Wink-have to get back [non vox version] [m-nus]",
+   "uri": "https://www.youtube.com/watch?v=luy08xgsIkY"
+  },
+  {
+   "duration": 573,
+   "title": "B - Wink - Have To Get Back (Non Vox Version)",
+   "uri": "https://www.youtube.com/watch?v=rm_pbT99SGs"
+  },
+  {
+   "duration": 0,
+   "title": "Loco Dice - Orchidee",
+   "uri": "https://www.youtube.com/watch?v=zhOqwE0CN7E"
+  },
+  {
+   "duration": 0,
+   "title": "Loco Dice - Orchidee",
+   "uri": "https://www.youtube.com/watch?v=FBwI69KRRXA"
+  },
+  {
+   "duration": 586,
+   "title": "C - Loco Dice - Orchidee",
+   "uri": "https://www.youtube.com/watch?v=KEU8CQ-vEao"
+  },
+  {
+   "duration": 381,
+   "title": "Magda - Staring Contest",
+   "uri": "https://www.youtube.com/watch?v=pry03vf1pMI"
+  },
+  {
+   "duration": 368,
+   "title": "D1 - Magda - Staring Contest",
+   "uri": "https://www.youtube.com/watch?v=NV4iNHEarKg"
+  },
+  {
+   "duration": 352,
+   "title": "Magda - Staring contest",
+   "uri": "https://www.youtube.com/watch?v=7A_vsUxtTto"
+  },
+  {
+   "duration": 352,
+   "title": "Magda   Staring contest",
+   "uri": "https://www.youtube.com/watch?v=0cFg9dHku_Y"
+  },
+  {
+   "duration": 284,
+   "title": "Konrad Black - Ginkgankgonk",
+   "uri": "https://www.youtube.com/watch?v=EAQiQyeI-co"
+  },
+  {
+   "duration": 283,
+   "title": "Konrad Black - Ginkgankgonk",
+   "uri": "https://www.youtube.com/watch?v=4QREMScZUk4"
+  },
+  {
+   "duration": 283,
+   "title": "Konrad Black - Ginkgankgonk",
+   "uri": "https://www.youtube.com/watch?v=1fgWBz3KJkA"
+  },
+  {
+   "duration": 272,
+   "title": "D2 - Konrad Black - Ginkgankgonk",
+   "uri": "https://www.youtube.com/watch?v=8_QJEiEtbTU"
+  },
+  {
+   "duration": 367,
+   "title": "Gaiser - Scatter",
+   "uri": "https://www.youtube.com/watch?v=Vd2TmLPF2bg"
+  },
+  {
+   "duration": 365,
+   "title": "Gaiser - Scatter",
+   "uri": "https://www.youtube.com/watch?v=vjrAVIdlJB4"
+  },
+  {
+   "duration": 350,
+   "title": "E1 - Gaiser - Scatter",
+   "uri": "https://www.youtube.com/watch?v=XxYiKD4-i3U"
+  },
+  {
+   "duration": 377,
+   "title": "Troy Pierce - GRVL",
+   "uri": "https://www.youtube.com/watch?v=hJHyhm53K-w"
+  },
+  {
+   "duration": 361,
+   "title": "E2 - Troy Pierce - GRVL",
+   "uri": "https://www.youtube.com/watch?v=nS0cQlswl-g"
+  },
+  {
+   "duration": 361,
+   "title": "Tractile - Unquenchable",
+   "uri": "https://www.youtube.com/watch?v=KTlrUfR8i0U"
+  },
+  {
+   "duration": 352,
+   "title": "F1 - Tractile - Unquenchable",
+   "uri": "https://www.youtube.com/watch?v=Td_5tEBTYRE"
+  },
+  {
+   "duration": 327,
+   "title": "Niederflur: Z.B.",
+   "uri": "https://www.youtube.com/watch?v=ocWYL6HigkY"
+  },
+  {
+   "duration": 327,
+   "title": "Niederflur-Z.B. [m-nus]",
+   "uri": "https://www.youtube.com/watch?v=1fGoYGduwpI"
+  },
+  {
+   "duration": 374,
+   "title": "Berg Nixon-victoria station [m-nus]",
+   "uri": "https://www.youtube.com/watch?v=gDn448s024o"
+  },
+  {
+   "duration": 373,
+   "title": "Berg Nixon (Ryan Crosson) - Victoria Station",
+   "uri": "https://www.youtube.com/watch?v=V5jK-g_QkZA"
+  },
+  {
+   "duration": 290,
+   "title": "Berg Nixon - Victoria station",
+   "uri": "https://www.youtube.com/watch?v=g_gXONcYC1U"
+  }
+ ],
+ "year": 2007
+}

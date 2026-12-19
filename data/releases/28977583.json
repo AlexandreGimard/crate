@@ -1,0 +1,143 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 7018623,
+   "join": "",
+   "name": "Sababa 5",
+   "resource_url": "https://api.discogs.com/artists/7018623",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/39LN4c-D1v_csMiRc5tAvRjss4jZ4RO1gjHl4EAqVpY/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcwMTg2/MjMtMTcwMTk1MDcw/Mi03OTQ5LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Funk / Soul",
+  "Folk, World, & Country"
+ ],
+ "id": 28977583,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/gAP1v75rhmRnCzEhyAP84LLR4XyiRPBcmlge5x9uZfY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTc3/NTgzLTE3MDA1NjE3/MTAtMjg0NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/gAP1v75rhmRnCzEhyAP84LLR4XyiRPBcmlge5x9uZfY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTc3/NTgzLTE3MDA1NjE3/MTAtMjg0NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/lJ-202acH0zs05cSlrDbP46BD_m7tGbhXwuhmIgCEpU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTc3/NTgzLTE3MDA1NjE3/MTAtMjg0NS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BTR086",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 731419,
+   "name": "Batov Records",
+   "resource_url": "https://api.discogs.com/labels/731419",
+   "thumbnail_url": "https://i.discogs.com/DwdFDh2eJbfNhVCxNMGp5HwyoJlsvVUQKBU5GyyZ_Lc/rs:fit/g:sm/q:90/h:433/w:439/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTczMTQx/OS0xNDA5MzMzMzA1/LTc2NDEuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2023-11-17",
+ "styles": [
+  "Psychedelic",
+  "Mizrahi"
+ ],
+ "title": "Aspan",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Wembley ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Tri Li Li ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Fa Sol La ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Carmel ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Aspan ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Aeolus ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Barbara ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Alpis",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/28977583-Sababa-5-Aspan",
+ "videos": [
+  {
+   "duration": 264,
+   "title": "Sababa 5 - Wembley (Batov Records)",
+   "uri": "https://www.youtube.com/watch?v=9eiJ2y6Iw8k"
+  },
+  {
+   "duration": 352,
+   "title": "Tri Li Li",
+   "uri": "https://www.youtube.com/watch?v=_ge426yFKmk"
+  },
+  {
+   "duration": 456,
+   "title": "SABABA 5 -  AEOLUS",
+   "uri": "https://www.youtube.com/watch?v=DsSGhxgg0uA"
+  },
+  {
+   "duration": 251,
+   "title": "SABABA 5 - ASPAN",
+   "uri": "https://www.youtube.com/watch?v=FsfRkk6Ggk0"
+  },
+  {
+   "duration": 199,
+   "title": "SABABA 5 - ALPIS",
+   "uri": "https://www.youtube.com/watch?v=ktXNLHP-hlM"
+  },
+  {
+   "duration": 233,
+   "title": "SABABA 5 - CARMEL",
+   "uri": "https://www.youtube.com/watch?v=Twcv0RBrahY"
+  }
+ ],
+ "year": 2023
+}

@@ -1,0 +1,417 @@
+{
+ "artists": [
+  {
+   "anv": "Roberto Delgado And His Orchestra",
+   "id": 355863,
+   "join": "",
+   "name": "Roberto Delgado & His Orchestra",
+   "resource_url": "https://api.discogs.com/artists/355863",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Zu8DBIRjWg8p_CJ353bvILm-Hpsgb61OooF2EHuoWnY/rs:fit/g:sm/q:90/h:210/w:317/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1NTg2/My0xNDI4NDY0ODg3/LTUyNjMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Folk, World, & Country"
+ ],
+ "id": 4166419,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/6PGwGCQ3N9AMkqe_hBGZMiW1GPz_YbJC2Qn2QUXDLsw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjY0/MTktMTM1NzQ3MTk0/NC0yMTYwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/6PGwGCQ3N9AMkqe_hBGZMiW1GPz_YbJC2Qn2QUXDLsw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjY0/MTktMTM1NzQ3MTk0/NC0yMTYwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/5AeSBg37ssRhrbk-Emq5kJjNARAWpaunlbK2yt_hQ2A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjY0/MTktMTM1NzQ3MTk0/NC0yMTYwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "237 426",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  },
+  {
+   "catno": "237.426",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Cat.# on sleeve: 237 426\r\nCat.# on record: 237.426\r\n\r\nTitle presented as Blue-Hawaii on labels.\r\n\r\n",
+ "released": "1973",
+ "styles": [
+  "Easy Listening",
+  "Hawaiian"
+ ],
+ "title": "Blue Hawaii",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Owens",
+     "id": 862342,
+     "join": "",
+     "name": "Harry Owens",
+     "resource_url": "https://api.discogs.com/artists/862342",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Sweet Leilani",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Hoffman",
+     "id": 609077,
+     "join": "",
+     "name": "Al Hoffman",
+     "resource_url": "https://api.discogs.com/artists/609077",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "King",
+     "id": 857944,
+     "join": "",
+     "name": "Charles E. King",
+     "resource_url": "https://api.discogs.com/artists/857944",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Manning",
+     "id": 706105,
+     "join": "",
+     "name": "Dick Manning",
+     "resource_url": "https://api.discogs.com/artists/706105",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Hawaiian Wedding-Song",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Freed",
+     "id": 555147,
+     "join": "",
+     "name": "Arthur Freed",
+     "resource_url": "https://api.discogs.com/artists/555147",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Brown",
+     "id": 555146,
+     "join": "",
+     "name": "Nacio Herb Brown",
+     "resource_url": "https://api.discogs.com/artists/555146",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Pagan Love Song",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Thomas",
+     "id": 857935,
+     "join": "",
+     "name": "Michael Thomas (6)",
+     "resource_url": "https://api.discogs.com/artists/857935",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Hawaii Tattoo",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Clausen",
+     "id": 1045454,
+     "join": "",
+     "name": "Dieter Clausen",
+     "resource_url": "https://api.discogs.com/artists/1045454",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Polynesian Waltz",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Robin",
+     "id": 531605,
+     "join": "",
+     "name": "Leo Robin",
+     "resource_url": "https://api.discogs.com/artists/531605",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Rainger",
+     "id": 531602,
+     "join": "",
+     "name": "Ralph Rainger",
+     "resource_url": "https://api.discogs.com/artists/531602",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Blue Hawaii",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Delgado",
+     "id": 383012,
+     "join": "",
+     "name": "Roberto Delgado",
+     "resource_url": "https://api.discogs.com/artists/383012",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A7",
+   "title": "Sun Of Hawaii",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Abraham",
+     "id": 676433,
+     "join": "",
+     "name": "Paul Abraham",
+     "resource_url": "https://api.discogs.com/artists/676433",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Blume Von Hawaii",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Coates",
+     "id": 496703,
+     "join": "",
+     "name": "Eric Coates",
+     "resource_url": "https://api.discogs.com/artists/496703",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Lawrence",
+     "id": 638169,
+     "join": "",
+     "name": "Jack Lawrence (2)",
+     "resource_url": "https://api.discogs.com/artists/638169",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Sleepy Lagoon",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Hellmer",
+     "id": 820235,
+     "join": "",
+     "name": "Heinz Hellmer",
+     "resource_url": "https://api.discogs.com/artists/820235",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Petersen",
+     "id": 1045455,
+     "join": "",
+     "name": "Wolf Petersen",
+     "resource_url": "https://api.discogs.com/artists/1045455",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Wini-Wini, Wana-Wana",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Goupil",
+     "id": 967446,
+     "join": "",
+     "name": "August Goupil",
+     "resource_url": "https://api.discogs.com/artists/967446",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Noble",
+     "id": 826296,
+     "join": "",
+     "name": "Johnny Noble",
+     "resource_url": "https://api.discogs.com/artists/826296",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gump",
+     "id": 2332172,
+     "join": "",
+     "name": "Richard B. Gump",
+     "resource_url": "https://api.discogs.com/artists/2332172",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "My Tane",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Philipp",
+     "id": 1332839,
+     "join": "",
+     "name": "Kim Philipp",
+     "resource_url": "https://api.discogs.com/artists/1332839",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Zeeden",
+     "id": 829516,
+     "join": "",
+     "name": "Peter Zeeden",
+     "resource_url": "https://api.discogs.com/artists/829516",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Hawaiian Blue Beat Baby",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Johnson",
+     "id": 1045456,
+     "join": "",
+     "name": "Benny Johnson (2)",
+     "resource_url": "https://api.discogs.com/artists/1045456",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "Honolulu Ragtime Doll",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Scott",
+     "id": 722396,
+     "join": "",
+     "name": "Clement Scott",
+     "resource_url": "https://api.discogs.com/artists/722396",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kaihau",
+     "id": 722400,
+     "join": "",
+     "name": "Maewa Kaihau",
+     "resource_url": "https://api.discogs.com/artists/722400",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B7",
+   "title": "Maori Farewell Song (Now Is The Hour)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4166419-Roberto-Delgado-And-His-Orchestra-Blue-Hawaii",
+ "videos": [
+  {
+   "duration": 161,
+   "title": "Pagan Love Song / Roberto Delgado & His Orchestra",
+   "uri": "https://www.youtube.com/watch?v=PTKo9M-p2ng"
+  },
+  {
+   "duration": 165,
+   "title": "Roberto Delgado - Pagan Love Song",
+   "uri": "https://www.youtube.com/watch?v=_PJ1dt2sqoY"
+  },
+  {
+   "duration": 2238,
+   "title": "Roberto Delgado - Blue Hawaii.",
+   "uri": "https://www.youtube.com/watch?v=Z4rcuvxm0-Q"
+  }
+ ],
+ "year": 1973
+}

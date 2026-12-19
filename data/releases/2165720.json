@@ -1,0 +1,175 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Promo",
+    "Reissue",
+    "Unofficial Release"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 2165720,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/JLOuNKXuAzze8pQt6ffOmgjGx_BCtZYI8OPMYwgdcT8/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjU3/MjAtMTI2Nzk1MzQ2/Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/JLOuNKXuAzze8pQt6ffOmgjGx_BCtZYI8OPMYwgdcT8/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjU3/MjAtMTI2Nzk1MzQ2/Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/5jhegjsZCgaG5KZ9biUxOkSk-JzaRlE-EyqJVhXkjBA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjU3/MjAtMTI2Nzk1MzQ2/Ni5qcGVn.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "J.V. 941",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 31950,
+   "name": "J.V.S. Records, Inc.",
+   "resource_url": "https://api.discogs.com/labels/31950",
+   "thumbnail_url": "https://i.discogs.com/DqKQMx4F4CiCqptOtG_f4FQl-mKEAGdrbT9hIhKVYgs/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxOTUw/LTE2NDI0NjkxMjct/NDk0NS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Demonstration\n\nA Disco Classic\n\nNo artists credited on release.\n2010 replica of the original green labels bootleg [r11093013].\n",
+ "released": "2010",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "Untitled",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "Side 1",
+   "type_": "heading"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 173090,
+     "join": "",
+     "name": "The McCrarys",
+     "resource_url": "https://api.discogs.com/artists/173090",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Love On A Summer Night",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 17035,
+     "join": "",
+     "name": "Chaka Khan",
+     "resource_url": "https://api.discogs.com/artists/17035",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A2",
+   "title": "Live In Me",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Side 2",
+   "type_": "heading"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 131878,
+     "join": "",
+     "name": "Gene Dunlap",
+     "resource_url": "https://api.discogs.com/artists/131878",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "It's Just The Way I Feel",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 85863,
+     "join": "",
+     "name": "The Jones Girls",
+     "resource_url": "https://api.discogs.com/artists/85863",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "Night's Over Egypt",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2165720-Various-Untitled",
+ "videos": [
+  {
+   "duration": 358,
+   "title": "McCrarys - Love On A Summer Night (Extended Mix)",
+   "uri": "https://www.youtube.com/watch?v=rKvYm07JO7Y"
+  },
+  {
+   "duration": 276,
+   "title": "The McCrays - Love On A Summer Night",
+   "uri": "https://www.youtube.com/watch?v=EHx9KfHgW_A"
+  },
+  {
+   "duration": 233,
+   "title": "Rufus & Chaka Khan - Live In Me",
+   "uri": "https://www.youtube.com/watch?v=j5WgYSRFix0"
+  },
+  {
+   "duration": 234,
+   "title": "Rufus & Chaka Khan - Live In Me",
+   "uri": "https://www.youtube.com/watch?v=gu71gOVVcxo"
+  },
+  {
+   "duration": 291,
+   "title": "GENE DUNLAP   IT'S JUST THE WAY I FEEL",
+   "uri": "https://www.youtube.com/watch?v=Ch6TBSciw_Y"
+  },
+  {
+   "duration": 284,
+   "title": "The Jones Girls-Nights over Egypt 1981",
+   "uri": "https://www.youtube.com/watch?v=yUKcd9NjdrM"
+  }
+ ],
+ "year": 2010
+}

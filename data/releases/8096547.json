@@ -1,0 +1,159 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 38563,
+   "join": "",
+   "name": "Commodores",
+   "resource_url": "https://api.discogs.com/artists/38563",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Qy5JQwgzX_bRmLVtUu9mBaxnlJJ63g5rA3ABmIxskkY/rs:fit/g:sm/q:90/h:500/w:497/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM4NTYz/LTEyMzE3ODc4NDUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "Compilation"
+   ],
+   "name": "8-Track Cartridge",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 8096547,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/vjUjuuk6AeQF6fKUd9q9B8gKyRnD5_2XkDsWsZ4wcm4/rs:fit/g:sm/q:90/h:600/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwOTY1/NDctMTQ1NTA1OTA1/MC01ODg3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/vjUjuuk6AeQF6fKUd9q9B8gKyRnD5_2XkDsWsZ4wcm4/rs:fit/g:sm/q:90/h:600/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwOTY1/NDctMTQ1NTA1OTA1/MC01ODg3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/omcx6s9wllsiGW2KENEuaFCFKhQT0b3AZqDro6zc_eU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwOTY1/NDctMTQ1NTA1OTA1/MC01ODg3LmpwZWc.jpeg",
+   "width": 449
+  }
+ ],
+ "labels": [
+  {
+   "catno": "M7 912 HT",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1978",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "Commodores Greatest Hits",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "1-1",
+   "title": "Brick House",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "1-2",
+   "title": "Sweet Love",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "1-3",
+   "title": "Too Hot To Trot (Beg.)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "2-1",
+   "title": "Too Hot To Trot (Con.)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "2-2",
+   "title": "This Is Your Life",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "2-3",
+   "title": "Easy",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "2-4",
+   "title": "Fancy Dancer (Beg.)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "3-1",
+   "title": "Fancy Dancer (Con.)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "3-2",
+   "title": "Just To Be Close To You",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "3-3",
+   "title": "Slippery When Wet",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "4-1",
+   "title": "Machine Gun",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "4-2",
+   "title": "Three Times A Lady",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8096547-Commodores-Commodores-Greatest-Hits",
+ "videos": [
+  {
+   "duration": 213,
+   "title": "Commodores - Brick House (Audio)",
+   "uri": "https://www.youtube.com/watch?v=ZdJmXeod0RE"
+  },
+  {
+   "duration": 386,
+   "title": "Commodores  -  Just To Be Close To You",
+   "uri": "https://www.youtube.com/watch?v=hKSCUG2YqTM"
+  },
+  {
+   "duration": 395,
+   "title": "Sweet Love",
+   "uri": "https://www.youtube.com/watch?v=LKVA9YkUOC0"
+  },
+  {
+   "duration": 339,
+   "title": "Too Hot Ta Trot",
+   "uri": "https://www.youtube.com/watch?v=eJmJL1wXYn8"
+  },
+  {
+   "duration": 271,
+   "title": "Commodores - Fancy Dancer",
+   "uri": "https://www.youtube.com/watch?v=zKZOuP2_ILs"
+  }
+ ],
+ "year": 1978
+}

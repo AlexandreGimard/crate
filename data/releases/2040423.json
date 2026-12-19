@@ -1,0 +1,131 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 96397,
+   "join": "",
+   "name": "The Equals",
+   "resource_url": "https://api.discogs.com/artists/96397",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/KRlxgJHOsfN54N7A-TtYZ7UQXNsgkyYFPQEoZ342jHc/rs:fit/g:sm/q:90/h:484/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk2Mzk3/LTE3OTIxNzg5ODIt/NjEyNy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 2040423,
+ "images": [
+  {
+   "height": 294,
+   "resource_url": "https://i.discogs.com/TmRmRGPvgLK9fRNkiOAO6VGsuhBFN-DZ3A76sPAR-j4/rs:fit/g:sm/q:90/h:294/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDA0/MjMtMTI2MDI2NTc4/MC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/TmRmRGPvgLK9fRNkiOAO6VGsuhBFN-DZ3A76sPAR-j4/rs:fit/g:sm/q:90/h:294/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDA0/MjMtMTI2MDI2NTc4/MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/YJWfSvN9-XmZyd7CVg_quDjo_j5juKRwZmYBJu7l6-0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDA0/MjMtMTI2MDI2NTc4/MC5qcGVn.jpeg",
+   "width": 299
+  }
+ ],
+ "labels": [
+  {
+   "catno": "203 655-241",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 14895,
+   "name": "President Records",
+   "resource_url": "https://api.discogs.com/labels/14895",
+   "thumbnail_url": "https://i.discogs.com/Q-LozrKImcVknCo4xRENhtHI5xAB-UsM4m6nMqHkvPM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0ODk1/LTE1NzkwOTA0NjEt/NzUzMy5wbmc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1970",
+ "styles": [],
+ "title": "Original Favorites",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Baby Come Back",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "I Won't Be There",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "I Get So Excited",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Softly Softly",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Green Light",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A6",
+   "title": "Michael And His Slipper Tree",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Viva Bobby Joe",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Rub A Dub Dub",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Soul Brother Clifford",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Hold Me Closer",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Giddy Up A Ding Dong",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B6",
+   "title": "Black Skin Blue Eyed Boys",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2040423-The-Equals-Original-Favorites",
+ "videos": [],
+ "year": 1970
+}

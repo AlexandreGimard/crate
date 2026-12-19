@@ -1,0 +1,97 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 32102,
+   "join": "",
+   "name": "DJ Slym Fas",
+   "resource_url": "https://api.discogs.com/artists/32102",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wFV6tmv6RYu4BJXEKYHu0NkFcJXt95wk_Rpx7jHLpRI/rs:fit/g:sm/q:90/h:188/w:188/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMyMTAy/LTE2MTU1NDQ2OTct/OTI4Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 8228618,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/4vvHajowtYHPZH2dkdzv3xXzvZlEivOwiZjTuqRZ8HE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMjg2/MTgtMTQ2OTE3ODc2/My0yNDUyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/4vvHajowtYHPZH2dkdzv3xXzvZlEivOwiZjTuqRZ8HE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMjg2/MTgtMTQ2OTE3ODc2/My0yNDUyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/EgE9uFAU2psjNojWGch3cC-xVLcD-zsbXciRoWovRG8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMjg2/MTgtMTQ2OTE3ODc2/My0yNDUyLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "INT-520",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 788,
+   "name": "Intangible Records & Soundworks",
+   "resource_url": "https://api.discogs.com/labels/788",
+   "thumbnail_url": "https://i.discogs.com/Q9sc75PcoWgcjDtkSRuZFxNwNSKc4x3OhzF-_vYAHFs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc4OC0x/NzY5MDE4MzM1LTE3/MzQuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Track durations and BPM are not provided on the record.\nBPM:\nA: 123\nB: 110",
+ "released": "2016-03-00",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Luv Music",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "This Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "5:57",
+   "position": "A",
+   "title": "Luv Music",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Logo Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "7:00",
+   "position": "B",
+   "title": "Set Yourself Free",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8228618-DJ-Slym-Fas-Luv-Music",
+ "videos": [
+  {
+   "duration": 360,
+   "title": "Luv Music (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=SwVsYCmnYPk"
+  },
+  {
+   "duration": 425,
+   "title": "Set Yourself Free (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=fveKgQ-cZNs"
+  }
+ ],
+ "year": 2016
+}

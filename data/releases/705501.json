@@ -1,0 +1,150 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 36080,
+   "join": "",
+   "name": "Ruby Turner",
+   "resource_url": "https://api.discogs.com/artists/36080",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/lcRrlLWnebawNkIb7UZCGpjCdIC2mRKsXof1zaRl1T4/rs:fit/g:sm/q:90/h:600/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM2MDgw/LTEzOTIzMjA5MjYt/OTMxNi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 705501,
+ "images": [
+  {
+   "height": 587,
+   "resource_url": "https://i.discogs.com/cS6SNlSaS-XUaJ-uDKVcPrRs1mwpYZ1RTqweO1yaEFA/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTUw/MS0xNTE0NzI3NDU5/LTk3ODcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/cS6SNlSaS-XUaJ-uDKVcPrRs1mwpYZ1RTqweO1yaEFA/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTUw/MS0xNTE0NzI3NDU5/LTk3ODcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/wg_PKnK146rklXvWGVvYM9d2c507HnF9Idvzi8UBGbE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTUw/MS0xNTE0NzI3NDU5/LTk3ODcuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MAGX 54",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1171228,
+   "name": "M&G (2)",
+   "resource_url": "https://api.discogs.com/labels/1171228",
+   "thumbnail_url": "https://i.discogs.com/r2OwGkiAvnQAq-EbfYIbhZM6tcDLY5Rpp3lxgKbRvo8/rs:fit/g:sm/q:90/h:301/w:402/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNzEy/MjgtMTYzNjM3OTM3/OC00ODkwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1994",
+ "styles": [
+  "House"
+ ],
+ "title": "Living For The City",
+ "tracklist": [
+  {
+   "duration": "8:54",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 351747,
+     "join": "",
+     "name": "James Gillespie",
+     "resource_url": "https://api.discogs.com/artists/351747",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Living For The City (House Of Scope Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:51",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 38075,
+     "join": "",
+     "name": "Wag Ya Tail",
+     "resource_url": "https://api.discogs.com/artists/38075",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Living For The City (Wag Ya Tail Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:13",
+   "extraartists": [
+    {
+     "anv": "Deep Freeze",
+     "id": 13076,
+     "join": "",
+     "name": "Deep Freeze Productions",
+     "resource_url": "https://api.discogs.com/artists/13076",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Living For The City (Dfp City Streets Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:42",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 63079,
+     "join": "",
+     "name": "Phil Bodger",
+     "resource_url": "https://api.discogs.com/artists/63079",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Living For The City (Funky Badger Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/705501-Ruby-Turner-Living-For-The-City",
+ "videos": [
+  {
+   "duration": 352,
+   "title": "Ruby Turner - Living For The City (Wag Ya Tail Remix)",
+   "uri": "https://www.youtube.com/watch?v=HtrKh6C_pYY"
+  },
+  {
+   "duration": 533,
+   "title": "RUBY TURNER LIVING FOR THE CITY HOUSE OF SCOPE MIX",
+   "uri": "https://www.youtube.com/watch?v=QmJQOTeNGrQ"
+  },
+  {
+   "duration": 551,
+   "title": "Ruby Turner - Living For The City (House Of Scope Dub)",
+   "uri": "https://www.youtube.com/watch?v=ypauKVPcuPE"
+  },
+  {
+   "duration": 363,
+   "title": "Ruby Turner - Living For The City (Wag Ya Tail Dub)",
+   "uri": "https://www.youtube.com/watch?v=d6iUMysMfhI"
+  }
+ ],
+ "year": 1994
+}

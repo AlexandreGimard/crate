@@ -1,0 +1,78 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 213268,
+   "join": "",
+   "name": "Sugarloaf Gangsters",
+   "resource_url": "https://api.discogs.com/artists/213268",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Sweden",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Latin",
+  "Funk / Soul"
+ ],
+ "id": 775012,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/AMEC9YfK2UMWI0IFHIGCcCD4NPYwRaNQgMKvnhD6S5o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NTAx/Mi0xMjAyNjA1NTcx/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/AMEC9YfK2UMWI0IFHIGCcCD4NPYwRaNQgMKvnhD6S5o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NTAx/Mi0xMjAyNjA1NTcx/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/pzQe_t0h3k19OvrEztwXha37D-HAxz6mzKWbVsMebcc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NTAx/Mi0xMjAyNjA1NTcx/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GAMM035",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 17585,
+   "name": "G.A.M.M.",
+   "resource_url": "https://api.discogs.com/labels/17585",
+   "thumbnail_url": "https://i.discogs.com/mWA4Q5zH5TvVuNp6zCLfe119k1_IlUNRIwM4hj_hWZU/rs:fit/g:sm/q:90/h:161/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NTg1/LTEyMzk4MTg0NzEu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Side A does Rework \"Avant Le Jazz\" taken from the [m663499] Album.\nSide B is a Remix of [m435].",
+ "released": "2006",
+ "styles": [],
+ "title": "Avant Le Jazz / Ritmo Do Rouge",
+ "tracklist": [
+  {
+   "duration": "5:06",
+   "position": "A",
+   "title": "Avant Le Jazz",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "position": "B",
+   "title": "Ritmo Do Rouge",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/775012-Sugarloaf-Gangsters-Avant-Le-Jazz-Ritmo-Do-Rouge",
+ "videos": [
+  {
+   "duration": 309,
+   "title": "SUGARLOAF GANGSTERS-AVANT LE JAZZ",
+   "uri": "https://www.youtube.com/watch?v=mdpKNu6BROc"
+  }
+ ],
+ "year": 2006
+}

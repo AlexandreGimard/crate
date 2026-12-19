@@ -1,0 +1,99 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3108318,
+   "join": "",
+   "name": "Gigi Testa",
+   "resource_url": "https://api.discogs.com/artists/3108318",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/gLMmwTIhnUsnPhddSIh95D8lQavoDvf6VNp5MMdbkO4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMxMDgz/MTgtMTQ2OTU0Njk2/NC00Mjk4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM",
+    "Repress"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Jazz"
+ ],
+ "id": 27263637,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/T39UhZs8laXlalgUYL_avvR-fE_WYQmOdCS0awPiiDs/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjYz/NjM3LTE2ODU3MTQz/OTYtMTkxMi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/T39UhZs8laXlalgUYL_avvR-fE_WYQmOdCS0awPiiDs/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjYz/NjM3LTE2ODU3MTQz/OTYtMTkxMi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/WEcoNusiNl_i41rB9uWF3eszEOLzfgL9cX8zDqertAE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjYz/NjM3LTE2ODU3MTQz/OTYtMTkxMi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RH-STORE JAMS 024",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 560729,
+   "name": "Rush Hour Store Jams",
+   "resource_url": "https://api.discogs.com/labels/560729",
+   "thumbnail_url": "https://i.discogs.com/XU0i43LWjC6FwCbuV3LuvRAuaY6vmmGPy8fGMv7fTo8/rs:fit/g:sm/q:90/h:186/w:239/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2MDcy/OS0xNTcxOTA2MTE0/LTgzMDMuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2023",
+ "styles": [
+  "House",
+  "Balearic"
+ ],
+ "title": "Jinja",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Jinja",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Malinke",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Echoes In The Sky",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/27263637-Gigi-Testa-Jinja",
+ "videos": [
+  {
+   "duration": 478,
+   "title": "Gigi Testa - Malinke [RH-STOREJAMS024]",
+   "uri": "https://www.youtube.com/watch?v=e7rAViZT6yY"
+  },
+  {
+   "duration": 404,
+   "title": "Gigi Testa - Echoes In The Sky [RH-STOREJAMS024]",
+   "uri": "https://www.youtube.com/watch?v=KnQmVnjGPBY"
+  },
+  {
+   "duration": 452,
+   "title": "Gigi Testa - Jinja [RH-STOREJAMS024]",
+   "uri": "https://www.youtube.com/watch?v=gazqkp8W-wc"
+  }
+ ],
+ "year": 2023
+}

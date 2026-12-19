@@ -1,0 +1,80 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 37224,
+   "join": "",
+   "name": "Sister Sledge",
+   "resource_url": "https://api.discogs.com/artists/37224",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/IqgFJHy0uB2azqeG-BV849bxxvSiCnrnj4AchM75dfI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM3MjI0/LTEzMzY2NjUxNTIt/MTQ5Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1212790,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/9B0qJOB-ApiFeO3pRKfA6nDsS6eu4kUF-u5XYOIg_k4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTI3/OTAtMTIxODQwODYy/My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/9B0qJOB-ApiFeO3pRKfA6nDsS6eu4kUF-u5XYOIg_k4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTI3/OTAtMTIxODQwODYy/My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/m1z8bVieORCR9NNj6lHTKyyFW5FvLhzcZY_LJLPkMNQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTI3/OTAtMTIxODQwODYy/My5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DSKO 212",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 9638,
+   "name": "Cotillion",
+   "resource_url": "https://api.discogs.com/labels/9638",
+   "thumbnail_url": "https://i.discogs.com/RNOYM6nVFn4A0XF-TivufnKJ2datvpFMciasOFA-BJU/rs:fit/g:sm/q:90/h:261/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk2Mzgt/MTU4NDAzMDc0NS0z/MDk3LnBuZw.jpeg"
+  }
+ ],
+ "notes": "Published by Chic Music, Inc. BMI.\nSame track on both sides.\nST-DSKO-37601 SP",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Got To Love Somebody",
+ "tracklist": [
+  {
+   "duration": "6:50",
+   "position": "A",
+   "title": "Got To Love Somebody",
+   "type_": "track"
+  },
+  {
+   "duration": "6:50",
+   "position": "B",
+   "title": "Got To Love Somebody",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1212790-Sister-Sledge-Got-To-Love-Somebody",
+ "videos": [
+  {
+   "duration": 210,
+   "title": "Sister Sledge - Got To Love Somebody (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=GewHOc5jmoc"
+  }
+ ],
+ "year": 1979
+}

@@ -1,0 +1,100 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 32990,
+   "join": "",
+   "name": "George Michael",
+   "resource_url": "https://api.discogs.com/artists/32990",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RaEZ5_Gs_bXoA_QM8Viykl9Z4xXrwvv0nL4jFTK7_vw/rs:fit/g:sm/q:90/h:600/w:486/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMyOTkw/LTE2MDc1MDY3MTYt/NTg0My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 764964,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/nLYiJeFyPP2qttF3HyrXRLWtPvtzssiWNXnZmnmJs6A/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NDk2/NC0xMjAxMTM4Njc1/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/nLYiJeFyPP2qttF3HyrXRLWtPvtzssiWNXnZmnmJs6A/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NDk2/NC0xMjAxMTM4Njc1/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/GxkgWk1NSwSFSLi9DBoUcSaijHlQGsLwfBY73H9yCpw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NDk2/NC0xMjAxMTM4Njc1/LmpwZWc.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "653049 7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "EPC 653049 7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "℗ 1987 CBS Records\n© 1988 CBS Records Inc./Epic\n\nPrinted/made in Holland\nDistribution CBS Records/CBS Disques S.A.\n\nTrack A taken from the Epic LP [url=http://www.discogs.com/George-Michael-Faith/release/413315](EPC 460000 1).[/url] \n\nMastered at CBS Studios.\nOriginal sound recording made by CBS Records.\n\nRunouts are stamped, except variant 2 last `B´ is etched.",
+ "released": "1988",
+ "styles": [
+  "Ballad"
+ ],
+ "title": "Kissing A Fool.",
+ "tracklist": [
+  {
+   "duration": "4:34",
+   "position": "A",
+   "title": "Kissing A Fool",
+   "type_": "track"
+  },
+  {
+   "duration": "4:34",
+   "position": "B",
+   "title": "Kissing A Fool (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/764964-George-Michael-Kissing-A-Fool",
+ "videos": [
+  {
+   "duration": 274,
+   "title": "George Michael - Kissing a Fool",
+   "uri": "https://www.youtube.com/watch?v=hhmj6Gm-6Do"
+  },
+  {
+   "duration": 278,
+   "title": "George Michael - Kissing a Fool (Instrumental - Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=jyivRwXd8NE"
+  },
+  {
+   "duration": 231,
+   "title": "George Michael - A Last Request (I Want Your Sex) (Pt. 3 - Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=2CJzz7jjbj8"
+  }
+ ],
+ "year": 1988
+}

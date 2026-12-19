@@ -1,0 +1,113 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3386931,
+   "join": "",
+   "name": "La Nouvelle Génération",
+   "resource_url": "https://api.discogs.com/artists/3386931",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Latin"
+ ],
+ "id": 16251885,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/1DK4cQV-IQn_o0et1u14rqepWOwmooSGe95_8Lrn9_g/rs:fit/g:sm/q:90/h:600/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjUx/ODg1LTE2MDYwMTI4/NjctMjI0Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/1DK4cQV-IQn_o0et1u14rqepWOwmooSGe95_8Lrn9_g/rs:fit/g:sm/q:90/h:600/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjUx/ODg1LTE2MDYwMTI4/NjctMjI0Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/m6KhTacBzL7E_XoxWqW_NSOvBhSNcy97nw430bFWGB4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjUx/ODg1LTE2MDYwMTI4/NjctMjI0Ny5qcGVn.jpeg",
+   "width": 581
+  }
+ ],
+ "labels": [
+  {
+   "catno": "NG-1715",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 269345,
+   "name": "Keel Record Mfg. Of Canada Limited",
+   "resource_url": "https://api.discogs.com/labels/269345",
+   "thumbnail_url": "https://i.discogs.com/vEe-LCFgyH61AiFCvYhoClyJwmlo21nAGo9mRdipvlE/rs:fit/g:sm/q:90/h:196/w:287/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2OTM0/NS0xNTQwMDg5MjQz/LTY1NDYuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": null,
+ "styles": [],
+ "title": "Echoes De Tijuana ",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Et Maintenant",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Can Can",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Viens - T'en Fille",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Mexicali Rose",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Le Chant Hindou",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "La Paloma",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Du Pays De L'Espoir",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Oh! Danny Boy",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Swanee River",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/16251885-La-Nouvelle-Génération-Echoes-De-Tijuana-",
+ "videos": [],
+ "year": 0
+}

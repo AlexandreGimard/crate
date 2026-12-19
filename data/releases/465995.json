@@ -1,0 +1,104 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 82333,
+   "join": "",
+   "name": "Vanessa Williams",
+   "resource_url": "https://api.discogs.com/artists/82333",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qI9O7IklrzBhxetJ_--MpycQDNkAdzH1Ql9oueliSE8/rs:fit/g:sm/q:90/h:469/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgyMzMz/LTE3OTMzOTkxMzgt/MTYwOS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 465995,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/sCjs33zPVbpFS_H9QrKmn4T3ng6ToVLmOkMXGSyQCWA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NTk5/NS0xNjgxODMyNDIy/LTYyMjguanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/sCjs33zPVbpFS_H9QrKmn4T3ng6ToVLmOkMXGSyQCWA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NTk5/NS0xNjgxODMyNDIy/LTYyMjguanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/1LfexwV0PNDTfiFJa49iaYtQ1Sh1UUcPEamLqYBwYOA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NTk5/NS0xNjgxODMyNDIy/LTYyMjguanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "887 386-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8511,
+   "name": "Wing Records",
+   "resource_url": "https://api.discogs.com/labels/8511",
+   "thumbnail_url": "https://i.discogs.com/rHUXMl_DLNYiwW4ek4BG6kNRvBpm2YyzuK5-8f_tKC0/rs:fit/g:sm/q:90/h:363/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg1MTEt/MTUyNTA4MjI3NC0x/NDI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Additional Production, Beats, Samples & Edits by\r\nHank Shocklee,\r\nEric VIETNAM Sadler, and\r\nBill Stephney.\r\n\r\nMastered by Lacquer Cutting Legend\r\nHerbie \"The Right Pump\" Powers\" at\r\nFrankford Wayne Mastering Labs in NYC. \r\n",
+ "released": "1988",
+ "styles": [
+  "Contemporary R&B"
+ ],
+ "title": "The Right Stuff",
+ "tracklist": [
+  {
+   "duration": "4:15",
+   "position": "A1",
+   "title": "The Right Stuff (Radio Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:37",
+   "position": "A2",
+   "title": "The Right Stuff (Extended Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:51",
+   "position": "B1",
+   "title": "The Right Stuff (Edited Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:43",
+   "position": "B2",
+   "title": "The Right Stuff (Dub-A-Delic)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/465995-Vanessa-Williams-The-Right-Stuff",
+ "videos": [
+  {
+   "duration": 346,
+   "title": "Vanessa Williams - The Right Stuff (Dub-A-Delic)",
+   "uri": "https://www.youtube.com/watch?v=g-OihukQCKc"
+  },
+  {
+   "duration": 338,
+   "title": "Vanessa Williams-The Right Stuff [Extended Version]",
+   "uri": "https://www.youtube.com/watch?v=Xp0XMziqibU"
+  },
+  {
+   "duration": 305,
+   "title": "Vanessa Williams - The Right Stuff",
+   "uri": "https://www.youtube.com/watch?v=m3Urr8J3RYQ"
+  }
+ ],
+ "year": 1988
+}

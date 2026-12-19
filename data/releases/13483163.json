@@ -1,0 +1,107 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1990313,
+   "join": "",
+   "name": "Jungle By Night",
+   "resource_url": "https://api.discogs.com/artists/1990313",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/GR1GZloGuTLu-QkoK3Qd7NsWituJHX8a0kHW4Q2RqiI/rs:fit/g:sm/q:90/h:234/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE5OTAz/MTMtMTM5ODI4ODcz/OC05MTE1LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Record Store Day"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 13483163,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/W2i37_NNMIIlYKptPFxEox2EMrm7wTnNFGQSqOdQ9us/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDgz/MTYzLTE1NjcxNzM5/MDgtMzA5My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/W2i37_NNMIIlYKptPFxEox2EMrm7wTnNFGQSqOdQ9us/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDgz/MTYzLTE1NjcxNzM5/MDgtMzA5My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/UCMMfLTjktL_zQeLbhlclMLKDVy8h_qbFd96Y1CijO4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDgz/MTYzLTE1NjcxNzM5/MDgtMzA5My5qcGVn.jpeg",
+   "width": 590
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ND 004",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 927433,
+   "name": "New Dawn (6)",
+   "resource_url": "https://api.discogs.com/labels/927433"
+  }
+ ],
+ "notes": "Record Store Day 2019 release",
+ "released": "2019-04-13",
+ "styles": [
+  "Deep House",
+  "House"
+ ],
+ "title": "Livingstone Remixes",
+ "tracklist": [
+  {
+   "duration": "10:21",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 693,
+     "join": "",
+     "name": "Ron Trent",
+     "resource_url": "https://api.discogs.com/artists/693",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Spending Week (Ron Trent Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:15",
+   "extraartists": [
+    {
+     "anv": "Kuniyuki",
+     "id": 298915,
+     "join": "",
+     "name": "Kuniyuki Takahashi",
+     "resource_url": "https://api.discogs.com/artists/298915",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Love Boat (Kuniyuki Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/13483163-Jungle-By-Night-Livingstone-Remixes",
+ "videos": [
+  {
+   "duration": 496,
+   "title": "PREMIERE: Jungle By Night - LoveBoat (Kuniyuki Remix) [Dawn/Rush Hour]",
+   "uri": "https://www.youtube.com/watch?v=gnkOGDu87z4"
+  },
+  {
+   "duration": 615,
+   "title": "Jungle By Night - Spending Week (Ron Trent Remix)",
+   "uri": "https://www.youtube.com/watch?v=fB4WFTMuojs"
+  }
+ ],
+ "year": 2019
+}

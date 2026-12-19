@@ -1,0 +1,178 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 5844917,
+   "join": "",
+   "name": "Roberto Bronco",
+   "resource_url": "https://api.discogs.com/artists/5844917",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Hip Hop"
+ ],
+ "id": 14182320,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/WaFdZM473yqcNttK1h5u0zFYaaRCRcDr53YYJqpaX9c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTgy/MzIwLTE1Njk0MDQz/OTUtOTA0MC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/WaFdZM473yqcNttK1h5u0zFYaaRCRcDr53YYJqpaX9c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTgy/MzIwLTE1Njk0MDQz/OTUtOTA0MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/S24LJlBNtQd9DHOC0UfWsX8sSPDzLGu8UlNp3LMVCD8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTgy/MzIwLTE1Njk0MDQz/OTUtOTA0MC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DISRWAXLP01",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1056769,
+   "name": "Deep Inspiration Show Records",
+   "resource_url": "https://api.discogs.com/labels/1056769",
+   "thumbnail_url": "https://i.discogs.com/MH6QHfsdtPiRUxmH-dYLBD44PX2GmfxuuXff8O6S_9g/rs:fit/g:sm/q:90/h:202/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNTY3/NjktMTUxNTUxOTM3/My02MTk4LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2019-10-08",
+ "styles": [
+  "Instrumental",
+  "Boom Bap"
+ ],
+ "title": "Lost Souls",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Lay Back",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Golden",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Truth",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Trumpen",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Out The Box",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Lost Souls",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Turn",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Rest In Peace",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Those Days",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Tape Jam",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/14182320-Roberto-Bronco-Lost-Souls",
+ "videos": [
+  {
+   "duration": 2268,
+   "title": "Roberto Bronco - Lost Souls (Full Album)",
+   "uri": "https://www.youtube.com/watch?v=XJrkMhb8gaM"
+  },
+  {
+   "duration": 251,
+   "title": "Lost Souls",
+   "uri": "https://www.youtube.com/watch?v=QJRZJFGb5Ds"
+  },
+  {
+   "duration": 242,
+   "title": "Rest In Peace",
+   "uri": "https://www.youtube.com/watch?v=9iQkFhZW2LU"
+  },
+  {
+   "duration": 165,
+   "title": "Lay Back",
+   "uri": "https://www.youtube.com/watch?v=5JBMC1U6ylo"
+  },
+  {
+   "duration": 246,
+   "title": "Truth",
+   "uri": "https://www.youtube.com/watch?v=D0dOHSc77BQ"
+  },
+  {
+   "duration": 197,
+   "title": "Turn",
+   "uri": "https://www.youtube.com/watch?v=KzTEu575Shg"
+  },
+  {
+   "duration": 247,
+   "title": "Tape Jam",
+   "uri": "https://www.youtube.com/watch?v=JtvpZ2hMZ2w"
+  },
+  {
+   "duration": 204,
+   "title": "Golden",
+   "uri": "https://www.youtube.com/watch?v=5vYz4-XCN-Q"
+  },
+  {
+   "duration": 230,
+   "title": "Trumpen",
+   "uri": "https://www.youtube.com/watch?v=DwbssAmITlQ"
+  },
+  {
+   "duration": 223,
+   "title": "Out The Box",
+   "uri": "https://www.youtube.com/watch?v=AqSZ9Mq_6hw"
+  },
+  {
+   "duration": 253,
+   "title": "Those Days",
+   "uri": "https://www.youtube.com/watch?v=872Med_PHik"
+  }
+ ],
+ "year": 2019
+}

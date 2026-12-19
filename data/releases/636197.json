@@ -1,0 +1,152 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 78,
+   "join": "",
+   "name": "Azymuth",
+   "resource_url": "https://api.discogs.com/artists/78",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/XAMR1UBEtcU4s6tEuweZVJR0Yp4VfdtyzH5hBZPRfVc/rs:fit/g:sm/q:90/h:600/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc4LTE3/MzU2MjY4MTktNDE4/Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Latin"
+ ],
+ "id": 636197,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/5SnxpJXe8DNDmbPTytBmv_gnermNHWels6vKBQ-txRQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNjE5/Ny0xMTU5NzIyNDY3/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/5SnxpJXe8DNDmbPTytBmv_gnermNHWels6vKBQ-txRQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNjE5/Ny0xMTU5NzIyNDY3/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/bu-HUjrJ8jdLIWi-5YB0gVmtBU3Urpl1rPRpSTyv5Ks/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNjE5/Ny0xMTU5NzIyNDY3/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FARO 103",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 806,
+   "name": "Far Out Recordings",
+   "resource_url": "https://api.discogs.com/labels/806",
+   "thumbnail_url": "https://i.discogs.com/dRsJCWeapVFadR0VsDI-4XXNc-TF_PlX2HdKogl3uiY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgwNi0x/NTY2NDczMTg3LTk5/MzguanBlZw.jpeg"
+  }
+ ],
+ "notes": "Track A1 taken from Azymuth \"Pure (Best of Far Out Years 95-06)\" CD (FARO 105 CD). Original versions taken from the album: Azymuth \"Brazilian Soul\" (FARO 091 CD).",
+ "released": "2006-02-13",
+ "styles": [
+  "Latin",
+  "Jazzdance"
+ ],
+ "title": "Roda Piao (Remixes)",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 405092,
+     "join": "",
+     "name": "Mark Robertson",
+     "resource_url": "https://api.discogs.com/artists/405092",
+     "role": "Producer [Additional], Programmed By, Performer [Additional Instrumentation]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 158532,
+     "join": "",
+     "name": "Spiritual South",
+     "resource_url": "https://api.discogs.com/artists/158532",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Roda Piao (Spiritual South Purified Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 405092,
+     "join": "",
+     "name": "Mark Robertson",
+     "resource_url": "https://api.discogs.com/artists/405092",
+     "role": "Producer [Additional], Programmed By, Performer [Additional Instrumentation]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 158532,
+     "join": "",
+     "name": "Spiritual South",
+     "resource_url": "https://api.discogs.com/artists/158532",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Roda Piao (Spiritual South Purified Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5257,
+     "join": "",
+     "name": "Roc Hunter",
+     "resource_url": "https://api.discogs.com/artists/5257",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Sao Pedro (Roc Hunter Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/636197-Azymuth-Roda-Piao-Remixes",
+ "videos": [
+  {
+   "duration": 378,
+   "title": "São Pedro (Roc Hunter Remix)",
+   "uri": "https://www.youtube.com/watch?v=XFhXVkg_9Ik"
+  },
+  {
+   "duration": 300,
+   "title": "Roda Pião (Spiritual South Dub)",
+   "uri": "https://www.youtube.com/watch?v=m1UjsxuHNL0"
+  },
+  {
+   "duration": 363,
+   "title": "Azymuth - Roda Piao (Spiritual South Remix)",
+   "uri": "https://www.youtube.com/watch?v=hNsvQZnA4ws"
+  },
+  {
+   "duration": 241,
+   "title": "Azymuth - Roda Piao",
+   "uri": "https://www.youtube.com/watch?v=n2Oitzen53c"
+  }
+ ],
+ "year": 2006
+}

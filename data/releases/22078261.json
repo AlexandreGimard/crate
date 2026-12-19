@@ -1,0 +1,93 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6775679,
+   "join": ",",
+   "name": "Daniel Monaco",
+   "resource_url": "https://api.discogs.com/artists/6775679",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zsfK2kGRcOxyjM8jrJ6GyFJsu1a9G7a3Y-bOL6KxsqI/rs:fit/g:sm/q:90/h:600/w:558/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY3NzU2/NzktMTc1NzQxODM5/MS01MTM1LnBuZw.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 10757161,
+   "join": "",
+   "name": "MC Matsui",
+   "resource_url": "https://api.discogs.com/artists/10757161",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "7\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 22078261,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/81DSaV4bpp-kZQl7WrGGkUP9k4m_VwV0ykJEs_mXB98/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDc4/MjYxLTE3NDE3OTg5/NTYtMTQ0NC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/81DSaV4bpp-kZQl7WrGGkUP9k4m_VwV0ykJEs_mXB98/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDc4/MjYxLTE3NDE3OTg5/NTYtMTQ0NC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/pdk6087qiqq9Rlk7ZWlpNr0Pk9Fc5CvFMtdvnlCWWR0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDc4/MjYxLTE3NDE3OTg5/NTYtMTQ0NC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PRD INT-1001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 707781,
+   "name": "Periodica Records",
+   "resource_url": "https://api.discogs.com/labels/707781",
+   "thumbnail_url": "https://i.discogs.com/gCTKC1Z0rEHC9SVSmgr-f-7MeGBYQvVRdvSaKJdNpvc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwNzc4/MS0xNTg5NzM1MzY4/LTQyOTQuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2022-02-04",
+ "styles": [
+  "Boogie"
+ ],
+ "title": "Swimming",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Swimming With Turtle (亀の海遊)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Swimming With Dolphins (イルカと海へ)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/22078261-Daniel-Monaco-MC-Matsui-Swimming",
+ "videos": [
+  {
+   "duration": 286,
+   "title": "Daniel Monaco & MC Matsui - Swimming With Turtles (亀の海遊)",
+   "uri": "https://www.youtube.com/watch?v=_XhAlamedsc"
+  },
+  {
+   "duration": 249,
+   "title": "Swimming With Dolphins (イルカと海へ)",
+   "uri": "https://www.youtube.com/watch?v=vZR8agyodC4"
+  }
+ ],
+ "year": 2022
+}

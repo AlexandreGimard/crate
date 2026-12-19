@@ -1,0 +1,148 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 9142711,
+   "join": "",
+   "name": "The Zenmenn",
+   "resource_url": "https://api.discogs.com/artists/9142711",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/A0vEsmlFKFVs1qbwGSL2fzau9_4WHhofB7jlWC_fG_4/rs:fit/g:sm/q:90/h:549/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTkxNDI3/MTEtMTYyNTA3Njc2/OC01MzM3LnBuZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop",
+  "Folk, World, & Country"
+ ],
+ "id": 18281404,
+ "images": [
+  {
+   "height": 586,
+   "resource_url": "https://i.discogs.com/vaR0_9yntdV6uFXGxpvuKyCnwu51xUV4OZ04saKzrAU/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mjgx/NDA0LTE2ODYxNTc1/MzUtODc1OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/vaR0_9yntdV6uFXGxpvuKyCnwu51xUV4OZ04saKzrAU/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mjgx/NDA0LTE2ODYxNTc1/MzUtODc1OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/L9gA66EJohvduDk_hSW7jDwYdFhSdm-0bgVBNwNLTzo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mjgx/NDA0LTE2ODYxNTc1/MzUtODc1OS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MFM054",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 578259,
+   "name": "Music From Memory",
+   "resource_url": "https://api.discogs.com/labels/578259",
+   "thumbnail_url": "https://i.discogs.com/EXscreKd3_tBQVQWC7wlAAHozVdZYrWtJJhQkpeWWNE/rs:fit/g:sm/q:90/h:567/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3ODI1/OS0xMzg5MzA4MTI2/LTc3NzEuanBlZw.jpeg"
+  }
+ ],
+ "notes": "©℗ 2021\nManufactured in the EU\n\nRepressed in 2023",
+ "released": "2021-04-12",
+ "styles": [
+  "Ambient",
+  "Indie Pop"
+ ],
+ "title": "Enter The Zenmenn",
+ "tracklist": [
+  {
+   "duration": "6:29",
+   "position": "A1",
+   "title": "The Magic Eye",
+   "type_": "track"
+  },
+  {
+   "duration": "5:21",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 6415033,
+     "join": "",
+     "name": "John Moods",
+     "resource_url": "https://api.discogs.com/artists/6415033",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Homage To A Friendship",
+   "type_": "track"
+  },
+  {
+   "duration": "3:35",
+   "position": "A3",
+   "title": "Flags Of The World",
+   "type_": "track"
+  },
+  {
+   "duration": "4:21",
+   "position": "A4",
+   "title": "Bamboo Garden",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "position": "B1",
+   "title": "Stairway To Heaven",
+   "type_": "track"
+  },
+  {
+   "duration": "4:21",
+   "position": "B2",
+   "title": "Salad Bar",
+   "type_": "track"
+  },
+  {
+   "duration": "9:45",
+   "position": "B3",
+   "title": "Topaz (The Days Of Our Lives)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/18281404-The-Zenmenn-Enter-The-Zenmenn",
+ "videos": [
+  {
+   "duration": 390,
+   "title": "The Zenmenn - The Magic Eye [Official Video]",
+   "uri": "https://www.youtube.com/watch?v=w8bYUiFD-Ck"
+  },
+  {
+   "duration": 0,
+   "title": "The Zenmenn - Enter the Zenmenn (Full Album)",
+   "uri": "https://www.youtube.com/watch?v=q57Tsu1nbzc"
+  },
+  {
+   "duration": 319,
+   "title": "The Zenmenn - Homage To A Friendship - feat. John Moods [Official Video]",
+   "uri": "https://www.youtube.com/watch?v=mEMl8LR04m8"
+  },
+  {
+   "duration": 221,
+   "title": "The Zenmenn - Flags Of The World [Official Video]",
+   "uri": "https://www.youtube.com/watch?v=Tj8UkssXxv0"
+  },
+  {
+   "duration": 288,
+   "title": "The Zenmenn - Bamboo Garden [Official Video]",
+   "uri": "https://www.youtube.com/watch?v=iAh4d7R56AI"
+  },
+  {
+   "duration": 263,
+   "title": "The Zenmenn - Salad Bar [Official Video]",
+   "uri": "https://www.youtube.com/watch?v=12TZx9tcF9s"
+  }
+ ],
+ "year": 2021
+}

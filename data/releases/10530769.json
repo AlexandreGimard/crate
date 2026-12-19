@@ -1,0 +1,91 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8600,
+   "join": "",
+   "name": "First Choice",
+   "resource_url": "https://api.discogs.com/artists/8600",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/dtNXvgBkPzjDBEbLr9Xt_QJqsRr2OHGysUDtjddSkUs/rs:fit/g:sm/q:90/h:378/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg2MDAt/MTQ5NzExMTQzNy00/ODE4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "USA & Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 10530769,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/Vaa7IuIKtaZx1ynzXYV15NtRfojcWutfvVahAajEzjw/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTMw/NzY5LTE0OTkzMzYz/OTktNzkzNC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Vaa7IuIKtaZx1ynzXYV15NtRfojcWutfvVahAajEzjw/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTMw/NzY5LTE0OTkzMzYz/OTktNzkzNC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/YGSCEZT8p83R4LWUXwSvr_9Bo8yD2SoCXBv79iwj5io/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTMw/NzY5LTE0OTkzMzYz/OTktNzkzNC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SPEC-1619",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5411,
+   "name": "Unidisc",
+   "resource_url": "https://api.discogs.com/labels/5411",
+   "thumbnail_url": "https://i.discogs.com/bAAqO_LpINaQcSVA839w88U6eTXGzR93SexBz-HEwcE/rs:fit/g:sm/q:90/h:150/w:544/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0MTEt/MTcwNTAyNzY3My02/MjY1LnBuZw.jpeg"
+  }
+ ],
+ "notes": "Track A & B 2 in 1973, Track B 1 in 1974 originally released on Nickel Shoe Music.",
+ "released": null,
+ "styles": [
+  "Disco"
+ ],
+ "title": "Love And Happiness / The Player",
+ "tracklist": [
+  {
+   "duration": "6:58",
+   "position": "A",
+   "title": "Love And Happiness",
+   "type_": "track"
+  },
+  {
+   "duration": "7:12",
+   "position": "B1",
+   "title": "The Player",
+   "type_": "track"
+  },
+  {
+   "duration": "5:14",
+   "position": "B2",
+   "title": "Smarty Pants",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/10530769-First-Choice-Love-And-Happiness-The-Player",
+ "videos": [
+  {
+   "duration": 438,
+   "title": "First Choice - The Player",
+   "uri": "https://www.youtube.com/watch?v=Pds9B6DgR4g"
+  },
+  {
+   "duration": 412,
+   "title": "First Choice - Love and Happiness",
+   "uri": "https://www.youtube.com/watch?v=84H2hNfxlLw"
+  }
+ ],
+ "year": 0
+}

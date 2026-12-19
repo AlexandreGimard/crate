@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 167317,
+   "join": "",
+   "name": "Marcus Mixx",
+   "resource_url": "https://api.discogs.com/artists/167317",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/8A8V2bcSGDzO-rDwu1vWJ7iZUDLCOp8xZgpKA4sdMcA/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2NzMx/Ny0xNTUxMjA2Mjcy/LTk4NzAuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 7392251,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/GdkKhkdn312JvhV5wOZEKqaatKJT1l7N5sY8Qezbjh8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTIy/NTEtMTQ0MzQ2ODQ3/MC02NjI2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/GdkKhkdn312JvhV5wOZEKqaatKJT1l7N5sY8Qezbjh8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTIy/NTEtMTQ0MzQ2ODQ3/MC02NjI2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/UoM2_t0Ece1HIGZbB_5dY6cgO98nKWmfbsvjwa5LtDM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTIy/NTEtMTQ0MzQ2ODQ3/MC02NjI2LmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "UTTU 054",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 263123,
+   "name": "Unknown To The Unknown",
+   "resource_url": "https://api.discogs.com/labels/263123",
+   "thumbnail_url": "https://i.discogs.com/I2MggF8rBqlL5y5THSWdgpI0uYofh7ZytreUJdJMazA/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2MzEy/My0xNjYxMzQxNjI4/LTQ2MjMucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2015",
+ "styles": [
+  "House"
+ ],
+ "title": "Rub It Don't Go So Fast / Do You Luv 2 Dance",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Rub It Don't Go So Fast",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Do You Luv 2 Dance (Oh Yeah Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Do You Luv 2 Dance (Slippin Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7392251-Marcus-Mixx-Rub-It-Dont-Go-So-Fast-Do-You-Luv-2-Dance",
+ "videos": [
+  {
+   "duration": 491,
+   "title": "Marcus Mixx \"Rub It, Don't Go So Fast\"",
+   "uri": "https://www.youtube.com/watch?v=Qpb7kVkCIlY"
+  }
+ ],
+ "year": 2015
+}

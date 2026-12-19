@@ -1,0 +1,114 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 355150,
+   "join": "",
+   "name": "Party Freaks (2)",
+   "resource_url": "https://api.discogs.com/artists/355150",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/kjL5BHx5kPR8s1oVLNwsYRUFlXDqk_tbOhpYgJQL-eM/rs:fit/g:sm/q:90/h:311/w:311/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1NTE1/MC0xNDc2MzA3Nzg2/LTI5NjIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Hip Hop"
+ ],
+ "id": 589644,
+ "images": [
+  {
+   "height": 292,
+   "resource_url": "https://i.discogs.com/km9BUB3XNfvrPSsTYfDPMVGTljzcwolLI5ForT9cRsY/rs:fit/g:sm/q:90/h:292/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTY0/NC0xMjI3MTczMTc4/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/km9BUB3XNfvrPSsTYfDPMVGTljzcwolLI5ForT9cRsY/rs:fit/g:sm/q:90/h:292/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTY0/NC0xMjI3MTczMTc4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/5VedsKFuuIuQ3PItYRBsRQf6tUMlIgLpgQiS9Eoa2io/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTY0/NC0xMjI3MTczMTc4/LmpwZWc.jpeg",
+   "width": 300
+  }
+ ],
+ "labels": [
+  {
+   "catno": "234.785",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12872,
+   "name": "Injection Disco Dance Label",
+   "resource_url": "https://api.discogs.com/labels/12872",
+   "thumbnail_url": "https://i.discogs.com/_lS4USZZrDRqEq3rukVuGWgIyGj6fQUhh1_EgLyvs_s/rs:fit/g:sm/q:90/h:237/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyODcy/LTExNDA3Mzk2MjQu/anBlZw.jpeg"
+  },
+  {
+   "catno": "234785",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12872,
+   "name": "Injection Disco Dance Label",
+   "resource_url": "https://api.discogs.com/labels/12872",
+   "thumbnail_url": "https://i.discogs.com/_lS4USZZrDRqEq3rukVuGWgIyGj6fQUhh1_EgLyvs_s/rs:fit/g:sm/q:90/h:237/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyODcy/LTExNDA3Mzk2MjQu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Made in Holland\n\nAll Sounds By AKAI S900 Sampler",
+ "released": "1987",
+ "styles": [
+  "Hip Hop",
+  "Euro House"
+ ],
+ "title": "Let's Do It, Let's Dance (Party Medley)",
+ "tracklist": [
+  {
+   "duration": "5:20",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "3:48",
+     "position": "A-a",
+     "title": "Party Rap",
+     "type_": "track"
+    },
+    {
+     "duration": "1:32",
+     "position": "A-b",
+     "title": "Dance across The Floor",
+     "type_": "track"
+    }
+   ],
+   "title": "Let's Do It, Let's Dance (Party Medley)",
+   "type_": "index"
+  },
+  {
+   "duration": "4:36",
+   "position": "B",
+   "title": "On The Floor (Special Party Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/589644-Party-Freaks-2-Lets-Do-It-Lets-Dance-Party-Medley",
+ "videos": [
+  {
+   "duration": 304,
+   "title": "Party Freaks - Let's Do It, Let's Dance (Party Medley) (1987)",
+   "uri": "https://www.youtube.com/watch?v=WSoP_o5ZMqk"
+  },
+  {
+   "duration": 296,
+   "title": "On The Floor",
+   "uri": "https://www.youtube.com/watch?v=O-zUEzf3E40"
+  },
+  {
+   "duration": 302,
+   "title": "Party Freaks - Let's Do It Let's Dance",
+   "uri": "https://www.youtube.com/watch?v=p6G4DutFbo8"
+  }
+ ],
+ "year": 1987
+}

@@ -1,0 +1,152 @@
+{
+ "artists": [
+  {
+   "anv": "Gary Clail On-U Sound System",
+   "id": 30764,
+   "join": "Featuring",
+   "name": "Gary Clail & On-U Sound System",
+   "resource_url": "https://api.discogs.com/artists/30764",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/b8ij6xxHk57QH5IyrmsxQ1Jmh-XQxVLXMeVdXUCIsd4/rs:fit/g:sm/q:90/h:390/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwNzY0/LTEzMjYxMjMxMjEu/anBlZw.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 9866,
+   "join": "",
+   "name": "Bim Sherman",
+   "resource_url": "https://api.discogs.com/artists/9866",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/B8rlE2IhkbDFraXbLfQXYRQ10oPfCVPq5nrr7zjcMxE/rs:fit/g:sm/q:90/h:474/w:474/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk4NjYt/MTU4MDk4MTQ2My0y/NDAxLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Maxi-Single",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 131319,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/o8EsjAn06TqUkyC1VTag3b1i-VK3mzkdYSPAA2J9j80/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTMx/OS0xMzc4ODI1NDEw/LTM2MTUuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/o8EsjAn06TqUkyC1VTag3b1i-VK3mzkdYSPAA2J9j80/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTMx/OS0xMzc4ODI1NDEw/LTM2MTUuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/32vRVztO_HQJFZzwvNuggFkv33mDSUBCV23KvoQWISk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTMx/OS0xMzc4ODI1NDEw/LTM2MTUuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PT 43844",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 895,
+   "name": "RCA",
+   "resource_url": "https://api.discogs.com/labels/895",
+   "thumbnail_url": "https://i.discogs.com/q-zL2IXAAZL18V9Ova8MTy7NXCoGMloDEKM1yaHpays/rs:fit/g:sm/q:90/h:287/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5NS0x/NzY4MDgxMjYxLTMw/NDIuanBlZw.jpeg"
+  }
+ ],
+ "notes": "The original version taken from the [url=http://www.discogs.com/Gary-ClailOn-U-Sound-System-End-Of-The-Century-Party/master/15260]End Of The Century Party[/url] LP. \r\nPerfecto Music\r\n℗ 1990 The Copyright in this Sound Recording is owned by Perfecto Records Ltd.\r\nBMG Records (UK) Ltd. are the exclusive Licensees\r\nMade in Germany/Fabriqué en Allemagne.\r\n\r\nThanks to Bobby Marshall, Josh Dean & The Buzz Staff. No thanks to anyone who's messing up our planet.\r\nDMP Management 0273-684161.\r\n℗ & © Perfecto Records Ltd. 1990.\r\nPrinted in W. Germany",
+ "released": "1990",
+ "styles": [
+  "Leftfield",
+  "Downtempo"
+ ],
+ "title": "Beef",
+ "tracklist": [
+  {
+   "duration": "6:06",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5061,
+     "join": "",
+     "name": "Paul Oakenfold & Steve Osborne",
+     "resource_url": "https://api.discogs.com/artists/5061",
+     "role": "Remix, Recorded By [Re-recorded]",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Beef (The Future Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:26",
+   "position": "B",
+   "title": "Beef (The Original Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/131319-Gary-Clail-On-U-Sound-System-Featuring-Bim-Sherman-Beef",
+ "videos": [
+  {
+   "duration": 370,
+   "title": "Gary Clail (On-U Sound System) featuring Bim Sherman - Beef (The Future Mix)",
+   "uri": "https://www.youtube.com/watch?v=P45jtW_s6vI"
+  },
+  {
+   "duration": 387,
+   "title": "Gary Clail - Beef (Adrian Sherwood's Remix Of The Remix)",
+   "uri": "https://www.youtube.com/watch?v=jnzhvooQmOQ"
+  },
+  {
+   "duration": 334,
+   "title": "Gary Clail Featuring Bim Sherman - Beef (Future Mix) 1990",
+   "uri": "https://www.youtube.com/watch?v=hJH0gmFlycA"
+  },
+  {
+   "duration": 331,
+   "title": "Beef- Gary Clail on-U Sound System (Bim Sherman)",
+   "uri": "https://www.youtube.com/watch?v=NkzClysDXE8"
+  },
+  {
+   "duration": 323,
+   "title": "Gary Clail On-U Sound System Featuring Bim Sherman - Beef (The Original Version) (1990)",
+   "uri": "https://www.youtube.com/watch?v=ENv0lLt0L5s"
+  },
+  {
+   "duration": 324,
+   "title": "Gary Clail & On-U Sound System - Beef",
+   "uri": "https://www.youtube.com/watch?v=62w7KO6QUNI"
+  },
+  {
+   "duration": 325,
+   "title": "Beef",
+   "uri": "https://www.youtube.com/watch?v=luwRhnqbCaI"
+  },
+  {
+   "duration": 332,
+   "title": "Beef (The Future Mix) (12\" Version) | Gary Clail/On-U Sound System",
+   "uri": "https://www.youtube.com/watch?v=YoiqTLdSJtE"
+  },
+  {
+   "duration": 194,
+   "title": "Gary Clail On-U Sound System Featuring Bim Sherman - Beef (The Future Mix 7\" Edit) (1990)",
+   "uri": "https://www.youtube.com/watch?v=d1ZIMKi1bZo"
+  },
+  {
+   "duration": 218,
+   "title": "Gary Clail On-U Sound System - Beef (Low, Low, Low)",
+   "uri": "https://www.youtube.com/watch?v=qr5aHYcEYHY"
+  },
+  {
+   "duration": 317,
+   "title": "BILLY NO-CLIPS",
+   "uri": "https://www.youtube.com/watch?v=NXfwqavoSgA"
+  }
+ ],
+ "year": 1990
+}

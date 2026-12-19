@@ -1,0 +1,322 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 56799,
+   "join": "",
+   "name": "Randy Crawford",
+   "resource_url": "https://api.discogs.com/artists/56799",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/LxI_eDltDtSSVPVLqktZ-QDXCDnxrwYyqJztodrOIrs/rs:fit/g:sm/q:90/h:600/w:454/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU2Nzk5/LTE2NjIyMDkxODUt/NzY2NC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1813716,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/16SHxewVxDXkAteX6do-eaSa_f8dezAm7hFCiuz5cXE/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTM3/MTYtMTI3NjAwNTU2/MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/16SHxewVxDXkAteX6do-eaSa_f8dezAm7hFCiuz5cXE/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTM3/MTYtMTI3NjAwNTU2/MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/p8-eLjdLjrx6a1lFqs2RfRdqjWCjubJGw9RrjPpZS4E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTM3/MTYtMTI3NjAwNTU2/MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WB 56 791",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  },
+  {
+   "catno": "BSK 3421",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Produced for Crusaders Productions, Inc.\nA1, A3, B1 to B4 Published by © 1979 Four Knights Music Co./Irving Music, Inc. (BMI)\nA2 Published by © 1979 Virginia Aaron Music\nA4 Published by © 1979 Four Knights Music Co. (BMI)\nMastered at A&M Records\nRecorded at Wizard Recording Studios and Hollywood Sound Recorders in Los Angeles\nMade in Germany by WEA Musik GmbH\n℗ © 1980 Warner Bros. Records Inc.\n\nThe runout strings are etched\n",
+ "released": "1980",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "Now We May Begin",
+ "tracklist": [
+  {
+   "duration": "4:53",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 414536,
+     "join": "",
+     "name": "Rick Ruggieri",
+     "resource_url": "https://api.discogs.com/artists/414536",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60452,
+     "join": "",
+     "name": "Will Jennings",
+     "resource_url": "https://api.discogs.com/artists/60452",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Last Night At Danceland",
+   "type_": "track"
+  },
+  {
+   "duration": "4:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 211633,
+     "join": "",
+     "name": "David T. Walker",
+     "resource_url": "https://api.discogs.com/artists/211633",
+     "role": "Soloist, Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 56799,
+     "join": "",
+     "name": "Randy Crawford",
+     "resource_url": "https://api.discogs.com/artists/56799",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Tender Falls The Rain",
+   "type_": "track"
+  },
+  {
+   "duration": "3:51",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 414536,
+     "join": "",
+     "name": "Rick Ruggieri",
+     "resource_url": "https://api.discogs.com/artists/414536",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 273916,
+     "join": "",
+     "name": "Oscar Brashear",
+     "resource_url": "https://api.discogs.com/artists/273916",
+     "role": "Soloist, Trumpet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60452,
+     "join": "",
+     "name": "Will Jennings",
+     "resource_url": "https://api.discogs.com/artists/60452",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "My Heart Is Not As Young As It Used To Be",
+   "type_": "track"
+  },
+  {
+   "duration": "4:52",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Now We May Begin",
+   "type_": "track"
+  },
+  {
+   "duration": "6:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 414536,
+     "join": "",
+     "name": "Rick Ruggieri",
+     "resource_url": "https://api.discogs.com/artists/414536",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60452,
+     "join": "",
+     "name": "Will Jennings",
+     "resource_url": "https://api.discogs.com/artists/60452",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Blue Flame",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60452,
+     "join": "",
+     "name": "Will Jennings",
+     "resource_url": "https://api.discogs.com/artists/60452",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "One Day I'll Fly Away",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60453,
+     "join": "",
+     "name": "Wilton Felder",
+     "resource_url": "https://api.discogs.com/artists/60453",
+     "role": "Soloist, Tenor Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60452,
+     "join": "",
+     "name": "Will Jennings",
+     "resource_url": "https://api.discogs.com/artists/60452",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Same Old Story (Same Old Song)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60451,
+     "join": "",
+     "name": "Joe Sample",
+     "resource_url": "https://api.discogs.com/artists/60451",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60452,
+     "join": "",
+     "name": "Will Jennings",
+     "resource_url": "https://api.discogs.com/artists/60452",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "When Your Life Was Low",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1813716-Randy-Crawford-Now-We-May-Begin",
+ "videos": [
+  {
+   "duration": 297,
+   "title": "Now We May Begin",
+   "uri": "https://www.youtube.com/watch?v=nLTu0EliRP8"
+  }
+ ],
+ "year": 1980
+}

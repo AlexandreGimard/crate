@@ -1,0 +1,95 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1730742,
+   "join": "",
+   "name": "Koolkawa",
+   "resource_url": "https://api.discogs.com/artists/1730742",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 2151902,
+ "images": [
+  {
+   "height": 398,
+   "resource_url": "https://i.discogs.com/7HXAVx7tuY0TDQ1eNBQmYqUljc4Wgr2oGV1IrhSFbTg/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTE5/MDItMTQ4NzExMjcy/Mi05Mzk0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/7HXAVx7tuY0TDQ1eNBQmYqUljc4Wgr2oGV1IrhSFbTg/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTE5/MDItMTQ4NzExMjcy/Mi05Mzk0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/nYP6admbn8gTf8GKpzwZ1Jtc196iGlgTfdIrjJKjtps/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTE5/MDItMTQ4NzExMjcy/Mi05Mzk0LmpwZWc.jpeg",
+   "width": 400
+  }
+ ],
+ "labels": [
+  {
+   "catno": "575 107-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8742,
+   "name": "PolyGram",
+   "resource_url": "https://api.discogs.com/labels/8742",
+   "thumbnail_url": "https://i.discogs.com/oS31B3xxazJjGWIYVxpSx0TnI1OEG07roy9od1o_GzU/rs:fit/g:sm/q:90/h:360/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3NDIt/MTQyMjQ5MDU0MC0z/Mzc4LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1996",
+ "styles": [
+  "Euro House"
+ ],
+ "title": "La Bedouïa",
+ "tracklist": [
+  {
+   "duration": "6:29",
+   "position": "A1",
+   "title": "La Bedouïa (Kool Ragga)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:45",
+   "position": "A2",
+   "title": "La Bedouïa (Radio Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "1:41",
+   "position": "A3",
+   "title": "La Bedouïa (Accapella)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:08",
+   "position": "B1",
+   "title": "La Bedouïa (Kool Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:29",
+   "position": "B2",
+   "title": "La Bedouïa (Kool Ragga Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2151902-Koolkawa-La-Bedouïa",
+ "videos": [
+  {
+   "duration": 389,
+   "title": "Koolkawa ‎– La Bedouïa (Kool Ragga)",
+   "uri": "https://www.youtube.com/watch?v=8BJkyIa1xUU"
+  }
+ ],
+ "year": 1996
+}

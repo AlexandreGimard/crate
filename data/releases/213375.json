@@ -1,0 +1,173 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10262,
+   "join": "",
+   "name": "Duran Duran",
+   "resource_url": "https://api.discogs.com/artists/10262",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/HkXJFqmCGrV3p3nJwPNeffmk8USqrnFxrg0NlEZplQ4/rs:fit/g:sm/q:90/h:337/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMjYy/LTE3MzAwNTM5NzUt/NzYxOS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 213375,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/B-fs-JjWZGKG-HeN5nswB9LVIzJh-v3DjrTT7bPXRk8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzM3/NS0xNDMyMTQzNTE3/LTI1MjYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/B-fs-JjWZGKG-HeN5nswB9LVIzJh-v3DjrTT7bPXRk8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzM3/NS0xNDMyMTQzNTE3/LTI1MjYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/kjKNP65Yz4piapUVkynHSJ3txO-acCutR6SweIrzjuc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzM3/NS0xNDMyMTQzNTE3/LTI1MjYuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EMC 1654541",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 26126,
+   "name": "EMI",
+   "resource_url": "https://api.discogs.com/labels/26126",
+   "thumbnail_url": "https://i.discogs.com/kyUkdCkRdB9c0UbyACsewybDBqUqAVAU6ndQAp2VII4/rs:fit/g:sm/q:90/h:331/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2MTI2/LTEyMDY0Njg0NTEu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Recorded at Air Studios, Montserrat. Mixed at 301 Studios, Sydney.\r\nManufactured in the UK by EMI Records Ltd.\r\n\r\nIssued with a glossy thin card printed lyric inner sleeve",
+ "released": "1983-11-21",
+ "styles": [
+  "New Wave",
+  "Synth-pop"
+ ],
+ "title": "Seven And The Ragged Tiger",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "B J Nelson",
+     "id": 174743,
+     "join": "",
+     "name": "B.J. Nelson",
+     "resource_url": "https://api.discogs.com/artists/174743",
+     "role": "Vocals [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 294777,
+     "join": "",
+     "name": "Michelle Cobbs",
+     "resource_url": "https://api.discogs.com/artists/294777",
+     "role": "Vocals [Additional]",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "The Reflex",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "New Moon On Monday",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "(I'm Looking For) Cracks In The Pavement",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "I Take The Dice",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Of Crime And Passion",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "B J Nelson",
+     "id": 174743,
+     "join": "",
+     "name": "B.J. Nelson",
+     "resource_url": "https://api.discogs.com/artists/174743",
+     "role": "Vocals [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 294777,
+     "join": "",
+     "name": "Michelle Cobbs",
+     "resource_url": "https://api.discogs.com/artists/294777",
+     "role": "Vocals [Additional]",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Union Of The Snake",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Shadows On Your Side",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Tiger Tiger",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "The Seventh Stranger",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/213375-Duran-Duran-Seven-And-The-Ragged-Tiger",
+ "videos": [
+  {
+   "duration": 270,
+   "title": "Duran Duran - The Reflex (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=J5ebkj9x5Ko"
+  },
+  {
+   "duration": 260,
+   "title": "Duran Duran - Union Of The Snake (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=n6p5Q6_JBes"
+  },
+  {
+   "duration": 302,
+   "title": "Duran Duran - New Moon On Monday (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=m3a4OTh2Y8w"
+  }
+ ],
+ "year": 1983
+}

@@ -1,0 +1,88 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 863907,
+   "join": "",
+   "name": "Spilt Coffee",
+   "resource_url": "https://api.discogs.com/artists/863907",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/goQmwAj7om0LfdkBFSoWU-ThkYWhoMVUUpS0GiTAyRg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg2Mzkw/Ny0xNjI1MDY4NTQ3/LTE1MDEuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "White Label",
+    "Single Sided"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1026895,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/mPbiSCORYBad-QAaN5B85tGOSfhg2IX_qW5Kiff-2KE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjY4/OTUtMTYzMTc2MjIw/Mi04Mjk5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/mPbiSCORYBad-QAaN5B85tGOSfhg2IX_qW5Kiff-2KE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjY4/OTUtMTYzMTc2MjIw/Mi04Mjk5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/mbo8ul58Dg2VkM2cIyVgDPjPUALt3-C_fY5aJ3_n3yo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjY4/OTUtMTYzMTc2MjIw/Mi04Mjk5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SPC 001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 91309,
+   "name": "Spilt Coffee",
+   "resource_url": "https://api.discogs.com/labels/91309"
+  }
+ ],
+ "notes": "Sticker on side A reads 'Track B (Lost In Tokyo) was available as a free download from the Spilt Coffee website'.",
+ "released": "2005",
+ "styles": [
+  "Electro"
+ ],
+ "title": "Heavy Shoulders",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Heavy Shoulders",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1026895-Spilt-Coffee-Heavy-Shoulders",
+ "videos": [
+  {
+   "duration": 334,
+   "title": "Spilt Coffee – Heavy Shoulders [Spilt Coffee]",
+   "uri": "https://www.youtube.com/watch?v=TrEr94UHT6g"
+  },
+  {
+   "duration": 354,
+   "title": "Spilt Coffee - Lost In Tokyo [TRIX005]",
+   "uri": "https://www.youtube.com/watch?v=u8MUeFIXdnE"
+  },
+  {
+   "duration": 375,
+   "title": "M3 Project - Editors [TRIX005]",
+   "uri": "https://www.youtube.com/watch?v=4yFYjCTRVC8"
+  },
+  {
+   "duration": 336,
+   "title": "Droppenkiken - Take Life [TRIX005]",
+   "uri": "https://www.youtube.com/watch?v=OV_TnJzr6fg"
+  }
+ ],
+ "year": 2005
+}

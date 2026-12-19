@@ -1,0 +1,162 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1205075,
+   "join": "",
+   "name": "Los Hijos Del Rey",
+   "resource_url": "https://api.discogs.com/artists/1205075",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wor91OfeYyhT5Q9hZ1FDWijocGoKEuExl6WYTEYux-Q/rs:fit/g:sm/q:90/h:408/w:549/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyMDUw/NzUtMTY1MDAzNzE5/Ny02MjE4LnBuZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Latin"
+ ],
+ "id": 8456542,
+ "images": [
+  {
+   "height": 375,
+   "resource_url": "https://i.discogs.com/5uN5PIpAB1eNzeajRey7mgy6Csy2puAhVFH9S0cMNx8/rs:fit/g:sm/q:90/h:375/w:363/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTY1/NDItMTQ2MTk3MzQz/NC03MjEyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/5uN5PIpAB1eNzeajRey7mgy6Csy2puAhVFH9S0cMNx8/rs:fit/g:sm/q:90/h:375/w:363/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTY1/NDItMTQ2MTk3MzQz/NC03MjEyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/yH9sDrtwESQ2dIfpVEXgKP2wsJpuRjTW7QxWU0yg0vU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTY1/NDItMTQ2MTk3MzQz/NC03MjEyLmpwZWc.jpeg",
+   "width": 363
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RCSLP-2012",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 124351,
+   "name": "Combo Records (2)",
+   "resource_url": "https://api.discogs.com/labels/124351",
+   "thumbnail_url": "https://i.discogs.com/xOAyiVEXdFmi_IIXvgI3h9JsHtmb0HuoyyGDSCNN7MY/rs:fit/g:sm/q:90/h:167/w:407/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyNDM1/MS0xNDA3MDUxNjk4/LTc0ODAuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1979",
+ "styles": [
+  "Merengue"
+ ],
+ "title": "New Life",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Canto A Mi Pueblo",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Mi Mujer",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Palomita",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Dile A Fulano",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Boca Chica",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Tu Historia",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Feliciana",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Baitolina",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Sueno Azul",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Yo Cantare",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8456542-Los-Hijos-Del-Rey-New-Life",
+ "videos": [
+  {
+   "duration": 285,
+   "title": "LOS HIJOS DEL REY - TU HISTORIA.**(1979)**",
+   "uri": "https://www.youtube.com/watch?v=B0WTqwwNyHA"
+  },
+  {
+   "duration": 267,
+   "title": "LOS HIJOS DEL REY - MI MUJER.**(1979)**",
+   "uri": "https://www.youtube.com/watch?v=97vGjKFKaJc"
+  },
+  {
+   "duration": 271,
+   "title": "LOS HIJOS DEL REY - SUEÑO AZUL.**(1979)**",
+   "uri": "https://www.youtube.com/watch?v=Z6jGNw5wAsM"
+  },
+  {
+   "duration": 235,
+   "title": "LOS HIJOS DEL REY - BAITOLINA.**(1979)**",
+   "uri": "https://www.youtube.com/watch?v=rPCzoGoFoPU"
+  },
+  {
+   "duration": 289,
+   "title": "LOS HIJOS DEL REY - PALOMITA.**(1979)**",
+   "uri": "https://www.youtube.com/watch?v=RyVBPdcf_iA"
+  },
+  {
+   "duration": 287,
+   "title": "LOS HIJOS DEL REY - CANTO A MI PUEBLO.**(1979)**",
+   "uri": "https://www.youtube.com/watch?v=E9Pg8jm9SD0"
+  },
+  {
+   "duration": 290,
+   "title": "LOS HIJOS DEL REY - FELICIANA.**(1979)**",
+   "uri": "https://www.youtube.com/watch?v=LOf2tyccv2w"
+  },
+  {
+   "duration": 303,
+   "title": "LOS HIJOS DEL REY - YO CANTE.**(1979)**",
+   "uri": "https://www.youtube.com/watch?v=jDsRs05FOFo"
+  }
+ ],
+ "year": 1979
+}

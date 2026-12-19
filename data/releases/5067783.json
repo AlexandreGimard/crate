@@ -1,0 +1,86 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 85151,
+   "join": "",
+   "name": "Big Ben Tribe",
+   "resource_url": "https://api.discogs.com/artists/85151",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/PLNblrCvfTAmdWMNjCdTZDELtD5Ycm-J8vYBRrkjdAM/rs:fit/g:sm/q:90/h:401/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg1MTUx/LTEyNzEzNTQwMzcu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Reissue",
+    "Remastered",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 5067783,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/EfGsxI4N98BSgEuBUC0qC5a1BFosfGdw9fXDYM6GMBQ/rs:fit/g:sm/q:90/h:599/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNjc3/ODMtMTM4MzYwODYz/NC05MjY3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/EfGsxI4N98BSgEuBUC0qC5a1BFosfGdw9fXDYM6GMBQ/rs:fit/g:sm/q:90/h:599/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNjc3/ODMtMTM4MzYwODYz/NC05MjY3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/YnFKhsr0JdnN-m_xiEmHrIYxnDSveCJiOyjh7DAF6v0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNjc3/ODMtMTM4MzYwODYz/NC05MjY3LmpwZWc.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DE-057",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 157905,
+   "name": "Dark Entries",
+   "resource_url": "https://api.discogs.com/labels/157905",
+   "thumbnail_url": "https://i.discogs.com/MhwIeW1LOBNamrNIdvDuDouF6Sw1jnwBzWfhJM1ZRLg/rs:fit/g:sm/q:90/h:464/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1Nzkw/NS0xMjUwNzI0MjU5/LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Comes with an insert with info about the release\n\nOn back sleeve:\nBig Ben Tribe are: Ricky, Rene D.J., Roxy\nThanks to: July - Maxido - \"WOM\" - A. Banfi - B. Bergonzi - S. Annunziata - Maracich Bros.\n(C) 2013 Dark Entries Records\nOriginally released in 1984.\n\nOn insert:\n(C) + (P) 2013 Dark Entries Records\nInstruments: Mini Moog, Prophet 5, Korg Synthesizer, Linn Drum, Alembic Bass and Fender Stratocaster\nThank you: Ricky Persi, Jeffrey Sfire, George Horn, and Eloise Leigh.",
+ "released": "2014-01-14",
+ "styles": [
+  "Italo-Disco"
+ ],
+ "title": "Tarzan Loves The Summer Nights",
+ "tracklist": [
+  {
+   "duration": "7:14",
+   "position": "A",
+   "title": "Tarzan Loves The Summer Nights",
+   "type_": "track"
+  },
+  {
+   "duration": "7:27",
+   "position": "B",
+   "title": "Tarzan",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5067783-Big-Ben-Tribe-Tarzan-Loves-The-Summer-Nights",
+ "videos": [
+  {
+   "duration": 433,
+   "title": "Tarzan Loves the Summer Nights",
+   "uri": "https://www.youtube.com/watch?v=zmL2kfrMCHk"
+  },
+  {
+   "duration": 443,
+   "title": "Tarzan",
+   "uri": "https://www.youtube.com/watch?v=noWLmgZ4Yhg"
+  }
+ ],
+ "year": 2014
+}

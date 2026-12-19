@@ -1,0 +1,115 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 43064,
+   "join": "",
+   "name": "Inverse Cinematics",
+   "resource_url": "https://api.discogs.com/artists/43064",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/c2l_WWZdXPYsBilf2q4RAQvuiv0N5b3E7l9_aw6K0Oc/rs:fit/g:sm/q:90/h:321/w:354/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQzMDY0/LTExNTI2Mjc3ODUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Jazz"
+ ],
+ "id": 1526019,
+ "images": [
+  {
+   "height": 586,
+   "resource_url": "https://i.discogs.com/xAVrBXHWpzvr5BooCZhXw66sNQZ4FmeSNpJDbBtLP9s/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjYw/MTktMTI1Mjg0OTk0/Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/xAVrBXHWpzvr5BooCZhXw66sNQZ4FmeSNpJDbBtLP9s/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjYw/MTktMTI1Mjg0OTk0/Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/_h-v4u4tMkXQN0w80Y9OM78CDOccxjqqLuaNJzlXwXI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjYw/MTktMTI1Mjg0OTk0/Ny5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PULVER 042",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4963,
+   "name": "Pulver Records",
+   "resource_url": "https://api.discogs.com/labels/4963",
+   "thumbnail_url": "https://i.discogs.com/qcM-573xxzGEZhaRYFR-30sA8N4adVZqyW-0zXgDwjA/rs:fit/g:sm/q:90/h:236/w:236/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ5NjMt/MTE3MTkxMjU5MS5q/cGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2008",
+ "styles": [
+  "Downtempo",
+  "Future Jazz",
+  "Deep House"
+ ],
+ "title": "EP 1",
+ "tracklist": [
+  {
+   "duration": "6:36",
+   "position": "A1",
+   "title": "The Rise And Fall",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 451731,
+     "join": "",
+     "name": "Sam Irl",
+     "resource_url": "https://api.discogs.com/artists/451731",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "The Rise And Fall (Sam Irl Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:37",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1077181,
+     "join": "",
+     "name": "Jebidiah Pinnell",
+     "resource_url": "https://api.discogs.com/artists/1077181",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Take It Back To 86",
+   "type_": "track"
+  },
+  {
+   "duration": "5:07",
+   "position": "B2",
+   "title": "Passin' Through",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1526019-Inverse-Cinematics-EP-1",
+ "videos": [
+  {
+   "duration": 347,
+   "title": "Inverse Cinematics - Take It Back To 86 Feat. Jebidiah",
+   "uri": "https://www.youtube.com/watch?v=dsiHuJ7CUZw"
+  }
+ ],
+ "year": 2008
+}

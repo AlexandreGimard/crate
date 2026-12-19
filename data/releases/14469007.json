@@ -1,0 +1,155 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 35055,
+   "join": "Featuring",
+   "name": "One Way",
+   "resource_url": "https://api.discogs.com/artists/35055",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/oM0xzakRBYsFy2FzeF0mGKEiH1eobraID3sVtoY4aAU/rs:fit/g:sm/q:90/h:471/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1MDU1/LTE0NjA2NTA2MDIt/NTY3OC5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 220048,
+   "join": "",
+   "name": "Al Hudson",
+   "resource_url": "https://api.discogs.com/artists/220048",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/xUJBxeiswErtXG54whtAUuPZjIRJJi18eaMIb-nPAiE/rs:fit/g:sm/q:90/h:600/w:395/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyMDA0/OC0xNjAxODU5MDM0/LTMzNTQucG5n.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Company Cover"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 14469007,
+ "images": [
+  {
+   "height": 592,
+   "resource_url": "https://i.discogs.com/0B_wJDifRTA0EPMzzy-JEa9uWNcC651y5cYe49_RrAY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDY5/MDA3LTE2MjYyNDgz/OTctNTg0MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/0B_wJDifRTA0EPMzzy-JEa9uWNcC651y5cYe49_RrAY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDY5/MDA3LTE2MjYyNDgz/OTctNTg0MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/TbC3OPzGAJRl2-ld3weP54KowryzARALBYweulYUiGc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDY5/MDA3LTE2MjYyNDgz/OTctNTg0MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCAT 542",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  }
+ ],
+ "notes": "Issued in a MCA Disco company cover, with either a red or a green sticker.\n[r245949] was issued in a picture sleeve.\n\nSticker:\nSpecial U.S. Disco Mix\n\nLabels:\nSpecial Disco Mix\nOriginal sound recording made by MCA Records, Inc.\nMCA Records are the exclusive licensees for the U.K.\n℗ 1979 MCA Records Inc.\nMade in Gt Britain\n\nA. From the album \"One Woy\"-MCF 3043 [sic]",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Music (Special U.S. Disco Mix)",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 83376,
+     "join": "",
+     "name": "Kevin McCord",
+     "resource_url": "https://api.discogs.com/artists/83376",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Music (Full Length Version) (Special Disco Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Kevin McCord-Alicia Myers",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 62826,
+     "join": "",
+     "name": "Alicia Myers",
+     "resource_url": "https://api.discogs.com/artists/62826",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 83376,
+     "join": "",
+     "name": "Kevin McCord",
+     "resource_url": "https://api.discogs.com/artists/83376",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Tonight (Full Length Version) (Special Disco Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/14469007-One-Way-Featuring-Al-Hudson-Music-Special-US-Disco-Mix",
+ "videos": [
+  {
+   "duration": 439,
+   "title": "ONE WAY FEAT. AL HUDSON - MUSIC (MCAT 542)",
+   "uri": "https://www.youtube.com/watch?v=TxXfKzU_k5U"
+  },
+  {
+   "duration": 439,
+   "title": "Music",
+   "uri": "https://www.youtube.com/watch?v=W_BR3pM3pEQ"
+  },
+  {
+   "duration": 448,
+   "title": "Tonight",
+   "uri": "https://www.youtube.com/watch?v=KQiixISuoqw"
+  },
+  {
+   "duration": 0,
+   "title": "One Way Featuring Al Hudson ‎\"Music (Special U.S.  Disco Mix)\" Full 12\"",
+   "uri": "https://www.youtube.com/watch?v=FG5Bo8q3XFc"
+  },
+  {
+   "duration": 435,
+   "title": "One Way (Ft. Al Hudson) - Tonight [Full Length Version]",
+   "uri": "https://www.youtube.com/watch?v=MztBePSrKcM"
+  },
+  {
+   "duration": 443,
+   "title": "One Way Feat Al Hudson - Tonight (12\" Special U.S. Disco Mix 1979)",
+   "uri": "https://www.youtube.com/watch?v=9Ne0BhvZU3s"
+  }
+ ],
+ "year": 1979
+}

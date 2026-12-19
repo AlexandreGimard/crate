@@ -1,0 +1,121 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 246028,
+   "join": "",
+   "name": "Jimmy James (2)",
+   "resource_url": "https://api.discogs.com/artists/246028",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/G1-UlKKSUifbLimiHR--JivLE47RD1FzQE7wcbvpgjM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI0NjAy/OC0xMzIyOTM4OTgw/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 821204,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/T-Q2JXR74vdHP8O-_NkEu3wLaZT8ZXllGHl5kjawetM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTIw/NC0xMTYyMzg5Njcz/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/T-Q2JXR74vdHP8O-_NkEu3wLaZT8ZXllGHl5kjawetM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTIw/NC0xMTYyMzg5Njcz/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/uNdyOCb4PJFwF3gn88WIg5b22NaEsd7dDbW6v58cqLE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTIw/NC0xMTYyMzg5Njcz/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "45.PY. 140 193",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11716,
+   "name": "Pye Records",
+   "resource_url": "https://api.discogs.com/labels/11716",
+   "thumbnail_url": "https://i.discogs.com/a0TociXRSFjFupM5Qat0ES_dnIEoGwchnlq9drQfsHk/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNzE2/LTE1MjExOTU1MzYt/NTQ0NS5wbmc.jpeg"
+  },
+  {
+   "catno": "45. PY. 140193",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11716,
+   "name": "Pye Records",
+   "resource_url": "https://api.discogs.com/labels/11716",
+   "thumbnail_url": "https://i.discogs.com/a0TociXRSFjFupM5Qat0ES_dnIEoGwchnlq9drQfsHk/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNzE2/LTE1MjExOTU1MzYt/NTQ0NS5wbmc.jpeg"
+  }
+ ],
+ "notes": "Made in France",
+ "released": "1977",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Life",
+ "tracklist": [
+  {
+   "duration": "3:29",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 191271,
+     "join": "",
+     "name": "Biddu",
+     "resource_url": "https://api.discogs.com/artists/191271",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Life",
+   "type_": "track"
+  },
+  {
+   "duration": "3:37",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 246028,
+     "join": "",
+     "name": "Jimmy James (2)",
+     "resource_url": "https://api.discogs.com/artists/246028",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Whatcha Gonna Do",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/821204-Jimmy-James-2-Life",
+ "videos": [
+  {
+   "duration": 209,
+   "title": "JIMMY JAMES AND THE VAGABONDS - LIFE",
+   "uri": "https://www.youtube.com/watch?v=cIwvOyN2bSo"
+  },
+  {
+   "duration": 210,
+   "title": "JIMMY JAMES / LIFE / 1977 / A-SIDE / 7'' VINYL / 70'S",
+   "uri": "https://www.youtube.com/watch?v=3dEG2AKyciI"
+  },
+  {
+   "duration": 219,
+   "title": "JIMMY JAMES / WHATCHA GONNA DO / 1977 / B-SIDE / 7'' VINYL / 70'S",
+   "uri": "https://www.youtube.com/watch?v=_uyKApUfYeA"
+  }
+ ],
+ "year": 1977
+}

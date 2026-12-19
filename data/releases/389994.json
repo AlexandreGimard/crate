@@ -1,0 +1,295 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17971,
+   "join": ",",
+   "name": "Jermaine Jackson",
+   "resource_url": "https://api.discogs.com/artists/17971",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/__D-4JSrBaEm3n0ntRtp2p7h-Hm9K1uUvs4Snaip-bg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3OTcx/LTE1OTMyODExOTIt/OTc0NC5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 155852,
+   "join": "",
+   "name": "Pia Zadora",
+   "resource_url": "https://api.discogs.com/artists/155852",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/r7HYIC4PPzQKNdONt_e5ayjKy3jk9_6o7sHhoSaHGYE/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1NTg1/Mi0xNjM5NTk2MTk2/LTY2MjMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop",
+  "Stage & Screen"
+ ],
+ "id": 389994,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/t5upOgg4h1xKjLgnm3EFHho9VKDYNRmmdUcFwHV-Qcs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTk5/NC0xNTMxNTk4MTc0/LTk4NTMuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/t5upOgg4h1xKjLgnm3EFHho9VKDYNRmmdUcFwHV-Qcs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTk5/NC0xNTMxNTk4MTc0/LTk4NTMuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/Ku2uCPNUd6HCU1uCHRRZTJgpw1rTfWboLwbnzqcgkY8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTk5/NC0xNTMxNTk4MTc0/LTk4NTMuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "106 883",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 362,
+   "name": "Arista",
+   "resource_url": "https://api.discogs.com/labels/362",
+   "thumbnail_url": "https://i.discogs.com/LtFQ5vk9L_iX2QuscmOFE0TAcLtsQB7olAcijyQUZdA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2Mi0x/NTUwNzg3ODg4LTc0/ODguanBlZw.jpeg"
+  },
+  {
+   "catno": "106 839",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 362,
+   "name": "Arista",
+   "resource_url": "https://api.discogs.com/labels/362",
+   "thumbnail_url": "https://i.discogs.com/LtFQ5vk9L_iX2QuscmOFE0TAcLtsQB7olAcijyQUZdA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2Mi0x/NTUwNzg3ODg4LTc0/ODguanBlZw.jpeg"
+  }
+ ],
+ "notes": "On label side A:\n℗ 1984 Arista Records, Inc.\nYoungster Musikverlag (Sunrise-BMI/Sunset-ASCAP)\nJermaine Jackson appears courtesy of Arista Records, Inc.\n\nOn label side B:\n℗ 1984 Arista Records, Inc.\nYoungster\n\nOn front sleeve:\nFrom the motion picture [url=http://www.discogs.com/Various-Voyage-Of-The-Rock-Alien/master/151371]\"Voyage of the Rock Aliens\"[/url]\n\nOn back sleeve:\nWhen the rain begins to fall sung by Jermaine Jackson and Pia Zadora\nb/w \"Follow My Heartbeat\" sung by Pia Zadora\n\nPrinted in Western Germany by Mohndruck Graphische Betriebe GmbH, Gütersloh\nImprimé en République Fédérale d'Allemagne\n\n2nd Cat.No. 106 839 in brackets on cover.\n\nMastering/processing method: Direct Mastering.\n\nRelease also exists with a different [url=http://www.discogs.com/release/1923036]back cover[/url].",
+ "released": "1984",
+ "styles": [
+  "Soundtrack",
+  "Hi NRG"
+ ],
+ "title": "When The Rain Begins To Fall",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 17971,
+     "join": "&",
+     "name": "Jermaine Jackson",
+     "resource_url": "https://api.discogs.com/artists/17971",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 155852,
+     "join": "",
+     "name": "Pia Zadora",
+     "resource_url": "https://api.discogs.com/artists/155852",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:06",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 17971,
+     "join": "",
+     "name": "Jermaine Jackson",
+     "resource_url": "https://api.discogs.com/artists/17971",
+     "role": "Vocals [Sung By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 155852,
+     "join": "",
+     "name": "Pia Zadora",
+     "resource_url": "https://api.discogs.com/artists/155852",
+     "role": "Vocals [Sung By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 303935,
+     "join": "",
+     "name": "Michael Bradley",
+     "resource_url": "https://api.discogs.com/artists/303935",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 506158,
+     "join": "",
+     "name": "Peggy March",
+     "resource_url": "https://api.discogs.com/artists/506158",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 303934,
+     "join": "",
+     "name": "Steve Wittmack",
+     "resource_url": "https://api.discogs.com/artists/303934",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "When The Rain Begins To Fall",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 155852,
+     "join": "",
+     "name": "Pia Zadora",
+     "resource_url": "https://api.discogs.com/artists/155852",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:22",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 155852,
+     "join": "",
+     "name": "Pia Zadora",
+     "resource_url": "https://api.discogs.com/artists/155852",
+     "role": "Vocals [Sung By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 133072,
+     "join": "",
+     "name": "Jack White",
+     "resource_url": "https://api.discogs.com/artists/133072",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Marc Spyro",
+     "id": 293515,
+     "join": "",
+     "name": "Mark Spiro",
+     "resource_url": "https://api.discogs.com/artists/293515",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Follow My Heartbeat",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/389994-Jermaine-Jackson-Pia-Zadora-When-The-Rain-Begins-To-Fall",
+ "videos": [
+  {
+   "duration": 251,
+   "title": "Jermaine Jackson, Pia Zadora - When the Rain Begins to Fall (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=aahViYznVTQ"
+  },
+  {
+   "duration": 318,
+   "title": "Come to Me (One Way or Another)",
+   "uri": "https://www.youtube.com/watch?v=Bgxd2IvRvUg"
+  },
+  {
+   "duration": 246,
+   "title": "Jermaine Jackson, Pia Zadora - When The Rain Begins To Fall [Audio HQ]",
+   "uri": "https://www.youtube.com/watch?v=f3FWhfbD8Hs"
+  },
+  {
+   "duration": 375,
+   "title": "Jermaine Jackson & Pia Zadora - When The Rain Begins To Fall (Extended Version) [12'' maxi single]",
+   "uri": "https://www.youtube.com/watch?v=tZkMMd6zJSk"
+  },
+  {
+   "duration": 218,
+   "title": "Pia Zadora - Substitute [12'' maxi single]",
+   "uri": "https://www.youtube.com/watch?v=mQrVaGSehaE"
+  },
+  {
+   "duration": 269,
+   "title": "Pia Zadora - Follow My Heartbeat [12'' maxi single]",
+   "uri": "https://www.youtube.com/watch?v=ieztqOiNvg4"
+  },
+  {
+   "duration": 37,
+   "title": "Jermaine Jackson Pia Zadora 1984 When The Rain Begins To Fall & Follow My Heartbeat Plak Unboxing",
+   "uri": "https://www.youtube.com/watch?v=MSDwmUsDhPI"
+  },
+  {
+   "duration": 327,
+   "title": "When the Rain Begins to Fall (12\" Vocal Version with Breakdown)",
+   "uri": "https://www.youtube.com/watch?v=2vVT-58s-lU"
+  },
+  {
+   "duration": 370,
+   "title": "Jermaine Jackson & Pia Zadora - When The Rain Begins To Fall (Extended Version) / 1984 | Norbi's Vin",
+   "uri": "https://www.youtube.com/watch?v=qAOIdRnmezc"
+  },
+  {
+   "duration": 265,
+   "title": "Pia Zadora - Follow My Heartbeat / 1984 | Norbi's Vinyls",
+   "uri": "https://www.youtube.com/watch?v=lbqxbXCDIq0"
+  },
+  {
+   "duration": 220,
+   "title": "Pia Zadora - Substitute",
+   "uri": "https://www.youtube.com/watch?v=IuUI-JCpxgA"
+  },
+  {
+   "duration": 308,
+   "title": "Jermaine Jackson - Escape From The Planet Of The Ant Men / 1984 | Norbi's Vinyls",
+   "uri": "https://www.youtube.com/watch?v=tnHZH-lIxRE"
+  },
+  {
+   "duration": 352,
+   "title": "Jermaine Jackson & Pia Zadora - When The Rain Begins To Fall [Official HD Music Video]",
+   "uri": "https://www.youtube.com/watch?v=quw0fpYk7Uk"
+  },
+  {
+   "duration": 368,
+   "title": "Jermaine Jackson & Pia Zadora - When The Rain Begins To Fall (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=kS9V5-7vlEA"
+  },
+  {
+   "duration": 308,
+   "title": "Escape from the Planet of the Ant Men",
+   "uri": "https://www.youtube.com/watch?v=JT5LQt1c3Wc"
+  },
+  {
+   "duration": 306,
+   "title": "Jermaine Jackson - Escape From The Planet Of The Ant Men [12'' maxi single]",
+   "uri": "https://www.youtube.com/watch?v=_DRoAXs3Ptw"
+  },
+  {
+   "duration": 335,
+   "title": "🐜 Jermaine Jackson - \"Escape From The Planet Of The Ant Men\" (Extended Mix) - 1984 🐜",
+   "uri": "https://www.youtube.com/watch?v=cxj5-vVPasE"
+  },
+  {
+   "duration": 265,
+   "title": "Pia Zadora - Follow My Heartbeat (1984 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=JsWhNPKV3Us"
+  }
+ ],
+ "year": 1984
+}

@@ -1,0 +1,180 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 65939,
+   "join": "",
+   "name": "Amii Stewart",
+   "resource_url": "https://api.discogs.com/artists/65939",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/DhDG4NcDU8PeWpoGVCrljqYcTRNCw8kDAwDZzQ4DnIs/rs:fit/g:sm/q:90/h:492/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY1OTM5/LTExODI0MzgyMzYu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Disco France Pressing"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 6065738,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/cNXvlM-bTrM-ZEJ0y-k4UPxNcIxOFUYK2q5EfpEwl5o/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNjU3/MzgtMTQxMDE3NjI4/NS0xMTQ0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/cNXvlM-bTrM-ZEJ0y-k4UPxNcIxOFUYK2q5EfpEwl5o/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNjU3/MzgtMTQxMDE3NjI4/NS0xMTQ0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/r-hYK8dDj8ZRiEKk89nXiMBNuODp-I4xS3swJw-1xoE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNjU3/MzgtMTQxMDE3NjI4/NS0xMTQ0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "49.465",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 28549,
+   "name": "Carrere",
+   "resource_url": "https://api.discogs.com/labels/28549",
+   "thumbnail_url": "https://i.discogs.com/qa_9UGaW-WCLI935KwVci6Bmdsmobb7-qqmHopG-jmc/rs:fit/g:sm/q:90/h:138/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTQ5/LTEyMzEwNzI5Mjcu/anBlZw.jpeg"
+  },
+  {
+   "catno": "49.465",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2928,
+   "name": "Hansa",
+   "resource_url": "https://api.discogs.com/labels/2928",
+   "thumbnail_url": "https://i.discogs.com/fcp30SIWaStqzgfhjobQnOvMVjBcl9DAtid3ADDSOjo/rs:fit/g:sm/q:90/h:281/w:283/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5Mjgt/MTEwNzMzNzIwNy5n/aWY.jpeg"
+  }
+ ],
+ "notes": "Printed in France\nMade In France\n\nThe uncredited pressing company is derived from the marks of the group [l=AGI] / Audio Graphic Industries, we can find on the run-out grooves. Disco France was the pressing plant of this group.\n\nA [url=http://www.discogs.com/release/701450]similar version[/url] also plated at Disco France but pressed elsewhere, exists.",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Knock On Wood",
+ "tracklist": [
+  {
+   "duration": "3:39",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 284321,
+     "join": "",
+     "name": "Eddie Floyd",
+     "resource_url": "https://api.discogs.com/artists/284321",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292375,
+     "join": "",
+     "name": "Steve Cropper",
+     "resource_url": "https://api.discogs.com/artists/292375",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Knock On Wood",
+   "type_": "track"
+  },
+  {
+   "duration": "3:54",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 76009,
+     "join": "",
+     "name": "Barry Leng",
+     "resource_url": "https://api.discogs.com/artists/76009",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 187444,
+     "join": "",
+     "name": "Simon May",
+     "resource_url": "https://api.discogs.com/artists/187444",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "When You Are Beautiful",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6065738-Amii-Stewart-Knock-On-Wood",
+ "videos": [
+  {
+   "duration": 359,
+   "title": "Amii Stewart - Knock On Wood (maxi)",
+   "uri": "https://www.youtube.com/watch?v=X4B9024T8F0"
+  },
+  {
+   "duration": 210,
+   "title": "Amii Stewart - Knock On Wood - Official Video",
+   "uri": "https://www.youtube.com/watch?v=XKuJUxGntRI"
+  },
+  {
+   "duration": 381,
+   "title": "Knock on Wood (Long Disco Version)",
+   "uri": "https://www.youtube.com/watch?v=s95pTCDbIJ8"
+  },
+  {
+   "duration": 460,
+   "title": "Amii Stewart - Knock On Wood (12 Inch Version)",
+   "uri": "https://www.youtube.com/watch?v=ThWQda_Gzxs"
+  },
+  {
+   "duration": 228,
+   "title": "Amii Stewart - Knock On Wood [1979] (Original Music Video from DVD source)",
+   "uri": "https://www.youtube.com/watch?v=HAbq_qkzFR0"
+  },
+  {
+   "duration": 222,
+   "title": "Amii Stewart - Knock On Wood (1979 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=Pm5P-luIVGg"
+  },
+  {
+   "duration": 229,
+   "title": "Amii Stewart - When You Are Beautiful (1979 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=UQDAlDWERMQ"
+  },
+  {
+   "duration": 381,
+   "title": "Knock On Wood (Long Disco Version)",
+   "uri": "https://www.youtube.com/watch?v=vW_VhPaSAEc"
+  },
+  {
+   "duration": 228,
+   "title": "Knock on Wood (7\" Edit)",
+   "uri": "https://www.youtube.com/watch?v=IMUNZKiRiwA"
+  },
+  {
+   "duration": 228,
+   "title": "Knock on Wood (7\" Edit)",
+   "uri": "https://www.youtube.com/watch?v=oLS57N4kUN0"
+  },
+  {
+   "duration": 276,
+   "title": "Amii Stewart - Knock On Wood (7\" Version) [Single (1978)]",
+   "uri": "https://www.youtube.com/watch?v=712p34DX0sk"
+  }
+ ],
+ "year": 1979
+}

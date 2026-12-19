@@ -1,0 +1,95 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 84691,
+   "join": "",
+   "name": "More Heavy Soul",
+   "resource_url": "https://api.discogs.com/artists/84691",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 108994,
+ "images": [
+  {
+   "height": 287,
+   "resource_url": "https://i.discogs.com/OPeC4xwm09hvbLqEANzf7vn-sIYotAZJeY0JEkPj3gY/rs:fit/g:sm/q:90/h:287/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODk5/NC0wMDEuanBn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/OPeC4xwm09hvbLqEANzf7vn-sIYotAZJeY0JEkPj3gY/rs:fit/g:sm/q:90/h:287/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODk5/NC0wMDEuanBn.jpeg",
+   "uri150": "https://i.discogs.com/E_6iqKRPB-8bIW3Uc04H4uri251eaaSw_wr88DcIIXo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODk5/NC0wMDEuanBn.jpeg",
+   "width": 300
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CPS 023",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4473,
+   "name": "Calypso Records",
+   "resource_url": "https://api.discogs.com/labels/4473",
+   "thumbnail_url": "https://i.discogs.com/9A3vLfqMDBmZt-4JH3gInJTJpRMrjJXs-2vrHqkpqbc/rs:fit/g:sm/q:90/h:600/w:544/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0NzMt/MTI3MDQxNTgwNC5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "A side: 45 RPM\nB side 33 1/3 RPM",
+ "released": "1992",
+ "styles": [
+  "House"
+ ],
+ "title": "Magic Tonight",
+ "tracklist": [
+  {
+   "duration": "4:50",
+   "position": "A",
+   "title": "Magic Tonight",
+   "type_": "track"
+  },
+  {
+   "duration": "4:58",
+   "position": "B1",
+   "title": "Load In Total Darkness (Club)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:05",
+   "position": "B2",
+   "title": "Load In Total Darkness (Irregular Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/108994-More-Heavy-Soul-Magic-Tonight",
+ "videos": [
+  {
+   "duration": 367,
+   "title": "More Heavy Soul - Magic Tonight",
+   "uri": "https://www.youtube.com/watch?v=aUMMXKX-8sQ"
+  },
+  {
+   "duration": 487,
+   "title": "More Heavy Soul - Load In Total Darkness (Club)",
+   "uri": "https://www.youtube.com/watch?v=dB0TPeuI-4Q"
+  },
+  {
+   "duration": 241,
+   "title": "More Heavy Soul - Load In Total Darkness (Irregular Dub)",
+   "uri": "https://www.youtube.com/watch?v=FTtjakjQShU"
+  }
+ ],
+ "year": 1992
+}

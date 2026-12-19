@@ -1,0 +1,119 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3498885,
+   "join": "",
+   "name": "dBRm",
+   "resource_url": "https://api.discogs.com/artists/3498885",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 8450488,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Lg5Rqa1Jgz_6iKXD_vm_aJnF1KrvWhajWuQbi-IVYsw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTA0/ODgtMTQ2MjU1Nzc3/Ny0xMzc4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Lg5Rqa1Jgz_6iKXD_vm_aJnF1KrvWhajWuQbi-IVYsw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTA0/ODgtMTQ2MjU1Nzc3/Ny0xMzc4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/ItIsi5rA0w-zizHU_6N9B4IiqsDnqjKmNmT2ZyoxoPE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTA0/ODgtMTQ2MjU1Nzc3/Ny0xMzc4LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TNS 020",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 332468,
+   "name": "The Nothing Special",
+   "resource_url": "https://api.discogs.com/labels/332468",
+   "thumbnail_url": "https://i.discogs.com/2d68bsKXAYzGKjANA6nJl0uskIiBZxRaNo9zxod7Lpg/rs:fit/g:sm/q:90/h:210/w:312/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzMjQ2/OC0xNDA5NjgxMzU2/LTM1MzkuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2016-04-00",
+ "styles": [
+  "House",
+  "Broken Beat"
+ ],
+ "title": "The Third Room",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "The Third Room",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 17846,
+     "join": "",
+     "name": "Craig Richards",
+     "resource_url": "https://api.discogs.com/artists/17846",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "The Third Room (Craig Richards Remix For Derren)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8450488-dBRm-The-Third-Room",
+ "videos": [
+  {
+   "duration": 745,
+   "title": "dBRm - The Third Room (Craig Richards Remix for Derren)",
+   "uri": "https://www.youtube.com/watch?v=Wj_Mo0DbBDQ"
+  },
+  {
+   "duration": 446,
+   "title": "The Third Room (Radioactive Man Remix)",
+   "uri": "https://www.youtube.com/watch?v=q5L4YcA5RnI"
+  },
+  {
+   "duration": 276,
+   "title": "The Third Room (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=Wcweltq9Nf0"
+  },
+  {
+   "duration": 277,
+   "title": "dBRm - The Third Room (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=WEiEDkqWIhs"
+  },
+  {
+   "duration": 446,
+   "title": "The Third Room (Radioactive Man Remix)",
+   "uri": "https://www.youtube.com/watch?v=NLzX38iaPxw"
+  },
+  {
+   "duration": 744,
+   "title": "The Third Room (Craig Richards remix for Derren)",
+   "uri": "https://www.youtube.com/watch?v=JaTeOsx-6BI"
+  },
+  {
+   "duration": 123,
+   "title": "dBRm - Third Room (Radioactive Man Remix)",
+   "uri": "https://www.youtube.com/watch?v=2S4fcHGY27w"
+  }
+ ],
+ "year": 2016
+}

@@ -1,0 +1,183 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 336885,
+   "join": "",
+   "name": "Tony Banks",
+   "resource_url": "https://api.discogs.com/artists/336885",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/BPvzfy7py0wcUULXldFJY0R-ODqn3XhnUWST9Ls4k1s/rs:fit/g:sm/q:90/h:434/w:283/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzNjg4/NS0xMzY3NTI5MzUx/LTM2OTIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 4545439,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/oJIC8Du76xpI6d7EgCQc7e5l6ujnYQ2UY0WNJb3U5bk/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NDU0/MzktMTUwMjEwMTk0/Ni02NDY2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/oJIC8Du76xpI6d7EgCQc7e5l6ujnYQ2UY0WNJb3U5bk/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NDU0/MzktMTUwMjEwMTk0/Ni02NDY2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/20CZATLlFChdQKkHSNs4rpy6bmaiwdvy61p92LQg_NQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NDU0/MzktMTUwMjEwMTk0/Ni02NDY2LmpwZWc.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "9103 130",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3109,
+   "name": "Charisma",
+   "resource_url": "https://api.discogs.com/labels/3109",
+   "thumbnail_url": "https://i.discogs.com/xdXicj-QfyH-4lFVjrsR2vmkUdyh03Zm8Z33V9ui65E/rs:fit/g:sm/q:90/h:477/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMDkt/MTM1NDY1MzA1My0z/NTk3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Made in France\nPrinted inner sleeve\nSome sleeves had sticker \"1er album solo du pianiste de GENESIS\" on front.\nBlack label",
+ "released": "1979",
+ "styles": [
+  "Soft Rock"
+ ],
+ "title": "A Curious Feeling",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "From The Undertow",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Lucky Me",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "The Lie",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "After The Lie",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "A Curious Feeling",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A6",
+   "title": "Forever Morning",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "You",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Somebody Else's Dream",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "The Waters Of Lethe",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "For A While",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "In The Dark",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4545439-Tony-Banks-A-Curious-Feeling",
+ "videos": [
+  {
+   "duration": 168,
+   "title": "Tony Banks - A Curious Feeling - From the Undertow (30th Anniversary Remaster)",
+   "uri": "https://www.youtube.com/watch?v=13j2SCYW73E"
+  },
+  {
+   "duration": 268,
+   "title": "Tony Banks - A Curious Feeling - Lucky Me (30th Anniversary Remaster)",
+   "uri": "https://www.youtube.com/watch?v=JXb1qlfH1KQ"
+  },
+  {
+   "duration": 297,
+   "title": "Tony Banks - A Curious Feeling - The Lie (30th Anniversary Remaster)",
+   "uri": "https://www.youtube.com/watch?v=hKm6oOVtcmg"
+  },
+  {
+   "duration": 290,
+   "title": "Tony Banks - A Curious Feeling - After the Lie (30th Anniversary Remaster)",
+   "uri": "https://www.youtube.com/watch?v=rq4c-xROBzU"
+  },
+  {
+   "duration": 240,
+   "title": "Tony Banks - A Curious Feeling - A Curious Feeling (30th Anniversary Remaster)",
+   "uri": "https://www.youtube.com/watch?v=30NjNvibxXU"
+  },
+  {
+   "duration": 364,
+   "title": "Tony Banks - A Curious Feeling - Forever Morning (30th Anniversary Remaster)",
+   "uri": "https://www.youtube.com/watch?v=vXRqqnCMcsg"
+  },
+  {
+   "duration": 390,
+   "title": "Tony Banks - A Curious Feeling - You (30th Anniversary Remaster)",
+   "uri": "https://www.youtube.com/watch?v=2bSxHwf0I-k"
+  },
+  {
+   "duration": 472,
+   "title": "Tony Banks - A Curious Feeling - Somebody Else's Dream (30th Anniversary Remaster)",
+   "uri": "https://www.youtube.com/watch?v=VDV_ibgjSgk"
+  },
+  {
+   "duration": 394,
+   "title": "Tony Banks - A Curious Feeling - The Waters of Lethe (30th Anniversary Remaster)",
+   "uri": "https://www.youtube.com/watch?v=YodZTocomjo"
+  },
+  {
+   "duration": 219,
+   "title": "Tony Banks - A Curious Feeling - For a While (30th Anniversary Remaster)",
+   "uri": "https://www.youtube.com/watch?v=VRjaHTKaQ1I"
+  },
+  {
+   "duration": 178,
+   "title": "Tony Banks - A Curious Feeling - In the Dark (30th Anniversary Remaster)",
+   "uri": "https://www.youtube.com/watch?v=tYWIOlBn5fg"
+  }
+ ],
+ "year": 1979
+}

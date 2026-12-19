@@ -1,0 +1,107 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8934082,
+   "join": "",
+   "name": "Eternal Love (3)",
+   "resource_url": "https://api.discogs.com/artists/8934082",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/XC_6yHUPwpIL1_29KveN8xn29Vj9K0udNfGl5EC3pXk/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg5MzQw/ODItMTc2OTg2ODQ4/Ni00MzY4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": null,
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 24532874,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/4yi7vXrIgnr81cnApIYqmrYLURm7V_C-VI-6nDFW7iA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTMy/ODc0LTE2NjQxMzMx/NDItNjEwNy5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/4yi7vXrIgnr81cnApIYqmrYLURm7V_C-VI-6nDFW7iA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTMy/ODc0LTE2NjQxMzMx/NDItNjEwNy5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Sr1MK-uUwM5D59vYRZaTf_gzgQTVRppa7JWtUIXnCsI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTMy/ODc0LTE2NjQxMzMx/NDItNjEwNy5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PT009",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1650478,
+   "name": "Planet Trip",
+   "resource_url": "https://api.discogs.com/labels/1650478",
+   "thumbnail_url": "https://i.discogs.com/pJL0ipYmj7ZvchsH8Skn0JYBkTT-BwkJCVclicr3pBc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2NTA0/NzgtMTU4MjQwNDM0/Ny04MjcyLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2022-09-12",
+ "styles": [
+  "House",
+  "Balearic"
+ ],
+ "title": "Altar EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Flotamos",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Terra Trance",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Tropico Absoluto",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Geo & Geo",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/24532874-Eternal-Love-3-Altar-EP",
+ "videos": [
+  {
+   "duration": 309,
+   "title": "Eternal Love - Tropico Absoluto",
+   "uri": "https://www.youtube.com/watch?v=eZsxquVArWY"
+  },
+  {
+   "duration": 300,
+   "title": "PREMIERE: Eternal Love - Flotamos [Planet Trip]",
+   "uri": "https://www.youtube.com/watch?v=drChk2vXXsQ"
+  },
+  {
+   "duration": 281,
+   "title": "Eternal Love - Terra Trance",
+   "uri": "https://www.youtube.com/watch?v=bTsnwKL_nVc"
+  },
+  {
+   "duration": 355,
+   "title": "Eternal Love - Geo & Geo",
+   "uri": "https://www.youtube.com/watch?v=yQEvcUWatPg"
+  }
+ ],
+ "year": 2022
+}

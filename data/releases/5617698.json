@@ -1,0 +1,103 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2392009,
+   "join": "",
+   "name": "Odd Numbers",
+   "resource_url": "https://api.discogs.com/artists/2392009",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 5617698,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/o-6kChTwqdolwDuJgQeZwvX20G9uz6CbNDLsBuLPlr4/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTc2/OTgtMTQwNTY3NDgz/NC01NTQ2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/o-6kChTwqdolwDuJgQeZwvX20G9uz6CbNDLsBuLPlr4/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTc2/OTgtMTQwNTY3NDgz/NC01NTQ2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/C23z9NLLr1ZQKik_EltHH_Odi1KkFm9LmKjDE2QbVjI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTc2/OTgtMTQwNTY3NDgz/NC01NTQ2LmpwZWc.jpeg",
+   "width": 499
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RHD-013ODD",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2299708,
+   "name": "No 'Label' (2)",
+   "resource_url": "https://api.discogs.com/labels/2299708"
+  }
+ ],
+ "notes": "Tracklist incorrectly given on label as A2 Sliding Door / B2 UFOTube.",
+ "released": "2014-06-00",
+ "styles": [
+  "House"
+ ],
+ "title": "Break Even",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Riviera",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "UFOtube",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Piper's Delight",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Sliding Door",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5617698-Odd-Numbers-Break-Even",
+ "videos": [
+  {
+   "duration": 443,
+   "title": "Odd Numbers - Riviera (Rush Hour - 'No Label')",
+   "uri": "https://www.youtube.com/watch?v=6vEPGJMvLjw"
+  },
+  {
+   "duration": 298,
+   "title": "Odd Numbers - Sliding Door",
+   "uri": "https://www.youtube.com/watch?v=iKgT0MP4D3g"
+  },
+  {
+   "duration": 482,
+   "title": "Odd Numbers ‎- Piper's Delight",
+   "uri": "https://www.youtube.com/watch?v=OfoOf5gRKF0"
+  },
+  {
+   "duration": 231,
+   "title": "Odd Numbers - Ufotube",
+   "uri": "https://www.youtube.com/watch?v=0eGkputBDDA"
+  }
+ ],
+ "year": 2014
+}

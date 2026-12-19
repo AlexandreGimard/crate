@@ -1,0 +1,287 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1835,
+   "join": "",
+   "name": "Cameo",
+   "resource_url": "https://api.discogs.com/artists/1835",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/epG5pyHFEEIp1tXCJIUHkHujPCt-vkMH0fze3ZO9lMM/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4MzUt/MTUyNTQ0Njk3OS0y/NzQ0LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "73 - Terre Haute Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 388862,
+ "images": [
+  {
+   "height": 585,
+   "resource_url": "https://i.discogs.com/FU7dOLdlHbXTWS9ATxG5jzIMQFCndkr4DwarD8gJr6A/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODg2/Mi0xNTQzNTMxMzc5/LTQxNDcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/FU7dOLdlHbXTWS9ATxG5jzIMQFCndkr4DwarD8gJr6A/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODg2/Mi0xNTQzNTMxMzc5/LTQxNDcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/miOqxJd51P1EphoBULwWWwmH-G7qD0t2cXNJ6ZwlIWk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODg2/Mi0xNTQzNTMxMzc5/LTQxNDcuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CCLP 2008",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12913,
+   "name": "Chocolate City",
+   "resource_url": "https://api.discogs.com/labels/12913",
+   "thumbnail_url": "https://i.discogs.com/6q3nBhxRQ0RI-5Cho2yWjTNE5lmOy4H-k6Ay82Onn0E/rs:fit/g:sm/q:90/h:232/w:374/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyOTEz/LTEzMDU5Mjg1Njku/anBlZw.jpeg"
+  }
+ ],
+ "notes": "[l403953] pressing.\n\nBetter Days Music (BMI) - tracks: A2, B1 & B3\nBetter Nights Music (ASCAP) - tracks: A1, B1, B2 & B3\nBoca Music, Inc. (ASCAP) - track: B4\nRaton Songs, Inc. (BMI) - track: B4\nCharles K. Harris Music Co. Inc. (ASCAP) - track: A3\n\nRecorded at: H&L Studios, Englewood Cliffs, New Jersey.\nMixed at: Bee Jay Studios, Orlando, Florida.\nMastered at: Sterling Sound, New York.\n\nSpecial thanks to all our friends at Casablanca, Sandy Ross, Steve Ellis, Wendy Jaross, Jan Ruffle, Kathleen Karter, Gwen Franklin, Yogi, our phenomenal crew and all the other unnamed people and companies who keep our buses and trucks rolling across the country and getting us to the gigs on time.\n\n℗ © 1979 Chocolate City Records, Inc.\nManufactured and distributed by Casablanca Record and FilmWorks, Inc., 8255 Sunset Blvd., Los Angeles, CA 90046.\n\nPrinted inner company sleeve.\n",
+ "released": "1979",
+ "styles": [
+  "Funk",
+  "Disco"
+ ],
+ "title": "Secret Omen",
+ "tracklist": [
+  {
+   "duration": "4:21",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 54808,
+     "join": "",
+     "name": "Larry Blackmon",
+     "resource_url": "https://api.discogs.com/artists/54808",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Energy",
+   "type_": "track"
+  },
+  {
+   "duration": "5:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 390373,
+     "join": "",
+     "name": "Gregory Johnson",
+     "resource_url": "https://api.discogs.com/artists/390373",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 54808,
+     "join": "",
+     "name": "Larry Blackmon",
+     "resource_url": "https://api.discogs.com/artists/54808",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "I Just Want To Be",
+   "type_": "track"
+  },
+  {
+   "duration": "9:18",
+   "extraartists": [
+    {
+     "anv": "John Melfi",
+     "id": 151488,
+     "join": "",
+     "name": "Johnny Melfi",
+     "resource_url": "https://api.discogs.com/artists/151488",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Find My Way",
+   "type_": "track"
+  },
+  {
+   "duration": "5:04",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 54808,
+     "join": "",
+     "name": "Larry Blackmon",
+     "resource_url": "https://api.discogs.com/artists/54808",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 390372,
+     "join": "",
+     "name": "Nathan Leftenant",
+     "resource_url": "https://api.discogs.com/artists/390372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 390371,
+     "join": "",
+     "name": "Tomi Jenkins",
+     "resource_url": "https://api.discogs.com/artists/390371",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Macho",
+   "type_": "track"
+  },
+  {
+   "duration": "3:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 54808,
+     "join": "",
+     "name": "Larry Blackmon",
+     "resource_url": "https://api.discogs.com/artists/54808",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "The Rock",
+   "type_": "track"
+  },
+  {
+   "duration": "4:49",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 169394,
+     "join": "",
+     "name": "Anthony Lockett",
+     "resource_url": "https://api.discogs.com/artists/169394",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 54808,
+     "join": "",
+     "name": "Larry Blackmon",
+     "resource_url": "https://api.discogs.com/artists/54808",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Sparkle",
+   "type_": "track"
+  },
+  {
+   "duration": "4:57",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 189281,
+     "join": "",
+     "name": "Aaron Mills",
+     "resource_url": "https://api.discogs.com/artists/189281",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 169394,
+     "join": "",
+     "name": "Anthony Lockett",
+     "resource_url": "https://api.discogs.com/artists/169394",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 54808,
+     "join": "",
+     "name": "Larry Blackmon",
+     "resource_url": "https://api.discogs.com/artists/54808",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "New York",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/388862-Cameo-Secret-Omen",
+ "videos": [
+  {
+   "duration": 376,
+   "title": "Cameo - I just want to be [1979]",
+   "uri": "https://www.youtube.com/watch?v=tqakyjxcPjo"
+  },
+  {
+   "duration": 289,
+   "title": "Cameo - Sparkle",
+   "uri": "https://www.youtube.com/watch?v=94wBYL-SbR0"
+  },
+  {
+   "duration": 266,
+   "title": "cameo  -  energy  (1979).wmv",
+   "uri": "https://www.youtube.com/watch?v=w8yhKK46u2E"
+  },
+  {
+   "duration": 2256,
+   "title": "Secret Omen (Full Album) 1979 - Cameo",
+   "uri": "https://www.youtube.com/watch?v=D0R3ngD7XZo"
+  },
+  {
+   "duration": 378,
+   "title": "I Just Want To Be (Original 12\" Extended Mix)",
+   "uri": "https://www.youtube.com/watch?v=PYbZeg6cbgk"
+  },
+  {
+   "duration": 265,
+   "title": "Cameo - Energy (Funk1979)",
+   "uri": "https://www.youtube.com/watch?v=y704By-3Wqc"
+  },
+  {
+   "duration": 548,
+   "title": "CAMEO FIND MY WAY 1979",
+   "uri": "https://www.youtube.com/watch?v=oqfNO-STxN4"
+  },
+  {
+   "duration": 299,
+   "title": "Cameo - New York",
+   "uri": "https://www.youtube.com/watch?v=XVv2KBwi6gI"
+  },
+  {
+   "duration": 304,
+   "title": "Cameo - Macho",
+   "uri": "https://www.youtube.com/watch?v=0hEk6vNqw3M"
+  },
+  {
+   "duration": 236,
+   "title": "Caméo - The Rock (1979) ♫",
+   "uri": "https://www.youtube.com/watch?v=6hw9obGSPDY"
+  }
+ ],
+ "year": 1979
+}

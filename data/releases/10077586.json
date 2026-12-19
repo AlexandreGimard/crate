@@ -1,0 +1,109 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 4153497,
+   "join": "",
+   "name": "FYI Chris",
+   "resource_url": "https://api.discogs.com/artists/4153497",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zbyjtzViO5s5LrY68gtDsVvzWBQDi_n9Ve_YcMyJiU4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQxNTM0/OTctMTU4ODkzNTAw/MC01MzU2LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 10077586,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/zRvXhQPUST_SbYnzJ7spEbbnoYnFph0rVH9AUBLxG1M/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDc3/NTg2LTE2MjI3Mzcw/NTctNTAxMy5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/zRvXhQPUST_SbYnzJ7spEbbnoYnFph0rVH9AUBLxG1M/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDc3/NTg2LTE2MjI3Mzcw/NTctNTAxMy5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/sJxackzZahxkhXjpeR3LUrkH8qRA4MjQZdEZZKrT8uI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDc3/NTg2LTE2MjI3Mzcw/NTctNTAxMy5qcGVn.jpeg",
+   "width": 596
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RS018",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 695882,
+   "name": "Rhythm Section International",
+   "resource_url": "https://api.discogs.com/labels/695882",
+   "thumbnail_url": "https://i.discogs.com/X3ufia003Si06giApP2AHf31JST320W1N7V8mFv8gJk/rs:fit/g:sm/q:90/h:600/w:364/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY5NTg4/Mi0xNDAxMzE3NTA2/LTY1MTIuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2017-04-14",
+ "styles": [
+  "House",
+  "Deep House",
+  "Tech House"
+ ],
+ "title": "Snafubar",
+ "tracklist": [
+  {
+   "duration": "6:16",
+   "position": "A1",
+   "title": "Russian Woodpecker",
+   "type_": "track"
+  },
+  {
+   "duration": "5:37",
+   "position": "A2",
+   "title": "Repeater",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "position": "B1",
+   "title": "How To Ruin The World",
+   "type_": "track"
+  },
+  {
+   "duration": "5:36",
+   "position": "B2",
+   "title": "Lone Star",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/10077586-FYI-Chris-Snafubar",
+ "videos": [
+  {
+   "duration": 366,
+   "title": "Russian Woodpecker",
+   "uri": "https://www.youtube.com/watch?v=6xozF9h9DPU"
+  },
+  {
+   "duration": 337,
+   "title": "FYI Chris - Repeater",
+   "uri": "https://www.youtube.com/watch?v=VKI38udEYBY"
+  },
+  {
+   "duration": 313,
+   "title": "FYI Chris - How To Ruin The World",
+   "uri": "https://www.youtube.com/watch?v=pu5Qt2CJWgM"
+  },
+  {
+   "duration": 359,
+   "title": "FYI Chris - Lone Star",
+   "uri": "https://www.youtube.com/watch?v=ptJ__SUyKVI"
+  }
+ ],
+ "year": 2017
+}

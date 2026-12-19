@@ -1,0 +1,124 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 115404,
+   "join": "",
+   "name": "Amant",
+   "resource_url": "https://api.discogs.com/artists/115404",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/97_eeEwasdL4iYThojKisY0CpcybB67VkQgqhi9UhuM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExNTQw/NC0xMzA0MjU3NzEw/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 149600,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/_brcuB0keK8n74ZUIxSDVsmjeOFmoJjwwDhROkr28Vs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTYw/MC0xNzk2NzI0MzQ3/LTQ0OTQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_brcuB0keK8n74ZUIxSDVsmjeOFmoJjwwDhROkr28Vs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTYw/MC0xNzk2NzI0MzQ3/LTQ0OTQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/SnMcZw_uO_kMTBv2Gsj0OHfXDMJf6_-eojurv0Sz6HU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTYw/MC0xNzk2NzI0MzQ3/LTQ0OTQuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "115",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6310,
+   "name": "T.K. Disco",
+   "resource_url": "https://api.discogs.com/labels/6310",
+   "thumbnail_url": "https://i.discogs.com/IK5c1eE_HJ3tthgeF2o7ekwZDjI5DWN5FV4bgT253og/rs:fit/g:sm/q:90/h:121/w:368/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYzMTAt/MTM2OTc0MTgzMi01/OTIxLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Published by Sherlyn Publishing Co., Inc. (BMI)/Lindseyanne Publishing Co., Inc. (BMI).\nFrom the LP \"[m82095]\" (Marlin 2227).\n",
+ "released": "1978",
+ "styles": [
+  "Disco"
+ ],
+ "title": "If There's Love / Hazy Shades Of Love",
+ "tracklist": [
+  {
+   "duration": "11:18",
+   "position": "A",
+   "title": "If There's Love",
+   "type_": "track"
+  },
+  {
+   "duration": "8:50",
+   "position": "B",
+   "title": "Hazy Shades Of Love",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/149600-Amant-If-Theres-Love-Hazy-Shades-Of-Love",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Amant - If There's Love",
+   "uri": "https://www.youtube.com/watch?v=lXc0m2EPaA8"
+  },
+  {
+   "duration": 886,
+   "title": "Amant -  If There's Love ( Version Discotheque HQ )",
+   "uri": "https://www.youtube.com/watch?v=6oSQ52Wt3Hw"
+  },
+  {
+   "duration": 0,
+   "title": "Amant \" Hazy Shades Of Love \" ( Version Disco )",
+   "uri": "https://www.youtube.com/watch?v=jN7InRxlGk8"
+  },
+  {
+   "duration": 205,
+   "title": "Amant - If There´s Love  (Radio Version)",
+   "uri": "https://www.youtube.com/watch?v=ej_SIkv3oAA"
+  },
+  {
+   "duration": 810,
+   "title": "Amant - Hazy Shades Of Love",
+   "uri": "https://www.youtube.com/watch?v=C16bU0_081Q"
+  },
+  {
+   "duration": 606,
+   "title": "Amant - If there's love",
+   "uri": "https://www.youtube.com/watch?v=6f8WYzFkJJQ"
+  },
+  {
+   "duration": 238,
+   "title": "Amant - If There's Love (1979 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=0mNEj1o1JUo"
+  },
+  {
+   "duration": 611,
+   "title": "Amant - hazy shades of love",
+   "uri": "https://www.youtube.com/watch?v=G7tFc5kAHNc"
+  },
+  {
+   "duration": 231,
+   "title": "Amant - If You Just Knew (How Much I Cared For You) (1979 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=AJw5TDqoeCE"
+  },
+  {
+   "duration": 400,
+   "title": "Amant Hazy shades of love",
+   "uri": "https://www.youtube.com/watch?v=Oosv_ixjmVw"
+  }
+ ],
+ "year": 1978
+}

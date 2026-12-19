@@ -1,0 +1,186 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 148760,
+   "join": "",
+   "name": "Animal Nightlife",
+   "resource_url": "https://api.discogs.com/artists/148760",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/L1bb2NHlXOEDg4cw2xHwT5XLpSE7qb09TcF6iSYZFZc/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0ODc2/MC0xNzgwODE3NTk0/LTUzNzguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Jazz",
+  "Funk / Soul"
+ ],
+ "id": 193400,
+ "images": [
+  {
+   "height": 592,
+   "resource_url": "https://i.discogs.com/D01VplCbiROs-AOLc9tz3BYIw0d8yLVV6cLkMwVmuLY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzQw/MC0xMjI2Njg4ODM3/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/D01VplCbiROs-AOLc9tz3BYIw0d8yLVV6cLkMwVmuLY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzQw/MC0xMjI2Njg4ODM3/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Z7ZHUASHgTyvNqnso_DIIusvoR5wlXG1gJg5cf1R508/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzQw/MC0xMjI2Njg4ODM3/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "12IS 193",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8377,
+   "name": "Island Records",
+   "resource_url": "https://api.discogs.com/labels/8377",
+   "thumbnail_url": "https://i.discogs.com/Fxrre24n1gnsNRrmjrwjMC79o2Sp-rGzcuYQ-yqUyUU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzNzct/MTYzNjU4Mjc0NC04/MDg5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Track A produced & engineered for MHB Productions Inc.\n\nThe front cover is staged by kind permission of The Wag Club.\n\nTrack A: CBS Songs Ltd/Karta Songs\nTrack B: CBS Songs Ltd\n℗ 1984 Original sound recording made by Island Records Ltd.\nTrack durations not listed on the release.\n\nRunout details are machine stamped, except JONZ - sound clinic hand-etched.\n",
+ "released": "1984",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Mr Solitaire",
+ "tracklist": [
+  {
+   "duration": "5:59",
+   "extraartists": [
+    {
+     "anv": "Michael Brauer",
+     "id": 154230,
+     "join": "",
+     "name": "Michael H. Brauer",
+     "resource_url": "https://api.discogs.com/artists/154230",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 80513,
+     "join": "",
+     "name": "Roy Carter",
+     "resource_url": "https://api.discogs.com/artists/80513",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 353846,
+     "join": "",
+     "name": "David Kemp",
+     "resource_url": "https://api.discogs.com/artists/353846",
+     "role": "Engineer [Assistant]",
+     "tracks": ""
+    },
+    {
+     "anv": "Michael Brauer",
+     "id": 154230,
+     "join": "",
+     "name": "Michael H. Brauer",
+     "resource_url": "https://api.discogs.com/artists/154230",
+     "role": "Producer, Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "Nightlife",
+     "id": 148760,
+     "join": "",
+     "name": "Animal Nightlife",
+     "resource_url": "https://api.discogs.com/artists/148760",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Carter",
+     "id": 80513,
+     "join": "",
+     "name": "Roy Carter",
+     "resource_url": "https://api.discogs.com/artists/80513",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Mr Solitaire",
+   "type_": "track"
+  },
+  {
+   "duration": "3:51",
+   "extraartists": [
+    {
+     "anv": "Michael Brauer",
+     "id": 154230,
+     "join": "",
+     "name": "Michael H. Brauer",
+     "resource_url": "https://api.discogs.com/artists/154230",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 148760,
+     "join": "",
+     "name": "Animal Nightlife",
+     "resource_url": "https://api.discogs.com/artists/148760",
+     "role": "Producer, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "Michael Brauer",
+     "id": 154230,
+     "join": "",
+     "name": "Michael H. Brauer",
+     "resource_url": "https://api.discogs.com/artists/154230",
+     "role": "Producer, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "Nightlife",
+     "id": 148760,
+     "join": "",
+     "name": "Animal Nightlife",
+     "resource_url": "https://api.discogs.com/artists/148760",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Lazy Afternoon",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/193400-Animal-Nightlife-Mr-Solitaire",
+ "videos": [
+  {
+   "duration": 361,
+   "title": "ANIMAL NIGHTLIFE - Mr. Solitare (12\")('84) Jazz Funk Disco *Paul Weller, David Joseph",
+   "uri": "https://www.youtube.com/watch?v=jAOZcA9Jegg"
+  },
+  {
+   "duration": 220,
+   "title": "ANIMAL NIGHTLIFE - Mr. Solitare (Panther Remix)('84) Disco *Andy Polaris, Mark Kamins",
+   "uri": "https://www.youtube.com/watch?v=wPPxgRmZ2TA"
+  },
+  {
+   "duration": 201,
+   "title": "Animal Nightlife - Mr Solitaire (video)",
+   "uri": "https://www.youtube.com/watch?v=aqLucPBHZ7o"
+  }
+ ],
+ "year": 1984
+}

@@ -1,0 +1,329 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1035,
+   "join": "",
+   "name": "Thievery Corporation",
+   "resource_url": "https://api.discogs.com/artists/1035",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/pL68Hy4CeTSNklDCP6H7OYIBQyXeZSBdqu0Uc4FDGrM/rs:fit/g:sm/q:90/h:388/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMzUt/MTU1MTUyNzc5My02/NDg0LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK & US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Hip Hop",
+  "Reggae",
+  "Latin"
+ ],
+ "id": 11882865,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Ywb1pHCQh2ZDfBOokyJtRjADNITG8AcFqMvgFZ7VWx8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODgy/ODY1LTE1MjQyMzMz/NTctNTQwOS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Ywb1pHCQh2ZDfBOokyJtRjADNITG8AcFqMvgFZ7VWx8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODgy/ODY1LTE1MjQyMzMz/NTctNTQwOS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Mqnr_ziDYno0cqEAjns3nD1czmw4lzolz41XeAdjuNo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODgy/ODY1LTE1MjQyMzMz/NTctNTQwOS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ESL224LP",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 504,
+   "name": "Eighteenth Street Lounge Music",
+   "resource_url": "https://api.discogs.com/labels/504",
+   "thumbnail_url": "https://i.discogs.com/qb7wzBrva08OkBcvmTlwnPibJJ6EW1VxgTGQw6-GTL8/rs:fit/g:sm/q:90/h:400/w:387/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUwNC0x/MzI3ODYzMDIxLmpw/ZWc.jpeg"
+  }
+ ],
+ "notes": "Remixes, dubplates & rarities from ''The Temple of I & I'' sessions.\n\nTracks numbered sequentially across all sides.\n\n℗© ESL Music 2018\n",
+ "released": "2018-04-20",
+ "styles": [
+  "Downtempo",
+  "Dub",
+  "Trip Hop",
+  "Reggae",
+  "Conscious",
+  "Bossanova"
+ ],
+ "title": "Treasures From The Temple",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "San San Rock",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 37308,
+     "join": "",
+     "name": "Mr. Lif",
+     "resource_url": "https://api.discogs.com/artists/37308",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2012330,
+     "join": "",
+     "name": "Sitali",
+     "resource_url": "https://api.discogs.com/artists/2012330",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "History",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Music To Make You Stagger",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5162766,
+     "join": "",
+     "name": "Racquel Jones",
+     "resource_url": "https://api.discogs.com/artists/5162766",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "TC",
+     "id": 1035,
+     "join": "",
+     "name": "Thievery Corporation",
+     "resource_url": "https://api.discogs.com/artists/1035",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Letter To The Editor (TC Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 31303,
+     "join": "",
+     "name": "Notch",
+     "resource_url": "https://api.discogs.com/artists/31303",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Destroy The Wicked",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B6",
+   "title": "Guidance",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 271323,
+     "join": "",
+     "name": "Natalia Clavier",
+     "resource_url": "https://api.discogs.com/artists/271323",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "C7",
+   "title": "Water Under The Bridge",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5518369,
+     "join": "",
+     "name": "Lou Lou Ghelichkhani",
+     "resource_url": "https://api.discogs.com/artists/5518369",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "C8",
+   "title": "Voyage Libre",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5162766,
+     "join": "",
+     "name": "Racquel Jones",
+     "resource_url": "https://api.discogs.com/artists/5162766",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "TC",
+     "id": 1035,
+     "join": "",
+     "name": "Thievery Corporation",
+     "resource_url": "https://api.discogs.com/artists/1035",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "C9",
+   "title": "Road Block (TC Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 37308,
+     "join": "",
+     "name": "Mr. Lif",
+     "resource_url": "https://api.discogs.com/artists/37308",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "D10",
+   "title": "Joy Ride",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5518369,
+     "join": "",
+     "name": "Lou Lou Ghelichkhani",
+     "resource_url": "https://api.discogs.com/artists/5518369",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "D11",
+   "title": "La Force De Melodie ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 31303,
+     "join": "",
+     "name": "Notch",
+     "resource_url": "https://api.discogs.com/artists/31303",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "D12",
+   "title": "Waiting Too Long",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/11882865-Thievery-Corporation-Treasures-From-The-Temple",
+ "videos": [
+  {
+   "duration": 246,
+   "title": "Thievery Corporation - San San Rock [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=0rgU5RDAi8o"
+  },
+  {
+   "duration": 223,
+   "title": "Thievery Corporation - History [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=ozJblp3WwmE"
+  },
+  {
+   "duration": 346,
+   "title": "Thievery Corporation - Music to Make You Stagger [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=_vkx51YAAIg"
+  },
+  {
+   "duration": 210,
+   "title": "Thievery Corporation - Letter to The Editor (Thievery Remix) [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=jh5rUtKxwyk"
+  },
+  {
+   "duration": 227,
+   "title": "Thievery Corporation - Destroy the Wicked [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=GNESH7qWMa8"
+  },
+  {
+   "duration": 263,
+   "title": "Thievery Corporation - Guidance [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=nLEChpC9L3k"
+  },
+  {
+   "duration": 288,
+   "title": "Thievery Corporation - Water Under the Bridge [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=zfAwg84UWIw"
+  },
+  {
+   "duration": 236,
+   "title": "Thievery Corporation - Voyage Libre [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=_kH5zfaQoxU"
+  },
+  {
+   "duration": 251,
+   "title": "Thievery Corporation - Road Block (Thievery Remix) [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=UsXlG3jbCx8"
+  },
+  {
+   "duration": 220,
+   "title": "Thievery Corporation - Joy Ride [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=njf5F9Z75bs"
+  },
+  {
+   "duration": 249,
+   "title": "Thievery Corporation - La Force de Melodie [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=3XpuZDsI7XE"
+  },
+  {
+   "duration": 243,
+   "title": "Thievery Corporation - Waiting Too Long [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=HHN0hyC0tRo"
+  }
+ ],
+ "year": 2018
+}

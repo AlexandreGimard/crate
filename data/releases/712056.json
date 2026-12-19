@@ -1,0 +1,513 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 25284,
+   "join": "",
+   "name": "Patti Austin",
+   "resource_url": "https://api.discogs.com/artists/25284",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/TzZHZntmHrj2hcISOKuZoLTW5FL_9-tBVV2aFpgh-Rg/rs:fit/g:sm/q:90/h:600/w:518/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1Mjg0/LTE1MDQ4ODMwNDYt/MzI0OC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Allied Record Company Pressing"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 712056,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/2FDdQ7Gc_qtQiX1RH-DVQbM5dm1bU7LKJUT3uE_2YiY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMjA1/Ni0xNTQyNDcxMzI4/LTgwMDcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/2FDdQ7Gc_qtQiX1RH-DVQbM5dm1bU7LKJUT3uE_2YiY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMjA1/Ni0xNTQyNDcxMzI4/LTgwMDcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/JjE6TWyuhmEVSQKyF9iwivomxT9BIa479fYBhRberNM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMjA1/Ni0xNTQyNDcxMzI4/LTgwMDcuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "QWS 3591",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6723,
+   "name": "Qwest Records",
+   "resource_url": "https://api.discogs.com/labels/6723",
+   "thumbnail_url": "https://i.discogs.com/QZ-ezfTxdF7muM_qMD4d1ARF31YRI56V_pQdp8ofp6Q/rs:fit/g:sm/q:90/h:494/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY3MjMt/MTU1NzgxNTkyMi00/MDk3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "QWS 3591 RE-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6723,
+   "name": "Qwest Records",
+   "resource_url": "https://api.discogs.com/labels/6723",
+   "thumbnail_url": "https://i.discogs.com/QZ-ezfTxdF7muM_qMD4d1ARF31YRI56V_pQdp8ofp6Q/rs:fit/g:sm/q:90/h:494/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY3MjMt/MTU1NzgxNTkyMi00/MDk3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Produced for Quincy Jones Productions.\n© 1981 Qwest Records\nMade in U.S.A.\n\nRecorded at Westlake Audio, Los Angeles, California.\nAlso recorded at Mediasound Studios, New York, New York.\nRecorded from March 16 through May 31, 1981.\nRecorded and mixed using the Acusonic Recording Process.\nTracks A1, A2, A3, A5, B1, B4: Recorded in Los Angeles.\nTracks A4, B2, B3, B5: Recorded in New York.\nTrack A3, Bob James and Richard Tee recorded in New York.\nTrack A4, Overdubs and vocals recorded in Los Angeles.\nTrack B2, Vocals and Synthesizers recorded in Los Angeles.\n\nTrack B3, Dedicated to the memory of Bob Marley\n\nIncludes inner sleeve with lyrics\nCatalog# on spine and inner sleeve QWS 3591\nCatalog# on labels QWS 3591 RE-1 \n\nA = Side 1, B = Side 2\n\nVariant 3 features a single ~35 mm pressing ring \n",
+ "released": "1981-09-00",
+ "styles": [
+  "Ballad",
+  "Soul",
+  "Funk",
+  "Rhythm & Blues"
+ ],
+ "title": "Every Home Should Have One",
+ "tracklist": [
+  {
+   "duration": "3:24",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4800,
+     "join": "",
+     "name": "James Ingram",
+     "resource_url": "https://api.discogs.com/artists/4800",
+     "role": "Backing Vocals [Male Background Vocals]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 321966,
+     "join": "",
+     "name": "Louis Johnson",
+     "resource_url": "https://api.discogs.com/artists/321966",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 25284,
+     "join": "",
+     "name": "Patti Austin",
+     "resource_url": "https://api.discogs.com/artists/25284",
+     "role": "Lead Vocals, Backing Vocals [Female Background Vocals]",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Do You Love Me?",
+   "type_": "track"
+  },
+  {
+   "duration": "4:08",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 272796,
+     "join": "",
+     "name": "Steve Lukather",
+     "resource_url": "https://api.discogs.com/artists/272796",
+     "role": "Acoustic Guitar, Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108475,
+     "join": "",
+     "name": "Greg Phillinganes",
+     "resource_url": "https://api.discogs.com/artists/108475",
+     "role": "Soloist, Synthesizer [Synthesizer Solo]",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Love Me To Death",
+   "type_": "track"
+  },
+  {
+   "duration": "4:19",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 255142,
+     "join": "",
+     "name": "Jerry Hey",
+     "resource_url": "https://api.discogs.com/artists/255142",
+     "role": "Arranged By [Synthesizer Arrangement]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 17546,
+     "join": "",
+     "name": "Quincy Jones",
+     "resource_url": "https://api.discogs.com/artists/17546",
+     "role": "Arranged By [Synthesizer Arrangement]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255276,
+     "join": "",
+     "name": "Richard Tee",
+     "resource_url": "https://api.discogs.com/artists/255276",
+     "role": "Piano [Acoustic]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 524727,
+     "join": "",
+     "name": "Eric Kaz",
+     "resource_url": "https://api.discogs.com/artists/524727",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 353617,
+     "join": "",
+     "name": "Wendy Waldman",
+     "resource_url": "https://api.discogs.com/artists/353617",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "The Way I Feel",
+   "type_": "track"
+  },
+  {
+   "duration": "3:31",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 255276,
+     "join": "",
+     "name": "Richard Tee",
+     "resource_url": "https://api.discogs.com/artists/255276",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252993,
+     "join": "",
+     "name": "Ernie Watts",
+     "resource_url": "https://api.discogs.com/artists/252993",
+     "role": "Soloist, Tenor Saxophone [Tenor Sax Solo]",
+     "tracks": ""
+    },
+    {
+     "anv": "Dominic Bugatti And Frank Musker",
+     "id": 722573,
+     "join": "",
+     "name": "Dominic Bugatti & Frank Musker",
+     "resource_url": "https://api.discogs.com/artists/722573",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Every Home Should Have One",
+   "type_": "track"
+  },
+  {
+   "duration": "3:47",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4800,
+     "join": "",
+     "name": "James Ingram",
+     "resource_url": "https://api.discogs.com/artists/4800",
+     "role": "Backing Vocals [Vocal Backgrounds]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 25284,
+     "join": "",
+     "name": "Patti Austin",
+     "resource_url": "https://api.discogs.com/artists/25284",
+     "role": "Backing Vocals [Vocal Backgrounds]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 25284,
+     "join": "",
+     "name": "Patti Austin",
+     "resource_url": "https://api.discogs.com/artists/25284",
+     "role": "Lead Vocals [Lead Female Vocal]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 4800,
+     "join": "",
+     "name": "James Ingram",
+     "resource_url": "https://api.discogs.com/artists/4800",
+     "role": "Vocals [Duet, Lead Male Vocal]",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Baby, Come To Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:57",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 321966,
+     "join": "",
+     "name": "Louis Johnson",
+     "resource_url": "https://api.discogs.com/artists/321966",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108475,
+     "join": "",
+     "name": "Greg Phillinganes",
+     "resource_url": "https://api.discogs.com/artists/108475",
+     "role": "Soloist, Synthesizer [Synthesizer Solo]",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "The Genie",
+   "type_": "track"
+  },
+  {
+   "duration": "3:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 148175,
+     "join": "",
+     "name": "Rod Temperton",
+     "resource_url": "https://api.discogs.com/artists/148175",
+     "role": "Arranged By [Rhythm Arrangement]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255142,
+     "join": "",
+     "name": "Jerry Hey",
+     "resource_url": "https://api.discogs.com/artists/255142",
+     "role": "Arranged By [Synthesizer Arrangement]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 17546,
+     "join": "",
+     "name": "Quincy Jones",
+     "resource_url": "https://api.discogs.com/artists/17546",
+     "role": "Arranged By [Synthesizer Arrangement]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 387498,
+     "join": "",
+     "name": "Linda Creed",
+     "resource_url": "https://api.discogs.com/artists/387498",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 164262,
+     "join": "",
+     "name": "Thom Bell",
+     "resource_url": "https://api.discogs.com/artists/164262",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Stop, Look, Listen",
+   "type_": "track"
+  },
+  {
+   "duration": "3:39",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 136198,
+     "join": "",
+     "name": "Ralph MacDonald",
+     "resource_url": "https://api.discogs.com/artists/136198",
+     "role": "Arranged By [Percussion Arrangement]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 491757,
+     "join": "",
+     "name": "Rod Bowkett",
+     "resource_url": "https://api.discogs.com/artists/491757",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Symphony Of Love",
+   "type_": "track"
+  },
+  {
+   "duration": "3:52",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 279662,
+     "join": "",
+     "name": "Michael Boddicker",
+     "resource_url": "https://api.discogs.com/artists/279662",
+     "role": "Arranged By [Rhythm And Synthesizer Arrangements]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252993,
+     "join": "",
+     "name": "Ernie Watts",
+     "resource_url": "https://api.discogs.com/artists/252993",
+     "role": "Soloist, Tenor Saxophone [Tenor Sax Solo]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 279662,
+     "join": "",
+     "name": "Michael Boddicker",
+     "resource_url": "https://api.discogs.com/artists/279662",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 25284,
+     "join": "",
+     "name": "Patti Austin",
+     "resource_url": "https://api.discogs.com/artists/25284",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Oh No, Margarita",
+   "type_": "track"
+  },
+  {
+   "duration": "3:46",
+   "extraartists": [
+    {
+     "anv": "Alan And Marilyn Bergman",
+     "id": 290091,
+     "join": "",
+     "name": "Alan & Marilyn Bergman",
+     "resource_url": "https://api.discogs.com/artists/290091",
+     "role": "Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 83771,
+     "join": "",
+     "name": "Ivan Lins",
+     "resource_url": "https://api.discogs.com/artists/83771",
+     "role": "Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 449214,
+     "join": "",
+     "name": "Vitor Martins",
+     "resource_url": "https://api.discogs.com/artists/449214",
+     "role": "Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48397,
+     "join": "",
+     "name": "Bob James",
+     "resource_url": "https://api.discogs.com/artists/48397",
+     "role": "Piano [Acoustic]",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "The Island",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/712056-Patti-Austin-Every-Home-Should-Have-One",
+ "videos": [
+  {
+   "duration": 240,
+   "title": "Patti Austin ~ The Genie",
+   "uri": "https://www.youtube.com/watch?v=-5-pHk1kZGY"
+  },
+  {
+   "duration": 205,
+   "title": "DO YOU LOVE ME?",
+   "uri": "https://www.youtube.com/watch?v=HRr-w6JNLHc"
+  },
+  {
+   "duration": 253,
+   "title": "Love Me to Death - Patti Austin",
+   "uri": "https://www.youtube.com/watch?v=uh8BlTbUF0M"
+  },
+  {
+   "duration": 260,
+   "title": "Patti Austin - The Way I Feel",
+   "uri": "https://www.youtube.com/watch?v=I4jhwyWmsPE"
+  },
+  {
+   "duration": 213,
+   "title": "Patti Austin - Every home should have one",
+   "uri": "https://www.youtube.com/watch?v=1cFwNX7BfxM"
+  },
+  {
+   "duration": 221,
+   "title": "Baby, Come To Me - Patti Austin (featuring James Ingram)",
+   "uri": "https://www.youtube.com/watch?v=Cw9mLnx4GBA"
+  },
+  {
+   "duration": 191,
+   "title": "Patti Austin ~ Stop, Look, Listen",
+   "uri": "https://www.youtube.com/watch?v=YmVD-7QambE"
+  },
+  {
+   "duration": 221,
+   "title": "Patti Austin - Symphony Of Love (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=0NdyFnEBeyo"
+  },
+  {
+   "duration": 236,
+   "title": "Patti Austin - Oh No, Margarita (Album Version)",
+   "uri": "https://www.youtube.com/watch?v=4p87DYp5r10"
+  },
+  {
+   "duration": 229,
+   "title": "The Island - Patti Austin",
+   "uri": "https://www.youtube.com/watch?v=KN_DJcEvmPg"
+  }
+ ],
+ "year": 1981
+}

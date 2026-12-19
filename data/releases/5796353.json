@@ -1,0 +1,91 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 38563,
+   "join": "",
+   "name": "Commodores",
+   "resource_url": "https://api.discogs.com/artists/38563",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Qy5JQwgzX_bRmLVtUu9mBaxnlJJ63g5rA3ABmIxskkY/rs:fit/g:sm/q:90/h:500/w:497/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM4NTYz/LTEyMzE3ODc4NDUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Single",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 5796353,
+ "images": [
+  {
+   "height": 350,
+   "resource_url": "https://i.discogs.com/rMOd_3PkDEBbQopMyoGL4K8KE3VKysCVbwIWkTl59KA/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTYz/NTMtMTYwMzI2NTI3/OC00NTc1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/rMOd_3PkDEBbQopMyoGL4K8KE3VKysCVbwIWkTl59KA/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTYz/NTMtMTYwMzI2NTI3/OC00NTc1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/0R1-45_Xwqo3ELylI9860G1vqTe_1eyab9ZCCJ5oU94/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTYz/NTMtMTYwMzI2NTI3/OC00NTc1LmpwZWc.jpeg",
+   "width": 350
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ZT 40098",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": "Made in France",
+ "released": "1985",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Animal Instinct",
+ "tracklist": [
+  {
+   "duration": "9:46",
+   "position": "A",
+   "title": "Animal Instinct",
+   "type_": "track"
+  },
+  {
+   "duration": "4:02",
+   "position": "B",
+   "title": "Lightin' Up The Night",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5796353-Commodores-Animal-Instinct",
+ "videos": [
+  {
+   "duration": 586,
+   "title": "Commodores - Animal Instinct (Club Dub Mix)",
+   "uri": "https://www.youtube.com/watch?v=gJE1qNaJbSs"
+  },
+  {
+   "duration": 246,
+   "title": "Lightin' Up The Night",
+   "uri": "https://www.youtube.com/watch?v=PWIGIBKybZs"
+  },
+  {
+   "duration": 241,
+   "title": "Commodores- Animal Instinct",
+   "uri": "https://www.youtube.com/watch?v=Tj8Aj8hyp9Y"
+  }
+ ],
+ "year": 1985
+}

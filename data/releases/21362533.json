@@ -1,0 +1,254 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3358902,
+   "join": "",
+   "name": "The Sure Fire Soul Ensemble",
+   "resource_url": "https://api.discogs.com/artists/3358902",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/kD7pF5qRDo1KxctkDKW5Rvq_xLKvdl1zUzeUrABrFAI/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzNTg5/MDItMTQzODUwNDU5/MC0xNzA4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Clear"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 21362533,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/rJJSEWMObbQl2YzXpqExyXspDg0tkDAXSnE1ZhcL0OY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzYy/NTMzLTE2NDI4NzQ0/MzMtNjAyNS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/rJJSEWMObbQl2YzXpqExyXspDg0tkDAXSnE1ZhcL0OY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzYy/NTMzLTE2NDI4NzQ0/MzMtNjAyNS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/DyDnNgUhEhZrUmnTsuQIkaHj9UVNXAkLziFCtx5efSs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzYy/NTMzLTE2NDI4NzQ0/MzMtNjAyNS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CLMN-209",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 146761,
+   "name": "Colemine Records",
+   "resource_url": "https://api.discogs.com/labels/146761",
+   "thumbnail_url": "https://i.discogs.com/U6-EinpFykU99NmdmZ59jL7s-yKOMgX8kmRjf7qb22c/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0Njc2/MS0xNjYwMTg4MTM5/LTI2MTUuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Clear vinyl limited to 1200 copies worldwide",
+ "released": "2022-01-14",
+ "styles": [
+  "Funk",
+  "Soul"
+ ],
+ "title": "Step Down",
+ "tracklist": [
+  {
+   "duration": "3:55",
+   "extraartists": [
+    {
+     "anv": "Najor",
+     "id": 2341865,
+     "join": "",
+     "name": "Jake Najor",
+     "resource_url": "https://api.discogs.com/artists/2341865",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Audelo",
+     "id": 3560649,
+     "join": "",
+     "name": "Jesse Audelo",
+     "resource_url": "https://api.discogs.com/artists/3560649",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Cornejo",
+     "id": 2041621,
+     "join": "",
+     "name": "Kiko Cornejo Jr.",
+     "resource_url": "https://api.discogs.com/artists/2041621",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Magana",
+     "id": 6416274,
+     "join": "",
+     "name": "Lito Magana, Jr.",
+     "resource_url": "https://api.discogs.com/artists/6416274",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Lopez",
+     "id": 7373867,
+     "join": "",
+     "name": "Omar Lopez (6)",
+     "resource_url": "https://api.discogs.com/artists/7373867",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Pasis",
+     "id": 4387116,
+     "join": "",
+     "name": "Sheryll Pasis",
+     "resource_url": "https://api.discogs.com/artists/4387116",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Felten",
+     "id": 3560650,
+     "join": "",
+     "name": "Tim Felten",
+     "resource_url": "https://api.discogs.com/artists/3560650",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Klein",
+     "id": 6939805,
+     "join": "",
+     "name": "Travis Klein",
+     "resource_url": "https://api.discogs.com/artists/6939805",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fleming",
+     "id": 7373866,
+     "join": "",
+     "name": "Wili Fleming",
+     "resource_url": "https://api.discogs.com/artists/7373866",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Step Down",
+   "type_": "track"
+  },
+  {
+   "duration": "3:19",
+   "extraartists": [
+    {
+     "anv": "Najor",
+     "id": 2341865,
+     "join": "",
+     "name": "Jake Najor",
+     "resource_url": "https://api.discogs.com/artists/2341865",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Audelo",
+     "id": 3560649,
+     "join": "",
+     "name": "Jesse Audelo",
+     "resource_url": "https://api.discogs.com/artists/3560649",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Cornejo",
+     "id": 2041621,
+     "join": "",
+     "name": "Kiko Cornejo Jr.",
+     "resource_url": "https://api.discogs.com/artists/2041621",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Magana",
+     "id": 6416274,
+     "join": "",
+     "name": "Lito Magana, Jr.",
+     "resource_url": "https://api.discogs.com/artists/6416274",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Lopez",
+     "id": 7373867,
+     "join": "",
+     "name": "Omar Lopez (6)",
+     "resource_url": "https://api.discogs.com/artists/7373867",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Pasis",
+     "id": 4387116,
+     "join": "",
+     "name": "Sheryll Pasis",
+     "resource_url": "https://api.discogs.com/artists/4387116",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Felten",
+     "id": 3560650,
+     "join": "",
+     "name": "Tim Felten",
+     "resource_url": "https://api.discogs.com/artists/3560650",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Klein",
+     "id": 6939805,
+     "join": "",
+     "name": "Travis Klein",
+     "resource_url": "https://api.discogs.com/artists/6939805",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fleming",
+     "id": 7373866,
+     "join": "",
+     "name": "Wili Fleming",
+     "resource_url": "https://api.discogs.com/artists/7373866",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "La Fachada",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/21362533-The-Sure-Fire-Soul-Ensemble-Step-Down",
+ "videos": [
+  {
+   "duration": 237,
+   "title": "The Sure Fire Soul Ensemble - Step Down [OFFICIAL AUDIO]",
+   "uri": "https://www.youtube.com/watch?v=iWM-n55F_E0"
+  },
+  {
+   "duration": 200,
+   "title": "La Fachada",
+   "uri": "https://www.youtube.com/watch?v=d219iCyldrg"
+  }
+ ],
+ "year": 2022
+}

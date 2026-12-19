@@ -1,0 +1,99 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 269087,
+   "join": "",
+   "name": "Sonny & Cher",
+   "resource_url": "https://api.discogs.com/artists/269087",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/YcuCHR8wUCbQGw_XdfDfP4TRlzFrEwQFaNYAivQYKdU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2OTA4/Ny0xNjUyMjI5NDQ0/LTUyODIucG5n.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Austria",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "Single",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 15638400,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/vF82uJP05ilmRXKQjjAY2QlNfnP-xYbKkN98RBsD3M4/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjM4/NDAwLTE1OTUwMDUx/MTgtMTk0Mi5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/vF82uJP05ilmRXKQjjAY2QlNfnP-xYbKkN98RBsD3M4/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjM4/NDAwLTE1OTUwMDUx/MTgtMTk0Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Eo2fhyKGHgmjxz4kMWMGCBpYfbRnIxScNeFAhCZ7nAI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjM4/NDAwLTE1OTUwMDUx/MTgtMTk0Mi5qcGVn.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "Atl. 70.140",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  },
+  {
+   "catno": "ATL 70140",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": "Made in Austria (from the runout groove).\n",
+ "released": null,
+ "styles": [
+  "Pop Rock"
+ ],
+ "title": "I Got You Babe / It's Gonna Rain",
+ "tracklist": [
+  {
+   "duration": "3:09",
+   "position": "A",
+   "title": "I Got You Babe",
+   "type_": "track"
+  },
+  {
+   "duration": "2:38",
+   "position": "B",
+   "title": "It's Gonna Rain",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/15638400-Sonny-Cher-I-Got-You-Babe-Its-Gonna-Rain",
+ "videos": [
+  {
+   "duration": 177,
+   "title": "I Got You Babe - Sonny and Cher Top of the Pops 1965",
+   "uri": "https://www.youtube.com/watch?v=BERd61bDY7k"
+  },
+  {
+   "duration": 200,
+   "title": "SONNY & CHER \"I GOT YOU BABE\" ORIGINAL RECORDING(1965)",
+   "uri": "https://www.youtube.com/watch?v=6Kh6lLHlXYI"
+  },
+  {
+   "duration": 147,
+   "title": "It's Gonna Rain",
+   "uri": "https://www.youtube.com/watch?v=rZZCRCx3sA8"
+  }
+ ],
+ "year": 0
+}

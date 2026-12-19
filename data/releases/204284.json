@@ -1,0 +1,131 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 53881,
+   "join": "",
+   "name": "Loft",
+   "resource_url": "https://api.discogs.com/artists/53881",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/h_9a-Nr9CLgXzvxssQGgoFPbBgtcnaAICRYmR3xhxjw/rs:fit/g:sm/q:90/h:250/w:246/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTUzODgx/LTExMTgxNDY5MzIu/anBn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 204284,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/2k9NuvsgnP0p8FpOiKuNVZhegHCqskU9c71aI1D-ZpQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDI4/NC0xNTY5ODg2MTU4/LTUzNjEuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/2k9NuvsgnP0p8FpOiKuNVZhegHCqskU9c71aI1D-ZpQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDI4/NC0xNTY5ODg2MTU4/LTUzNjEuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/NSi9h6NrTYkdai430IsoWNnXZ2ABW2DPZ5TPWq-hjqk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDI4/NC0xNTY5ODg2MTU4/LTUzNjEuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "74321 19555 1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 895,
+   "name": "RCA",
+   "resource_url": "https://api.discogs.com/labels/895",
+   "thumbnail_url": "https://i.discogs.com/q-zL2IXAAZL18V9Ova8MTy7NXCoGMloDEKM1yaHpays/rs:fit/g:sm/q:90/h:287/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5NS0x/NzY4MDgxMjYxLTMw/NDIuanBlZw.jpeg"
+  }
+ ],
+ "notes": "[Labels]\nMade in Holland\n\n[Back cover]\nPrinted in Holland. 03/94\n\n[Runouts]\nRunouts are stamped except for the trailing 'A' on variant 2 which is etched.",
+ "released": "1994",
+ "styles": [
+  "Eurodance",
+  "Trance"
+ ],
+ "title": "Love Is Magic",
+ "tracklist": [
+  {
+   "duration": "5:00",
+   "position": "A",
+   "title": "Love Is Magic (Original Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "position": "B1",
+   "title": "L.ive O.ur F.athers' T.eachings",
+   "type_": "track"
+  },
+  {
+   "duration": "3:43",
+   "position": "B2",
+   "title": "Love Is Magic (Radio Edit)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/204284-Loft-Love-Is-Magic",
+ "videos": [
+  {
+   "duration": 229,
+   "title": "LOFT - \"Love Is Magic\" Official Video",
+   "uri": "https://www.youtube.com/watch?v=zI4TwDCkDEk"
+  },
+  {
+   "duration": 311,
+   "title": "Loft - Love Is Magic (Club Remix Version)",
+   "uri": "https://www.youtube.com/watch?v=kMEc9p5GoEo"
+  },
+  {
+   "duration": 226,
+   "title": "Loft - Love Is Magic (Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=NWKf-HufQwA"
+  },
+  {
+   "duration": 226,
+   "title": "Loft - Love Is Magic (Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=lDnmImQzfF0"
+  },
+  {
+   "duration": 304,
+   "title": "Loft - Love Is Magic (Original Version)",
+   "uri": "https://www.youtube.com/watch?v=KIDAYpEnIik"
+  },
+  {
+   "duration": 305,
+   "title": "Loft - Love Is Magic (Original Version)",
+   "uri": "https://www.youtube.com/watch?v=N3qvktongVk"
+  },
+  {
+   "duration": 307,
+   "title": "Loft - Love Is Magic (Club Remix)",
+   "uri": "https://www.youtube.com/watch?v=UOqHJ-woaQM"
+  },
+  {
+   "duration": 245,
+   "title": "Loft - L.ive O.ur F.athers' T.eachings",
+   "uri": "https://www.youtube.com/watch?v=4p3a_cwFR5E"
+  },
+  {
+   "duration": 347,
+   "title": "Loft - Love Is Magic (Alternative Remix)",
+   "uri": "https://www.youtube.com/watch?v=IZ69SPx802U"
+  },
+  {
+   "duration": 244,
+   "title": "Loft - L.ive O.ur F.athers' T.eachings",
+   "uri": "https://www.youtube.com/watch?v=Usxj_aLMp9c"
+  }
+ ],
+ "year": 1994
+}

@@ -1,0 +1,121 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 137813,
+   "join": "",
+   "name": "Linda Imperial",
+   "resource_url": "https://api.discogs.com/artists/137813",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/A20n8Tbz4bymnMMa05t-vWqmSI0RUMqzZZZWDySXQn8/rs:fit/g:sm/q:90/h:600/w:545/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNzgx/My0xNjc3MDIxOTQ1/LTk1ODguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 846722,
+ "images": [
+  {
+   "height": 418,
+   "resource_url": "https://i.discogs.com/Q_NNOAdf3JAAwQwMBlsVPOIOxnTuO0Dzj7r0vS3KVao/rs:fit/g:sm/q:90/h:418/w:424/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0Njcy/Mi0xMjU0NjUzNTYw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Q_NNOAdf3JAAwQwMBlsVPOIOxnTuO0Dzj7r0vS3KVao/rs:fit/g:sm/q:90/h:418/w:424/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0Njcy/Mi0xMjU0NjUzNTYw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/j5w-z27gJ7JiRY8IHBKikvOuiglVbIvNnc9J-Wr4VsU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0Njcy/Mi0xMjU0NjUzNTYw/LmpwZWc.jpeg",
+   "width": 424
+  }
+ ],
+ "labels": [
+  {
+   "catno": "44-06764",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Produced for Big Grin Productions.\nPublisher: Mi-Love Music/Megabyte Music (ASCAP)\n℗ 1987 CBS Inc.",
+ "released": "1987",
+ "styles": [
+  "Funk",
+  "Disco"
+ ],
+ "title": "Extra Credit",
+ "tracklist": [
+  {
+   "duration": "5:02",
+   "position": "A1",
+   "title": "Extra Credit",
+   "type_": "track"
+  },
+  {
+   "duration": "5:11",
+   "position": "A2",
+   "title": "Extra Credit (Instrumental)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:55",
+   "extraartists": [
+    {
+     "anv": "Bernard Michael Lee",
+     "id": 546187,
+     "join": "",
+     "name": "Michael Lee (3)",
+     "resource_url": "https://api.discogs.com/artists/546187",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 936144,
+     "join": "",
+     "name": "John Hohman Jr.",
+     "resource_url": "https://api.discogs.com/artists/936144",
+     "role": "Mixed By [Club Mix]",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Extra Credit (Club Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/846722-Linda-Imperial-Extra-Credit",
+ "videos": [
+  {
+   "duration": 305,
+   "title": "Linda Imperial   Extra Credit   1987   12inch",
+   "uri": "https://www.youtube.com/watch?v=nX1DnH3K4iQ"
+  },
+  {
+   "duration": 300,
+   "title": "LINDA IMPERIAL-Extra Credit",
+   "uri": "https://www.youtube.com/watch?v=4qz7d0OiUY0"
+  },
+  {
+   "duration": 376,
+   "title": "LINDA IMPERIAL -  EXTRA CREDIT  COLUMBIA REC 87",
+   "uri": "https://www.youtube.com/watch?v=tGr3l8VQRho"
+  },
+  {
+   "duration": 304,
+   "title": "Linda IMPERIAL - Extra Credit 1987",
+   "uri": "https://www.youtube.com/watch?v=QVZvu9ayOXI"
+  }
+ ],
+ "year": 1987
+}

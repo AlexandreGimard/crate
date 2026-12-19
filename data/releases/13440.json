@@ -1,0 +1,97 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 11203,
+   "join": "",
+   "name": "A Certain Ratio",
+   "resource_url": "https://api.discogs.com/artists/11203",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/YWxu-CKVIGZ78j1Q2ZlfX-WSSvshkxcyYptJYlSeXxg/rs:fit/g:sm/q:90/h:491/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMjAz/LTE1ODc4NjY1NDct/MzcwNC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 13440,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/aNON0pRTMxb6Tf-odgUolJILtpiJ6bWWsISe2Gpm42I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDQw/LTEzNDgxNTcyMTEt/NjgyOC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/aNON0pRTMxb6Tf-odgUolJILtpiJ6bWWsISe2Gpm42I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDQw/LTEzNDgxNTcyMTEt/NjgyOC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/P58U7rvGl3KOguWHAHJBKRnxI2bl-NDmwSLKLt8fXqQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDQw/LTEzNDgxNTcyMTEt/NjgyOC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FAC 62",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 857,
+   "name": "Factory",
+   "resource_url": "https://api.discogs.com/labels/857",
+   "thumbnail_url": "https://i.discogs.com/OVh3QphQcBEhmVwUFeDegnC9Zt-eXqC4NUe1rL1DFX8/rs:fit/g:sm/q:90/h:249/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg1Ny0x/Nzc5Mjg5MzkzLTI2/MDMuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Published by M24J\r\nA Factory Record.\r\n",
+ "released": "1982-09-00",
+ "styles": [
+  "Post-Punk",
+  "Funk"
+ ],
+ "title": "Knife Slits Water",
+ "tracklist": [
+  {
+   "duration": "9:44",
+   "position": "A",
+   "title": "Knife Slits Water",
+   "type_": "track"
+  },
+  {
+   "duration": "9:40",
+   "position": "B",
+   "title": "Kether Hot Knives (Mix In Special)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/13440-A-Certain-Ratio-Knife-Slits-Water",
+ "videos": [
+  {
+   "duration": 237,
+   "title": "A CERTAIN RATIO - 'Knife Slits Water' - 7\" 1982",
+   "uri": "https://www.youtube.com/watch?v=41aSt0_14TQ"
+  },
+  {
+   "duration": 581,
+   "title": "A Certain Ratio \"Knife Slits Water\" (12 inch version)",
+   "uri": "https://www.youtube.com/watch?v=yP7fE6rZelo"
+  },
+  {
+   "duration": 643,
+   "title": "A Certain Ratio - Kether Hot Knives",
+   "uri": "https://www.youtube.com/watch?v=NIZfP2_wxu8"
+  },
+  {
+   "duration": 231,
+   "title": "A Certain Ratio - Knife Slits Water",
+   "uri": "https://www.youtube.com/watch?v=4SySdR0qv4I"
+  }
+ ],
+ "year": 1982
+}

@@ -1,0 +1,205 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 66261,
+   "join": "",
+   "name": "Colonel Abrams",
+   "resource_url": "https://api.discogs.com/artists/66261",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/skuJ-Nikpi087iphALSMTWoVvTzR8O9RYFHorPv8mO8/rs:fit/g:sm/q:90/h:170/w:227/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY2MjYx/LTEzMjE1Mjk1NTMu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 61353,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/7V14S3_lDk2RX-TMdkK2xPno9qsOQf0ufR4KLismlSg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzUz/LTEyNjQ1MjM2MDku/anBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/7V14S3_lDk2RX-TMdkK2xPno9qsOQf0ufR4KLismlSg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzUz/LTEyNjQ1MjM2MDku/anBlZw.jpeg",
+   "uri150": "https://i.discogs.com/HjIrSzm-I0f0J0yGXa6uVQNcceEuwKviuKsBXpxfVPo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzUz/LTEyNjQ1MjM2MDku/anBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCA-23568",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  }
+ ],
+ "notes": "An AMI production\r\nMoonwalk Music (ASCAP)\r\n℗ 1985 MCA Records, Inc.\r\n",
+ "released": "1985",
+ "styles": [
+  "Garage House"
+ ],
+ "title": "Trapped",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "Radio Version",
+   "type_": "heading"
+  },
+  {
+   "duration": "4:13",
+   "position": "A1",
+   "title": "Trapped (Vocal Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:06",
+   "position": "A2",
+   "title": "Trapped (Dub Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:16",
+   "position": "A3",
+   "title": "Trapped (A Cappella Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Dance Version",
+   "type_": "heading"
+  },
+  {
+   "duration": "6:30",
+   "position": "B1",
+   "title": "Trapped (Vocal Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:44",
+   "position": "B2",
+   "title": "Trapped (Dub Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/61353-Colonel-Abrams-Trapped",
+ "videos": [
+  {
+   "duration": 258,
+   "title": "Colonel Abrams - Trapped (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=M2k-RWb7nC8"
+  },
+  {
+   "duration": 292,
+   "title": "Colonel Abrams - Trapped '94 (Smack Club Vocal)",
+   "uri": "https://www.youtube.com/watch?v=PU1LYqF_rOE"
+  },
+  {
+   "duration": 339,
+   "title": "Colonel Abrams – Trapped '97 (A1 DJ Tonka RMX) (1997)",
+   "uri": "https://www.youtube.com/watch?v=xjQoMgFQy70"
+  },
+  {
+   "duration": 334,
+   "title": "Colonel Abrams- Trapped 97 (Al Faris & Andrew Wooden club rmx)",
+   "uri": "https://www.youtube.com/watch?v=-cwAdJPWGKQ"
+  },
+  {
+   "duration": 492,
+   "title": "Colonel Abrams - Trapped 2001",
+   "uri": "https://www.youtube.com/watch?v=zkUmZAqLZuw"
+  },
+  {
+   "duration": 298,
+   "title": "Colonel Abrams – Trapped (Zombie Nation Remix)",
+   "uri": "https://www.youtube.com/watch?v=Qfm7aXBmGyw"
+  },
+  {
+   "duration": 246,
+   "title": "Colonel Abrams - Trapped Dub Version",
+   "uri": "https://www.youtube.com/watch?v=p1WLBqlnBg4"
+  },
+  {
+   "duration": 437,
+   "title": "Colonel Abrams - ‎Trapped '94 (Smack Club Dub)",
+   "uri": "https://www.youtube.com/watch?v=mLu6hCNy81A"
+  },
+  {
+   "duration": 324,
+   "title": "Colonel Abrams – Trapped '97 (B2 Club Mix) (1997)",
+   "uri": "https://www.youtube.com/watch?v=NsoMlxWJgcs"
+  },
+  {
+   "duration": 485,
+   "title": "Colonel Abrams - Trapped 2001",
+   "uri": "https://www.youtube.com/watch?v=ZjAWVv5DJNE"
+  },
+  {
+   "duration": 332,
+   "title": "Colonel Abrams – Trapped (Goldkiss Remix)",
+   "uri": "https://www.youtube.com/watch?v=K2ucY6lvLaY"
+  },
+  {
+   "duration": 242,
+   "title": "Colonel Abrams trapped original 12 mix",
+   "uri": "https://www.youtube.com/watch?v=xLtAZ51Kkw4"
+  },
+  {
+   "duration": 346,
+   "title": "Colonel Abrams - Trapped '94 (The Underground Rave Mix)",
+   "uri": "https://www.youtube.com/watch?v=VpIYO85Hu2o"
+  },
+  {
+   "duration": 348,
+   "title": "Colonel Abrams - Trapped '97 (Hornbostel Rmx)",
+   "uri": "https://www.youtube.com/watch?v=7X34T0fvmqc"
+  },
+  {
+   "duration": 492,
+   "title": "Colonel Abrams – Trapped (Al-Faris & Andrew Wooden Massive Mix)",
+   "uri": "https://www.youtube.com/watch?v=x0KPPfX23xc"
+  },
+  {
+   "duration": 390,
+   "title": "Trapped (12\" Vocal Regisford Mix)",
+   "uri": "https://www.youtube.com/watch?v=grDs8WAuFzY"
+  },
+  {
+   "duration": 347,
+   "title": "Colonel Abrams - Trapped '97 (Hornbostel Rmx)",
+   "uri": "https://www.youtube.com/watch?v=dYetN7dMAAc"
+  },
+  {
+   "duration": 221,
+   "title": "Trapped",
+   "uri": "https://www.youtube.com/watch?v=xfOHYh0j8Hg"
+  },
+  {
+   "duration": 404,
+   "title": "- Colonel Abrams Trapped(dance Dub)",
+   "uri": "https://www.youtube.com/watch?v=W8R5D2zaaf4"
+  },
+  {
+   "duration": 396,
+   "title": "Colonel Abrams - Trapped (Vocal dance version)",
+   "uri": "https://www.youtube.com/watch?v=rITl_xUFeBo"
+  }
+ ],
+ "year": 1985
+}

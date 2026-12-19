@@ -1,0 +1,85 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1341342,
+   "join": "",
+   "name": "Tiger & Woods",
+   "resource_url": "https://api.discogs.com/artists/1341342",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/UJH0UYLAfOCWWAcSg3fQhzJAXkRJGOx5WNCFICgQXy0/rs:fit/g:sm/q:90/h:408/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNDEz/NDItMTM3NDcyMTc0/Ny00ODc4LnBuZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": null,
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 8062138,
+ "images": [
+  {
+   "height": 350,
+   "resource_url": "https://i.discogs.com/R3_wtN_Uxql9wlgknQ3bLcByIxt9cspBS4b4tIRoSqc/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNjIx/MzgtMTQ1NDQxMzQy/Ny00NTYxLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/R3_wtN_Uxql9wlgknQ3bLcByIxt9cspBS4b4tIRoSqc/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNjIx/MzgtMTQ1NDQxMzQy/Ny00NTYxLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/0xhuskb59EyC-2f-y6-4poQ7MpRLG2Mm0p3KdZYi5xA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNjIx/MzgtMTQ1NDQxMzQy/Ny00NTYxLmpwZWc.jpeg",
+   "width": 350
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RBTW-3",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 961196,
+   "name": "T&W Records",
+   "resource_url": "https://api.discogs.com/labels/961196",
+   "thumbnail_url": "https://i.discogs.com/ZC9y25sNxEMWjW2hUfuwSxfEcdgl-gPq84_vW-2bCCY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk2MTE5/Ni0xNDgwMjk5NDc0/LTM0MTAuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2016-02-02",
+ "styles": [
+  "Nu-Disco",
+  "House"
+ ],
+ "title": "Scoring Clubs Part 2",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "No More Talking",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Boca",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8062138-Tiger-Woods-Scoring-Clubs-Part-2",
+ "videos": [
+  {
+   "duration": 420,
+   "title": "Tiger & Woods - No More Talking (Scoring Clubs Pt. 2) Promo",
+   "uri": "https://www.youtube.com/watch?v=kdfVR41A9Fk"
+  },
+  {
+   "duration": 585,
+   "title": "Tiger & Woods - Boca (Scoring Clubs Pt. 2) Promo",
+   "uri": "https://www.youtube.com/watch?v=S9zKwSzGfGo"
+  }
+ ],
+ "year": 2016
+}

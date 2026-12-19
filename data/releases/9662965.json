@@ -1,0 +1,301 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 36517,
+   "join": "",
+   "name": "Meechie",
+   "resource_url": "https://api.discogs.com/artists/36517",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ajvoGprrXJt7eUnXliVEyPNtpsfotev46fjlBTMwVmQ/rs:fit/g:sm/q:90/h:300/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM2NTE3/LTEzODg0Mjk1Mzct/MTcwMy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "2",
+   "text": "Orange Vinyl"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 9662965,
+ "images": [
+  {
+   "height": 593,
+   "resource_url": "https://i.discogs.com/5yhyChrS-bIEEIpuUREyJ_zCHPkjTv0YbWzhSpOR6-A/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NjI5/NjUtMTcwNDY0NDAx/NC05MzM1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/5yhyChrS-bIEEIpuUREyJ_zCHPkjTv0YbWzhSpOR6-A/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NjI5/NjUtMTcwNDY0NDAx/NC05MzM1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/b4SruAlyjLRSNnR8A-HQPukrdCv3dYkzxAZe2gDiX7M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NjI5/NjUtMTcwNDY0NDAx/NC05MzM1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "VIB 016",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4625,
+   "name": "Vibe Music",
+   "resource_url": "https://api.discogs.com/labels/4625",
+   "thumbnail_url": "https://i.discogs.com/RER2LcsS-o-rTtQ7uLaOjqtH0bdTJF1BfPdkzE2FCFY/rs:fit/g:sm/q:90/h:477/w:476/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ2MjUt/MDAxLmpwZw.jpeg"
+  }
+ ],
+ "notes": "Limited edition orange vinyl Release",
+ "released": "1994",
+ "styles": [
+  "House"
+ ],
+ "title": "Bring Me Joy",
+ "tracklist": [
+  {
+   "duration": "8:01",
+   "extraartists": [
+    {
+     "anv": "Maurice",
+     "id": 13092,
+     "join": "",
+     "name": "Maurice Joshua",
+     "resource_url": "https://api.discogs.com/artists/13092",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "V1",
+   "title": "Bring Me Joy (Maurice's Original Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 36415,
+     "join": "",
+     "name": "Joey \"The Don\" Donatello",
+     "resource_url": "https://api.discogs.com/artists/36415",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "V2",
+   "title": "Bring Me Joy (The Don's Tribal)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:37",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 12223,
+     "join": "",
+     "name": "Georgie Porgie",
+     "resource_url": "https://api.discogs.com/artists/12223",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "VV1",
+   "title": "Bring Me Joy (Georgie's Joyclub)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 2948,
+     "join": "",
+     "name": "UBQ Project",
+     "resource_url": "https://api.discogs.com/artists/2948",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "VV2",
+   "title": "Bring Me Joy (UBQ's Bring Me Underground Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1237,
+     "join": "",
+     "name": "E-Smoove",
+     "resource_url": "https://api.discogs.com/artists/1237",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "VVV1",
+   "title": "Bring Me Joy (E-Smoove Six Minutes Of Joy Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:18",
+   "extraartists": [
+    {
+     "anv": "Maurice",
+     "id": 13092,
+     "join": "",
+     "name": "Maurice Joshua",
+     "resource_url": "https://api.discogs.com/artists/13092",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "VVV2",
+   "title": "Bring Me Joy (Maurice's Joyous Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 2948,
+     "join": "",
+     "name": "UBQ Project",
+     "resource_url": "https://api.discogs.com/artists/2948",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "VVV3",
+   "title": "Bring Me Joy (UBQ's Bring Me Dub #2)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 279580,
+     "join": "",
+     "name": "The Basement Boys",
+     "resource_url": "https://api.discogs.com/artists/279580",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "VVVV1",
+   "title": "Bring Me Joy (Basement Boys Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 12206,
+     "join": "",
+     "name": "Claudio Coccoluto",
+     "resource_url": "https://api.discogs.com/artists/12206",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "VVVV2",
+   "title": "Bring Me Joy (CoCo Deep Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9662965-Meechie-Bring-Me-Joy",
+ "videos": [
+  {
+   "duration": 326,
+   "title": "Meechie  Bring Me Joy Maurice's Original Mix 1994 vibe",
+   "uri": "https://www.youtube.com/watch?v=VBRbFJbttCQ"
+  },
+  {
+   "duration": 341,
+   "title": "Meechie - Bring Me Joy (E-Smoove Six Minutes Of Joy Mix)",
+   "uri": "https://www.youtube.com/watch?v=g6bI6iorzPE"
+  },
+  {
+   "duration": 322,
+   "title": "Meechie - You Bring Me Joy (Mo's Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=1a1u6WKBhdg"
+  },
+  {
+   "duration": 389,
+   "title": "Meechie   You Bring Me Joy Dudearella Club Jam",
+   "uri": "https://www.youtube.com/watch?v=GklkfZvfW9U"
+  },
+  {
+   "duration": 517,
+   "title": "Meechie - You Bring Me Joy (Matthew Roberts Big Vocal Mix)",
+   "uri": "https://www.youtube.com/watch?v=m5B3lgiNs4I"
+  },
+  {
+   "duration": 351,
+   "title": "Meechie – You Bring Me Joy (E-Smoove's Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=GElnIQhj8ms"
+  },
+  {
+   "duration": 231,
+   "title": "Meechie - Bring Me Joy (UBQ's Bring Me Dub) 1994",
+   "uri": "https://www.youtube.com/watch?v=EcpVDCZ37AM"
+  },
+  {
+   "duration": 381,
+   "title": "Meechie - You Bring Me Joy (Bottom Dollar Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=qvijTdgYv-c"
+  },
+  {
+   "duration": 480,
+   "title": "Meechie - You Bring Me Joy (Mo's Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=4mGUaDR5fUs"
+  },
+  {
+   "duration": 231,
+   "title": "MEECHIE - You Bring Me Joy (Gill 7'' Mix)",
+   "uri": "https://www.youtube.com/watch?v=U6Bz8EL74j8"
+  },
+  {
+   "duration": 323,
+   "title": "Meechie - Bring Me Joy (UBQ's Bring Me Underground Mix) 1994",
+   "uri": "https://www.youtube.com/watch?v=aGhXQBLF4-Y"
+  },
+  {
+   "duration": 350,
+   "title": "Meechie - You Bring Me Joy [E-Smoove Club Mix]",
+   "uri": "https://www.youtube.com/watch?v=79wofwSIMa0"
+  },
+  {
+   "duration": 346,
+   "title": "Meechie - You Bring Me Joy (CoCo Deep Dub)",
+   "uri": "https://www.youtube.com/watch?v=v30-UbsiHDk"
+  },
+  {
+   "duration": 317,
+   "title": "Meechie - Bring Me Joy (Maurice's Joyous Dub)",
+   "uri": "https://www.youtube.com/watch?v=IxzYd6_ZeCo"
+  },
+  {
+   "duration": 236,
+   "title": "Meechie - Bring Me Joy (UBQ's Bring Me Dub #2)",
+   "uri": "https://www.youtube.com/watch?v=N4FMDQ6bVpA"
+  },
+  {
+   "duration": 520,
+   "title": "Meechie - You Bring Me Joy (Matthew's Big Vocal Mix) |Retro |Piano |House",
+   "uri": "https://www.youtube.com/watch?v=E2j0ChN7r8c"
+  },
+  {
+   "duration": 486,
+   "title": "Meechie - Bring Me Joy (Maurice's Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=fWlJEjtys00"
+  }
+ ],
+ "year": 1994
+}

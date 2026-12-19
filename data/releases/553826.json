@@ -1,0 +1,166 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 77701,
+   "join": "",
+   "name": "Re-Flex (2)",
+   "resource_url": "https://api.discogs.com/artists/77701",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ggc1cGovnwc4zGlD0HeDlBy1RVZa0ydAdiOTi2T90f4/rs:fit/g:sm/q:90/h:391/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc3NzAx/LTE3MDg1ODEyNTQt/MzMzMy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "New Zealand",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock"
+ ],
+ "id": 553826,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/sIsozypTW9g87nYMOfXmd3v0CdaT2eDR4FJSfKzDeT8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1Mzgy/Ni0xNDQwMzMzOTI4/LTc2NjguanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/sIsozypTW9g87nYMOfXmd3v0CdaT2eDR4FJSfKzDeT8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1Mzgy/Ni0xNDQwMzMzOTI4/LTc2NjguanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/-odjS3DC_fUSEZjvcyi9G8IoDtVFXPkrMtmWzLHItkA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1Mzgy/Ni0xNDQwMzMzOTI4/LTc2NjguanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GOOD 26",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 26126,
+   "name": "EMI",
+   "resource_url": "https://api.discogs.com/labels/26126",
+   "thumbnail_url": "https://i.discogs.com/kyUkdCkRdB9c0UbyACsewybDBqUqAVAU6ndQAp2VII4/rs:fit/g:sm/q:90/h:331/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2MTI2/LTEyMDY0Njg0NTEu/anBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1984",
+ "styles": [
+  "New Wave",
+  "Synth-pop"
+ ],
+ "title": "The Politics Of Dancing",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 98906,
+     "join": "",
+     "name": "John Punter",
+     "resource_url": "https://api.discogs.com/artists/98906",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "The Politics Of Dancing (Extended Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 26405,
+     "join": "",
+     "name": "Pete Smith",
+     "resource_url": "https://api.discogs.com/artists/26405",
+     "role": "Co-producer, Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 77701,
+     "join": "",
+     "name": "Re-Flex (2)",
+     "resource_url": "https://api.discogs.com/artists/77701",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Cruel World (Extended Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/553826-Re-Flex-2-The-Politics-Of-Dancing",
+ "videos": [
+  {
+   "duration": 409,
+   "title": "Re- Flex - The Politics Of Dancing (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=ZC_oBN8Qdts"
+  },
+  {
+   "duration": 283,
+   "title": "Re Flex   The Politics Of Dancing  RARE Original Version",
+   "uri": "https://www.youtube.com/watch?v=RcHaYqboZoQ"
+  },
+  {
+   "duration": 404,
+   "title": "The Politics Of Dancing (Extended Version) - Re-Flex (Vinyl 12\" Maxi Single)(Audiophile Audio)",
+   "uri": "https://www.youtube.com/watch?v=Xc896yHtUW4"
+  },
+  {
+   "duration": 238,
+   "title": "Re-Flex - The Politics Of Dancing (Atomic Blonde Soundtrack)",
+   "uri": "https://www.youtube.com/watch?v=4uDAd8_2K0E"
+  },
+  {
+   "duration": 180,
+   "title": "Re-Flex - The Politics Of Dancing (Razzmatazz) 1984",
+   "uri": "https://www.youtube.com/watch?v=rF0pLcoQFTc"
+  },
+  {
+   "duration": 404,
+   "title": "Re-Flex - The Politics of Dancing (US 12\")",
+   "uri": "https://www.youtube.com/watch?v=gY7RIn4byK0"
+  },
+  {
+   "duration": 268,
+   "title": "The Politics of Dancing (UK/Europe single version) - Re-flex",
+   "uri": "https://www.youtube.com/watch?v=_fsMPQPCxRI"
+  },
+  {
+   "duration": 250,
+   "title": "RE-FLEX - Cruel World [7'' version] (1983)",
+   "uri": "https://www.youtube.com/watch?v=0A7Zu1kdT0Q"
+  },
+  {
+   "duration": 270,
+   "title": "The Politics of Dancing (US 7\" Version)",
+   "uri": "https://www.youtube.com/watch?v=zmCvYvV5n3M"
+  },
+  {
+   "duration": 402,
+   "title": "The Politics of Dancing (12\" Extended Mix)",
+   "uri": "https://www.youtube.com/watch?v=TpU0-dJ0HP4"
+  },
+  {
+   "duration": 353,
+   "title": "Cruel World (12\" Extended Mix)",
+   "uri": "https://www.youtube.com/watch?v=0Zt3He79TWM"
+  },
+  {
+   "duration": 393,
+   "title": "Re-Flex – The Politics Of Dancing (Extended Mix)",
+   "uri": "https://www.youtube.com/watch?v=B18c7fY_NgM"
+  }
+ ],
+ "year": 1984
+}

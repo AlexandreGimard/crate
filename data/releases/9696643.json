@@ -1,0 +1,185 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 71891,
+   "join": "",
+   "name": "The Stranglers",
+   "resource_url": "https://api.discogs.com/artists/71891",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Uv-etNLlOwCxHj5qOnlgy7MkUi8JUy6dB3XtLqizsAE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcxODkx/LTE3NjE2NTgxMjQt/OTc2OC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Embossed Sleeve"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock"
+ ],
+ "id": 9696643,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/5Vgk09rJISWZtvcs86PCxZSlABIfxbiQrOdfoNtNg00/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTY2/NDMtMTQ4NDkzMjk2/OC02NTkzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/5Vgk09rJISWZtvcs86PCxZSlABIfxbiQrOdfoNtNg00/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTY2/NDMtMTQ4NDkzMjk2/OC02NTkzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/EX8pJyy2ByyswsgmsXInGPaKk1qtfoN5HkxQjswL2KA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTY2/NDMtMTQ4NDkzMjk2/OC02NTkzLmpwZWc.jpeg",
+   "width": 597
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPC 25237",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Glossy cover\n\nEmbossed parts on front and rear cover\n\nWith asterisk below the cat# on labels\n\nSimilar version without asterisk here: [r369068]\n\nSome copies might have a white sticker on front cover:\nincludes\nThe European Female\nand\nMidnight Summer Dream\n25237\n\n℗ 1982 CBS Records © 1982 CBS Records \nPrinted in Holland.\n\nLyrics reproduced by kind permission of Plugshaft/EMI Music Pub., Ltd.\nAcoustic Guitars: Kinkade Bros., Bristol. \n\nComes with lyric-inner sleeve.\nSome copies include a promo booklet (see images)\n\nOn labels rim:\nMade in Holland",
+ "released": "1982",
+ "styles": [
+  "New Wave",
+  "Synth-pop"
+ ],
+ "title": "Feline",
+ "tracklist": [
+  {
+   "duration": "6:12",
+   "position": "A1",
+   "title": "Midnight Summer Dream",
+   "type_": "track"
+  },
+  {
+   "duration": "4:35",
+   "position": "A2",
+   "title": "It's A Small World",
+   "type_": "track"
+  },
+  {
+   "duration": "4:06",
+   "position": "A3",
+   "title": "Ships That Pass In The Night",
+   "type_": "track"
+  },
+  {
+   "duration": "4:02",
+   "position": "A4",
+   "title": "The European Female (In Celebration Of)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:15",
+   "position": "B1",
+   "title": "Let's Tango In Paris",
+   "type_": "track"
+  },
+  {
+   "duration": "3:48",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 299691,
+     "join": "",
+     "name": "Anna Von Stern",
+     "resource_url": "https://api.discogs.com/artists/299691",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 299692,
+     "join": "",
+     "name": "France Lhermitte",
+     "resource_url": "https://api.discogs.com/artists/299692",
+     "role": "Backing Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Paradise",
+   "type_": "track"
+  },
+  {
+   "duration": "3:54",
+   "position": "B3",
+   "title": "All Roads Lead To Rome",
+   "type_": "track"
+  },
+  {
+   "duration": "4:03",
+   "position": "B4",
+   "title": "Blue Sister",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "position": "B5",
+   "title": "Never Say Goodbye",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9696643-The-Stranglers-Feline",
+ "videos": [
+  {
+   "duration": 373,
+   "title": "Midnight Summer Dream",
+   "uri": "https://www.youtube.com/watch?v=BmBA0egH2ZE"
+  },
+  {
+   "duration": 275,
+   "title": "It's A Small World (Album Version)",
+   "uri": "https://www.youtube.com/watch?v=akycWdvZV5c"
+  },
+  {
+   "duration": 247,
+   "title": "Ships That Pass In The Night (Album Version)",
+   "uri": "https://www.youtube.com/watch?v=xJva54XevNE"
+  },
+  {
+   "duration": 239,
+   "title": "The European Female (In Celebration Of)",
+   "uri": "https://www.youtube.com/watch?v=9VqGOjzpn5M"
+  },
+  {
+   "duration": 193,
+   "title": "Let's Tango In Paris (Album Version)",
+   "uri": "https://www.youtube.com/watch?v=SKkBmv1nKO0"
+  },
+  {
+   "duration": 227,
+   "title": "Paradise (Album Version)",
+   "uri": "https://www.youtube.com/watch?v=b_rY00hdI2I"
+  },
+  {
+   "duration": 231,
+   "title": "All Roads Lead To Rome (Album Version)",
+   "uri": "https://www.youtube.com/watch?v=IGKksaaBxhc"
+  },
+  {
+   "duration": 238,
+   "title": "Blue Sister",
+   "uri": "https://www.youtube.com/watch?v=3HuYv-VoviE"
+  },
+  {
+   "duration": 251,
+   "title": "Never Say Goodbye",
+   "uri": "https://www.youtube.com/watch?v=LGwWwCS_Rm8"
+  }
+ ],
+ "year": 1982
+}

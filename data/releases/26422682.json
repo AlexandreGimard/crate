@@ -1,0 +1,138 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 12683114,
+   "join": "/",
+   "name": "Jerry & The Melange",
+   "resource_url": "https://api.discogs.com/artists/12683114",
+   "role": "",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 12683117,
+   "join": "",
+   "name": "Bob & The Rustlers",
+   "resource_url": "https://api.discogs.com/artists/12683117",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Limited Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 26422682,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/uRUB1m3QojN64MigIVyYly9I7-6l5TFq0rdCO2I7wEU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDIy/NjgyLTE2Nzk2MDU4/MjEtMTA0Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/uRUB1m3QojN64MigIVyYly9I7-6l5TFq0rdCO2I7wEU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDIy/NjgyLTE2Nzk2MDU4/MjEtMTA0Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Ei61CQFX13Pvn_SI02lgu0oSvMHEV6nWw8vhfTSiSJE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDIy/NjgyLTE2Nzk2MDU4/MjEtMTA0Ny5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SGP006",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1934211,
+   "name": "Space Grapes",
+   "resource_url": "https://api.discogs.com/labels/1934211",
+   "thumbnail_url": "https://i.discogs.com/euUBcUj0v1nqNG-1vYx1ziqqvnXmd4Jwr_brTPk5ss4/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MzQy/MTEtMTY4MzgzMjky/My04NTIyLnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2023-03-10",
+ "styles": [
+  "Disco",
+  "Funk"
+ ],
+ "title": "New Room / Rustle Bob's Creek",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 12683114,
+     "join": "",
+     "name": "Jerry & The Melange",
+     "resource_url": "https://api.discogs.com/artists/12683114",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 12683114,
+     "join": "",
+     "name": "Jerry & The Melange",
+     "resource_url": "https://api.discogs.com/artists/12683114",
+     "role": "Producer, Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "New Room",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 12683117,
+     "join": "",
+     "name": "Bob & The Rustlers",
+     "resource_url": "https://api.discogs.com/artists/12683117",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 12683117,
+     "join": "",
+     "name": "Bob & The Rustlers",
+     "resource_url": "https://api.discogs.com/artists/12683117",
+     "role": "Producer, Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Rustle Bob's Creek",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/26422682-Jerry-The-Melange-Bob-The-Rustlers-New-Room-Rustle-Bobs-Creek",
+ "videos": [
+  {
+   "duration": 290,
+   "title": "Jerry & The Melange - New Room",
+   "uri": "https://www.youtube.com/watch?v=f2gGN3pATcM"
+  },
+  {
+   "duration": 490,
+   "title": "Bob & The Rustlers - Rustle Bob's Creek",
+   "uri": "https://www.youtube.com/watch?v=RkDwkdV_NOg"
+  }
+ ],
+ "year": 2023
+}

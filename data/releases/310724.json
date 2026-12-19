@@ -1,0 +1,126 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17115,
+   "join": "&",
+   "name": "Brian Tappert",
+   "resource_url": "https://api.discogs.com/artists/17115",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/P-MIxsIJn0DkrJWgCCPVc2EkB-N22mAlk5hY4zmnV3g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3MTE1/LTE0ODI2NDk0MjMt/NTUzNC5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 3561,
+   "join": "Present",
+   "name": "Grant Nelson",
+   "resource_url": "https://api.discogs.com/artists/3561",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/cVLi4ctT3zmMB1CXzFoxSmsmqiZZ4CU6A-DPjz1lKdc/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1NjEt/MTYzMjA4MzEzNC05/NjA2LmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 217779,
+   "join": "Feat",
+   "name": "The Soul City Experience",
+   "resource_url": "https://api.discogs.com/artists/217779",
+   "role": "",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 85597,
+   "join": "",
+   "name": "Vula",
+   "resource_url": "https://api.discogs.com/artists/85597",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/KXNidX9QfPMAvtAloRp7CpdtHbawUTsajpdi92rl60E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg1NTk3/LTE1NTgyOTg1NTAt/NzkzMi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 310724,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/yI9sJBQEfHZILkhDdfCUHfMAPeDD0OIPbLGeSBDbf48/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDcy/NC0xNzA3NTYxOTc5/LTc5NzQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/yI9sJBQEfHZILkhDdfCUHfMAPeDD0OIPbLGeSBDbf48/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDcy/NC0xNzA3NTYxOTc5/LTc5NzQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/1oWtd6pwj1DhIuaR3tqGHeBff_3m-1Q0dpVu94Hzuwg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDcy/NC0xNzA3NTYxOTc5/LTc5NzQuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CITY 1059",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3416,
+   "name": "Swing City Records",
+   "resource_url": "https://api.discogs.com/labels/3416",
+   "thumbnail_url": "https://i.discogs.com/upMA1dWmOmn5nSjvM4bKZidaCBbVjnVZLJb463iWgAU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0MTYt/MTM2NDM4Mjk4NC05/Mjg1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2004-08-02",
+ "styles": [
+  "House",
+  "Garage House"
+ ],
+ "title": "The Only Way",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "Logo Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "position": "A",
+   "title": "The Only Way (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Text Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "The Only Way (Drumless Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/310724-Brian-Tappert-Grant-Nelson-Present-The-Soul-City-Experience-Feat-Vula-The-Only-Way",
+ "videos": [
+  {
+   "duration": 430,
+   "title": "Brian Tappert & Grant Nelson - The Only Way Ft. Vula (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=3UKTuWgSpYM"
+  },
+  {
+   "duration": 217,
+   "title": "Grant Nelson & Brian Tappert present The Soul City Experience - Let’s Do It (Drumless Mix)",
+   "uri": "https://www.youtube.com/watch?v=84b_ffCq7q0"
+  }
+ ],
+ "year": 2004
+}

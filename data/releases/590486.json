@@ -1,0 +1,289 @@
+{
+ "artists": [
+  {
+   "anv": "Telephone",
+   "id": 457235,
+   "join": "",
+   "name": "Téléphone",
+   "resource_url": "https://api.discogs.com/artists/457235",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/2LkJtcSs_GTi9clPGOfOquRT8qxN-2Vp985Jdig-FRE/rs:fit/g:sm/q:90/h:600/w:432/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1NzIz/NS0xMjg4OTc2OTUw/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Uncensored"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 590486,
+ "images": [
+  {
+   "height": 369,
+   "resource_url": "https://i.discogs.com/KNvOlYnCiFNZ8194oUAWF2T3IGAkK1DoIxK5I0AozU4/rs:fit/g:sm/q:90/h:369/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MDQ4/Ni0xMTM1NTU5Njgy/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/KNvOlYnCiFNZ8194oUAWF2T3IGAkK1DoIxK5I0AozU4/rs:fit/g:sm/q:90/h:369/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MDQ4/Ni0xMTM1NTU5Njgy/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/qTEmctDEyU8F-ENzq26eRt6L88ht741N7dKWl3rtsJo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MDQ4/Ni0xMTM1NTU5Njgy/LmpwZWc.jpeg",
+   "width": 350
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2C 070-14737",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 70230,
+   "name": "Pathé",
+   "resource_url": "https://api.discogs.com/labels/70230",
+   "thumbnail_url": "https://i.discogs.com/2qtXRC0dKo6Fp7dSk5P21JMy9cc_stKS-_EmW3nJYCM/rs:fit/g:sm/q:90/h:232/w:290/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwMjMw/LTExODk5MzQzNDcu/anBlZw.jpeg"
+  },
+  {
+   "catno": "2 C070-14737",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 70230,
+   "name": "Pathé",
+   "resource_url": "https://api.discogs.com/labels/70230",
+   "thumbnail_url": "https://i.discogs.com/2qtXRC0dKo6Fp7dSk5P21JMy9cc_stKS-_EmW3nJYCM/rs:fit/g:sm/q:90/h:232/w:290/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwMjMw/LTExODk5MzQzNDcu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "℗ 1979\nLyrics, credits & photo on inner sleeve only .\nB2-B3 segue.\n\nHere's the second pressing of the 33T CRACHE TON VENIN with the transparent sleeve.\nYou'll notice the original headband that had to be torn off to access the record.\n\nFor Variant 4, Side A an B: only first number is etched\n",
+ "released": "1979",
+ "styles": [
+  "Chanson",
+  "Pop Rock"
+ ],
+ "title": "Crache Ton Venin",
+ "tracklist": [
+  {
+   "duration": "5:00",
+   "extraartists": [
+    {
+     "anv": "J.L. Aubert",
+     "id": 190445,
+     "join": "",
+     "name": "Jean-Louis Aubert",
+     "resource_url": "https://api.discogs.com/artists/190445",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Crache Ton Venin",
+   "type_": "track"
+  },
+  {
+   "duration": "3:15",
+   "extraartists": [
+    {
+     "anv": "J.L. Aubert",
+     "id": 190445,
+     "join": "",
+     "name": "Jean-Louis Aubert",
+     "resource_url": "https://api.discogs.com/artists/190445",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Fait Divers",
+   "type_": "track"
+  },
+  {
+   "duration": "2:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 995396,
+     "join": "",
+     "name": "Aubertignac",
+     "resource_url": "https://api.discogs.com/artists/995396",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "J'Suis Parti De Chez Mes Parents",
+   "type_": "track"
+  },
+  {
+   "duration": "3:12",
+   "extraartists": [
+    {
+     "anv": "J.L. Aubert",
+     "id": 190445,
+     "join": "",
+     "name": "Jean-Louis Aubert",
+     "resource_url": "https://api.discogs.com/artists/190445",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Facile",
+   "type_": "track"
+  },
+  {
+   "duration": "4:20",
+   "extraartists": [
+    {
+     "anv": "J.L. Aubert",
+     "id": 190445,
+     "join": "",
+     "name": "Jean-Louis Aubert",
+     "resource_url": "https://api.discogs.com/artists/190445",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "La Bombe Humaine",
+   "type_": "track"
+  },
+  {
+   "duration": "3:35",
+   "extraartists": [
+    {
+     "anv": "J.L. Aubert",
+     "id": 190445,
+     "join": "",
+     "name": "Jean-Louis Aubert",
+     "resource_url": "https://api.discogs.com/artists/190445",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "J'Sais Pas Quoi Faire",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 995396,
+     "join": "",
+     "name": "Aubertignac",
+     "resource_url": "https://api.discogs.com/artists/995396",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Ne Me Regarde Pas",
+   "type_": "track"
+  },
+  {
+   "duration": "5:35",
+   "extraartists": [
+    {
+     "anv": "R. Kolinka",
+     "id": 457237,
+     "join": "",
+     "name": "Richard Kolinka",
+     "resource_url": "https://api.discogs.com/artists/457237",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Regarde Moi",
+   "type_": "track"
+  },
+  {
+   "duration": "2:37",
+   "extraartists": [
+    {
+     "anv": "J.L. Aubert",
+     "id": 190445,
+     "join": "",
+     "name": "Jean-Louis Aubert",
+     "resource_url": "https://api.discogs.com/artists/190445",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Un Peu De Ton Amour",
+   "type_": "track"
+  },
+  {
+   "duration": "5:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 995396,
+     "join": "",
+     "name": "Aubertignac",
+     "resource_url": "https://api.discogs.com/artists/995396",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Tu Vas Me Manquer",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/590486-Telephone-Crache-Ton-Venin",
+ "videos": [
+  {
+   "duration": 299,
+   "title": "TELEPHONE - Crache ton venin (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=oI32yq3n5AY"
+  },
+  {
+   "duration": 200,
+   "title": "TELEPHONE - Fait divers (Clip officiel)",
+   "uri": "https://www.youtube.com/watch?v=5ZPPicYAlFk"
+  },
+  {
+   "duration": 162,
+   "title": "TELEPHONE - J'suis parti de chez mes parents (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=6RQUxZRHSqM"
+  },
+  {
+   "duration": 193,
+   "title": "TELEPHONE - Facile (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=a0D9V4mdOcQ"
+  },
+  {
+   "duration": 264,
+   "title": "TELEPHONE - La bombe humaine (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=lgfoOJziPfc"
+  },
+  {
+   "duration": 221,
+   "title": "TELEPHONE - J'sais pas quoi faire (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=BsQXwGyy6bY"
+  },
+  {
+   "duration": 335,
+   "title": "TELEPHONE - Ne me regarde pas regarde moi (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=r-1eVEp23cY"
+  },
+  {
+   "duration": 162,
+   "title": "TELEPHONE - Un peu de ton amour (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=mzh-rwex4oc"
+  },
+  {
+   "duration": 343,
+   "title": "TELEPHONE - Tu vas me manquer (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=_gr8lwHjI4c"
+  }
+ ],
+ "year": 1979
+}

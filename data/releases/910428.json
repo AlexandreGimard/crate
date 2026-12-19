@@ -1,0 +1,332 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 85007,
+   "join": "",
+   "name": "Noir Désir",
+   "resource_url": "https://api.discogs.com/artists/85007",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/lWyixcWAP-Bp8dLK16UQeHKB22PvKm3HecbXK5mUjtE/rs:fit/g:sm/q:90/h:285/w:425/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg1MDA3/LTE0MDI5MjI0NDgt/OTYyOS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "2",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 910428,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/TNCCvTppjA1-dAm8Pnyax6cFzUQ4d0Ikp5CyYQ2bHhw/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMDQy/OC0xNTEyOTEyMDg2/LTIzNzYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/TNCCvTppjA1-dAm8Pnyax6cFzUQ4d0Ikp5CyYQ2bHhw/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMDQy/OC0xNTEyOTEyMDg2/LTIzNzYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/gcQgAYCY0mILB3zrVJy66rdmjqQIn3h6rOLKk5FYirk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMDQy/OC0xNTEyOTEyMDg2/LTIzNzYuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "589 275-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3304,
+   "name": "Barclay",
+   "resource_url": "https://api.discogs.com/labels/3304",
+   "thumbnail_url": "https://i.discogs.com/kj6NhdyI91JHbXOuvgRKwomS5_4iXoJXa3z1JQwzBuQ/rs:fit/g:sm/q:90/h:179/w:248/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzMDQt/MTc2ODU4Mzk4MS03/ODA3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "℗ 2001 Barclay\r\n© 2001 Barclay un label Universal Music\r\n\r\nRecorded at:\r\nTrack A1 to A3 & C1 to C3 at Watermusic (Hoboken, NJ, USA).\r\nTrack A1 to A3 & C1 to C3 at Greene Street (Philadelphia, PA, USA).\r\nTrack A3 to B5 & D at Recall (Pompignan, France).\r\nTrack A3 & D at Ferber (Paris, France).\r\nTrack B3 at Air Lindhurst (London, UK).\r\nTrack B3 at Manoir (Léon, France).\r\nTrack C3 at Sorcerer Sound (New York, NY, USA).\r\nTrack D at Vega (Carpentras, France).\r\n\r\nMixed at:\r\nTrack A1 & C1 to C3 at Greene Street (Philadelphia, PA, USA).\r\nTrack A2 at Méga (France).\r\nTrack A3, B1 & B3 to B5 at Manoir (Léon, France).\r\nTrack B2 & D at Ferber (Paris, France).\r\n\r\nMastered at:\r\nTrack A1, A2 & B4 to C2 at Sterling Sound (New York, NY, USA).\r\nTrack A3 to B3, C3 & D at Chab À Translab (Paris, France).\r\n\r\nContaines printed inner with lyrics\r\nGeneric inner sleave\r\n",
+ "released": "2001-09-11",
+ "styles": [
+  "Alternative Rock"
+ ],
+ "title": "Des Visages Des Figures",
+ "tracklist": [
+  {
+   "duration": "6:03",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 180577,
+     "join": "",
+     "name": "Michelle Lewis",
+     "resource_url": "https://api.discogs.com/artists/180577",
+     "role": "Backing Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "L'Enfant Roi",
+   "type_": "track"
+  },
+  {
+   "duration": "4:36",
+   "position": "A2",
+   "title": "Le Grand Incendie",
+   "type_": "track"
+  },
+  {
+   "duration": "4:48",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 323876,
+     "join": "",
+     "name": "Akosh Szelevényi",
+     "resource_url": "https://api.discogs.com/artists/323876",
+     "role": "Clarinet [Metal], Kalimba",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 30773,
+     "join": "",
+     "name": "Manu Chao",
+     "resource_url": "https://api.discogs.com/artists/30773",
+     "role": "Guitar",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Le Vent Nous Portera",
+   "type_": "track"
+  },
+  {
+   "duration": "2:48",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 466633,
+     "join": "",
+     "name": "Léo Ferré",
+     "resource_url": "https://api.discogs.com/artists/466633",
+     "role": "Lyrics By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Des Armes",
+   "type_": "track"
+  },
+  {
+   "duration": "4:11",
+   "position": "B2",
+   "title": "L'Appartement",
+   "type_": "track"
+  },
+  {
+   "duration": "5:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 270032,
+     "join": "",
+     "name": "Romain Humeau",
+     "resource_url": "https://api.discogs.com/artists/270032",
+     "role": "Arranged By [English Horn, Oboe, Strings]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 323875,
+     "join": "",
+     "name": "Fabrice Gand",
+     "resource_url": "https://api.discogs.com/artists/323875",
+     "role": "English Horn, Oboe",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Des Visages Des Figures",
+   "type_": "track"
+  },
+  {
+   "duration": "2:06",
+   "position": "B4",
+   "title": "Son Style 1",
+   "type_": "track"
+  },
+  {
+   "duration": "2:31",
+   "position": "B5",
+   "title": "Son Style 2",
+   "type_": "track"
+  },
+  {
+   "duration": "4:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 180577,
+     "join": "",
+     "name": "Michelle Lewis",
+     "resource_url": "https://api.discogs.com/artists/180577",
+     "role": "Backing Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "C1",
+   "title": "A L'Envers À L'Endroit",
+   "type_": "track"
+  },
+  {
+   "duration": "3:23",
+   "position": "C2",
+   "title": "Lost",
+   "type_": "track"
+  },
+  {
+   "duration": "5:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 115933,
+     "join": "",
+     "name": "Joe Mardin",
+     "resource_url": "https://api.discogs.com/artists/115933",
+     "role": "Arranged By [Strings]",
+     "tracks": ""
+    }
+   ],
+   "position": "C3",
+   "title": "Bouquet De Nerfs",
+   "type_": "track"
+  },
+  {
+   "duration": "23:44",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 323877,
+     "join": "",
+     "name": "Bob Coke",
+     "resource_url": "https://api.discogs.com/artists/323877",
+     "role": "Cello [Gardon], Tambourine, Featuring [Chainsaw], Percussion [Jug]",
+     "tracks": ""
+    },
+    {
+     "anv": "B. Fontaine",
+     "id": 68349,
+     "join": "",
+     "name": "Brigitte Fontaine",
+     "resource_url": "https://api.discogs.com/artists/68349",
+     "role": "Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 323876,
+     "join": "",
+     "name": "Akosh Szelevényi",
+     "resource_url": "https://api.discogs.com/artists/323876",
+     "role": "Producer, Saxophone [Soprano, Tenor], Clarinet [Metal, Bass], Kalimba, Flute [Kaval], Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 68349,
+     "join": "",
+     "name": "Brigitte Fontaine",
+     "resource_url": "https://api.discogs.com/artists/68349",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "D",
+   "title": "L'Europe",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/910428-Noir-Désir-Des-Visages-Des-Figures",
+ "videos": [
+  {
+   "duration": 286,
+   "title": "Noir Désir - Le Vent Nous Portera (Clip Officiel)",
+   "uri": "https://www.youtube.com/watch?v=NrgcRvBJYBE"
+  },
+  {
+   "duration": 205,
+   "title": "Noir Désir - Lost (Clip Officiel)",
+   "uri": "https://www.youtube.com/watch?v=r02plQXUQXk"
+  },
+  {
+   "duration": 246,
+   "title": "Noir Désir - A L'Envers A L'Endroit (Clip Officiel)",
+   "uri": "https://www.youtube.com/watch?v=9DEBJOxX9rY"
+  },
+  {
+   "duration": 289,
+   "title": "Le vent nous portera",
+   "uri": "https://www.youtube.com/watch?v=hwUNPjc2fFs"
+  },
+  {
+   "duration": 314,
+   "title": "Des visages des figures",
+   "uri": "https://www.youtube.com/watch?v=3Vs7xCGHsrg"
+  },
+  {
+   "duration": 202,
+   "title": "Lost",
+   "uri": "https://www.youtube.com/watch?v=06tamtCnfbQ"
+  },
+  {
+   "duration": 364,
+   "title": "L'enfant roi",
+   "uri": "https://www.youtube.com/watch?v=r2hQR3HV7dY"
+  },
+  {
+   "duration": 277,
+   "title": "Le grand incendie",
+   "uri": "https://www.youtube.com/watch?v=65tkvGv4pNU"
+  },
+  {
+   "duration": 167,
+   "title": "Des armes",
+   "uri": "https://www.youtube.com/watch?v=29QqGD8ITdc"
+  },
+  {
+   "duration": 252,
+   "title": "L'appartement",
+   "uri": "https://www.youtube.com/watch?v=tonF52a7SC4"
+  },
+  {
+   "duration": 127,
+   "title": "Son style 1",
+   "uri": "https://www.youtube.com/watch?v=eg0xbYyMyQU"
+  },
+  {
+   "duration": 150,
+   "title": "Son style 2",
+   "uri": "https://www.youtube.com/watch?v=cJaf_mQhDQI"
+  },
+  {
+   "duration": 247,
+   "title": "À l'envers à l'endroit",
+   "uri": "https://www.youtube.com/watch?v=3cfmhcOxSjk"
+  },
+  {
+   "duration": 254,
+   "title": "Bouquet de nerfs",
+   "uri": "https://www.youtube.com/watch?v=rxQDmFBQpqY"
+  },
+  {
+   "duration": 0,
+   "title": "L'Europe",
+   "uri": "https://www.youtube.com/watch?v=ceBAxBPum6I"
+  }
+ ],
+ "year": 2001
+}

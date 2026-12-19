@@ -1,0 +1,142 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8,
+   "join": "",
+   "name": "Mood II Swing",
+   "resource_url": "https://api.discogs.com/artists/8",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/FrGnT7XBsOJ8e4bWzgIv-N82ed9TYjL_evzHsI1Fcpw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgtMTU4/ODczNjg4Ni01MjIz/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1350012,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/QOqLOWi_VmngBobqsTHCkrPlOvDoWlahhsXquw0SBpc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTAw/MTItMTMyMzE3OTYy/MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/QOqLOWi_VmngBobqsTHCkrPlOvDoWlahhsXquw0SBpc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTAw/MTItMTMyMzE3OTYy/MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/sFD_zTun6vETGg0upmrgzxyWC7cByzW7qs8cNLelqhc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTAw/MTItMTMyMzE3OTYy/MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DFTD078DJ1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 98,
+   "name": "Defected",
+   "resource_url": "https://api.discogs.com/labels/98",
+   "thumbnail_url": "https://i.discogs.com/H40TvHKJ6OZo3fkUlU4Qj1Gh-JfjBR3YIFy9AxsVX9I/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk4LTE3/MzgyODkzNzUtNjQ4/OS5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2003",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Can't Get Away",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "That Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Can't Get Away (Full Intention Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "This Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "position": "AA",
+   "title": "Can't Get Away (Full Intention Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1350012-Mood-II-Swing-Cant-Get-Away",
+ "videos": [
+  {
+   "duration": 405,
+   "title": "Mood II Swing ‎– Can't Get Away (Blaze Shrine Vocal Mix)",
+   "uri": "https://www.youtube.com/watch?v=fDwk7_ZmCMo"
+  },
+  {
+   "duration": 487,
+   "title": "Can't Get Away (Full Intention Dub)",
+   "uri": "https://www.youtube.com/watch?v=2OsSXKdl8H4"
+  },
+  {
+   "duration": 415,
+   "title": "Can't Get Away From You (Blaze Remix)",
+   "uri": "https://www.youtube.com/watch?v=AgXpUAtv3pY"
+  },
+  {
+   "duration": 440,
+   "title": "Can't Get Away From You (Rulers of the Deep Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=YjUtFLuFNKY"
+  },
+  {
+   "duration": 438,
+   "title": "Mood II Swing - Can't Get Away From You (Original Mix) [Full Length] 2003",
+   "uri": "https://www.youtube.com/watch?v=KEEM7j1tIFI"
+  },
+  {
+   "duration": 376,
+   "title": "Can't Get Away From You (Rulers of the Deep Dub)",
+   "uri": "https://www.youtube.com/watch?v=1GB7Bieun7U"
+  },
+  {
+   "duration": 424,
+   "title": "Mood II Swing - Can't Get Away (Full Intention Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=dX0HS9RB_Jo"
+  },
+  {
+   "duration": 425,
+   "title": "Can't Get Away (Full Intention Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=w-vLYZDyDWk"
+  },
+  {
+   "duration": 439,
+   "title": "Mood II Swing - Can't Get Away From You (Mood II Swing Dub)",
+   "uri": "https://www.youtube.com/watch?v=PdNk_Jt7BLA"
+  },
+  {
+   "duration": 427,
+   "title": "Can't Get Away (Full Intention Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=nqxXMegA_ug"
+  },
+  {
+   "duration": 487,
+   "title": "Can't Get Away (Full Intention Dub)",
+   "uri": "https://www.youtube.com/watch?v=fdt3cxC7Yqw"
+  }
+ ],
+ "year": 2003
+}

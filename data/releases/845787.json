@@ -1,0 +1,100 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 152312,
+   "join": "",
+   "name": "Lindstrøm",
+   "resource_url": "https://api.discogs.com/artists/152312",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/WY4m4lWabFw66fdPp4i_ieUM6jDfzaZXYAPQCvnsPwA/rs:fit/g:sm/q:90/h:600/w:514/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1MjMx/Mi0xNzE0ODU4NTc5/LTYxNjcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Norway",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 845787,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/g8Qgtd3Hv6azdn9OS9kgs7WcYZTwldL9gByZwkiUtsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTc4/Ny0xNzc4MjIxODc2/LTEyNDAuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/g8Qgtd3Hv6azdn9OS9kgs7WcYZTwldL9gByZwkiUtsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTc4/Ny0xNzc4MjIxODc2/LTEyNDAuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/GKOIYmaC-J-8osAlgtvwHN8eZfGoqrso_X7AQkme_2s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTc4/Ny0xNzc4MjIxODc2/LTEyNDAuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FEED 008",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 18500,
+   "name": "Feedelity",
+   "resource_url": "https://api.discogs.com/labels/18500",
+   "thumbnail_url": "https://i.discogs.com/5tihSFI3Bi1pWtb1mDSSjMEsy1x-_RkidStR7_SqLnk/rs:fit/g:sm/q:90/h:93/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NTAw/LTEwNzMwNTMyNTAu/Z2lm.jpeg"
+  }
+ ],
+ "notes": "The melody of The Contemporary Fix is based on [url=http://www.discogs.com/artist/Lucio+Battisti]Lucio Battisti's[/url] [url=http://www.discogs.com/release/366084]El Velero[/url], also covered by [url=http://www.discogs.com/release/322957]The Chaplin Band[/url] and [url=http://www.discogs.com/release/201187]Lama[/url] as Love On The Rocks.\n\n",
+ "released": "2006",
+ "styles": [
+  "Nu-Disco"
+ ],
+ "title": "The Contemporary Fix",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "The Contemporary Fix",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 575878,
+     "join": "",
+     "name": "Serious Syntoms",
+     "resource_url": "https://api.discogs.com/artists/575878",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "The Contemporary Fix (Serious Syntoms Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/845787-Lindstrøm-The-Contemporary-Fix",
+ "videos": [
+  {
+   "duration": 504,
+   "title": "Lindstrom - The Contemporary Fix (EP Version)",
+   "uri": "https://www.youtube.com/watch?v=FZdEWrkA6_o"
+  },
+  {
+   "duration": 395,
+   "title": "Lindstrøm - The Contemporary Fix (Serious Syntoms Version)",
+   "uri": "https://www.youtube.com/watch?v=V9lxUzwrvIM"
+  },
+  {
+   "duration": 400,
+   "title": "Lindstrøm - The Contemporary Fix",
+   "uri": "https://www.youtube.com/watch?v=zs-_6iow8VY"
+  }
+ ],
+ "year": 2006
+}

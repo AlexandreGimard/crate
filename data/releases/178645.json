@@ -1,0 +1,334 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17958,
+   "join": "",
+   "name": "Crown Heights Affair",
+   "resource_url": "https://api.discogs.com/artists/17958",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/hPCOfy5Jh6_13H8N4reJ6qSyJ7enT01ZTB2EHLOn-N8/rs:fit/g:sm/q:90/h:207/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3OTU4/LTExNDI3MzIyMzIu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 178645,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/LAcKQc0P7M-S8zytioyPlFolv_K-m03pGbvoCKswYm8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODY0/NS0xNDMyODMyNTI3/LTE0OTQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/LAcKQc0P7M-S8zytioyPlFolv_K-m03pGbvoCKswYm8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODY0/NS0xNDMyODMyNTI3/LTE0OTQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/TBs3JevQG_UYUnPn2pvNDDK_EdNYa-6foGPsWaBldc8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODY0/NS0xNDMyODMyNTI3/LTE0OTQuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DSR-9506",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 9892,
+   "name": "De-Lite Records",
+   "resource_url": "https://api.discogs.com/labels/9892",
+   "thumbnail_url": "https://i.discogs.com/bKpx1gF8jBBQMPb39vKmq0130FtjTkoOoOju8Nyg6G4/rs:fit/g:sm/q:90/h:218/w:552/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk4OTIt/MTQxMDQ2NDI4NS02/MTgyLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Recorded and mixed at Blank Tapes Inc., New York, N.Y., Ultra Sonic Recording Studios Inc., Hempstedt, New York\r\nMastered at Sterling Sound Inc., New York, N.Y.\r\n\r\nAll selection BMI - published by Delightful Music Ltd. and Cabrini Publishing Co.\r\nProduced for Cabrini Productions Corporation\r\n\r\n℗ © Copyright 1978 De-Lite Records\r\nManufactured and marketed by Phonogram Inc., a Polygram Company\r\nDistributed by Polygram Distribution, Inc.\r\nDistributed by Phonodisc, Inc.\r\nPrinted in U.S.A.\r\n\r\nAlso released with [url=http://www.discogs.com/release/4514043]different labels[/url]",
+ "released": "1978",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Dream World",
+ "tracklist": [
+  {
+   "duration": "5:48",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 272867,
+     "join": "",
+     "name": "Britt Britton",
+     "resource_url": "https://api.discogs.com/artists/272867",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 272868,
+     "join": "",
+     "name": "Freida Nerangis",
+     "resource_url": "https://api.discogs.com/artists/272868",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Galaxy Of Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:33",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 272867,
+     "join": "",
+     "name": "Britt Britton",
+     "resource_url": "https://api.discogs.com/artists/272867",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 272868,
+     "join": "",
+     "name": "Freida Nerangis",
+     "resource_url": "https://api.discogs.com/artists/272868",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 689700,
+     "join": "",
+     "name": "James Baynard",
+     "resource_url": "https://api.discogs.com/artists/689700",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "I Love You",
+   "type_": "track"
+  },
+  {
+   "duration": "6:01",
+   "extraartists": [
+    {
+     "anv": "Bertram Reid",
+     "id": 82188,
+     "join": "",
+     "name": "Bert Reid",
+     "resource_url": "https://api.discogs.com/artists/82188",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Howard Young",
+     "id": 532170,
+     "join": "",
+     "name": "Howie Young",
+     "resource_url": "https://api.discogs.com/artists/532170",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 515103,
+     "join": "",
+     "name": "Philip Thomas",
+     "resource_url": "https://api.discogs.com/artists/515103",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 67949,
+     "join": "",
+     "name": "William Anderson",
+     "resource_url": "https://api.discogs.com/artists/67949",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Say A Prayer For Two",
+   "type_": "track"
+  },
+  {
+   "duration": "4:46",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 272867,
+     "join": "",
+     "name": "Britt Britton",
+     "resource_url": "https://api.discogs.com/artists/272867",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 272868,
+     "join": "",
+     "name": "Freida Nerangis",
+     "resource_url": "https://api.discogs.com/artists/272868",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Dream World",
+   "type_": "track"
+  },
+  {
+   "duration": "4:25",
+   "extraartists": [
+    {
+     "anv": "Arnold Wilson",
+     "id": 618882,
+     "join": "",
+     "name": "Arnold \"Muki\" Wilson",
+     "resource_url": "https://api.discogs.com/artists/618882",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Howard Young",
+     "id": 532170,
+     "join": "",
+     "name": "Howie Young",
+     "resource_url": "https://api.discogs.com/artists/532170",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Raymond Rock",
+     "id": 247730,
+     "join": "",
+     "name": "Ray Rock",
+     "resource_url": "https://api.discogs.com/artists/247730",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 90198,
+     "join": "",
+     "name": "Raymond Reid",
+     "resource_url": "https://api.discogs.com/artists/90198",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Things Are Going To Get Better",
+   "type_": "track"
+  },
+  {
+   "duration": "4:29",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 272867,
+     "join": "",
+     "name": "Britt Britton",
+     "resource_url": "https://api.discogs.com/artists/272867",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 272868,
+     "join": "",
+     "name": "Freida Nerangis",
+     "resource_url": "https://api.discogs.com/artists/272868",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 67949,
+     "join": "",
+     "name": "William Anderson",
+     "resource_url": "https://api.discogs.com/artists/67949",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "I'm Gonna Love You Forever",
+   "type_": "track"
+  },
+  {
+   "duration": "4:52",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 272867,
+     "join": "",
+     "name": "Britt Britton",
+     "resource_url": "https://api.discogs.com/artists/272867",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 272868,
+     "join": "",
+     "name": "Freida Nerangis",
+     "resource_url": "https://api.discogs.com/artists/272868",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Cherry",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/178645-Crown-Heights-Affair-Dream-World",
+ "videos": [
+  {
+   "duration": 326,
+   "title": "I Love You",
+   "uri": "https://www.youtube.com/watch?v=LbumMK9ix4M"
+  },
+  {
+   "duration": 388,
+   "title": "Crown Heights Affair - Say A Prayer For Two",
+   "uri": "https://www.youtube.com/watch?v=TN4ER9bdJfQ"
+  },
+  {
+   "duration": 358,
+   "title": "Crown Heights Affair-Say A Prayer For Two",
+   "uri": "https://www.youtube.com/watch?v=F9ao59U13Y0"
+  },
+  {
+   "duration": 289,
+   "title": "Dream World",
+   "uri": "https://www.youtube.com/watch?v=96ZKAH9uvM0"
+  },
+  {
+   "duration": 260,
+   "title": "Crown Heights Affair-Things Are Going To Get Better",
+   "uri": "https://www.youtube.com/watch?v=XXcZ_87cqaI"
+  },
+  {
+   "duration": 292,
+   "title": "Crown Heights Affair-Dream World",
+   "uri": "https://www.youtube.com/watch?v=ntF8JikilSM"
+  },
+  {
+   "duration": 280,
+   "title": "Cherry",
+   "uri": "https://www.youtube.com/watch?v=MhSDfvRozHk"
+  }
+ ],
+ "year": 1978
+}

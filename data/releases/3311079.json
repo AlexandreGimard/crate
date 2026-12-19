@@ -1,0 +1,325 @@
+{
+ "artists": [
+  {
+   "anv": "R.E.O. Speedwagon",
+   "id": 254406,
+   "join": "",
+   "name": "REO Speedwagon",
+   "resource_url": "https://api.discogs.com/artists/254406",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/dztn9hpXcg1j2bax7F6nLWmBwd2Rb39OUTRwcPUEhfk/rs:fit/g:sm/q:90/h:396/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1NDQw/Ni0xNDUwNzc4NzU0/LTYyMzIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Terre Haute Pressing"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 3311079,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/eTcMEOOmhfTfHJuFdKzOLrpCgR91Yagj57xPVuBYzIk/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTEw/NzktMTU0MzQ2ODY4/NC00NzE2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/eTcMEOOmhfTfHJuFdKzOLrpCgR91Yagj57xPVuBYzIk/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTEw/NzktMTU0MzQ2ODY4/NC00NzE2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/4pHNDPfGuhv3YKOBmnbXRXkLla3ka6N8GQ1N4eWxgz4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTEw/NzktMTU0MzQ2ODY4/NC00NzE2LmpwZWc.jpeg",
+   "width": 587
+  }
+ ],
+ "labels": [
+  {
+   "catno": "KE 32378",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "1st issue with KE prefix ($5.98 list price) and ORANGE Epic labels. \nLightly textured cover with matte/uncoated finish\nInner sleeve includes lyrics and band logo\n\nLater pressing from the mid-70s have a PE prefix, such as [r1768246]\nPressings issued after 1978 have blue labels, such as [r8135585]\n\nThis release has a single pressing ring @ 69mm.\nThe \"SXT\" etched in runouts denotes that [l403953]\nhad pressed this release. It also means that [l376197]\nhad performed the 'mastering' (i.e. 'plating') of the metal parts.\n\nThe [l267310] logo stamped into runouts denote that \nthey had performed the 'mastering' (i.e. 'lacquer cut'), for this release.\n\nThe \"o\" stamped in runouts denote that [l586613] had performed the 'mastering'\n(i.e. 'produced stampers'), for the pressing of this release.\n\nTracks A1 to A4, B1 to B4: Ransom Music, Inc. (BMI)\nTrack A5: Gold Hill Music, Inc. (BM)\nTrack B5: Carlin Music Corp. / Enquiry Music Ltd. Administrated By Noma Music, Inc. (BMI)",
+ "released": "1973",
+ "styles": [
+  "Classic Rock"
+ ],
+ "title": "Ridin' The Storm Out",
+ "tracklist": [
+  {
+   "duration": "4:10",
+   "extraartists": [
+    {
+     "anv": "G. Richrath",
+     "id": 355258,
+     "join": "",
+     "name": "Gary Richrath",
+     "resource_url": "https://api.discogs.com/artists/355258",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Ridin' The Storm Out",
+   "type_": "track"
+  },
+  {
+   "duration": "4:42",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 162617,
+     "join": "",
+     "name": "Joe Walsh",
+     "resource_url": "https://api.discogs.com/artists/162617",
+     "role": "Slide Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Richrath",
+     "id": 355258,
+     "join": "",
+     "name": "Gary Richrath",
+     "resource_url": "https://api.discogs.com/artists/355258",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Whiskey Night",
+   "type_": "track"
+  },
+  {
+   "duration": "2:48",
+   "extraartists": [
+    {
+     "anv": "G. Richrath",
+     "id": 355258,
+     "join": "",
+     "name": "Gary Richrath",
+     "resource_url": "https://api.discogs.com/artists/355258",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Oh Woman",
+   "type_": "track"
+  },
+  {
+   "duration": "2:53",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 355258,
+     "join": "",
+     "name": "Gary Richrath",
+     "resource_url": "https://api.discogs.com/artists/355258",
+     "role": "Lead Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Richrath",
+     "id": 355258,
+     "join": "",
+     "name": "Gary Richrath",
+     "resource_url": "https://api.discogs.com/artists/355258",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Find My Fortune",
+   "type_": "track"
+  },
+  {
+   "duration": "3:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 162617,
+     "join": "",
+     "name": "Joe Walsh",
+     "resource_url": "https://api.discogs.com/artists/162617",
+     "role": "Slide Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Stills",
+     "id": 236968,
+     "join": "",
+     "name": "Stephen Stills",
+     "resource_url": "https://api.discogs.com/artists/236968",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Open Up",
+   "type_": "track"
+  },
+  {
+   "duration": "3:17",
+   "extraartists": [
+    {
+     "anv": "K. Cronin",
+     "id": 355253,
+     "join": "",
+     "name": "Kevin Cronin",
+     "resource_url": "https://api.discogs.com/artists/355253",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Movin'",
+   "type_": "track"
+  },
+  {
+   "duration": "3:47",
+   "extraartists": [
+    {
+     "anv": "G. Richrath",
+     "id": 355258,
+     "join": "",
+     "name": "Gary Richrath",
+     "resource_url": "https://api.discogs.com/artists/355258",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Son Of A Poor Man",
+   "type_": "track"
+  },
+  {
+   "duration": "3:48",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 162617,
+     "join": "",
+     "name": "Joe Walsh",
+     "resource_url": "https://api.discogs.com/artists/162617",
+     "role": "Slide Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Richrath",
+     "id": 355258,
+     "join": "",
+     "name": "Gary Richrath",
+     "resource_url": "https://api.discogs.com/artists/355258",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Start A New Life",
+   "type_": "track"
+  },
+  {
+   "duration": "3:42",
+   "extraartists": [
+    {
+     "anv": "K. Cronin",
+     "id": 355253,
+     "join": "",
+     "name": "Kevin Cronin",
+     "resource_url": "https://api.discogs.com/artists/355253",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "It's Everywhere",
+   "type_": "track"
+  },
+  {
+   "duration": "3:53",
+   "extraartists": [
+    {
+     "anv": "T. Reid",
+     "id": 288874,
+     "join": "",
+     "name": "Terry Reid",
+     "resource_url": "https://api.discogs.com/artists/288874",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Without Expression",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3311079-REO-Speedwagon-Ridin-The-Storm-Out",
+ "videos": [
+  {
+   "duration": 253,
+   "title": "Ridin' the Storm Out",
+   "uri": "https://www.youtube.com/watch?v=L6_Sm4b5HX8"
+  },
+  {
+   "duration": 283,
+   "title": "Whisky Night",
+   "uri": "https://www.youtube.com/watch?v=4EKlXZpjFV8"
+  },
+  {
+   "duration": 167,
+   "title": "REO Speedwagon   Oh Woman with Lyrics in Description",
+   "uri": "https://www.youtube.com/watch?v=DiGsc45rOEM"
+  },
+  {
+   "duration": 173,
+   "title": "Find My Fortune",
+   "uri": "https://www.youtube.com/watch?v=WKmJdMG4vPE"
+  },
+  {
+   "duration": 215,
+   "title": "Reo Speedwagon - Open Up",
+   "uri": "https://www.youtube.com/watch?v=tJezwftxu3c"
+  },
+  {
+   "duration": 201,
+   "title": "Movin'",
+   "uri": "https://www.youtube.com/watch?v=fjwfHeaklSY"
+  },
+  {
+   "duration": 224,
+   "title": "Son of a Poor Man",
+   "uri": "https://www.youtube.com/watch?v=HW_jxE4V9-I"
+  },
+  {
+   "duration": 229,
+   "title": "Start A New Life - REO Speedwagon",
+   "uri": "https://www.youtube.com/watch?v=90WdD8NgfnM"
+  },
+  {
+   "duration": 206,
+   "title": "It's Everywhere",
+   "uri": "https://www.youtube.com/watch?v=Bdj56wFUPus"
+  },
+  {
+   "duration": 231,
+   "title": "Without Expression (Don't Be That Man)",
+   "uri": "https://www.youtube.com/watch?v=AOBTbTr-FlQ"
+  },
+  {
+   "duration": 2149,
+   "title": "REO Speedwagon, Ridin' The Storm Out",
+   "uri": "https://www.youtube.com/watch?v=STMEkzMIAa4"
+  }
+ ],
+ "year": 1973
+}

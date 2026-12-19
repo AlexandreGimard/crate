@@ -1,0 +1,151 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2353504,
+   "join": "",
+   "name": "Get Down Edits",
+   "resource_url": "https://api.discogs.com/artists/2353504",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/pNyC8O1si7XsQWENpA48bbKp9ZjTNZn4qTSXZiK5Q_4/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIzNTM1/MDQtMTUzMDgyNDky/MC04NTc1LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Unofficial Release"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 3020949,
+ "images": [
+  {
+   "height": 590,
+   "resource_url": "https://i.discogs.com/xg_x6Jxa7P4aPw38GA5QrQejAxjPaKFnqlMecy-Q9X8/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjA5/NDktMTMxMjM4MzE3/My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/xg_x6Jxa7P4aPw38GA5QrQejAxjPaKFnqlMecy-Q9X8/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjA5/NDktMTMxMjM4MzE3/My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/CNAcfsEmYpAOjIe3ivLCh8QK1I-5SjtV_R8_A0q9npQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjA5/NDktMTMxMjM4MzE3/My5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GDE001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 258516,
+   "name": "Get Down Edits",
+   "resource_url": "https://api.discogs.com/labels/258516",
+   "thumbnail_url": "https://i.discogs.com/Yk3d-A1RxS5wmYyueZ5oAGYDrB4XAqLz2w_Mo1onBxM/rs:fit/g:sm/q:90/h:600/w:573/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1ODUx/Ni0xNTAzMzQ2MDk1/LTc2NTguanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2011-07-00",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Get Down Edits Vol. 1",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 61271,
+     "join": "",
+     "name": "Locksmith",
+     "resource_url": "https://api.discogs.com/artists/61271",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:26",
+   "position": "A1",
+   "title": "Far Beyond (Get Down Edits)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 37224,
+     "join": "",
+     "name": "Sister Sledge",
+     "resource_url": "https://api.discogs.com/artists/37224",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:31",
+   "position": "A2",
+   "title": "Greatest Dancer (Daz Digs Disco Re-edit)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 61686,
+     "join": "",
+     "name": "Minnie Riperton",
+     "resource_url": "https://api.discogs.com/artists/61686",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:22",
+   "position": "B1",
+   "title": "Inside My Love (Daz's Inside My Filter Rework)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 35022,
+     "join": "",
+     "name": "Herb Alpert",
+     "resource_url": "https://api.discogs.com/artists/35022",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:24",
+   "position": "B2",
+   "title": "Rise (Daz's Rise Up Edit)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3020949-Get-Down-Edits-Get-Down-Edits-Vol-1",
+ "videos": [
+  {
+   "duration": 390,
+   "title": "Get Down Edits Vol 1 - Far Beyond (Get Down Edit)",
+   "uri": "https://www.youtube.com/watch?v=e7E7I5-jucc"
+  },
+  {
+   "duration": 395,
+   "title": "Get Down Edits Vol 1 - Greatest Dancer (Daz Digs Disco Re-Edit)",
+   "uri": "https://www.youtube.com/watch?v=auX60I5XPT4"
+  },
+  {
+   "duration": 390,
+   "title": "Get Down Edits Vol 1 - Rise (Daz Rise Up Edit)",
+   "uri": "https://www.youtube.com/watch?v=2KpCwSsdItI"
+  },
+  {
+   "duration": 425,
+   "title": "Get Down Edits - Inside my Love (Daz inside My Filter rework)",
+   "uri": "https://www.youtube.com/watch?v=_tJvlIfp9P8"
+  }
+ ],
+ "year": 2011
+}

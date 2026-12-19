@@ -1,0 +1,167 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 79103,
+   "join": "",
+   "name": "Dynasty",
+   "resource_url": "https://api.discogs.com/artists/79103",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/AUFidkPUWb7tppsiEQA26LuJtOD7cuwVYpYnfZae9GU/rs:fit/g:sm/q:90/h:500/w:494/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc5MTAz/LTEzMzMyMjYyMTcu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "SP"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 5176879,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/toWYpZGYiY-xwcW2y3_fOrf_-AXe-Kv6t5UBEh6V0bY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNzY4/NzktMTQ2NjM1MjY2/Mi00Njk3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/toWYpZGYiY-xwcW2y3_fOrf_-AXe-Kv6t5UBEh6V0bY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNzY4/NzktMTQ2NjM1MjY2/Mi00Njk3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/b2VDQ23alcG6iwp03o8fZhOdc_dftBSVaku5vtjWQ2o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNzY4/NzktMTQ2NjM1MjY2/Mi00Njk3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AS-11504",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8270,
+   "name": "Solar",
+   "resource_url": "https://api.discogs.com/labels/8270",
+   "thumbnail_url": "https://i.discogs.com/N5zK619rk0JkttLhfV8oaaIh8shhEjfN5VIdqn1UqJc/rs:fit/g:sm/q:90/h:209/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgyNzAt/MTI2Mzk2MjY0NS5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "℗ 1981 Dick Griffey Productions\n© 1978 Solar Records\n\nDifferent in having silver lettering on a dark purple background\n",
+ "released": "1981",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Here I Am",
+ "tracklist": [
+  {
+   "duration": "5:10",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 17015,
+     "join": "",
+     "name": "Midnight Star",
+     "resource_url": "https://api.discogs.com/artists/17015",
+     "role": "Co-producer",
+     "tracks": ""
+    },
+    {
+     "anv": "B. Lipscomb",
+     "id": 567231,
+     "join": "",
+     "name": "Belinda Lipscomb",
+     "resource_url": "https://api.discogs.com/artists/567231",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Gentry",
+     "id": 567227,
+     "join": "",
+     "name": "Melvin Gentry",
+     "resource_url": "https://api.discogs.com/artists/567227",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "N. Beard",
+     "id": 656376,
+     "join": "",
+     "name": "Nidra Beard",
+     "resource_url": "https://api.discogs.com/artists/656376",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "W. Shelby",
+     "id": 280479,
+     "join": "",
+     "name": "William Shelby",
+     "resource_url": "https://api.discogs.com/artists/280479",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Here I Am",
+   "type_": "track"
+  },
+  {
+   "duration": "4:17",
+   "extraartists": [
+    {
+     "anv": "W. Potts, Jr,",
+     "id": 140592,
+     "join": "",
+     "name": "Wardell Potts",
+     "resource_url": "https://api.discogs.com/artists/140592",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "W. Shelby",
+     "id": 280479,
+     "join": "",
+     "name": "William Shelby",
+     "resource_url": "https://api.discogs.com/artists/280479",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Give It Up To Love",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/5176879-Dynasty-Here-I-Am",
+ "videos": [
+  {
+   "duration": 317,
+   "title": "Dynasty - Here i am",
+   "uri": "https://www.youtube.com/watch?v=ieb0c-KQ7LY"
+  },
+  {
+   "duration": 257,
+   "title": "Dynasty - Give It Up For Love",
+   "uri": "https://www.youtube.com/watch?v=mwvTij5eeEg"
+  },
+  {
+   "duration": 310,
+   "title": "Dynasty - Here I Am (1981)",
+   "uri": "https://www.youtube.com/watch?v=xpb4JQE82y0"
+  },
+  {
+   "duration": 257,
+   "title": "Dynasty - Give It Up for Love",
+   "uri": "https://www.youtube.com/watch?v=1hOIANo1P4I"
+  },
+  {
+   "duration": 310,
+   "title": "Dynasty - Here I Am",
+   "uri": "https://www.youtube.com/watch?v=oD7LM27Bd_g"
+  }
+ ],
+ "year": 1981
+}

@@ -1,0 +1,103 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 188968,
+   "join": "",
+   "name": "Tomorrow's Edition",
+   "resource_url": "https://api.discogs.com/artists/188968",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/obhx6M9TF4_JBzDayz4epRV5iJnnUO6kFrle57w1LOc/rs:fit/g:sm/q:90/h:600/w:388/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4ODk2/OC0xMjA1OTU5MjI4/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Promo",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1353771,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/rlcvNFBFZphQPlAk6HNyc6_I6N9yRI0IFsZxQRrTgjc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTM3/NzEtMTIxMjE4MDY5/NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/rlcvNFBFZphQPlAk6HNyc6_I6N9yRI0IFsZxQRrTgjc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTM3/NzEtMTIxMjE4MDY5/NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/2-oMHG20cotN9uJZRi0G7dEVpYUQT0pzLr4p2VvJ6Ss/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTM3/NzEtMTIxMjE4MDY5/NS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DMD 354",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  },
+  {
+   "catno": "DMD 354",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 17700,
+   "name": "RFC Records",
+   "resource_url": "https://api.discogs.com/labels/17700",
+   "thumbnail_url": "https://i.discogs.com/FHCbB2pH0vLwbCM7yUl1EQUHXr-Rn3Rvj9ZLSfRPZb0/rs:fit/g:sm/q:90/h:386/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NzAw/LTEyNzM0NDkwNTIu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "\"Promotional Copy Not For Sale\"\nProduced and Arranged by: Amir Bayyan (Bayyan Internationale) for Mel-O-Productions\nPub., Amirful Music, Oon-Stang Music, Mel-O-Music, ASCAP.\nB-Side: From the Atlantic LP 80009-1 \"A SONG FOR EVERYONE\".\n℗ 1982 Atlantic Recording Corp.\nMfg. by Atlantic Recording Corp.",
+ "released": "1982",
+ "styles": [
+  "Funk",
+  "Disco",
+  "Boogie"
+ ],
+ "title": "In The Grooves",
+ "tracklist": [
+  {
+   "duration": "6:06",
+   "position": "A",
+   "title": "In The Grooves (Instrumental)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:47",
+   "position": "B",
+   "title": "In The Grooves (Vocal)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1353771-Tomorrows-Edition-In-The-Grooves",
+ "videos": [
+  {
+   "duration": 345,
+   "title": "Tomorrow's Edition - In The Grooves",
+   "uri": "https://www.youtube.com/watch?v=737L53mSGmM"
+  },
+  {
+   "duration": 373,
+   "title": "[Boogie Down] Tomorrow's Edition - In The Groove (12 Inch extended Instrumental Mix)",
+   "uri": "https://www.youtube.com/watch?v=53V3dafj7io"
+  },
+  {
+   "duration": 268,
+   "title": "Tomorrow's Edition - Believe In Yourself (1982)",
+   "uri": "https://www.youtube.com/watch?v=LIrvjaLkVU0"
+  }
+ ],
+ "year": 1982
+}

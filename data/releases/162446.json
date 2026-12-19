@@ -1,0 +1,117 @@
+{
+ "artists": [
+  {
+   "anv": "Tramaine",
+   "id": 350145,
+   "join": "",
+   "name": "Tramaine Hawkins",
+   "resource_url": "https://api.discogs.com/artists/350145",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/4Zbib3LZjrXGPjCeMCDT789to6_IbFycwXstBMvpFbQ/rs:fit/g:sm/q:90/h:600/w:509/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1MDE0/NS0xNDI3OTY4NjUw/LTc2NDQuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 162446,
+ "images": [
+  {
+   "height": 550,
+   "resource_url": "https://i.discogs.com/YCADpho3WBMrA54KUH65Jx-oWt7BhEO_O55m61W_Akw/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjQ0/Ni0xMTI4NjIwNzc4/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/YCADpho3WBMrA54KUH65Jx-oWt7BhEO_O55m61W_Akw/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjQ0/Ni0xMTI4NjIwNzc4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/8jwoBSeUo9p8MdrTPT8jDpwJi2f7vu8lc8rYWCZ49jY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjQ0/Ni0xMTI4NjIwNzc4/LmpwZWc.jpeg",
+   "width": 550
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SP-12146",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": "[Labels]\nProduced for Ivory Palace Corp. in association with Mediamax Corp.\nRecorded and mixed at Mediasound Studios, NYC\nEngineered for Backstage Prod.\n℗ 1985 A&M Records, Inc.\n\n[Cover rear]\nProduced for Ivory Palace Corp. in association with Mediamax. Corp.\nRecorded and mixed at Mediasound Studio's NYC\nEngineered for Backstage Prod.\n[A&M logo]\nA&M Records, Inc., P.O. Box 118, Hollywood, California 90028\n© 1985 A&M Records, Inc. All Rights Reserved\n\n\"And suddenly there came a sound from Heaven as of a rushing mighty wind...\"\n-ACTS 2:2\n\n[Spine]\nA&M  SP-12146  Tramaine  Fall Down(Spirit of Love)  ℗ 1985 A&M Records, Inc.  Printed in U.S.A.",
+ "released": "1985",
+ "styles": [
+  "Gospel",
+  "Soul",
+  "Disco"
+ ],
+ "title": "Fall Down (Spirit Of Love)",
+ "tracklist": [
+  {
+   "duration": "8:17",
+   "position": "A1",
+   "title": "Fall Down (Spirit Of Love) (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "1:07",
+   "position": "A2",
+   "title": "Fall Down (Spirit Of Love) (A Cappella Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:45",
+   "position": "B1",
+   "title": "Fall Down (Spirit Of Love) (Instrumental)",
+   "type_": "track"
+  },
+  {
+   "duration": "0:59",
+   "position": "B2",
+   "title": "Fall Down (Spirit Of Love) (Wind Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:48",
+   "position": "B3",
+   "title": "Fall Down (Spirit Of Love) (Dub Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/162446-Tramaine-Fall-Down-Spirit-Of-Love",
+ "videos": [
+  {
+   "duration": 352,
+   "title": "Tramaine - Fall Down (Spirit Of Love) (Dub Version)",
+   "uri": "https://www.youtube.com/watch?v=9SiN8rAjzD4"
+  },
+  {
+   "duration": 494,
+   "title": "\"Fall Down\" (Extended Vocal)(1985) Tramaine Hawkins",
+   "uri": "https://www.youtube.com/watch?v=8B_fjzw6lR4"
+  },
+  {
+   "duration": 483,
+   "title": "Fall Down (Spirit Of Love)",
+   "uri": "https://www.youtube.com/watch?v=l7BI0XxHfEI"
+  },
+  {
+   "duration": 281,
+   "title": "Fall Down (Spirit Of Love) (Instrumental) - Tramaine",
+   "uri": "https://www.youtube.com/watch?v=u9ghpgFpb1c"
+  }
+ ],
+ "year": 1985
+}

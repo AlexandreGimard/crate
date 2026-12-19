@@ -1,0 +1,134 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 9706,
+   "join": "",
+   "name": "Culture Club",
+   "resource_url": "https://api.discogs.com/artists/9706",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/pXZkKfZR4MKrSISZnVjVv7IhfrTUwhnWE6ffDfPGSxs/rs:fit/g:sm/q:90/h:412/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk3MDYt/MTc2ODY3ODM3NC0z/MTE2LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Injection Moulded"
+  }
+ ],
+ "genres": [
+  "Reggae",
+  "Pop"
+ ],
+ "id": 1731731,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/lop1DI4cR-2TuwhW5-VPAgYNY1PRllzKsuvAT6rEu90/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzE3/MzEtMTQ5MTQyMTk3/My03MzEwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/lop1DI4cR-2TuwhW5-VPAgYNY1PRllzKsuvAT6rEu90/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzE3/MzEtMTQ5MTQyMTk3/My03MzEwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/h8NH-sPVk8SrQAwzsgDF5ZgNFYtfuElrflaLJsqvCZk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzE3/MzEtMTQ5MTQyMTk3/My03MzEwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "104 708",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 750,
+   "name": "Virgin",
+   "resource_url": "https://api.discogs.com/labels/750",
+   "thumbnail_url": "https://i.discogs.com/l7MqdVik3dZV0Vxh1EPMGDz95ydeYSmjPKQjdwDc7uA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1MC0x/NjE1MDQyNjg5LTc3/NDMucG5n.jpeg"
+  },
+  {
+   "catno": "104 708-100",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 750,
+   "name": "Virgin",
+   "resource_url": "https://api.discogs.com/labels/750",
+   "thumbnail_url": "https://i.discogs.com/l7MqdVik3dZV0Vxh1EPMGDz95ydeYSmjPKQjdwDc7uA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1MC0x/NjE1MDQyNjg5LTc3/NDMucG5n.jpeg"
+  }
+ ],
+ "notes": "Virgin Music (Publishers) Ltd. / April MV\n℗ & © Virgin Records Ltd 1982\n\nCat# appears as 104 708-100 on the sleeve and as 104 708 on the center labels.\nAlso manufactured with green and red Virgin paper labels ([r=222825]).\n'Pappa Weasel' is spelled as 'Papa Weasel' on the sleeve.\n\n[On runout groove]:\nRunouts are stamped, except 'DS' and Roman numeral after '82S I', which are etched.\n",
+ "released": "1982",
+ "styles": [
+  "Reggae-Pop",
+  "Dub"
+ ],
+ "title": "Do You Really Want To Hurt Me",
+ "tracklist": [
+  {
+   "duration": "4:15",
+   "position": "A",
+   "title": "Do You Really Want To Hurt Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:34",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 157829,
+     "join": "",
+     "name": "Pappa Weasel",
+     "resource_url": "https://api.discogs.com/artists/157829",
+     "role": "Featuring, Vocals [Additional Vocals]",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Do You Really Want To Hurt Me (Dub Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1731731-Culture-Club-Do-You-Really-Want-To-Hurt-Me",
+ "videos": [
+  {
+   "duration": 493,
+   "title": "Culture Club - Do You Really Want to Hurt Me [retouchXtended]",
+   "uri": "https://www.youtube.com/watch?v=S7SA6rmkvMQ"
+  },
+  {
+   "duration": 492,
+   "title": "Culture Club - Do You Really Want To Hurt Me / Dub Version ft Pappa Weasel (Slayd5000)",
+   "uri": "https://www.youtube.com/watch?v=b8Stl9f3jcM"
+  },
+  {
+   "duration": 220,
+   "title": "Culture Club   Do you really want to hurt me - 1982 Top of the pops",
+   "uri": "https://www.youtube.com/watch?v=sBQCCkKKnzw"
+  },
+  {
+   "duration": 270,
+   "title": "Culture Club - Do You Really Want To Hurt Me (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=2nXGPZaTKik"
+  },
+  {
+   "duration": 0,
+   "title": "Culture Club - Do You Really Want To Hurt Me (Quivver Mix)",
+   "uri": "https://www.youtube.com/watch?v=66LTRrft_VA"
+  },
+  {
+   "duration": 219,
+   "title": "Culture Club - Do You Really Want To Hurt Me(Dub Version)(1982)",
+   "uri": "https://www.youtube.com/watch?v=80a30K_iIpc"
+  },
+  {
+   "duration": 263,
+   "title": "Love Is Cold (You Were Never No Good)",
+   "uri": "https://www.youtube.com/watch?v=0Ht1ML0V3yA"
+  }
+ ],
+ "year": 1982
+}

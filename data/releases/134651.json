@@ -1,0 +1,151 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10770,
+   "join": "",
+   "name": "Gala",
+   "resource_url": "https://api.discogs.com/artists/10770",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/iLtodBgyTKGnBiDlyrvYdtVu5zwB07gIGb-MbCWk9FA/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNzcw/LTEzNjE4ODUwNTkt/Nzc4MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 134651,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/5VeCsyDz3vDkBcB04uksw_HB-63YF9Z009eo6jjveNw/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDY1/MS0xMTg5OTY5Mzky/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/5VeCsyDz3vDkBcB04uksw_HB-63YF9Z009eo6jjveNw/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDY1/MS0xMTg5OTY5Mzky/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/FqlmIgTXUx4UndCLK3f57c15ZmXqvcKtYoVAcKGFXHo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDY1/MS0xMTg5OTY5Mzky/LmpwZWc.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ZYX 8602-12",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 561,
+   "name": "ZYX Music",
+   "resource_url": "https://api.discogs.com/labels/561",
+   "thumbnail_url": "https://i.discogs.com/l7GwQFzMSBUYyQBsmWg8nrB0WXmzoHybupPs5-_Y7ro/rs:fit/g:sm/q:90/h:91/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2MS0x/NzA1NjQyODUzLTUw/NDIucG5n.jpeg"
+  }
+ ],
+ "notes": "(P) & (C) 1997 ZYX Music\r\nMade in Germany\r\n",
+ "released": "1997",
+ "styles": [
+  "Euro House"
+ ],
+ "title": "Let A Boy Cry",
+ "tracklist": [
+  {
+   "duration": "5:06",
+   "position": "A1",
+   "title": "Let A Boy Cry (Full Vocals Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:20",
+   "position": "A2",
+   "title": "Let A Boy Cry (Edit Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13956,
+     "join": "",
+     "name": "Walty",
+     "resource_url": "https://api.discogs.com/artists/13956",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "AA",
+   "title": "Let A Boy Cry (The Glittering Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/134651-Gala-Let-A-Boy-Cry",
+ "videos": [
+  {
+   "duration": 82,
+   "title": "Gala - Let A Boy Cry / cd single unboxing / 4K",
+   "uri": "https://www.youtube.com/watch?v=4ZgjZpD6FU4"
+  },
+  {
+   "duration": 443,
+   "title": "Let a Boy Cry (Rob B's Development Dub)",
+   "uri": "https://www.youtube.com/watch?v=sIdfLbHQOq8"
+  },
+  {
+   "duration": 421,
+   "title": "Let a Boy Cry (Motiv-8 Floormungus Mix)",
+   "uri": "https://www.youtube.com/watch?v=5hWLCU1y5HQ"
+  },
+  {
+   "duration": 430,
+   "title": "Gala - Let A Boy Cry (Da Loops Vocal Mix)",
+   "uri": "https://www.youtube.com/watch?v=Y-VbzPg3zas"
+  },
+  {
+   "duration": 377,
+   "title": "GALA - LET A BOY CRY (LIM. ED. LASER-ETCHED VINYL) [BLACK] (DIY066211)",
+   "uri": "https://www.youtube.com/watch?v=FZf2BMaA-dY"
+  },
+  {
+   "duration": 204,
+   "title": "GALA - Let a boy cry [Official Video]",
+   "uri": "https://www.youtube.com/watch?v=_bxaDvSTGl0"
+  },
+  {
+   "duration": 395,
+   "title": "Gala - Let A Boy Cry (Matt Kootchie's Hard Dub)",
+   "uri": "https://www.youtube.com/watch?v=8fNSg5vVGMI"
+  },
+  {
+   "duration": 268,
+   "title": "Let a Boy Cry (Motiv-8 Radio Mix)",
+   "uri": "https://www.youtube.com/watch?v=NIquQIJrlzE"
+  },
+  {
+   "duration": 301,
+   "title": "Let a Boy Cry (Full Vocal Mix) (prod. Molella, Phil Jay)",
+   "uri": "https://www.youtube.com/watch?v=LIZWaXS4Rvw"
+  },
+  {
+   "duration": 430,
+   "title": "Let a Boy Cry (Blue Ikon Moon Juice Mix)",
+   "uri": "https://www.youtube.com/watch?v=Lnk8PLHX7Z4"
+  },
+  {
+   "duration": 205,
+   "title": "Gala – Let A Boy Cry (Edit Mix) [Vinile Italiano 12\", 1997]",
+   "uri": "https://www.youtube.com/watch?v=7J8aF9cP69w"
+  },
+  {
+   "duration": 445,
+   "title": "Let a Boy Cry (The Glittering Mix)",
+   "uri": "https://www.youtube.com/watch?v=QxjQqLm4qOk"
+  }
+ ],
+ "year": 1997
+}

@@ -1,0 +1,98 @@
+{
+ "artists": [
+  {
+   "anv": "A. Hunter",
+   "id": 231481,
+   "join": "",
+   "name": "Alfonzo Hunter",
+   "resource_url": "https://api.discogs.com/artists/231481",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/AJ-ECiuMcFIbCXNtxjhBZrTonenFvIT4BGDwl6RKM_Q/rs:fit/g:sm/q:90/h:600/w:519/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIzMTQ4/MS0xNTM1NzU0NzM3/LTYxNDQuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": null,
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Unofficial Release"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Hip Hop"
+ ],
+ "id": 2409431,
+ "images": [
+  {
+   "height": 240,
+   "resource_url": "https://i.discogs.com/LWF-ogGKmeDQ3lk9i24lN9SI4CwejBeC6imcus40FWw/rs:fit/g:sm/q:90/h:240/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDk0/MzEtMTI4MjQ4NjMw/OC5wbmc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/LWF-ogGKmeDQ3lk9i24lN9SI4CwejBeC6imcus40FWw/rs:fit/g:sm/q:90/h:240/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDk0/MzEtMTI4MjQ4NjMw/OC5wbmc.jpeg",
+   "uri150": "https://i.discogs.com/aSGuxWze5pD8Ep3x9xA26MYcUUREs6bgUBQxEq-p5JE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDk0/MzEtMTI4MjQ4NjMw/OC5wbmc.jpeg",
+   "width": 320
+  }
+ ],
+ "labels": [
+  {
+   "catno": "HUNT 1999",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 206471,
+   "name": "Not On Label (Alfonzo Hunter)",
+   "resource_url": "https://api.discogs.com/labels/206471"
+  }
+ ],
+ "notes": null,
+ "released": null,
+ "styles": [],
+ "title": "Playa 4 Life / Weekend Thang",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Playa 4 Life (LP Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Weekend Thang (Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Weekend Thang (Funk Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2409431-A-Hunter-Playa-4-Life-Weekend-Thang",
+ "videos": [
+  {
+   "duration": 309,
+   "title": "Alfonzo Hunter - Playa 4 Life (LP Version)",
+   "uri": "https://www.youtube.com/watch?v=-koAh5Imbz4"
+  },
+  {
+   "duration": 196,
+   "title": "Alfonzo Hunter - Weekend Thang(1996)",
+   "uri": "https://www.youtube.com/watch?v=DKEXJAg-3AQ"
+  },
+  {
+   "duration": 197,
+   "title": "Alfonzo Hunter - Weekend Thang (Big R Remix Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=8EWg7xXM1po"
+  }
+ ],
+ "year": 0
+}

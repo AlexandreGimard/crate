@@ -1,0 +1,152 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1371911,
+   "join": "",
+   "name": "Jonathan Kelly",
+   "resource_url": "https://api.discogs.com/artists/1371911",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/0p0XiJJJjI4y1Go2d3ceFLWRujwwi7GuQrVTWvbFWDY/rs:fit/g:sm/q:90/h:247/w:206/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNzE5/MTEtMTM4ODkxODg4/Ny05NjcwLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "LP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Funk / Soul",
+  "Folk, World, & Country"
+ ],
+ "id": 3586209,
+ "images": [
+  {
+   "height": 589,
+   "resource_url": "https://i.discogs.com/61fyDqje_eynu-jH1GNt4WilvA7vW-h0KJyK__QhKA8/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODYy/MDktMTY1MTI2NjA1/Ni03NDIxLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/61fyDqje_eynu-jH1GNt4WilvA7vW-h0KJyK__QhKA8/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODYy/MDktMTY1MTI2NjA1/Ni03NDIxLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/NhIytTkENBnacNb__44OVWDI0OAGD0fksvB0V8zg4L8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODYy/MDktMTY1MTI2NjA1/Ni03NDIxLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SF 8415",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 895,
+   "name": "RCA",
+   "resource_url": "https://api.discogs.com/labels/895",
+   "thumbnail_url": "https://i.discogs.com/q-zL2IXAAZL18V9Ova8MTy7NXCoGMloDEKM1yaHpays/rs:fit/g:sm/q:90/h:287/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5NS0x/NzY4MDgxMjYxLTMw/NDIuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1975",
+ "styles": [
+  "Folk Rock",
+  "Soft Rock"
+ ],
+ "title": "Two Days In Winter",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Baby Child",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Only Your Love",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Is It Not A Lovely Day",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Living Together",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Reaching For A Star",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A6",
+   "title": "Now Is The Time",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Mary Jane",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Never Do That To Anyone",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Rush On Time",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Rabbit Face",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "What Can I Do Now",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B6",
+   "title": "Minstrel Tramp",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B7",
+   "title": "One More Kiss",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3586209-Jonathan-Kelly-Two-Days-In-Winter",
+ "videos": [
+  {
+   "duration": 233,
+   "title": "jonathan kelly - mary jane",
+   "uri": "https://www.youtube.com/watch?v=ZtAVkiq6i7k"
+  },
+  {
+   "duration": 590,
+   "title": "Jonathan Kelly OGWT 2nd Appearance",
+   "uri": "https://www.youtube.com/watch?v=UYXLdIRmLWI"
+  }
+ ],
+ "year": 1975
+}

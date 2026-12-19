@@ -1,0 +1,111 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3474,
+   "join": "",
+   "name": "Patti LaBelle",
+   "resource_url": "https://api.discogs.com/artists/3474",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/SjYAUfYSeYKGJG8SzFh5ZFrZgN37WlqrAm2ZcBf8x3M/rs:fit/g:sm/q:90/h:600/w:458/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0NzQt/MTY0OTk1MzgwNi01/MDE5LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 119911,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/yh2TyAhCAdnFKjMYP-X-Cp4Mxac6guiOgDVOiThuMBU/rs:fit/g:sm/q:90/h:597/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTkx/MS0xMzQzNTMyMzMy/LTk2OTAuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/yh2TyAhCAdnFKjMYP-X-Cp4Mxac6guiOgDVOiThuMBU/rs:fit/g:sm/q:90/h:597/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTkx/MS0xMzQzNTMyMzMy/LTk2OTAuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/TB4AwKbRjjd4ppBN4Cp0QCjK7VUYx0EfMe00x0s2l7Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTkx/MS0xMzQzNTMyMzMy/LTk2OTAuanBlZw.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "28-50664",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "℗ 1979 CBS Inc.\r\nSpecial Disco Version From The Epic Lp: \"[r=306362]\" JE 35772\r\n\r\nThere is another version of this release without the Remix Engineer credit on the Label here: [r6234144]",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Music Is My Way Of Life",
+ "tracklist": [
+  {
+   "duration": "8:12",
+   "position": "A",
+   "title": "Music Is My Way Of Life",
+   "type_": "track"
+  },
+  {
+   "duration": "5:50",
+   "position": "B",
+   "title": "Music Is My Way Of Life (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/119911-Patti-LaBelle-Music-Is-My-Way-Of-Life",
+ "videos": [
+  {
+   "duration": 256,
+   "title": "It's Alright With Me",
+   "uri": "https://www.youtube.com/watch?v=F9uvk4wB5ZY"
+  },
+  {
+   "duration": 197,
+   "title": "Music Is My Way of Life",
+   "uri": "https://www.youtube.com/watch?v=bPkbsVV7pm8"
+  },
+  {
+   "duration": 261,
+   "title": "It's Alright With Me",
+   "uri": "https://www.youtube.com/watch?v=t9NpYi6sPQg"
+  },
+  {
+   "duration": 488,
+   "title": "Patti Labelle - Music Is My Way Of Life (1979)",
+   "uri": "https://www.youtube.com/watch?v=caqoKrGqENA"
+  },
+  {
+   "duration": 168,
+   "title": "My Best Was Good Enough",
+   "uri": "https://www.youtube.com/watch?v=XQhN_GE5z-E"
+  },
+  {
+   "duration": 349,
+   "title": "Patti LaBelle - Music Is My Way Of Life (1979)(Instrumental)Vinyl",
+   "uri": "https://www.youtube.com/watch?v=EqSNQ3KjRqQ"
+  },
+  {
+   "duration": 491,
+   "title": "Music Is My Way of Life (John Luongo Remix)",
+   "uri": "https://www.youtube.com/watch?v=zvMvBym10SY"
+  }
+ ],
+ "year": 1979
+}

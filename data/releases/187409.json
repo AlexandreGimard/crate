@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 100591,
+   "join": "",
+   "name": "Edwin Starr",
+   "resource_url": "https://api.discogs.com/artists/100591",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/CgGTpCLalGzi-2shgNr2BU2mMTM3vpd62_6BPCxBOfQ/rs:fit/g:sm/q:90/h:600/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMDU5/MS0xNTExNzI0NDUy/LTc3OTkuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 187409,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/0ogcWvu2S61aUgOymDb0W_HpukX5Tr4T3B2FJP9CXbI/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzQw/OS0xNjE5NTUyNDAx/LTk0ODkuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/0ogcWvu2S61aUgOymDb0W_HpukX5Tr4T3B2FJP9CXbI/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzQw/OS0xNjE5NTUyNDAx/LTk0ODkuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/Voaqdgn_sz6QyCClvEi_t-KyCy1ZH0mNKaHCs_c24GU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzQw/OS0xNjE5NTUyNDAx/LTk0ODkuanBlZw.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TCD-93",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 65341,
+   "name": "20th Century Fox Records",
+   "resource_url": "https://api.discogs.com/labels/65341",
+   "thumbnail_url": "https://i.discogs.com/UEiZW2opUUsr6-RtWEB7e_AE1AvHYJeuc-Md_L8y5QQ/rs:fit/g:sm/q:90/h:145/w:191/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1MzQx/LTE1NTk5NzM5MzEt/NzM5OS5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "It's Called The Rock",
+ "tracklist": [
+  {
+   "duration": "7:24",
+   "position": "A",
+   "title": "It's Called The Rock",
+   "type_": "track"
+  },
+  {
+   "duration": "4:34",
+   "position": "B",
+   "title": "Patiently",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/187409-Edwin-Starr-Its-Called-The-Rock",
+ "videos": [
+  {
+   "duration": 447,
+   "title": "Edwin Starr - It's Called The Rock ( Disco 1979 )",
+   "uri": "https://www.youtube.com/watch?v=2tUr7Ca3aww"
+  },
+  {
+   "duration": 278,
+   "title": "PATIENTLY - EDWIN STARR",
+   "uri": "https://www.youtube.com/watch?v=vphCiSttcwc"
+  }
+ ],
+ "year": 1979
+}

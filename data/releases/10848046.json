@@ -1,0 +1,119 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2265,
+   "join": "",
+   "name": "Roy Ayers",
+   "resource_url": "https://api.discogs.com/artists/2265",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/pWJm4wbqdUBV6IpE_7CBA4D5iVeJNiTrHIMXnxftMFM/rs:fit/g:sm/q:90/h:600/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyNjUt/MTcxMzE4MTA4OS04/OTczLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM",
+    "Reissue",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 10848046,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/7K1pN-Q8O1iK_WFaJeFgl9Gz7Or1MR2-1ImVDLUsJTE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODQ4/MDQ2LTE3MjY5OTI2/MDAtMTc1OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/7K1pN-Q8O1iK_WFaJeFgl9Gz7Or1MR2-1ImVDLUsJTE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODQ4/MDQ2LTE3MjY5OTI2/MDAtMTc1OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/MEcDH_eXZInu1m6SgPxs4_IUHCsk1C_9npKuJo7tt6g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODQ4/MDQ2LTE3MjY5OTI2/MDAtMTc1OS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CAS 2323P",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "℗ 1985 Columbia Records, a division of Sony Music Entertainment\n\nSide A: 33 ⅓ RPM\nSide B: 45 RPM",
+ "released": "2017-09-13",
+ "styles": [
+  "Soul"
+ ],
+ "title": "Programmed For Love",
+ "tracklist": [
+  {
+   "duration": "5:58",
+   "position": "A1",
+   "title": "Programmed For Love (Extended Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:55",
+   "position": "A2",
+   "title": "Programmed For Love (Single Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:58",
+   "position": "B",
+   "title": "Programmed For Love (Instrumental Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/10848046-Roy-Ayers-Programmed-For-Love",
+ "videos": [
+  {
+   "duration": 379,
+   "title": "Roy Ayers ‎- Programmed For Love (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=-BLzLp3nJv4"
+  },
+  {
+   "duration": 367,
+   "title": "Roy Ayers – Programmed For Love (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=9T_UQq4WQDQ"
+  },
+  {
+   "duration": 376,
+   "title": "Roy Ayers ‎- Programmed For Love (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=ndPjkdeHcsU"
+  },
+  {
+   "duration": 363,
+   "title": "Roy Ayers - Programmed For Love (12\" Extended 1985)",
+   "uri": "https://www.youtube.com/watch?v=mi-16KsspYs"
+  },
+  {
+   "duration": 355,
+   "title": "Roy Ayers - Programmed For Love (Instrumental Version) PROMO NOT FOR SALE",
+   "uri": "https://www.youtube.com/watch?v=hP1hfcnPJVQ"
+  },
+  {
+   "duration": 247,
+   "title": "For You",
+   "uri": "https://www.youtube.com/watch?v=-3SEkl97La8"
+  },
+  {
+   "duration": 232,
+   "title": "Roy Ayers - Programmed For Love 7\"",
+   "uri": "https://www.youtube.com/watch?v=f5OfOxzUYWo"
+  }
+ ],
+ "year": 2017
+}

@@ -1,0 +1,79 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2293268,
+   "join": "",
+   "name": "Waifs & Strays",
+   "resource_url": "https://api.discogs.com/artists/2293268",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/nwF_Wlz-LcKY2zG7vorZg1ZTfFiXTRwoNBIyyPEGrRU/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyOTMy/NjgtMTQ2NzMwMDE0/NC02MzM5LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 3154692,
+ "images": [
+  {
+   "height": 333,
+   "resource_url": "https://i.discogs.com/-q0lO8obJj6v5zwWRIx_cwTKEtg_MbbXFGqcXhDy5rI/rs:fit/g:sm/q:90/h:333/w:333/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTQ2/OTItMTMxODI2NTIy/MC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/-q0lO8obJj6v5zwWRIx_cwTKEtg_MbbXFGqcXhDy5rI/rs:fit/g:sm/q:90/h:333/w:333/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTQ2/OTItMTMxODI2NTIy/MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/bAcYlQT6r7RPIKAOinMOePbcsKJm1j1DRgEsvusHUg0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTQ2/OTItMTMxODI2NTIy/MC5qcGVn.jpeg",
+   "width": 333
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FBR003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 241950,
+   "name": "Futureboogie Recordings",
+   "resource_url": "https://api.discogs.com/labels/241950",
+   "thumbnail_url": "https://i.discogs.com/TvySH8mGs2OLZmvLIpEJumYkZmDIZNBF2ptHVzuInNs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0MTk1/MC0xNDMwMDk3MDgx/LTc0MTkuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2011",
+ "styles": [
+  "House"
+ ],
+ "title": "Be Patient",
+ "tracklist": [
+  {
+   "duration": "8:00",
+   "position": "A",
+   "title": "Be Patient",
+   "type_": "track"
+  },
+  {
+   "duration": "8:20",
+   "position": "B",
+   "title": "Feel",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3154692-Waifs-Strays-Be-Patient",
+ "videos": [
+  {
+   "duration": 478,
+   "title": "Waifs & Strays - Be Patient (Original Mix)",
+   "uri": "https://www.youtube.com/watch?v=6rdVjBH_ojo"
+  }
+ ],
+ "year": 2011
+}

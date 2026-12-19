@@ -1,0 +1,134 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 186706,
+   "join": "",
+   "name": "Out Of The Blue",
+   "resource_url": "https://api.discogs.com/artists/186706",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 254368,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/C2_LTyWDYoudmUrqxHRy9svFXrm9kGI64pQ_FOO74aA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDM2/OC0xNDM3ODM4NjIz/LTU5MzMuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/C2_LTyWDYoudmUrqxHRy9svFXrm9kGI64pQ_FOO74aA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDM2/OC0xNDM3ODM4NjIz/LTU5MzMuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/HRNsFvVXaFAu3YBpuiPTxqN6QI9c6UwKF7tPwblNJlo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDM2/OC0xNDM3ODM4NjIz/LTU5MzMuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RD 1972",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5716,
+   "name": "Rey-D Records",
+   "resource_url": "https://api.discogs.com/labels/5716",
+   "thumbnail_url": "https://i.discogs.com/JJu6PnTYM8EjHUpRqmL9GFFFbGppHVgTx6-XfVGucJs/rs:fit/g:sm/q:90/h:397/w:327/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3MTYt/MTQyOTU0MzUxMS0z/NDE5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1993",
+ "styles": [
+  "House"
+ ],
+ "title": "Never Had It So Good (Remix)",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "This Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "5:44",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 186706,
+     "join": "",
+     "name": "Out Of The Blue",
+     "resource_url": "https://api.discogs.com/artists/186706",
+     "role": "Mixed By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Never Had It So Good (Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:43",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 186707,
+     "join": "",
+     "name": "Billy Carroll",
+     "resource_url": "https://api.discogs.com/artists/186707",
+     "role": "Mixed By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Never Had It So Good (EP Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "The Other Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "9:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 75775,
+     "join": "",
+     "name": "Freddy Turner",
+     "resource_url": "https://api.discogs.com/artists/75775",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Never Had It So Good (Freddy's Fresh Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/254368-Out-Of-The-Blue-Never-Had-It-So-Good-Remix",
+ "videos": [
+  {
+   "duration": 332,
+   "title": "out of the blue - never had it so good",
+   "uri": "https://www.youtube.com/watch?v=d8jy2YrZpyY"
+  },
+  {
+   "duration": 565,
+   "title": "Out Of The Blue - Never Had It So Good (Freddy's Fresh Mix)",
+   "uri": "https://www.youtube.com/watch?v=WP-DwPcmgyM"
+  }
+ ],
+ "year": 1993
+}

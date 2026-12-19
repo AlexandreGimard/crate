@@ -1,0 +1,180 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 254552,
+   "join": "",
+   "name": "Topper Headon",
+   "resource_url": "https://api.discogs.com/artists/254552",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/SQ41P3H2TCS_49fGfjMvPwDSPDne54-evv0U-UOaHY4/rs:fit/g:sm/q:90/h:395/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1NDU1/Mi0xNjY0MDU4OTI1/LTU2ODYuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Jazz"
+ ],
+ "id": 625523,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/d3BL4PrUTMgOvyd02JuayleeEbszROpAURwLKBVLiRk/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTUy/My0xNTU5MzAzNTEy/LTY1NjIuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/d3BL4PrUTMgOvyd02JuayleeEbszROpAURwLKBVLiRk/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTUy/My0xNTU5MzAzNTEy/LTY1NjIuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/F4VvDJX5AcJ6--qUVGFW7hArOr54oN9L5_bb6cianyU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTUy/My0xNTU5MzAzNTEy/LTY1NjIuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "880 924-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "\"Drumming Man\" is a cover version of an old 1940's recording by Gene Krupa.",
+ "released": "1985",
+ "styles": [
+  "Bop",
+  "Hard Bop",
+  "Synth-pop"
+ ],
+ "title": "Drumming Man",
+ "tracklist": [
+  {
+   "duration": "8:26",
+   "extraartists": [
+    {
+     "anv": "Mark Chaplin",
+     "id": 315259,
+     "join": "",
+     "name": "Mark Heyward-Chaplin",
+     "resource_url": "https://api.discogs.com/artists/315259",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 328720,
+     "join": "",
+     "name": "Robert Osborne",
+     "resource_url": "https://api.discogs.com/artists/328720",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 328718,
+     "join": "",
+     "name": "Bopping Brass Inc.",
+     "resource_url": "https://api.discogs.com/artists/328718",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 325401,
+     "join": "",
+     "name": "Micky Gallagher",
+     "resource_url": "https://api.discogs.com/artists/325401",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 254552,
+     "join": "",
+     "name": "Topper Headon",
+     "resource_url": "https://api.discogs.com/artists/254552",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 328719,
+     "join": "",
+     "name": "Didi Sketcher",
+     "resource_url": "https://api.discogs.com/artists/328719",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Drumming Man/Du Cane Road (Special 12\" Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "2:54",
+   "position": "B1",
+   "title": "Drumming Man (7\" Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:21",
+   "position": "B2",
+   "title": "Hope For Donna",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/625523-Topper-Headon-Drumming-Man",
+ "videos": [
+  {
+   "duration": 442,
+   "title": "TOPPER HEADON - Drumming Man 7\" - UK PUNK VINYL",
+   "uri": "https://www.youtube.com/watch?v=Htucu9qj8jo"
+  },
+  {
+   "duration": 175,
+   "title": "Topper Headon - Drumming Man",
+   "uri": "https://www.youtube.com/watch?v=1oOCXq7uzNc"
+  },
+  {
+   "duration": 258,
+   "title": "Topper Headon - Hope For Donna",
+   "uri": "https://www.youtube.com/watch?v=0XKgHbNCd9c"
+  },
+  {
+   "duration": 258,
+   "title": "Topper Headon - Hope For Donna",
+   "uri": "https://www.youtube.com/watch?v=__iBZL4NZ2E"
+  },
+  {
+   "duration": 174,
+   "title": "Topper Headon : Drumming Man : AUDIO Punk Vinyl.",
+   "uri": "https://www.youtube.com/watch?v=_XQl6_ovBJw"
+  },
+  {
+   "duration": 327,
+   "title": "TOPPER HEADON - Du Cane Road (Jaz's Mix) (1985)",
+   "uri": "https://www.youtube.com/watch?v=HPIULkiylVY"
+  },
+  {
+   "duration": 170,
+   "title": "Topper Headon Drumming Man   Copie",
+   "uri": "https://www.youtube.com/watch?v=cuQGOR-4APs"
+  },
+  {
+   "duration": 334,
+   "title": "Topper Headon - Drumming Man (1985)",
+   "uri": "https://www.youtube.com/watch?v=azqG9nNOEK4"
+  }
+ ],
+ "year": 1985
+}

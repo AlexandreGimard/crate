@@ -1,0 +1,123 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 161337,
+   "join": "",
+   "name": "Tony Rallo & The Midnite Band",
+   "resource_url": "https://api.discogs.com/artists/161337",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3bq3d7t5bcJiW6VPTfSV-a0SFpmwugeojZWVJqBKbD0/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2MTMz/Ny0xNDY0OTcwMjYz/LTMyMjEucG5n.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 484875,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/Px7q0_EOKH66ixH0T-ronoeu1FhKuedJSpn2sfPECWs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NDg3/NS0xMjgyMTI4MzA0/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Px7q0_EOKH66ixH0T-ronoeu1FhKuedJSpn2sfPECWs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NDg3/NS0xMjgyMTI4MzA0/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/enn69yqb8o0rgHv_8GQYaeJYFnWtjAihGpn092kWlOU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NDg3/NS0xMjgyMTI4MzA0/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "310819",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 701663,
+   "name": "Ibis (3)",
+   "resource_url": "https://api.discogs.com/labels/701663",
+   "thumbnail_url": "https://i.discogs.com/p7B5QnZ09JNrGKYuyR0CnjRWZQjKT7Ft3HRqDZ_7m1c/rs:fit/g:sm/q:90/h:122/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcwMTY2/My0xNDAyNTk0NTY0/LTY4NTIuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1979",
+ "styles": [
+  "Disco",
+  "Funk",
+  "Boogie"
+ ],
+ "title": "Burnin' Alive / Fais L'Amour",
+ "tracklist": [
+  {
+   "duration": "7:23",
+   "position": "A",
+   "title": "Burnin' Alive",
+   "type_": "track"
+  },
+  {
+   "duration": "6:27",
+   "position": "B",
+   "title": "Fais L'Amour",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/484875-Tony-Rallo-The-Midnite-Band-Burnin-Alive-Fais-LAmour",
+ "videos": [
+  {
+   "duration": 447,
+   "title": "Tony Rallo And The Midnite Band - Burnin' Alive (RCA.Victor.records.IBIS-7187.Canada.1979)",
+   "uri": "https://www.youtube.com/watch?v=d5spyryyDPU"
+  },
+  {
+   "duration": 392,
+   "title": "Tony Rallo And The Midnite Band - Fais L'Amour - DiscoFunk 🦈",
+   "uri": "https://www.youtube.com/watch?v=pQ9RveHsiqo"
+  },
+  {
+   "duration": 418,
+   "title": "Tony Rallo - Travellin' Flights Of My Mind",
+   "uri": "https://www.youtube.com/watch?v=44MACscFnHE"
+  },
+  {
+   "duration": 389,
+   "title": "Tony Rallo & The Midnight Band - Fais L' Amour (1979)",
+   "uri": "https://www.youtube.com/watch?v=ZD7ySMbweOg"
+  },
+  {
+   "duration": 220,
+   "title": "Tony Rallo & The Midnite Band - Burnin' Alive (1980 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=FimZ6qI4UQI"
+  },
+  {
+   "duration": 229,
+   "title": "Tony Rallo & The Midnite Band - Travellin' Flights Of My Mind (1980 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=dFUqRKcUfqY"
+  },
+  {
+   "duration": 197,
+   "title": "Tony Rallo & The Midnite Band  -  Burnin Alive",
+   "uri": "https://www.youtube.com/watch?v=YNg0lxasmbU"
+  },
+  {
+   "duration": 453,
+   "title": "Tony Rallo & The Midnite Band Burning alive 1979",
+   "uri": "https://www.youtube.com/watch?v=Yf5dSmNQPeU"
+  },
+  {
+   "duration": 197,
+   "title": "Tony Rallo & The Midnite Band  - Travellin Flights Of My Mind",
+   "uri": "https://www.youtube.com/watch?v=TiGggddqgnw"
+  }
+ ],
+ "year": 1979
+}

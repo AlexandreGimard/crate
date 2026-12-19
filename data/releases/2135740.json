@@ -1,0 +1,87 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 63507,
+   "join": "",
+   "name": "Bette Midler",
+   "resource_url": "https://api.discogs.com/artists/63507",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/sEyKkPWDhzBLyzgInrkUcU8pvCyFXkH-my2d7dVuuRI/rs:fit/g:sm/q:90/h:477/w:385/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYzNTA3/LTEzMjc0NDExNzIu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Promo",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Specialty Pressing"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 2135740,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/IES2BDtq-Abi-uQsO4MmEdFL41XzWl1EPpVSJjhDGzk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzU3/NDAtMTcyODUxMjkw/Ny02NDQ0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/IES2BDtq-Abi-uQsO4MmEdFL41XzWl1EPpVSJjhDGzk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzU3/NDAtMTcyODUxMjkw/Ny02NDQ0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/hal9k9kYzIqoPcigHdsCyIXiqJkxf5mH6mTJ34KU684/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzU3/NDAtMTcyODUxMjkw/Ny02NDQ0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DMD 1655",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1990",
+ "styles": [
+  "House"
+ ],
+ "title": "Moonlight Dancing",
+ "tracklist": [
+  {
+   "duration": "7:07",
+   "position": "A",
+   "title": "Moonlight Dancing (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:26",
+   "position": "B1",
+   "title": "Moonlight Dancing (Enigmatic Dub With Acapella Intro)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:28",
+   "position": "B2",
+   "title": "Moonlight Dancing (Exstacy Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2135740-Bette-Midler-Moonlight-Dancing",
+ "videos": [
+  {
+   "duration": 323,
+   "title": "bette midler - moonlight dancing (enigmatic dub with acapella intro)",
+   "uri": "https://www.youtube.com/watch?v=uDIaTLeEjiI"
+  }
+ ],
+ "year": 1990
+}

@@ -1,0 +1,92 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3682,
+   "join": "",
+   "name": "Stephanie Mills",
+   "resource_url": "https://api.discogs.com/artists/3682",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/AmvSPLibIZHd9GKtuUIky9DfshJWHqx4iFFhzWjHrrI/rs:fit/g:sm/q:90/h:600/w:467/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM2ODIt/MTY2ODA0MDQ4NS05/MzcyLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "53 (HRM Pressing)"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 603668,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/wqUY8N_ss7nOsLV4_93n6d4n3IoCmX6UnzW7kDGIC8Q/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMzY2/OC0xMTgwOTExMTIw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/wqUY8N_ss7nOsLV4_93n6d4n3IoCmX6UnzW7kDGIC8Q/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMzY2/OC0xMTgwOTExMTIw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/8iQkoW6t31GpUbPaYIWt1Dbn66KoN1YsevQizYYa2yQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMzY2/OC0xMTgwOTExMTIw/LmpwZWc.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "814 168-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 26938,
+   "name": "Casablanca",
+   "resource_url": "https://api.discogs.com/labels/26938",
+   "thumbnail_url": "https://i.discogs.com/Q6TuLO4267XTkAhhhwT96dQ1RGwJdl3AAnBPj4qOw0Y/rs:fit/g:sm/q:90/h:107/w:197/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2OTM4/LTE0NjI2MDI5NTgt/NTEyMi5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Produced for The Entertainment Company\n\nSide B: From the Casablanca album 422-811 364-1 M-1 Merciless\n\nEdwin Ellis Music/\nKoppelman-Bandler Music Corp./\nNurk Twins Music\n\n℗ 1983 PolyGram Records, Inc.\n\n53 Manufactured and marketed by Polygram Records, Inc. / 810 Seventh Avenue New York., N.Y. 10019",
+ "released": "1983",
+ "styles": [
+  "Disco",
+  "Boogie"
+ ],
+ "title": "Pilot Error",
+ "tracklist": [
+  {
+   "duration": "6:20",
+   "position": "A",
+   "title": "Pilot Error (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:07",
+   "position": "B",
+   "title": "Pilot Error (Album Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/603668-Stephanie-Mills-Pilot-Error",
+ "videos": [
+  {
+   "duration": 381,
+   "title": "Stephanie Mills - Pilot Error (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=C_nBbGwZzSc"
+  },
+  {
+   "duration": 200,
+   "title": "His Name Is Michael",
+   "uri": "https://www.youtube.com/watch?v=El-uf20DRbA"
+  },
+  {
+   "duration": 268,
+   "title": "Pilot Error",
+   "uri": "https://www.youtube.com/watch?v=vs04ovj00YM"
+  }
+ ],
+ "year": 1983
+}

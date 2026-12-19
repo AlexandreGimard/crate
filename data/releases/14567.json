@@ -1,0 +1,206 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 5310,
+   "join": "",
+   "name": "Ten City",
+   "resource_url": "https://api.discogs.com/artists/5310",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/yqgmgYcSx2x64JgY_eCEdpA8ZtxRwG5edOFm_3mFw_k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTUzMTAt/MTc5MzQ3NjE0MS05/MDc2LnBuZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 14567,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/3cI80wsb9kawyDXtJYm4Ofc7pPOfJS4uLeIfrl2ACvc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTY3/LTE0MTQ3ODcwMDEt/Njg2OC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/3cI80wsb9kawyDXtJYm4Ofc7pPOfJS4uLeIfrl2ACvc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTY3/LTE0MTQ3ODcwMDEt/Njg2OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/xslk2J9YUOTKU9SMPvd2oAPfgy3QWpSvGWEwY-Ubal8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTY3/LTE0MTQ3ODcwMDEt/Njg2OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "irc001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 836,
+   "name": "Ibadan",
+   "resource_url": "https://api.discogs.com/labels/836",
+   "thumbnail_url": "https://i.discogs.com/tAE3VtgeTof_7w5d23AD6U5e13owXjvNC_W4RghUtFw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzNi0x/NjU5NDM0ODc2LTc2/MjEuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Ibadan Recordings present: The Kerri Chandler Remixes of Ten City's classic \"Whatever Makes You Happy\"",
+ "released": "1996",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Whatever Makes You Happy (The Kerri Chandler Remixes)",
+ "tracklist": [
+  {
+   "duration": "7:27",
+   "position": "A1",
+   "title": "Whatever Makes You Happy (The Union Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:27",
+   "position": "A2",
+   "title": "Whatever Makes You Happy (The Union Inst.)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:32",
+   "position": "B1",
+   "title": "Whatever Makes You Happy (Babatunji's Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:31",
+   "position": "B2",
+   "title": "Whatever Makes You Happy (Classix Vocal)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/14567-Ten-City-Whatever-Makes-You-Happy-The-Kerri-Chandler-Remixes",
+ "videos": [
+  {
+   "duration": 248,
+   "title": "Ten City - Whatever Makes You Happy",
+   "uri": "https://www.youtube.com/watch?v=3hlAh65Dr34"
+  },
+  {
+   "duration": 453,
+   "title": "Ten City - Whatever Makes You Happy (Classix Vocal)",
+   "uri": "https://www.youtube.com/watch?v=f0Q1V_9SISw"
+  },
+  {
+   "duration": 506,
+   "title": "Ten City - Whatever Makes You Happy (New York City Mix)",
+   "uri": "https://www.youtube.com/watch?v=3omp0EPnk2A"
+  },
+  {
+   "duration": 511,
+   "title": "Ten City - Whatever Makes You Happy (Babatunji's Dub)",
+   "uri": "https://www.youtube.com/watch?v=9vBpMl0C4DY"
+  },
+  {
+   "duration": 342,
+   "title": "Ten City ‎- Whatever Makes You Happy (Basstrapella Mix)",
+   "uri": "https://www.youtube.com/watch?v=Qjq4poP6jWM"
+  },
+  {
+   "duration": 450,
+   "title": "Ten City - Whatever Makes You Happy (Kerri Chandler Union Vocal)",
+   "uri": "https://www.youtube.com/watch?v=JQQznqFTX3I"
+  },
+  {
+   "duration": 311,
+   "title": "Ten City | Whatever Makes You Happy (Happy Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=OAK_3JplU98"
+  },
+  {
+   "duration": 513,
+   "title": "Ten City - Whatever Makes You Happy (Babatunji's Dub)",
+   "uri": "https://www.youtube.com/watch?v=WaB9wnmah4s"
+  },
+  {
+   "duration": 307,
+   "title": "Ten City - Whatever Makes You Happy (Underground Dance Mix)",
+   "uri": "https://www.youtube.com/watch?v=aP0CLw7MTZo"
+  },
+  {
+   "duration": 516,
+   "title": "Ten City | Whatever Makes You Happy (Babatunji's Dub)",
+   "uri": "https://www.youtube.com/watch?v=x226H6W9Z0Y"
+  },
+  {
+   "duration": 380,
+   "title": "Ten City - Whatever Makes You Happy (DMC remix by Greg Fenton & Lee Thompson December 1993)",
+   "uri": "https://www.youtube.com/watch?v=FD8FPAjhCJ0"
+  },
+  {
+   "duration": 513,
+   "title": "Ten City - Whatever Makes You Happy (Babatunji's Dub)",
+   "uri": "https://www.youtube.com/watch?v=if1R0kt-8zs"
+  },
+  {
+   "duration": 455,
+   "title": "Ten City | Whatever Makes You Happy (Classix Vocal)",
+   "uri": "https://www.youtube.com/watch?v=D4nTToY5F2M"
+  },
+  {
+   "duration": 447,
+   "title": "Ten City - Whatever Makes You Happy (The Union Vocal)",
+   "uri": "https://www.youtube.com/watch?v=_Rwe-DKv6xc"
+  },
+  {
+   "duration": 196,
+   "title": "Kerri Chandler - Happy Beats",
+   "uri": "https://www.youtube.com/watch?v=hKBuQvZQSCY"
+  },
+  {
+   "duration": 510,
+   "title": "Ten City | Whatever Makes You Happy (New York City Mix)",
+   "uri": "https://www.youtube.com/watch?v=M6u-QTvGKaY"
+  },
+  {
+   "duration": 507,
+   "title": "Ten City - Whatever Makes You Happy (New York City Mix)",
+   "uri": "https://www.youtube.com/watch?v=MCDyV_CM36k"
+  },
+  {
+   "duration": 369,
+   "title": "Ten City - Whatever Makes You Happy (New York City Mix)",
+   "uri": "https://www.youtube.com/watch?v=Re1r7TabymA"
+  },
+  {
+   "duration": 309,
+   "title": "ten city ( whatever makes you happy ) happy club mix  1990",
+   "uri": "https://www.youtube.com/watch?v=JFMjWREVQxs"
+  },
+  {
+   "duration": 506,
+   "title": "Ten City - Whatever Makes You Happy (New York City Mix).wmv",
+   "uri": "https://www.youtube.com/watch?v=e7VG7hXQ04M"
+  },
+  {
+   "duration": 506,
+   "title": "Ten City - Whatever Makes You Happy (Extended Version)1989",
+   "uri": "https://www.youtube.com/watch?v=pGsE-iWkcC4"
+  },
+  {
+   "duration": 335,
+   "title": "Ten City - Whatever Makes You Happy (Happy Clubbers Mix) Promotional 12\" Single Cut",
+   "uri": "https://www.youtube.com/watch?v=JtON7EaH7j0"
+  },
+  {
+   "duration": 287,
+   "title": "Whatever Makes You Happy",
+   "uri": "https://www.youtube.com/watch?v=iDHa4s9uxOg"
+  },
+  {
+   "duration": 506,
+   "title": "Ten City   Whatever Makes You Happy New York City Mix",
+   "uri": "https://www.youtube.com/watch?v=uvFbAepxj0c"
+  }
+ ],
+ "year": 1996
+}

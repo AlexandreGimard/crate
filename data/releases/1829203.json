@@ -1,0 +1,411 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 86091,
+   "join": "",
+   "name": "Mary Wells",
+   "resource_url": "https://api.discogs.com/artists/86091",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/PaE3-Km5ENxoh9S7vBMb_3a98LrKZQJWRgeCugR0ylM/rs:fit/g:sm/q:90/h:600/w:568/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg2MDkx/LTE2NDkzNjc0ODYt/MzMwOC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1829203,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/evImm1_0ERTmhV9zLcOveUbSz61ZayNSvZNuiRLVu_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mjky/MDMtMTY1NDAyMzc0/My0zMjY3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/evImm1_0ERTmhV9zLcOveUbSz61ZayNSvZNuiRLVu_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mjky/MDMtMTY1NDAyMzc0/My0zMjY3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/a766QQzVywIf7wcwIAyScv708ViBr9t5rPRu9PwPLDo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mjky/MDMtMTY1NDAyMzc0/My0zMjY3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ARE 37540",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Recorded at Golden Sound Studio, Hollywood, CA\n© 1981 CBS Inc./℗ 1981 CBS Inc.\n \nSome copies included a printed insert (see image).",
+ "released": "1981",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "In And Out Of Love",
+ "tracklist": [
+  {
+   "duration": "4:56",
+   "extraartists": [
+    {
+     "anv": "G. Perry",
+     "id": 291067,
+     "join": "",
+     "name": "Greg Perry",
+     "resource_url": "https://api.discogs.com/artists/291067",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "These Arms",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "extraartists": [
+    {
+     "anv": "G. Perry",
+     "id": 291067,
+     "join": "",
+     "name": "Greg Perry",
+     "resource_url": "https://api.discogs.com/artists/291067",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "(Will You Still Love Me) Share My Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:10",
+   "extraartists": [
+    {
+     "anv": "L. Harper",
+     "id": 310104,
+     "join": "",
+     "name": "Lawrence Harper",
+     "resource_url": "https://api.discogs.com/artists/310104",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "You Make Me Feel So Good Inside",
+   "type_": "track"
+  },
+  {
+   "duration": "4:17",
+   "extraartists": [
+    {
+     "anv": "A. Bond",
+     "id": 291970,
+     "join": "",
+     "name": "Angelo Bond",
+     "resource_url": "https://api.discogs.com/artists/291970",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Perry",
+     "id": 291067,
+     "join": "",
+     "name": "Greg Perry",
+     "resource_url": "https://api.discogs.com/artists/291067",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Harrison",
+     "id": 1070850,
+     "join": "",
+     "name": "Terrance Harrison",
+     "resource_url": "https://api.discogs.com/artists/1070850",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Spend The Nights With Me",
+   "type_": "track"
+  },
+  {
+   "duration": "4:09",
+   "extraartists": [
+    {
+     "anv": "G. Perry",
+     "id": 291067,
+     "join": "",
+     "name": "Greg Perry",
+     "resource_url": "https://api.discogs.com/artists/291067",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Let's Mix It Up",
+   "type_": "track"
+  },
+  {
+   "duration": "3:52",
+   "extraartists": [
+    {
+     "anv": "C. Womack",
+     "id": 332652,
+     "join": "",
+     "name": "Curtis Womack",
+     "resource_url": "https://api.discogs.com/artists/332652",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Wells",
+     "id": 86091,
+     "join": "",
+     "name": "Mary Wells",
+     "resource_url": "https://api.discogs.com/artists/86091",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "I'm Changing My Ways",
+   "type_": "track"
+  },
+  {
+   "duration": "4:12",
+   "extraartists": [
+    {
+     "anv": "R. Bateman",
+     "id": 502226,
+     "join": "",
+     "name": "Robert Bateman",
+     "resource_url": "https://api.discogs.com/artists/502226",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "V. Parker",
+     "id": 2412276,
+     "join": "",
+     "name": "Vernell Parker",
+     "resource_url": "https://api.discogs.com/artists/2412276",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "I'm Not The One (You're In Love With)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:32",
+   "extraartists": [
+    {
+     "anv": "G. Perry",
+     "id": 291067,
+     "join": "",
+     "name": "Greg Perry",
+     "resource_url": "https://api.discogs.com/artists/291067",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Perry",
+     "id": 787632,
+     "join": "",
+     "name": "Jeff Perry",
+     "resource_url": "https://api.discogs.com/artists/787632",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Z. Perry",
+     "id": 262504,
+     "join": "",
+     "name": "Zachary Perry",
+     "resource_url": "https://api.discogs.com/artists/262504",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Indian Giver",
+   "type_": "track"
+  },
+  {
+   "duration": "5:18",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 68870,
+     "join": "",
+     "name": "Fonce Mizell",
+     "resource_url": "https://api.discogs.com/artists/68870",
+     "role": "Arranged By [Rhythm & Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 68871,
+     "join": "",
+     "name": "Larry Mizell",
+     "resource_url": "https://api.discogs.com/artists/68871",
+     "role": "Arranged By [Rhythm & Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 68870,
+     "join": "",
+     "name": "Fonce Mizell",
+     "resource_url": "https://api.discogs.com/artists/68870",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 68871,
+     "join": "",
+     "name": "Larry Mizell",
+     "resource_url": "https://api.discogs.com/artists/68871",
+     "role": "Keyboards, Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 361777,
+     "join": "",
+     "name": "Leslie Drayton",
+     "resource_url": "https://api.discogs.com/artists/361777",
+     "role": "Orchestrated By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 68870,
+     "join": "",
+     "name": "Fonce Mizell",
+     "resource_url": "https://api.discogs.com/artists/68870",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 68871,
+     "join": "",
+     "name": "Larry Mizell",
+     "resource_url": "https://api.discogs.com/artists/68871",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 3802941,
+     "join": "",
+     "name": "Fred Jackson, Jr.",
+     "resource_url": "https://api.discogs.com/artists/3802941",
+     "role": "Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "Ron Brown",
+     "id": 398621,
+     "join": "",
+     "name": "Ronald Brown",
+     "resource_url": "https://api.discogs.com/artists/398621",
+     "role": "Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Mizell",
+     "id": 68870,
+     "join": "",
+     "name": "Fonce Mizell",
+     "resource_url": "https://api.discogs.com/artists/68870",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Mizell",
+     "id": 68871,
+     "join": "",
+     "name": "Larry Mizell",
+     "resource_url": "https://api.discogs.com/artists/68871",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Mizell",
+     "id": 764699,
+     "join": "",
+     "name": "Rodney Mizell",
+     "resource_url": "https://api.discogs.com/artists/764699",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Gigolo",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1829203-Mary-Wells-In-And-Out-Of-Love",
+ "videos": [
+  {
+   "duration": 251,
+   "title": "Mary Wells - You Make Me Feel So Good Inside",
+   "uri": "https://www.youtube.com/watch?v=LuF3LP-Iz_g"
+  },
+  {
+   "duration": 260,
+   "title": "Spend The Nights With Me",
+   "uri": "https://www.youtube.com/watch?v=gUG8lwoJY40"
+  },
+  {
+   "duration": 287,
+   "title": "MARY WELLS - THESE ARMS",
+   "uri": "https://www.youtube.com/watch?v=ljkkCzLllS8"
+  },
+  {
+   "duration": 308,
+   "title": "Mary Wells ‎Gigolo",
+   "uri": "https://www.youtube.com/watch?v=GcCeaajYXHw"
+  },
+  {
+   "duration": 253,
+   "title": "I'm Not the One (You're in Love With)",
+   "uri": "https://www.youtube.com/watch?v=mP1HhEx224w"
+  },
+  {
+   "duration": 444,
+   "title": "Gigolo (12\" Version)",
+   "uri": "https://www.youtube.com/watch?v=vNgmaAz0Yog"
+  },
+  {
+   "duration": 275,
+   "title": "Indian Giver",
+   "uri": "https://www.youtube.com/watch?v=-HtLPH7PFQ8"
+  },
+  {
+   "duration": 234,
+   "title": "I'm Changing My Ways",
+   "uri": "https://www.youtube.com/watch?v=DU99xiqxTz4"
+  }
+ ],
+ "year": 1981
+}

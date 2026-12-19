@@ -1,0 +1,163 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 41249,
+   "join": "",
+   "name": "Eddie Harris",
+   "resource_url": "https://api.discogs.com/artists/41249",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/AwTALLDst4b_1_hJ7qkRl7b38LOYYvq8SbkLkFph_qA/rs:fit/g:sm/q:90/h:406/w:441/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQxMjQ5/LTE2NzE3NDY1MTEt/NzMzNC5wbmc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Terre Haute Pressing"
+  }
+ ],
+ "genres": [
+  "Jazz"
+ ],
+ "id": 2246898,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/xv0QmzDOZ4nZTcPNE6XCU3AZ4YIKUPvs7GWWtelYASw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDY4/OTgtMTM1MjQyODE1/OC0yOTYwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/xv0QmzDOZ4nZTcPNE6XCU3AZ4YIKUPvs7GWWtelYASw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDY4/OTgtMTM1MjQyODE1/OC0yOTYwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/F1N2YMjWS4kMhnMlsOzNG6B1smXb4xXx2dW23-M9bIk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDY4/OTgtMTM1MjQyODE1/OC0yOTYwLmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CS 8968",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Original has red \"2-eye\" label with black print at bottom.",
+ "released": "1964",
+ "styles": [
+  "Jazz-Funk"
+ ],
+ "title": "Cool Sax Warm Heart",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Chicago Serenade",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Since I Fell For You",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Stum Stang",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Django's Castle",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "More Soul, Than Soulful",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Everything Happens To Me",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "But Not For Me",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Brother Ed",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Hip Hoppin'",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2246898-Eddie-Harris-Cool-Sax-Warm-Heart",
+ "videos": [
+  {
+   "duration": 177,
+   "title": "Chicago Serenade",
+   "uri": "https://www.youtube.com/watch?v=QkuJXatn79Q"
+  },
+  {
+   "duration": 232,
+   "title": "Since I Fell for You",
+   "uri": "https://www.youtube.com/watch?v=4n9RaX4-p4U"
+  },
+  {
+   "duration": 181,
+   "title": "Stum Stang",
+   "uri": "https://www.youtube.com/watch?v=jz3wadjd-0o"
+  },
+  {
+   "duration": 141,
+   "title": "Django's Castle",
+   "uri": "https://www.youtube.com/watch?v=6bKK4NFd8lw"
+  },
+  {
+   "duration": 262,
+   "title": "More Soul, Than Soulful",
+   "uri": "https://www.youtube.com/watch?v=eF4IOQuJz9o"
+  },
+  {
+   "duration": 164,
+   "title": "Everthing Happens to Me",
+   "uri": "https://www.youtube.com/watch?v=IgG7GyV7SPE"
+  },
+  {
+   "duration": 265,
+   "title": "But Not for Me",
+   "uri": "https://www.youtube.com/watch?v=On3st4J2NVI"
+  },
+  {
+   "duration": 419,
+   "title": "Brother Ed",
+   "uri": "https://www.youtube.com/watch?v=SQhtvgyyjX8"
+  },
+  {
+   "duration": 155,
+   "title": "Hip Hoppin'",
+   "uri": "https://www.youtube.com/watch?v=6rHmv8LpMtg"
+  }
+ ],
+ "year": 1964
+}

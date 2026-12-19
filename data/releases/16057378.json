@@ -1,0 +1,144 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6595286,
+   "join": "",
+   "name": "Mistura Pura",
+   "resource_url": "https://api.discogs.com/artists/6595286",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/d4mIjy4CJtJHso2k9r3Gdgj2fs8ypd9mkLgyjSDlaUc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY1OTUy/ODYtMTYzNzg5MDQ0/NS04NTg4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Latin",
+  "Funk / Soul"
+ ],
+ "id": 16057378,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/k7jmCEDUFyjjzvqtWhsYUm3U-2es1pc6_RpukWlAT3s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDU3/Mzc4LTE2MDI2ODE5/MzgtOTc4NC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/k7jmCEDUFyjjzvqtWhsYUm3U-2es1pc6_RpukWlAT3s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDU3/Mzc4LTE2MDI2ODE5/MzgtOTc4NC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/7UUHUHXCl3XzxJDv_QsGT8jL0bYvmBfkl5v0kl_1JGc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDU3/Mzc4LTE2MDI2ODE5/MzgtOTc4NC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "URLP392",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 36766,
+   "name": "Ubiquity",
+   "resource_url": "https://api.discogs.com/labels/36766",
+   "thumbnail_url": "https://i.discogs.com/N5W10wWZJDJbDpQHj3b0RJ0cic3B3luCx7Z5eVFjZak/rs:fit/g:sm/q:90/h:321/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2NzY2/LTE2NTI1MjQ5MDUt/MjE5Mi5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Mistura Pura (Federica Grappasonni), Italy-based DJ, record producer, and vinyl collector boldly returns with her sophomore album. Blending sounds of Funk, Afrobeat, Latin Jazz, and Jazz in 5/4 combined with unexpected electronic textures of Trip Hop, House, and Downtempo.",
+ "released": "2020-10-09",
+ "styles": [],
+ "title": "The Blue Bus",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Blue Bus",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Nigerian Girl",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Street Beat",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "African Circles - Part 1",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "African Circles - Part 2",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "A Prayer For Odara",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C1",
+   "title": "Puerto Rican Blues",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C2",
+   "title": "Summer Breeze",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C3",
+   "title": "Stop Into The Bossa",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D1",
+   "title": "Artistry In Rhythm",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D2",
+   "title": "Midnight For Tommy",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D3",
+   "title": "There We Go",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/16057378-Mistura-Pura-The-Blue-Bus",
+ "videos": [
+  {
+   "duration": 331,
+   "title": "Stop Into The Bossa",
+   "uri": "https://www.youtube.com/watch?v=jSoEpAqjhrE"
+  },
+  {
+   "duration": 3686,
+   "title": "Mistura Pura - The Blue Bus (2020)",
+   "uri": "https://www.youtube.com/watch?v=56pKN5inFRI"
+  }
+ ],
+ "year": 2020
+}

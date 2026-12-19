@@ -1,0 +1,276 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 264436,
+   "join": "",
+   "name": "Lindsey Buckingham",
+   "resource_url": "https://api.discogs.com/artists/264436",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/0JFJw7rrAkmnYf-AEVAer4ON3nnAycL2JAsscwOX6I8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2NDQz/Ni0xNzk3MTIzMDk0/LTg0MzYuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 2508043,
+ "images": [
+  {
+   "height": 466,
+   "resource_url": "https://i.discogs.com/1MY-j9wBPpMuKuVIBHvHFPq96kfeLJKgsPKXgwcSrY0/rs:fit/g:sm/q:90/h:466/w:467/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDgw/NDMtMTM4NTM5NDEy/MC0xMTQ2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/1MY-j9wBPpMuKuVIBHvHFPq96kfeLJKgsPKXgwcSrY0/rs:fit/g:sm/q:90/h:466/w:467/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDgw/NDMtMTM4NTM5NDEy/MC0xMTQ2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/ZnpS9XdYWMUivIDX6AqNyBsMVVTbeyjNtFEYBidbw04/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDgw/NDMtMTM4NTM5NDEy/MC0xMTQ2LmpwZWc.jpeg",
+   "width": 467
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6302 167",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Comes with a lyric/info sheet.\n\nSleeve and inner sleeve printed in West-Germany.\n\nMade in West Germany on the labels.\n",
+ "released": "1981-10-00",
+ "styles": [
+  "Acoustic",
+  "Soft Rock"
+ ],
+ "title": "Law And Order",
+ "tracklist": [
+  {
+   "duration": "3:06",
+   "position": "A1",
+   "title": "Bwana",
+   "type_": "track"
+  },
+  {
+   "duration": "3:53",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 552255,
+     "join": "",
+     "name": "George Hawkins",
+     "resource_url": "https://api.discogs.com/artists/552255",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 273841,
+     "join": "",
+     "name": "Mick Fleetwood",
+     "resource_url": "https://api.discogs.com/artists/273841",
+     "role": "Drums",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Trouble",
+   "type_": "track"
+  },
+  {
+   "duration": "3:12",
+   "position": "A3",
+   "title": "Mary Lee Jones",
+   "type_": "track"
+  },
+  {
+   "duration": "4:18",
+   "position": "A4",
+   "title": "I'll Tell You Now",
+   "type_": "track"
+  },
+  {
+   "duration": "2:39",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 589775,
+     "join": "",
+     "name": "Carol Harris",
+     "resource_url": "https://api.discogs.com/artists/589775",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 331151,
+     "join": "",
+     "name": "Gary Paxton",
+     "resource_url": "https://api.discogs.com/artists/331151",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "It Was I",
+   "type_": "track"
+  },
+  {
+   "duration": "3:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 407111,
+     "join": "",
+     "name": "Kurt Weill",
+     "resource_url": "https://api.discogs.com/artists/407111",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 226814,
+     "join": "",
+     "name": "Maxwell Anderson",
+     "resource_url": "https://api.discogs.com/artists/226814",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "September Song",
+   "type_": "track"
+  },
+  {
+   "duration": "3:57",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 205020,
+     "join": "",
+     "name": "Christine McVie",
+     "resource_url": "https://api.discogs.com/artists/205020",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Shadow Of The West",
+   "type_": "track"
+  },
+  {
+   "duration": "2:52",
+   "position": "B3",
+   "title": "That's How We Do It In L.A.",
+   "type_": "track"
+  },
+  {
+   "duration": "3:06",
+   "position": "B4",
+   "title": "Johnny Stew",
+   "type_": "track"
+  },
+  {
+   "duration": "2:47",
+   "position": "B5",
+   "title": "Love From Here, Love From There",
+   "type_": "track"
+  },
+  {
+   "duration": "2:47",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 636915,
+     "join": "",
+     "name": "Jack Rhodes",
+     "resource_url": "https://api.discogs.com/artists/636915",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 727877,
+     "join": "",
+     "name": "Red Hayes",
+     "resource_url": "https://api.discogs.com/artists/727877",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "A Satisfied Mind",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2508043-Lindsey-Buckingham-Law-And-Order",
+ "videos": [
+  {
+   "duration": 189,
+   "title": "Bwana",
+   "uri": "https://www.youtube.com/watch?v=Kv4beFFVSJ4"
+  },
+  {
+   "duration": 237,
+   "title": "Lindsey Buckingham - Trouble (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=Kcm3dbuV8Z4"
+  },
+  {
+   "duration": 195,
+   "title": "Mary Lee Jones",
+   "uri": "https://www.youtube.com/watch?v=sH0v0fpzVeA"
+  },
+  {
+   "duration": 262,
+   "title": "I'll Tell You Now",
+   "uri": "https://www.youtube.com/watch?v=oY7RtEa2H4E"
+  },
+  {
+   "duration": 173,
+   "title": "Lindsey Buckingham - It Was I (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=9DY_SeOeyO4"
+  },
+  {
+   "duration": 198,
+   "title": "September Song",
+   "uri": "https://www.youtube.com/watch?v=1aIysn5FC1Y"
+  },
+  {
+   "duration": 239,
+   "title": "Shadow of the West",
+   "uri": "https://www.youtube.com/watch?v=SOjmePFQ8Lo"
+  },
+  {
+   "duration": 175,
+   "title": "That's How We Do It in L.A.",
+   "uri": "https://www.youtube.com/watch?v=g88K196Tedc"
+  },
+  {
+   "duration": 190,
+   "title": "Johnny Stew",
+   "uri": "https://www.youtube.com/watch?v=nd7L4xd6caI"
+  },
+  {
+   "duration": 171,
+   "title": "Love from Here, Love from There",
+   "uri": "https://www.youtube.com/watch?v=AGz4yGFjuUc"
+  },
+  {
+   "duration": 170,
+   "title": "A Satisfied Mind",
+   "uri": "https://www.youtube.com/watch?v=JlHlRTT_NDc"
+  }
+ ],
+ "year": 1981
+}

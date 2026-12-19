@@ -1,0 +1,117 @@
+{
+ "artists": [
+  {
+   "anv": "Fernando",
+   "id": 467674,
+   "join": "",
+   "name": "Fernando Pulichino",
+   "resource_url": "https://api.discogs.com/artists/467674",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/QQVgXLBXJZg9QQDsYQobylrEcv33BQ7qYPQsTscVYy0/rs:fit/g:sm/q:90/h:550/w:367/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ2NzY3/NC0xMzUwNDU2OTU4/LTU1NTYuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK & Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 6175717,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/1ycBA602dKpt2jFzwM-gKxfjHiuHhWuV6M3wiau4Occ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzU3/MTctMTQxMzU2MTg3/MC01NDA0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/1ycBA602dKpt2jFzwM-gKxfjHiuHhWuV6M3wiau4Occ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzU3/MTctMTQxMzU2MTg3/MC01NDA0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/h3F0CnuBd-iVK-sBxxUk5K_WHFD0Lw2DmviNcgNRnPI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzU3/MTctMTQxMzU2MTg3/MC01NDA0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "IFEEL033",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 167008,
+   "name": "International Feel Recordings",
+   "resource_url": "https://api.discogs.com/labels/167008",
+   "thumbnail_url": "https://i.discogs.com/-dg8toMnLXPqxYcxWHZgTSQYHChXS9ISyb4gb8v5H0M/rs:fit/g:sm/q:90/h:522/w:522/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2NzAw/OC0xNTUzMjk5ODkw/LTM2MDUuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2014-10-06",
+ "styles": [
+  "Disco",
+  "House"
+ ],
+ "title": "Infinite Ways",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3667843,
+     "join": "",
+     "name": "All Dom Wrong",
+     "resource_url": "https://api.discogs.com/artists/3667843",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Infinite Ways ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Road Music",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3807303,
+     "join": "",
+     "name": "Lara Smiles",
+     "resource_url": "https://api.discogs.com/artists/3807303",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "The Reason ",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6175717-Fernando-Infinite-Ways",
+ "videos": [
+  {
+   "duration": 396,
+   "title": "Fernando feat. All Dom Wrong - Infinite Ways",
+   "uri": "https://www.youtube.com/watch?v=pgFmuuSwtuY"
+  },
+  {
+   "duration": 356,
+   "title": "Fernando - Road Music",
+   "uri": "https://www.youtube.com/watch?v=gOo_ZTO6l0c"
+  },
+  {
+   "duration": 381,
+   "title": "Fernando feat. Lara Smiles - The Reason",
+   "uri": "https://www.youtube.com/watch?v=eiQelnDpllU"
+  }
+ ],
+ "year": 2014
+}

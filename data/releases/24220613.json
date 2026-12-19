@@ -1,0 +1,110 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10632502,
+   "join": "",
+   "name": "Wrekin Havoc",
+   "resource_url": "https://api.discogs.com/artists/10632502",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 24220613,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/a2ozK11MdVw5bhds5AXDfSNWQxSFSmbIp5Oc6un6w_E/rs:fit/g:sm/q:90/h:600/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjIw/NjEzLTE2NjA2NzMw/NjgtNDExMi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/a2ozK11MdVw5bhds5AXDfSNWQxSFSmbIp5Oc6un6w_E/rs:fit/g:sm/q:90/h:600/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjIw/NjEzLTE2NjA2NzMw/NjgtNDExMi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/uVXdABiSlLZm4XQmWmiPwWixzs68mGPhKY2jTuqVP2A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjIw/NjEzLTE2NjA2NzMw/NjgtNDExMi5qcGVn.jpeg",
+   "width": 581
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WH002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2583436,
+   "name": "Wrekin Havoc",
+   "resource_url": "https://api.discogs.com/labels/2583436",
+   "thumbnail_url": "https://i.discogs.com/14kbRAOBOxCjvJbXSLCN0C6dCrIg0Z-o3aXVOKzwbTo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1ODM0/MzYtMTY0MjU0OTcw/OS01Njk0LnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2022-08-15",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Wrong Numbers",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Heavy Breathing",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Work It",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Dirty Devil",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "That Is The Question",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/24220613-Wrekin-Havoc-Wrong-Numbers",
+ "videos": [
+  {
+   "duration": 379,
+   "title": "Wrekin Havoc - Work It",
+   "uri": "https://www.youtube.com/watch?v=RtehXvlfLWk"
+  },
+  {
+   "duration": 322,
+   "title": "Wrekin Havoc - That Is The Question",
+   "uri": "https://www.youtube.com/watch?v=DSpsXVwWKts"
+  },
+  {
+   "duration": 505,
+   "title": "Wrekin Havoc - Heavy Breathing",
+   "uri": "https://www.youtube.com/watch?v=1hBdbBBSUI4"
+  },
+  {
+   "duration": 445,
+   "title": "Wrekin Havoc - Dirty Devil",
+   "uri": "https://www.youtube.com/watch?v=NCCWE2Ze0dQ"
+  },
+  {
+   "duration": 380,
+   "title": "Wrekin Havoc - Work It",
+   "uri": "https://www.youtube.com/watch?v=KBQVTw-HsQw"
+  }
+ ],
+ "year": 2022
+}

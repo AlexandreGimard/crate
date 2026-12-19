@@ -1,0 +1,141 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 67625,
+   "join": "",
+   "name": "Sabrina Malheiros",
+   "resource_url": "https://api.discogs.com/artists/67625",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RnAcgmjqVgMWR2ilLgv6ovbF5voHaLfBmvjeOKWWLAM/rs:fit/g:sm/q:90/h:398/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY3NjI1/LTEyNDk3NTM5NTcu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Latin"
+ ],
+ "id": 435601,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/ke1VSJfMVy-Ft3wXEqN3yUQKWjy7FY6mM985uruejws/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNTYw/MS0xNzA2MjgyMDk5/LTcxNjkuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ke1VSJfMVy-Ft3wXEqN3yUQKWjy7FY6mM985uruejws/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNTYw/MS0xNzA2MjgyMDk5/LTcxNjkuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/-MaM4pd2BhWkqGhISpBhAN1AxSqyFQcgb2xag6x_CKY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNTYw/MS0xNzA2MjgyMDk5/LTcxNjkuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FARO 094",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 806,
+   "name": "Far Out Recordings",
+   "resource_url": "https://api.discogs.com/labels/806",
+   "thumbnail_url": "https://i.discogs.com/dRsJCWeapVFadR0VsDI-4XXNc-TF_PlX2HdKogl3uiY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgwNi0x/NTY2NDczMTg3LTk5/MzguanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2005-04-00",
+ "styles": [
+  "House",
+  "Latin"
+ ],
+ "title": "Maracatueira (Incognito Remixes)",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 763,
+     "join": "",
+     "name": "Incognito",
+     "resource_url": "https://api.discogs.com/artists/763",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Maracatueira (Main Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 763,
+     "join": "",
+     "name": "Incognito",
+     "resource_url": "https://api.discogs.com/artists/763",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Maracatueira (Musicapella)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 763,
+     "join": "",
+     "name": "Incognito",
+     "resource_url": "https://api.discogs.com/artists/763",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Maracatueira (Black Sunshine Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 763,
+     "join": "",
+     "name": "Incognito",
+     "resource_url": "https://api.discogs.com/artists/763",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Maracatueira (Cog Beats)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/435601-Sabrina-Malheiros-Maracatueira-Incognito-Remixes",
+ "videos": [
+  {
+   "duration": 433,
+   "title": "Maracatueira (Incognito Remix)",
+   "uri": "https://www.youtube.com/watch?v=IC6MRsSFYCw"
+  },
+  {
+   "duration": 455,
+   "title": "Maracatueira (Black Sunshine Dub)",
+   "uri": "https://www.youtube.com/watch?v=5Ko7poTa6IA"
+  }
+ ],
+ "year": 2005
+}

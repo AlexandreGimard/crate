@@ -1,0 +1,117 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 32990,
+   "join": "",
+   "name": "George Michael",
+   "resource_url": "https://api.discogs.com/artists/32990",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RaEZ5_Gs_bXoA_QM8Viykl9Z4xXrwvv0nL4jFTK7_vw/rs:fit/g:sm/q:90/h:600/w:486/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMyOTkw/LTE2MDc1MDY3MTYt/NTg0My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 347789,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/U6DeL1WoSRPRnUKAR4D2ia8M77Y9NKqk24RkcIZdVVw/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Nzc4/OS0xNDA5NTk3NDMy/LTk3NTMuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/U6DeL1WoSRPRnUKAR4D2ia8M77Y9NKqk24RkcIZdVVw/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Nzc4/OS0xNDA5NTk3NDMy/LTk3NTMuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/IZk_dbiFem8A0FYwWOjDmZIP3BH-VXLOcPoLUR1epGw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Nzc4/OS0xNDA5NTk3NDMy/LTk3NTMuanBlZw.jpeg",
+   "width": 596
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPC 651532 7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Track A : ℗ 1987 CBS Records \nMorrison Leahy Music Ltd.\nTrack B : ℗ 1987 CBS Records\nMorrison Leahy Music Ltd. / EMI Music Publishing Ltd.\n\nPrinted in Holland\n℗ 1987 CBS Records\n© 1988 CBS Records Inc. / Epic® / CBS Inc.\nExclusive Broadcasting by CBS Records / CBS Disques S.A.\n\nSome copies issued with rectangular sticker on the back \"George Michael New Single One More Try 651532\".\n\nMade in Holland (on label)\n",
+ "released": "1988",
+ "styles": [
+  "Ballad"
+ ],
+ "title": "One More Try",
+ "tracklist": [
+  {
+   "duration": "5:49",
+   "extraartists": [
+    {
+     "anv": "G. Michael",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "One More Try",
+   "type_": "track"
+  },
+  {
+   "duration": "4:36",
+   "extraartists": [
+    {
+     "anv": "D. Austin",
+     "id": 289104,
+     "join": "",
+     "name": "David Austin",
+     "resource_url": "https://api.discogs.com/artists/289104",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Michael",
+     "id": 32990,
+     "join": "",
+     "name": "George Michael",
+     "resource_url": "https://api.discogs.com/artists/32990",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Look At Your Hands",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/347789-George-Michael-One-More-Try",
+ "videos": [
+  {
+   "duration": 348,
+   "title": "George Michael - One More Try (Remastered) (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=6r5Dhqaay4E"
+  },
+  {
+   "duration": 279,
+   "title": "George Michael - Look at Your Hands (Remastered - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=p000IuglHAQ"
+  }
+ ],
+ "year": 1988
+}

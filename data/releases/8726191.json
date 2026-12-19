@@ -1,0 +1,293 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10263,
+   "join": "",
+   "name": "David Bowie",
+   "resource_url": "https://api.discogs.com/artists/10263",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Nc1FSm4J27mP2ZdvaR9uluSd7T8Vhn6uf5jw2SHdI3I/rs:fit/g:sm/q:90/h:591/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMjYz/LTEzNDA4NzIyMTMt/OTc4MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock"
+ ],
+ "id": 8726191,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/Lg0mwn1E5H-OWvKyBk2iPE9rHWDrpgjGg5oeWJ0Db8c/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MjYx/OTEtMTQ2NzQ0OTY4/My01MzQwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Lg0mwn1E5H-OWvKyBk2iPE9rHWDrpgjGg5oeWJ0Db8c/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MjYx/OTEtMTQ2NzQ0OTY4/My01MzQwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/8Vm3DnsRZ03VuWQzqgjcVQB9Eku1Nj92snprZr_h9Y4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MjYx/OTEtMTQ2NzQ0OTY4/My01MzQwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "1C 064-400 165",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5761,
+   "name": "EMI America",
+   "resource_url": "https://api.discogs.com/labels/5761",
+   "thumbnail_url": "https://i.discogs.com/iPd-1QL_dIxNAjXaGcmYtXZFCtgKHJ6CilDAIfz5hEg/rs:fit/g:sm/q:90/h:194/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3NjEt/MTA3NzU4NTU1Ni5n/aWY.jpeg"
+  },
+  {
+   "catno": "400165",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5761,
+   "name": "EMI America",
+   "resource_url": "https://api.discogs.com/labels/5761",
+   "thumbnail_url": "https://i.discogs.com/iPd-1QL_dIxNAjXaGcmYtXZFCtgKHJ6CilDAIfz5hEg/rs:fit/g:sm/q:90/h:194/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3NjEt/MTA3NzU4NTU1Ni5n/aWY.jpeg"
+  }
+ ],
+ "notes": "Engineered for Fast Forward Productions.\nMastered at Masterdisk, New York City.\n\nOmar Hakim appears courtesy of Columbia Records.\nBernard Edwards appears courtesy of Atlantic Recording Corporation.\nNile Rodgers appears courtesy of Atlantic Recording Corporation.\n\nTracks A1, A3 to B1 and B4 © Jones Music ASCAP.\nTrack A2 © 1977 Bug Music/James Osterberg Music/Jones Music/Fleur Music Ltd. BMI.\nTrack B2 © 1978 Logo Songs Ltd.\nAll rights for the U.S. and Canada administered by The Hudson Bay Music Company BMI.\nTrack B3 © 1982 MCA Music, a division of MCA, Inc/Music Corporation of America, Inc, New York, New York.\n\nMade in EEC.\n\n℗ 1983 David Bowie under license to EMI America Records © David Bowie\n\nPressed in Germany by EMI Electrola GmbH, Köln.\nPrinted in Germany by 4P NICOLAUS GmbH, Köln.\n\nfirst cat#: label and cover.\nsecond catalog#: vinyl matrix and inner sleeve.\n\nEmbossed EMI logo on back cover right lower corner.\nInner Sleeve with Lyrics.",
+ "released": "1983",
+ "styles": [
+  "Pop Rock"
+ ],
+ "title": "Let's Dance",
+ "tracklist": [
+  {
+   "duration": "4:46",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 10263,
+     "join": "",
+     "name": "David Bowie",
+     "resource_url": "https://api.discogs.com/artists/10263",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Modern Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 10263,
+     "join": "",
+     "name": "David Bowie",
+     "resource_url": "https://api.discogs.com/artists/10263",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 11073,
+     "join": "",
+     "name": "Iggy Pop",
+     "resource_url": "https://api.discogs.com/artists/11073",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "China Girl",
+   "type_": "track"
+  },
+  {
+   "duration": "7:36",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 10263,
+     "join": "",
+     "name": "David Bowie",
+     "resource_url": "https://api.discogs.com/artists/10263",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Let's Dance",
+   "type_": "track"
+  },
+  {
+   "duration": "3:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 51071,
+     "join": "",
+     "name": "Bernard Edwards",
+     "resource_url": "https://api.discogs.com/artists/51071",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10263,
+     "join": "",
+     "name": "David Bowie",
+     "resource_url": "https://api.discogs.com/artists/10263",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Without You",
+   "type_": "track"
+  },
+  {
+   "duration": "5:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 10263,
+     "join": "",
+     "name": "David Bowie",
+     "resource_url": "https://api.discogs.com/artists/10263",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Ricochet",
+   "type_": "track"
+  },
+  {
+   "duration": "4:24",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 309492,
+     "join": "",
+     "name": "Duncan Browne",
+     "resource_url": "https://api.discogs.com/artists/309492",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 44558,
+     "join": "",
+     "name": "Peter Godwin",
+     "resource_url": "https://api.discogs.com/artists/44558",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 330453,
+     "join": "",
+     "name": "Sean Lyons",
+     "resource_url": "https://api.discogs.com/artists/330453",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Criminal World",
+   "type_": "track"
+  },
+  {
+   "duration": "5:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 10263,
+     "join": "",
+     "name": "David Bowie",
+     "resource_url": "https://api.discogs.com/artists/10263",
+     "role": "Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 4205,
+     "join": "",
+     "name": "Giorgio Moroder",
+     "resource_url": "https://api.discogs.com/artists/4205",
+     "role": "Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Cat People (Putting Out Fire)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:51",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 10263,
+     "join": "",
+     "name": "David Bowie",
+     "resource_url": "https://api.discogs.com/artists/10263",
+     "role": "Lyrics By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Shake It",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8726191-David-Bowie-Lets-Dance",
+ "videos": [
+  {
+   "duration": 228,
+   "title": "David Bowie - Modern Love (Official Video) [HD]",
+   "uri": "https://www.youtube.com/watch?v=HivQqTtiHVw"
+  },
+  {
+   "duration": 246,
+   "title": "David Bowie - China Girl (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=_YC3sTbAPcU"
+  },
+  {
+   "duration": 248,
+   "title": "David Bowie - Let's Dance (Official Video) [HD]",
+   "uri": "https://www.youtube.com/watch?v=VbD_kBJc_gI"
+  },
+  {
+   "duration": 190,
+   "title": "Without You (2018 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=nXoD5Gz-Aak"
+  },
+  {
+   "duration": 314,
+   "title": "Ricochet (2018 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=YOKA-e4MWPo"
+  },
+  {
+   "duration": 266,
+   "title": "Criminal World (2018 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=oUbLegcKgIc"
+  },
+  {
+   "duration": 310,
+   "title": "Cat People (Putting Out Fire) [2018 Remaster]",
+   "uri": "https://www.youtube.com/watch?v=m0ODoeBc04g"
+  },
+  {
+   "duration": 233,
+   "title": "Shake It (2018 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=jsQkWanuDOA"
+  }
+ ],
+ "year": 1983
+}

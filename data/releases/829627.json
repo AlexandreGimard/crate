@@ -1,0 +1,87 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 250963,
+   "join": "",
+   "name": "Basic Soul Unit",
+   "resource_url": "https://api.discogs.com/artists/250963",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/8M1UovTzn6iLWBXhtRGD0s6UI2PQlyU9C5Gq66TTIQQ/rs:fit/g:sm/q:90/h:224/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1MDk2/My0xMzM4ODg5MTg0/LTk3NjcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 829627,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/PmJblWoP7a0j_kjiU9I2cB7suXw_WUNSomaBwFHlXss/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyOTYy/Ny0xMTc3MTU0MDcz/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/PmJblWoP7a0j_kjiU9I2cB7suXw_WUNSomaBwFHlXss/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyOTYy/Ny0xMTc3MTU0MDcz/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/xb1pQ8853GswFYi-vRTtew-mNl1vffDT4zlBS4LflUs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyOTYy/Ny0xMTc3MTU0MDcz/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "VER049",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 969,
+   "name": "Versatile Records",
+   "resource_url": "https://api.discogs.com/labels/969",
+   "thumbnail_url": "https://i.discogs.com/BoGhdUYLxc_D8pghuoCpYbaDcts1m1leSaON4iqA29s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk2OS0x/NzkzMzE2MTc5LTg5/NjAuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Side A plays at 45 RPM. \r\nSide B plays a 33 1/3 RPM.\r\n",
+ "released": "2006-11-00",
+ "styles": [
+  "Acid House",
+  "Deep House"
+ ],
+ "title": "Deep Blue",
+ "tracklist": [
+  {
+   "duration": "5:49",
+   "position": "A",
+   "title": "Deep Blue",
+   "type_": "track"
+  },
+  {
+   "duration": "6:56",
+   "position": "B1",
+   "title": "The March Ahead",
+   "type_": "track"
+  },
+  {
+   "duration": "6:08",
+   "position": "B2",
+   "title": "Pássaro",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/829627-Basic-Soul-Unit-Deep-Blue",
+ "videos": [
+  {
+   "duration": 350,
+   "title": "Deep Blue",
+   "uri": "https://www.youtube.com/watch?v=UpjxHncGz-A"
+  }
+ ],
+ "year": 2006
+}

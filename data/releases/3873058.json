@@ -1,0 +1,311 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2520047,
+   "join": "",
+   "name": "Waves (11)",
+   "resource_url": "https://api.discogs.com/artists/2520047",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Folk, World, & Country"
+ ],
+ "id": 3873058,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/onDK5h16fw5QyZjSEXRTFHHmlukyRaFnJG27AEPLnpk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzMw/NTgtMTYwMjQzNTkx/NS02MDk2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/onDK5h16fw5QyZjSEXRTFHHmlukyRaFnJG27AEPLnpk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzMw/NTgtMTYwMjQzNTkx/NS02MDk2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/crpXFteVxKDTeDUvu-c7yhsQe-QwXO41opTFQIli4bg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzMw/NTgtMTYwMjQzNTkx/NS02MDk2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PD-1-6107",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  },
+  {
+   "catno": "2391 291",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Recorded At: Larrabee Sound And The Record Plant\nMastering: Artisan Sound",
+ "released": "1977-07-00",
+ "styles": [
+  "Folk Rock",
+  "Soft Rock",
+  "AOR"
+ ],
+ "title": "Waves",
+ "tracklist": [
+  {
+   "duration": "3:33",
+   "extraartists": [
+    {
+     "anv": "M. Echito",
+     "id": 1198693,
+     "join": "",
+     "name": "Martie Echito",
+     "resource_url": "https://api.discogs.com/artists/1198693",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Moonlight Sympathy",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "extraartists": [
+    {
+     "anv": "G. Holmes",
+     "id": 3006668,
+     "join": "",
+     "name": "Gene Holmes",
+     "resource_url": "https://api.discogs.com/artists/3006668",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "I'll Come Along",
+   "type_": "track"
+  },
+  {
+   "duration": "3:10",
+   "extraartists": [
+    {
+     "anv": "A. King",
+     "id": 840339,
+     "join": "",
+     "name": "Allen King",
+     "resource_url": "https://api.discogs.com/artists/840339",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Holmes",
+     "id": 3006668,
+     "join": "",
+     "name": "Gene Holmes",
+     "resource_url": "https://api.discogs.com/artists/3006668",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Singer",
+     "id": 756275,
+     "join": "",
+     "name": "Marc Singer",
+     "resource_url": "https://api.discogs.com/artists/756275",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Take Me There",
+   "type_": "track"
+  },
+  {
+   "duration": "3:21",
+   "extraartists": [
+    {
+     "anv": "M. Echito",
+     "id": 1198693,
+     "join": "",
+     "name": "Martie Echito",
+     "resource_url": "https://api.discogs.com/artists/1198693",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Kathy's Song",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "extraartists": [
+    {
+     "anv": "M. Echito",
+     "id": 1198693,
+     "join": "",
+     "name": "Martie Echito",
+     "resource_url": "https://api.discogs.com/artists/1198693",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Something More Than Nothing",
+   "type_": "track"
+  },
+  {
+   "duration": "3:27",
+   "extraartists": [
+    {
+     "anv": "M. Echito",
+     "id": 1198693,
+     "join": "",
+     "name": "Martie Echito",
+     "resource_url": "https://api.discogs.com/artists/1198693",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Back Of Your Mind",
+   "type_": "track"
+  },
+  {
+   "duration": "3:41",
+   "extraartists": [
+    {
+     "anv": "M. Echito",
+     "id": 1198693,
+     "join": "",
+     "name": "Martie Echito",
+     "resource_url": "https://api.discogs.com/artists/1198693",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "I'd Be Good To You",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "extraartists": [
+    {
+     "anv": "A. King",
+     "id": 840339,
+     "join": "",
+     "name": "Allen King",
+     "resource_url": "https://api.discogs.com/artists/840339",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Holmes",
+     "id": 3006668,
+     "join": "",
+     "name": "Gene Holmes",
+     "resource_url": "https://api.discogs.com/artists/3006668",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Summer Sunday",
+   "type_": "track"
+  },
+  {
+   "duration": "2:46",
+   "extraartists": [
+    {
+     "anv": "M. Easley",
+     "id": 2922752,
+     "join": "",
+     "name": "Michael Easley",
+     "resource_url": "https://api.discogs.com/artists/2922752",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Sunshine Feeling",
+   "type_": "track"
+  },
+  {
+   "duration": "2:34",
+   "extraartists": [
+    {
+     "anv": "M. Echito",
+     "id": 1198693,
+     "join": "",
+     "name": "Martie Echito",
+     "resource_url": "https://api.discogs.com/artists/1198693",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "I Can't Make You Love Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:16",
+   "extraartists": [
+    {
+     "anv": "A. King",
+     "id": 840339,
+     "join": "",
+     "name": "Allen King",
+     "resource_url": "https://api.discogs.com/artists/840339",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Holmes",
+     "id": 3006668,
+     "join": "",
+     "name": "Gene Holmes",
+     "resource_url": "https://api.discogs.com/artists/3006668",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "Lady Sunshine",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3873058-Waves-11-Waves",
+ "videos": [
+  {
+   "duration": 185,
+   "title": "Waves - I'll Come Along 🇺🇸 1978",
+   "uri": "https://www.youtube.com/watch?v=nTRwHtzPBNw"
+  },
+  {
+   "duration": 0,
+   "title": "Waves - S/t (1977 Soft Rock / Pop Rock / AOR)",
+   "uri": "https://www.youtube.com/watch?v=kWr0ORKnbgk"
+  },
+  {
+   "duration": 195,
+   "title": "WAVES ♪ Summer Sunday",
+   "uri": "https://www.youtube.com/watch?v=ynbkHm1sVMc"
+  }
+ ],
+ "year": 1977
+}

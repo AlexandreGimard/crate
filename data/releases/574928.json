@@ -1,0 +1,99 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 206430,
+   "join": "",
+   "name": "Main Frame (2)",
+   "resource_url": "https://api.discogs.com/artists/206430",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/OAulRukPpc39FlBIVHqv5E1Qi7jYHsxu_m28C562-eA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwNjQz/MC0xNjYwMDg0Njcz/LTExMjEuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 574928,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/C10a7FVRP5lr3xTgSuRz2r9jrzuMpkhnNsUGjs9_BDc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDky/OC0xMjU3NzEzNTAz/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/C10a7FVRP5lr3xTgSuRz2r9jrzuMpkhnNsUGjs9_BDc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDky/OC0xMjU3NzEzNTAz/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/O533PFDEdMuW6vyzEI6U-of8JaJCX5sqjcoX9_XTPtY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDky/OC0xMjU3NzEzNTAz/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FG011-5",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11584,
+   "name": "Flower Grooves",
+   "resource_url": "https://api.discogs.com/labels/11584"
+  }
+ ],
+ "notes": "Published by XSV Music Publishing\r\n(C)(P) 1997 XSV-Music\r\nSTEMRA\r\n",
+ "released": "1997",
+ "styles": [
+  "House"
+ ],
+ "title": "Fun-Key Music",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Fun-Key Music",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Don't Stop",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Fairy's Game",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Groove It",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/574928-Main-Frame-2-Fun-Key-Music",
+ "videos": [
+  {
+   "duration": 380,
+   "title": "Main Frame - Fairy's Game (1997)",
+   "uri": "https://www.youtube.com/watch?v=oxSmv7ujZx4"
+  },
+  {
+   "duration": 393,
+   "title": "Main Frame - Fun-Key (1997)",
+   "uri": "https://www.youtube.com/watch?v=Gnuy-93tKl0"
+  },
+  {
+   "duration": 299,
+   "title": "Main Frame - Don't Stop (1997)",
+   "uri": "https://www.youtube.com/watch?v=5YwYZM01zc0"
+  }
+ ],
+ "year": 1997
+}

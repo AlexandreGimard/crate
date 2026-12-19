@@ -1,0 +1,156 @@
+{
+ "artists": [
+  {
+   "anv": "Black_Mamba",
+   "id": 134283,
+   "join": "Feat.",
+   "name": "Black Mamba (2)",
+   "resource_url": "https://api.discogs.com/artists/134283",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/QfxtNr1x-695Iqv7SJQ9aif-te7Z9Qbzo40A8wRkcS4/rs:fit/g:sm/q:90/h:413/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNDI4/My0xMzg1NDczMTA0/LTMyMTIuanBlZw.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 943324,
+   "join": "",
+   "name": "Sarudzayi",
+   "resource_url": "https://api.discogs.com/artists/943324",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1056718,
+ "images": [
+  {
+   "height": 576,
+   "resource_url": "https://i.discogs.com/x6OjbudmnGO6HyxLRo8oXveAz7T-n6dFFmuh3kWpXZk/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTY3/MTgtMTM3NzI4Nzcz/OS02NjE5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/x6OjbudmnGO6HyxLRo8oXveAz7T-n6dFFmuh3kWpXZk/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTY3/MTgtMTM3NzI4Nzcz/OS02NjE5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/AUVTtxAxsG4I4dTzrBLzACL3owxiIElhkdyITlbTpE8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTY3/MTgtMTM3NzI4Nzcz/OS02NjE5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SAR1005",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 30964,
+   "name": "Smooth Agent Records",
+   "resource_url": "https://api.discogs.com/labels/30964",
+   "thumbnail_url": "https://i.discogs.com/nJi9eslkrbRFK-srCC5FlD8SbDgTqN-ht2U5GKizWdc/rs:fit/g:sm/q:90/h:254/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwOTY0/LTEyMjMyNDk3NjEu/Z2lm.jpeg"
+  },
+  {
+   "catno": "sar1005",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 30964,
+   "name": "Smooth Agent Records",
+   "resource_url": "https://api.discogs.com/labels/30964",
+   "thumbnail_url": "https://i.discogs.com/nJi9eslkrbRFK-srCC5FlD8SbDgTqN-ht2U5GKizWdc/rs:fit/g:sm/q:90/h:254/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwOTY0/LTEyMjMyNDk3NjEu/Z2lm.jpeg"
+  }
+ ],
+ "notes": "Pico De Gallo (Sean Smith & Cesar Ramirez)",
+ "released": "2004",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Africa",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "This Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 236832,
+     "join": "",
+     "name": "Pico De Gallo",
+     "resource_url": "https://api.discogs.com/artists/236832",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 61789,
+     "join": "",
+     "name": "Cesar Ramirez",
+     "resource_url": "https://api.discogs.com/artists/61789",
+     "role": "Remix, Producer [Additional Production]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 9805,
+     "join": "",
+     "name": "Sean Smith",
+     "resource_url": "https://api.discogs.com/artists/9805",
+     "role": "Remix, Producer [Additional Production]",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Africa (Pico De Gallo Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Africa (Naked Soul Original)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Logo Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 35143,
+     "join": "",
+     "name": "Kenny Carvajal",
+     "resource_url": "https://api.discogs.com/artists/35143",
+     "role": "Remix, Producer [Additional Production]",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Africa (Kenny Carvajal Glide Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1056718-Black_Mamba-Feat-Sarudzayi-Africa",
+ "videos": [
+  {
+   "duration": 505,
+   "title": "Black Mamba Feat. Sarudzayi - Africa(Kenny Carvajal Glide Mix)",
+   "uri": "https://www.youtube.com/watch?v=uia8DptM0Ms"
+  }
+ ],
+ "year": 2004
+}

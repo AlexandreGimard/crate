@@ -1,0 +1,174 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 47202,
+   "join": "",
+   "name": "Shakatak",
+   "resource_url": "https://api.discogs.com/artists/47202",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/kVGFCmGx-XscGAISag5yLuIeItzaH2BrGse5oPhoXM8/rs:fit/g:sm/q:90/h:344/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3MjAy/LTEzMTUwMzA5NTgu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 24582140,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/vpIjb2MDxwFw7hju3UTc7nv4Xp73B_fmRrpTQDFSvtg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTgy/MTQwLTE2NjM3NTEz/OTctOTk0OC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/vpIjb2MDxwFw7hju3UTc7nv4Xp73B_fmRrpTQDFSvtg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTgy/MTQwLTE2NjM3NTEz/OTctOTk0OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/5sNMDq81Di-cZtW3YJjEjXv4_Gxe-fkGkEd75TlUdek/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTgy/MTQwLTE2NjM3NTEz/OTctOTk0OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2383 607",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Similar to [r1106056] but this edition doesn't have a black circle around the center hole.\n\nRecorded at Majestic London & Strawberry South.\nExecutive Producer: Les McCutcheon.\n",
+ "released": "1981",
+ "styles": [
+  "Jazz-Funk",
+  "Disco"
+ ],
+ "title": "Drivin' Hard",
+ "tracklist": [
+  {
+   "duration": "5:54",
+   "position": "A1",
+   "title": "Livin' In The UK",
+   "type_": "track"
+  },
+  {
+   "duration": "4:36",
+   "position": "A2",
+   "title": "Into The Night",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "position": "A3",
+   "title": "Toot The Shoot",
+   "type_": "track"
+  },
+  {
+   "duration": "4:14",
+   "position": "A4",
+   "title": "Lumiere",
+   "type_": "track"
+  },
+  {
+   "duration": "3:58",
+   "position": "A5",
+   "title": "Late Night Flight",
+   "type_": "track"
+  },
+  {
+   "duration": "1:38",
+   "position": "A6",
+   "title": "Waves",
+   "type_": "track"
+  },
+  {
+   "duration": "6:27",
+   "position": "B1",
+   "title": "Steppin' (Live)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:46",
+   "position": "B2",
+   "title": "Covina",
+   "type_": "track"
+  },
+  {
+   "duration": "5:10",
+   "position": "B3",
+   "title": "You Never Know",
+   "type_": "track"
+  },
+  {
+   "duration": "6:33",
+   "position": "B4",
+   "title": "Brazilian Dawn",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/24582140-Shakatak-Drivin-Hard",
+ "videos": [
+  {
+   "duration": 358,
+   "title": "Living in the Uk",
+   "uri": "https://www.youtube.com/watch?v=8E47tDKOqug"
+  },
+  {
+   "duration": 0,
+   "title": "Shakatak – Drivin' Hard",
+   "uri": "https://www.youtube.com/watch?v=POR80xhL1E8"
+  },
+  {
+   "duration": 280,
+   "title": "Into the Night",
+   "uri": "https://www.youtube.com/watch?v=11nGROg9wrM"
+  },
+  {
+   "duration": 244,
+   "title": "Toot the Shoot",
+   "uri": "https://www.youtube.com/watch?v=dRVRR7sUH2I"
+  },
+  {
+   "duration": 256,
+   "title": "Lumiere",
+   "uri": "https://www.youtube.com/watch?v=hGNdHy5yaZI"
+  },
+  {
+   "duration": 240,
+   "title": "Late Night Flight",
+   "uri": "https://www.youtube.com/watch?v=rVX6j4ALMNE"
+  },
+  {
+   "duration": 102,
+   "title": "Waves",
+   "uri": "https://www.youtube.com/watch?v=OazAOtom6s0"
+  },
+  {
+   "duration": 354,
+   "title": "Steppin' (live)",
+   "uri": "https://www.youtube.com/watch?v=jfMbAYC0ulw"
+  },
+  {
+   "duration": 290,
+   "title": "Covina",
+   "uri": "https://www.youtube.com/watch?v=ucxywQWT4Ik"
+  },
+  {
+   "duration": 316,
+   "title": "You Never Know",
+   "uri": "https://www.youtube.com/watch?v=mbUajSws-_o"
+  }
+ ],
+ "year": 1981
+}

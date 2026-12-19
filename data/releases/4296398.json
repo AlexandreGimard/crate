@@ -1,0 +1,105 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 124672,
+   "join": "",
+   "name": "Vanilla Mix",
+   "resource_url": "https://api.discogs.com/artists/124672",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 4296398,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/kDcO_guu-kb0Y6SgnKDYpN-EmRNT5GGq3XYhCnhMVNA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTYz/OTgtMTM2MTAyNjUw/NS0zNTE3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/kDcO_guu-kb0Y6SgnKDYpN-EmRNT5GGq3XYhCnhMVNA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTYz/OTgtMTM2MTAyNjUw/NS0zNTE3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/4h3ZykqzaTLCTDwctESt_IH-mwYQt-EvdO7okF3Ycl4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTYz/OTgtMTM2MTAyNjUw/NS0zNTE3LmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SIZ-1511",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 14990,
+   "name": "Sizzle Records",
+   "resource_url": "https://api.discogs.com/labels/14990",
+   "thumbnail_url": "https://i.discogs.com/hb0c_F7IzuNYZ7EcrJhSQ613iZXUs04z3GclCmQ-dJI/rs:fit/g:sm/q:90/h:393/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0OTkw/LTEyNjg1MDUxNTMu/anBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1987",
+ "styles": [
+  "Electro",
+  "Latin",
+  "Freestyle"
+ ],
+ "title": "Easier Said Than Done",
+ "tracklist": [
+  {
+   "duration": "5:40",
+   "position": "A",
+   "title": "Easier Said Than Done (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:50",
+   "position": "AA",
+   "title": "Easier Said Than Done (Radio Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4296398-Vanilla-Mix-Easier-Said-Than-Done",
+ "videos": [
+  {
+   "duration": 218,
+   "title": "Vanilla Mix ‎– Easier Said Than Done (7\" Edit)",
+   "uri": "https://www.youtube.com/watch?v=UkrkYXxJGMk"
+  },
+  {
+   "duration": 0,
+   "title": "Vanilla Mix – Easier Said Than Done",
+   "uri": "https://www.youtube.com/watch?v=nVMo5W6v8ko"
+  },
+  {
+   "duration": 416,
+   "title": "VANILLA MIX * Easier Said Than Done (Stardom Groove Club) 1987",
+   "uri": "https://www.youtube.com/watch?v=ShUC3frjDAw"
+  },
+  {
+   "duration": 341,
+   "title": "Vanilla Mix / Easier Said Than Done (Club Mix) 1987",
+   "uri": "https://www.youtube.com/watch?v=McpaER0or5o"
+  },
+  {
+   "duration": 435,
+   "title": "VANILLA MIX * Easier Said Than Done (Done Properly Dub) 1987",
+   "uri": "https://www.youtube.com/watch?v=rJ8-Fpbiqn4"
+  },
+  {
+   "duration": 293,
+   "title": "Vanilla Mix / Easier Said Than Done (Radio Mix) 1987",
+   "uri": "https://www.youtube.com/watch?v=XxZ43qlBgKc"
+  }
+ ],
+ "year": 1987
+}

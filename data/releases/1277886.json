@@ -1,0 +1,71 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 355,
+   "join": "",
+   "name": "Unknown Artist",
+   "resource_url": "https://api.discogs.com/artists/355",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1277886,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/h3MRjy8QBmVYQUgoMIvpUQVUMqgc8KZnE_y9vKuO7ts/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzc4/ODYtMTIwOTU3NjQ2/NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/h3MRjy8QBmVYQUgoMIvpUQVUMqgc8KZnE_y9vKuO7ts/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzc4/ODYtMTIwOTU3NjQ2/NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/LcAUx6nwgUJgk2XA4tPOe147CzIIbDB_pKZk04rB64w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzc4/ODYtMTIwOTU3NjQ2/NS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DCLAS 006",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 57174,
+   "name": "D-Classics",
+   "resource_url": "https://api.discogs.com/labels/57174",
+   "thumbnail_url": "https://i.discogs.com/68hdJ3ATcfnXbp75DVKm7AzGuUXOFc8CyI1Alv63KZw/rs:fit/g:sm/q:90/h:151/w:326/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3MTc0/LTEyMzM2Nzg1NzUu/cG5n.jpeg"
+  }
+ ],
+ "notes": "A is an edit of Oxygen's 'Party, Let's Party'",
+ "released": "2008-03-00",
+ "styles": [
+  "Disco"
+ ],
+ "title": "02 Party / Solutions",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "02 Party (Dclas Mixture)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Solutions (Dclas Re-Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1277886-Unknown-Artist-02-Party-Solutions",
+ "videos": [],
+ "year": 2008
+}

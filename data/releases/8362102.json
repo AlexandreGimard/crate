@@ -1,0 +1,139 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 59792,
+   "join": "",
+   "name": "Bob Dylan",
+   "resource_url": "https://api.discogs.com/artists/59792",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/p-a2xiD-FXggNpG5jcaiRPXOuWdnqfgSOZm3vY-2vpA/rs:fit/g:sm/q:90/h:600/w:458/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU5Nzky/LTE1OTgxNTU1MzMt/OTE4NS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "Album",
+    "Reissue"
+   ],
+   "name": "Cassette",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 8362102,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/0iLzgbbLDtsgo0Pjnz1Bu3ca7fNQnRHl8Ml-Ot98a-g/rs:fit/g:sm/q:90/h:600/w:374/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNjIx/MDItMTQ2MDEzMDAy/Ni03NTg3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/0iLzgbbLDtsgo0Pjnz1Bu3ca7fNQnRHl8Ml-Ot98a-g/rs:fit/g:sm/q:90/h:600/w:374/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNjIx/MDItMTQ2MDEzMDAy/Ni03NTg3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/SK-FzffiHWhzDGLMsntc0RYdmBoPB_7YJ7ybEKyj0tY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNjIx/MDItMTQ2MDEzMDAy/Ni03NTg3LmpwZWc.jpeg",
+   "width": 374
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CBS 40-32570",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": null,
+ "styles": [],
+ "title": "Desire",
+ "tracklist": [
+  {
+   "duration": "8:33",
+   "position": "A1",
+   "title": "Hurricane",
+   "type_": "track"
+  },
+  {
+   "duration": "6:58",
+   "position": "A2",
+   "title": "Isis",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "position": "A3",
+   "title": "Mozambique",
+   "type_": "track"
+  },
+  {
+   "duration": "5:29",
+   "position": "A4",
+   "title": "Sara",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "position": "A5",
+   "title": "Oh, Sister",
+   "type_": "track"
+  },
+  {
+   "duration": "11:05",
+   "position": "B1",
+   "title": "Joey",
+   "type_": "track"
+  },
+  {
+   "duration": "5:50",
+   "position": "B2",
+   "title": "Romance In Durango",
+   "type_": "track"
+  },
+  {
+   "duration": "7:50",
+   "position": "B3",
+   "title": "Black Diamond Bay",
+   "type_": "track"
+  },
+  {
+   "duration": "3:43",
+   "position": "B4",
+   "title": "One More Cup Of Coffee",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8362102-Bob-Dylan-Desire",
+ "videos": [
+  {
+   "duration": 515,
+   "title": "Bob Dylan - Hurricane (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=bpZvg_FjL3Q"
+  },
+  {
+   "duration": 0,
+   "title": "Bob Dylan - Desire (Full Album)",
+   "uri": "https://www.youtube.com/watch?v=6O7rngh2LCo"
+  },
+  {
+   "duration": 420,
+   "title": "Bob Dylan - Isis (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=INilAY6aJTc"
+  },
+  {
+   "duration": 334,
+   "title": "Bob Dylan - Sara (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=Ma7BK2MJNqo"
+  },
+  {
+   "duration": 451,
+   "title": "Bob Dylan - Black Diamond Bay (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=73N211qQCZU"
+  }
+ ],
+ "year": 0
+}

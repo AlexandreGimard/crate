@@ -1,0 +1,82 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 30788,
+   "join": "",
+   "name": "Jimmy Spicer",
+   "resource_url": "https://api.discogs.com/artists/30788",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/kzGgxWvBXnNYIdjBki1jw1UMv1-cCukDzT1uE1ZqRJ8/rs:fit/g:sm/q:90/h:600/w:486/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwNzg4/LTE1OTkyNjk5Mzgt/NDYzMS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Hip Hop"
+ ],
+ "id": 222916,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/0Hskfw2xOKgut8kWihLohuw47Ay5Wf98OxNvVM_N_Ko/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjkx/Ni0xMTY4Njg4Mjc2/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/0Hskfw2xOKgut8kWihLohuw47Ay5Wf98OxNvVM_N_Ko/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjkx/Ni0xMTY4Njg4Mjc2/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/RPdUc2-UanMcJW-fwXCvfzoIsBsZ70Fojq32AQa06ZY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjkx/Ni0xMTY4Njg4Mjc2/LmpwZWc.jpeg",
+   "width": 592
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MDS-4017",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Produced for Rushgroove Productions.\r\nRushgroove (ASCAP) / Spice Rhymes (BMI)\r\n(P) 1982 PolyGram Records, Inc.\r\n",
+ "released": "1982",
+ "styles": [],
+ "title": "The Bubble Bunch",
+ "tracklist": [
+  {
+   "duration": "5:24",
+   "position": "A",
+   "title": "The Bubble Bunch (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:24",
+   "position": "B",
+   "title": "The Bubble Bunch (Inst.)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/222916-Jimmy-Spicer-The-Bubble-Bunch",
+ "videos": [
+  {
+   "duration": 324,
+   "title": "Jimmy Spicer / The Bubble Bunch",
+   "uri": "https://www.youtube.com/watch?v=nEHFLfloEOg"
+  },
+  {
+   "duration": 323,
+   "title": "Jimmy Spicer - The Bubble Bunch (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=kCWyKLdGvZQ"
+  }
+ ],
+ "year": 1982
+}

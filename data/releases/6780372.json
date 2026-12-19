@@ -1,0 +1,342 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 4711,
+   "join": "",
+   "name": "Fine Young Cannibals",
+   "resource_url": "https://api.discogs.com/artists/4711",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/pqyq5SUbVmUL-RTOOfP2hk3qtC5UZpHmUbInB1woee0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3MTEt/MTUzOTgxNzc4My01/ODgyLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 6780372,
+ "images": [
+  {
+   "height": 561,
+   "resource_url": "https://i.discogs.com/xC4-MC8C25ivdiZ2REZSicGL5e3Q7vm5-9WsNEldTCA/rs:fit/g:sm/q:90/h:561/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3ODAz/NzItMTU0MDA0NTU1/MS01MzQ3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/xC4-MC8C25ivdiZ2REZSicGL5e3Q7vm5-9WsNEldTCA/rs:fit/g:sm/q:90/h:561/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3ODAz/NzItMTU0MDA0NTU1/MS01MzQ3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/_kufVzKMJBgx08g_OhIN5dTIVznF0GPe4HPZFxx5Eno/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3ODAz/NzItMTU0MDA0NTU1/MS01MzQ3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "IRS-23926",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4087,
+   "name": "I.R.S. Records",
+   "resource_url": "https://api.discogs.com/labels/4087",
+   "thumbnail_url": "https://i.discogs.com/h6DC5e4JsQ-uhzS6TVsazN-32x5BnW6Cl1iTl886ZSw/rs:fit/g:sm/q:90/h:600/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwODct/MTYwNTcxOTU2NC0x/ODE5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "This version does not have ( )'s around the matrix numbers on the labels.\n",
+ "released": "1989",
+ "styles": [
+  "Synth-pop",
+  "House",
+  "Dance-pop"
+ ],
+ "title": "She Drives Me Crazy",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "Side One",
+   "type_": "heading"
+  },
+  {
+   "duration": "7:39",
+   "extraartists": [
+    {
+     "anv": "Chep Nunez",
+     "id": 458096,
+     "join": "",
+     "name": "Chep Nuñez",
+     "resource_url": "https://api.discogs.com/artists/458096",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37743,
+     "join": "",
+     "name": "Daniel Abraham",
+     "resource_url": "https://api.discogs.com/artists/37743",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1812,
+     "join": "",
+     "name": "Eric Kupper",
+     "resource_url": "https://api.discogs.com/artists/1812",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2731,
+     "join": "",
+     "name": "Justin Strauss",
+     "resource_url": "https://api.discogs.com/artists/2731",
+     "role": "Producer [Additional], Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "She Drives Me Crazy (The Justin Strauss Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:48",
+   "extraartists": [
+    {
+     "anv": "Chep Nunez",
+     "id": 458096,
+     "join": "",
+     "name": "Chep Nuñez",
+     "resource_url": "https://api.discogs.com/artists/458096",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37743,
+     "join": "",
+     "name": "Daniel Abraham",
+     "resource_url": "https://api.discogs.com/artists/37743",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1812,
+     "join": "",
+     "name": "Eric Kupper",
+     "resource_url": "https://api.discogs.com/artists/1812",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2731,
+     "join": "",
+     "name": "Justin Strauss",
+     "resource_url": "https://api.discogs.com/artists/2731",
+     "role": "Producer [Additional], Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "She Drives Me Crazy (Single Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Side A",
+   "type_": "heading"
+  },
+  {
+   "duration": "7:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 119965,
+     "join": "",
+     "name": "David Z.",
+     "resource_url": "https://api.discogs.com/artists/119965",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "She Drives Me Crazy (David Z Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:33",
+   "extraartists": [
+    {
+     "anv": "Chep Nunez",
+     "id": 458096,
+     "join": "",
+     "name": "Chep Nuñez",
+     "resource_url": "https://api.discogs.com/artists/458096",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 37743,
+     "join": "",
+     "name": "Daniel Abraham",
+     "resource_url": "https://api.discogs.com/artists/37743",
+     "role": "Engineer [Remix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1812,
+     "join": "",
+     "name": "Eric Kupper",
+     "resource_url": "https://api.discogs.com/artists/1812",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2731,
+     "join": "",
+     "name": "Justin Strauss",
+     "resource_url": "https://api.discogs.com/artists/2731",
+     "role": "Producer [Additional], Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "She Drives Me Crazy (Driven Crazy Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6780372-Fine-Young-Cannibals-She-Drives-Me-Crazy",
+ "videos": [
+  {
+   "duration": 438,
+   "title": "👉📀 Fine Young Cannibals - She Drives Me Crazy (Remix) | 12'' Maxi Single Vinyl Rip 1988",
+   "uri": "https://www.youtube.com/watch?v=5CyTYbBFsfQ"
+  },
+  {
+   "duration": 453,
+   "title": "She Drives Me Crazy (Phunk Phenomenon Mix)",
+   "uri": "https://www.youtube.com/watch?v=g31XARZ4R7s"
+  },
+  {
+   "duration": 233,
+   "title": "👉📀 Fine Young Cannibals - Pull The Sucker Off | 12'' Maxi Single Vinyl Rip 1988",
+   "uri": "https://www.youtube.com/watch?v=OUhBsizz210"
+  },
+  {
+   "duration": 423,
+   "title": "Fine Young Cannibals - Johnny Come Home (Derrick Carter Remix)",
+   "uri": "https://www.youtube.com/watch?v=fail_x3xm5U"
+  },
+  {
+   "duration": 333,
+   "title": "Fine Young Cannibals - She drives me crazy (1988 Driven crazy dub)",
+   "uri": "https://www.youtube.com/watch?v=1kbMK66GtNA"
+  },
+  {
+   "duration": 461,
+   "title": "FYC - She drives me crazy (U.S. Mix) - 1989 - Disco",
+   "uri": "https://www.youtube.com/watch?v=B-eChfnpzBw"
+  },
+  {
+   "duration": 0,
+   "title": "Fine Young Cannibals - She Drives Me Crazy (Seth Troxler Remix) [Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=SKxsBSKaalw"
+  },
+  {
+   "duration": 219,
+   "title": "Fine Young Cannibals - She Drives Me Crazy (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=UtvmTu4zAMg"
+  },
+  {
+   "duration": 589,
+   "title": "She Drives Me Crazy (Seth Troxler 'Out of Time' Dub)",
+   "uri": "https://www.youtube.com/watch?v=m-KcJ8AS3d8"
+  },
+  {
+   "duration": 340,
+   "title": "FINE YOUNG CANNIBALS - \"SHE DRIVES ME CRAZY\" (Driven Crazy Dub) [1988]",
+   "uri": "https://www.youtube.com/watch?v=jieK-5-RDlQ"
+  },
+  {
+   "duration": 463,
+   "title": "Fine Young Cannibals - She Drives Me Crazy (The Justin Strauss Remix)",
+   "uri": "https://www.youtube.com/watch?v=XDBxAEXHsUc"
+  },
+  {
+   "duration": 426,
+   "title": "She Drives Me Crazy (The David Z Remix) - Fine Young Cannibals",
+   "uri": "https://www.youtube.com/watch?v=AIlKvOHstpQ"
+  },
+  {
+   "duration": 297,
+   "title": "Fine Young Cannibals – She Drives Me Crazy (Louil Silas, Jr. 7” Remix)",
+   "uri": "https://www.youtube.com/watch?v=90boR6MWFcc"
+  },
+  {
+   "duration": 509,
+   "title": "Fine Young Cannibals - She Drives Me Crazy (Louil Silas, Jr. & Greg Royal 12” Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=shgXW0AgN9E"
+  },
+  {
+   "duration": 344,
+   "title": "Fine Young Cannibals Featuring Monie Love - She Drives Me Crazy (Radio Rap Version)",
+   "uri": "https://www.youtube.com/watch?v=vS-QVYIXTsM"
+  },
+  {
+   "duration": 323,
+   "title": "Fine Young Cannibals - She Drives Me Crazy (Louil Silas, Jr. And Greg Royal Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=pwMX51dUMJo"
+  },
+  {
+   "duration": 296,
+   "title": "Fine Young Cannibals – She Drives Me Crazy (Louil Silas, Jr. Remix Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=KlfoaZSMFzQ"
+  },
+  {
+   "duration": 296,
+   "title": "She Drives Me Crazy (Percussapella - A Louil Silas, Jr. Mix)",
+   "uri": "https://www.youtube.com/watch?v=s3KGMCVV6Vs"
+  },
+  {
+   "duration": 278,
+   "title": "Fine Young Cannibals – She Drives Me Crazy (Bonus Beats - A Louil Silas, Jr. Mix)",
+   "uri": "https://www.youtube.com/watch?v=wx-BorF8RiY"
+  },
+  {
+   "duration": 273,
+   "title": "Fine Young Cannibals – She Drives Me Crazy [Cerrone Remix]",
+   "uri": "https://www.youtube.com/watch?v=3LRoz0H3lDY"
+  },
+  {
+   "duration": 393,
+   "title": "Fine Young Cannibals / She drives me crazy (Dimitri From Paris Remix) London Music Stream 2021",
+   "uri": "https://www.youtube.com/watch?v=_wBndfl1LeE"
+  },
+  {
+   "duration": 405,
+   "title": "She Drives Me Crazy (Dimitri From Paris Remix - Club Dub)",
+   "uri": "https://www.youtube.com/watch?v=r9cLV_eu04w"
+  },
+  {
+   "duration": 0,
+   "title": "She Drives Me Crazy (Complete Version)  | Audio HD",
+   "uri": "https://www.youtube.com/watch?v=MW97XR8vkig"
+  }
+ ],
+ "year": 1989
+}

@@ -1,0 +1,105 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10632502,
+   "join": "",
+   "name": "Wrekin Havoc",
+   "resource_url": "https://api.discogs.com/artists/10632502",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 21787408,
+ "images": [
+  {
+   "height": 588,
+   "resource_url": "https://i.discogs.com/H6wjv30X0g02AsG_29iyEtaRY_UUzslC4BK3kgFk0hc/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzg3/NDA4LTE2NDI1MDk5/NTMtNjE0Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/H6wjv30X0g02AsG_29iyEtaRY_UUzslC4BK3kgFk0hc/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzg3/NDA4LTE2NDI1MDk5/NTMtNjE0Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/e4xH4C1RVYcmO6gX7R7xyJo5og3VPGupaLfjnJvqgOM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzg3/NDA4LTE2NDI1MDk5/NTMtNjE0Ny5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WH001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2583436,
+   "name": "Wrekin Havoc",
+   "resource_url": "https://api.discogs.com/labels/2583436",
+   "thumbnail_url": "https://i.discogs.com/14kbRAOBOxCjvJbXSLCN0C6dCrIg0Z-o3aXVOKzwbTo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1ODM0/MzYtMTY0MjU0OTcw/OS01Njk0LnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2022-01-18",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Playing With Fire EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Oh La Lover",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Love Shock",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "We're Truckin'",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Catch Me If You Can",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/21787408-Wrekin-Havoc-Playing-With-Fire-EP",
+ "videos": [
+  {
+   "duration": 367,
+   "title": "Wrekin Havoc - Oh La Lover",
+   "uri": "https://www.youtube.com/watch?v=jk_si21hW7U"
+  },
+  {
+   "duration": 373,
+   "title": "Wrekin Havoc - Love Shock",
+   "uri": "https://www.youtube.com/watch?v=IWxxpfw4dLs"
+  },
+  {
+   "duration": 383,
+   "title": "Wrekin Havoc -  We're Truckin'",
+   "uri": "https://www.youtube.com/watch?v=un7_rcmG8r8"
+  },
+  {
+   "duration": 416,
+   "title": "Wrekin Havoc - Catch Me",
+   "uri": "https://www.youtube.com/watch?v=wrP74HCG8VE"
+  }
+ ],
+ "year": 2022
+}

@@ -1,0 +1,135 @@
+{
+ "artists": [
+  {
+   "anv": "Bob Marley And The Wailers",
+   "id": 21764,
+   "join": "",
+   "name": "Bob Marley & The Wailers",
+   "resource_url": "https://api.discogs.com/artists/21764",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Nd1m6BuNEAhOBQ28zjbZ2YyL41EVzPbs2um0YPy4Ggo/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIxNzY0/LTE2OTUyNTE0MTEt/MjY1OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Belgium",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Reggae"
+ ],
+ "id": 1135407,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/p_AyE5Wt-HM2RPVk5iLZX9Zhybo1AyI_BF1PfCY2M7o/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzU0/MDctMTY1OTE3NjY3/NC04NzY4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/p_AyE5Wt-HM2RPVk5iLZX9Zhybo1AyI_BF1PfCY2M7o/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzU0/MDctMTY1OTE3NjY3/NC04NzY4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/h8vqHrc-4KJukKM9iNAhrBe7LNUBy1yoC3c2mzhPEQA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzU0/MDctMTY1OTE3NjY3/NC04NzY4LmpwZWc.jpeg",
+   "width": 591
+  }
+ ],
+ "labels": [
+  {
+   "catno": "JTU AL 33",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 37640,
+   "name": "Surprise (3)",
+   "resource_url": "https://api.discogs.com/labels/37640",
+   "thumbnail_url": "https://i.discogs.com/MHJ-FEnNgBcHtiEEAl6J6mVSr5ijTn1gBl-LdnW0JvI/rs:fit/g:sm/q:90/h:358/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM3NjQw/LTEyNTEwMDM3Mzgu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Originally released in August 1971, this record, despite its title, is not a compilation but an album that was recorded in 1970 with Leslie Kong.",
+ "released": null,
+ "styles": [
+  "Roots Reggae",
+  "Reggae"
+ ],
+ "title": "Bob Marley And The Wailers",
+ "tracklist": [
+  {
+   "duration": "3:01",
+   "position": "A1",
+   "title": "Soul Shake Down Party",
+   "type_": "track"
+  },
+  {
+   "duration": "2:18",
+   "position": "A2",
+   "title": "Stop The Train",
+   "type_": "track"
+  },
+  {
+   "duration": "3:13",
+   "position": "A3",
+   "title": "Back Out",
+   "type_": "track"
+  },
+  {
+   "duration": "2:04",
+   "position": "A4",
+   "title": "Soul Captives",
+   "type_": "track"
+  },
+  {
+   "duration": "2:30",
+   "position": "A5",
+   "title": "Go Tell It On The Mountain",
+   "type_": "track"
+  },
+  {
+   "duration": "2:40",
+   "position": "B1",
+   "title": "Can't You See",
+   "type_": "track"
+  },
+  {
+   "duration": "2:17",
+   "position": "B2",
+   "title": "Soon Come",
+   "type_": "track"
+  },
+  {
+   "duration": "1:58",
+   "position": "B3",
+   "title": "Cheer Up",
+   "type_": "track"
+  },
+  {
+   "duration": "2:21",
+   "position": "B4",
+   "title": "Caution",
+   "type_": "track"
+  },
+  {
+   "duration": "2:42",
+   "position": "B5",
+   "title": "Do It Twice",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1135407-Bob-Marley-And-The-Wailers-Bob-Marley-And-The-Wailers",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Bob Marley and the Wailers - Soul Shakedown",
+   "uri": "https://www.youtube.com/watch?v=4PQWu-1pWH4"
+  },
+  {
+   "duration": 237,
+   "title": "Stop That Train (1973) - Bob Marley & The Wailers",
+   "uri": "https://www.youtube.com/watch?v=Jp_HijVrpX0"
+  }
+ ],
+ "year": 0
+}

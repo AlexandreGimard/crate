@@ -1,0 +1,548 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10464,
+   "join": "",
+   "name": "Tania Maria",
+   "resource_url": "https://api.discogs.com/artists/10464",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qG8jlY7y_VzUgLMl2QSk4c3A6Pu_wqVa7Co9dp5B54c/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNDY0/LTE2NDIwNTk5MjYt/ODE5Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Latin",
+  "Pop"
+ ],
+ "id": 1446671,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/tWCBOpVRZoO5vr_bgXBeI5S-dFLFPn6arcv3x-RkcVI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDY2/NzEtMTc1MjEzOTQy/My02NDQ0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/tWCBOpVRZoO5vr_bgXBeI5S-dFLFPn6arcv3x-RkcVI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDY2/NzEtMTc1MjEzOTQy/My02NDQ0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/bNcwDLMZReQTQ44kNpnZttRvbr9g7ulRCWItsrm0k7g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDY2/NzEtMTc1MjEzOTQy/My02NDQ0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2403211",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 85486,
+   "name": "Manhattan Records",
+   "resource_url": "https://api.discogs.com/labels/85486",
+   "thumbnail_url": "https://i.discogs.com/JOxaxhpof9ZskYnu9Jlrmpjr1FzrWyucJRpIBs7bg0M/rs:fit/g:sm/q:90/h:160/w:175/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg1NDg2/LTEyMzcwMzg1ODMu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Inner sleeve with lirycs\n\nA2 publishing Tanoca Music / Lami-Lam\nA2 printed as E-Carnival on label and É Carnival on inner sleeve\n\non labels producer credit is printed as Eric Kressman\n\nDMM - Direct Metal Mastering",
+ "released": "1985",
+ "styles": [
+  "Afro-Cuban",
+  "Latin Jazz"
+ ],
+ "title": "Made In New York",
+ "tracklist": [
+  {
+   "duration": "4:19",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 276063,
+     "join": "",
+     "name": "Tom Barney",
+     "resource_url": "https://api.discogs.com/artists/276063",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 83740,
+     "join": "",
+     "name": "Eumir Deodato",
+     "resource_url": "https://api.discogs.com/artists/83740",
+     "role": "Drum Programming [Linn Drum]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 238356,
+     "join": "",
+     "name": "Buddy Williams",
+     "resource_url": "https://api.discogs.com/artists/238356",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 822863,
+     "join": "",
+     "name": "Daniel Carillo",
+     "resource_url": "https://api.discogs.com/artists/822863",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10464,
+     "join": "",
+     "name": "Tania Maria",
+     "resource_url": "https://api.discogs.com/artists/10464",
+     "role": "Lead Vocals, Keyboards, Synthesizer, Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253339,
+     "join": "",
+     "name": "Sammy Figueroa",
+     "resource_url": "https://api.discogs.com/artists/253339",
+     "role": "Percussion",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Don't Go",
+   "type_": "track"
+  },
+  {
+   "duration": "5:01",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 276063,
+     "join": "",
+     "name": "Tom Barney",
+     "resource_url": "https://api.discogs.com/artists/276063",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 83740,
+     "join": "",
+     "name": "Eumir Deodato",
+     "resource_url": "https://api.discogs.com/artists/83740",
+     "role": "Drum Programming [Linn Drum]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 238356,
+     "join": "",
+     "name": "Buddy Williams",
+     "resource_url": "https://api.discogs.com/artists/238356",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 822863,
+     "join": "",
+     "name": "Daniel Carillo",
+     "resource_url": "https://api.discogs.com/artists/822863",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10464,
+     "join": "",
+     "name": "Tania Maria",
+     "resource_url": "https://api.discogs.com/artists/10464",
+     "role": "Lead Vocals, Electric Piano [Yamaha CP70], Synth [Oberheim OB-8, Yamaha DX 7], Electronics [Oberheim Expander], Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253339,
+     "join": "",
+     "name": "Sammy Figueroa",
+     "resource_url": "https://api.discogs.com/artists/253339",
+     "role": "Percussion",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "E Carnival",
+   "type_": "track"
+  },
+  {
+   "duration": "4:57",
+   "extraartists": [
+    {
+     "anv": "Anne Sutton",
+     "id": 427484,
+     "join": "",
+     "name": "Annie Sutton",
+     "resource_url": "https://api.discogs.com/artists/427484",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 38195,
+     "join": "",
+     "name": "Robin Beck",
+     "resource_url": "https://api.discogs.com/artists/38195",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 135848,
+     "join": "",
+     "name": "Anthony Jackson",
+     "resource_url": "https://api.discogs.com/artists/135848",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 83740,
+     "join": "",
+     "name": "Eumir Deodato",
+     "resource_url": "https://api.discogs.com/artists/83740",
+     "role": "Drum Programming [Linn Drum]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267102,
+     "join": "",
+     "name": "Dave Weckl",
+     "resource_url": "https://api.discogs.com/artists/267102",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 822863,
+     "join": "",
+     "name": "Daniel Carillo",
+     "resource_url": "https://api.discogs.com/artists/822863",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10464,
+     "join": "",
+     "name": "Tania Maria",
+     "resource_url": "https://api.discogs.com/artists/10464",
+     "role": "Lead Vocals, Keyboards, Synthesizer, Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253339,
+     "join": "",
+     "name": "Sammy Figueroa",
+     "resource_url": "https://api.discogs.com/artists/253339",
+     "role": "Percussion",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "My Space",
+   "type_": "track"
+  },
+  {
+   "duration": "4:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1262450,
+     "join": "",
+     "name": "Tatiana Kressmann",
+     "resource_url": "https://api.discogs.com/artists/1262450",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 135848,
+     "join": "",
+     "name": "Anthony Jackson",
+     "resource_url": "https://api.discogs.com/artists/135848",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267102,
+     "join": "",
+     "name": "Dave Weckl",
+     "resource_url": "https://api.discogs.com/artists/267102",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 822863,
+     "join": "",
+     "name": "Daniel Carillo",
+     "resource_url": "https://api.discogs.com/artists/822863",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10464,
+     "join": "",
+     "name": "Tania Maria",
+     "resource_url": "https://api.discogs.com/artists/10464",
+     "role": "Lead Vocals, Piano [Yamaha Acoustic Piano], Synth [Oberheim OBX-A, Yamaha DX 7], Electronics [Oberheim Expander], Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253339,
+     "join": "",
+     "name": "Sammy Figueroa",
+     "resource_url": "https://api.discogs.com/artists/253339",
+     "role": "Percussion",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "I Do Love You",
+   "type_": "track"
+  },
+  {
+   "duration": "4:08",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 135848,
+     "join": "",
+     "name": "Anthony Jackson",
+     "resource_url": "https://api.discogs.com/artists/135848",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 83740,
+     "join": "",
+     "name": "Eumir Deodato",
+     "resource_url": "https://api.discogs.com/artists/83740",
+     "role": "Drum Programming [Linn Drum]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267102,
+     "join": "",
+     "name": "Dave Weckl",
+     "resource_url": "https://api.discogs.com/artists/267102",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 822863,
+     "join": "",
+     "name": "Daniel Carillo",
+     "resource_url": "https://api.discogs.com/artists/822863",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10464,
+     "join": "",
+     "name": "Tania Maria",
+     "resource_url": "https://api.discogs.com/artists/10464",
+     "role": "Lead Vocals, Electric Piano [Yamaha CP 70], Synth [Oberheim OB-8]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253339,
+     "join": "",
+     "name": "Sammy Figueroa",
+     "resource_url": "https://api.discogs.com/artists/253339",
+     "role": "Percussion",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Made In New York",
+   "type_": "track"
+  },
+  {
+   "duration": "4:44",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 135848,
+     "join": "",
+     "name": "Anthony Jackson",
+     "resource_url": "https://api.discogs.com/artists/135848",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267102,
+     "join": "",
+     "name": "Dave Weckl",
+     "resource_url": "https://api.discogs.com/artists/267102",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10464,
+     "join": "",
+     "name": "Tania Maria",
+     "resource_url": "https://api.discogs.com/artists/10464",
+     "role": "Lead Vocals, Electric Piano [Fender Rhodes], Synth [Yamaha DX 7], Electronics [Oberheim Expander]",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Together",
+   "type_": "track"
+  },
+  {
+   "duration": "2:58",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 338488,
+     "join": "",
+     "name": "Lincoln Goines",
+     "resource_url": "https://api.discogs.com/artists/338488",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 344816,
+     "join": "",
+     "name": "Portinho",
+     "resource_url": "https://api.discogs.com/artists/344816",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10464,
+     "join": "",
+     "name": "Tania Maria",
+     "resource_url": "https://api.discogs.com/artists/10464",
+     "role": "Lead Vocals, Electric Piano [Yamaha CP 70]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253339,
+     "join": "",
+     "name": "Sammy Figueroa",
+     "resource_url": "https://api.discogs.com/artists/253339",
+     "role": "Percussion",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Forock",
+   "type_": "track"
+  },
+  {
+   "duration": "6:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 135848,
+     "join": "",
+     "name": "Anthony Jackson",
+     "resource_url": "https://api.discogs.com/artists/135848",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267102,
+     "join": "",
+     "name": "Dave Weckl",
+     "resource_url": "https://api.discogs.com/artists/267102",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10464,
+     "join": "",
+     "name": "Tania Maria",
+     "resource_url": "https://api.discogs.com/artists/10464",
+     "role": "Lead Vocals, Piano [Yamaha Acoustic Piano], Synth [Oberheim OBX-A]",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Walking In The  Rain",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1446671-Tania-Maria-Made-In-New-York",
+ "videos": [
+  {
+   "duration": 309,
+   "title": "TANIA MARIA   E Carnival   MANHATTAN RECORDS   1985",
+   "uri": "https://www.youtube.com/watch?v=7I_BPEA_a-s"
+  },
+  {
+   "duration": 0,
+   "title": "Tania Maria - Made in New York  1985 Full Album",
+   "uri": "https://www.youtube.com/watch?v=R78L4fy9C6A"
+  },
+  {
+   "duration": 266,
+   "title": "Tania Maria- Don't Go",
+   "uri": "https://www.youtube.com/watch?v=eNcvxfRD1sI"
+  },
+  {
+   "duration": 361,
+   "title": "Tania Maria - My Space",
+   "uri": "https://www.youtube.com/watch?v=VVlPbMReYho"
+  },
+  {
+   "duration": 251,
+   "title": "Tania maria - i do i love you",
+   "uri": "https://www.youtube.com/watch?v=Of41k7avFhE"
+  },
+  {
+   "duration": 255,
+   "title": "Tania Maria - Made in New York- 85'",
+   "uri": "https://www.youtube.com/watch?v=HvgbYmQagcw"
+  },
+  {
+   "duration": 283,
+   "title": "Tania Maria - Together",
+   "uri": "https://www.youtube.com/watch?v=EAHo0K4X9sc"
+  },
+  {
+   "duration": 177,
+   "title": "Tania Maria - Forock",
+   "uri": "https://www.youtube.com/watch?v=kWlUv71z1m8"
+  }
+ ],
+ "year": 1985
+}

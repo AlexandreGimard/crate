@@ -1,0 +1,147 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP",
+    "Limited Edition",
+    "White Label"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 8382022,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/dazKSgADHZktanHljXt7r89a0LnJpULl7J98dOfQVzw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODIw/MjItMTQ2NDgwNzgz/MC0xMDE5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/dazKSgADHZktanHljXt7r89a0LnJpULl7J98dOfQVzw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODIw/MjItMTQ2NDgwNzgz/MC0xMDE5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/jru3LbDO0O9Tp1_w0d85XL26ualsNdHr7tRvoqRASuw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODIw/MjItMTQ2NDgwNzgz/MC0xMDE5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SNFW001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1038787,
+   "name": "Shall Not Fade White",
+   "resource_url": "https://api.discogs.com/labels/1038787",
+   "thumbnail_url": "https://i.discogs.com/HB-LxW5qutKRDYtzl91-WglFFwZcu5dmfSK9oCf1lao/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMzg3/ODctMTQ3MTI3NjU3/NS00MzY5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "A2 is an edit of Starvue - Body Fusion",
+ "released": "2016",
+ "styles": [
+  "House"
+ ],
+ "title": "SNFW001",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5032639,
+     "join": "",
+     "name": "Aries (19)",
+     "resource_url": "https://api.discogs.com/artists/5032639",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "You Make Me Wanna",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4463980,
+     "join": "",
+     "name": "LK (8)",
+     "resource_url": "https://api.discogs.com/artists/4463980",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A2",
+   "title": "It's Been A Long Time",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4928842,
+     "join": "",
+     "name": "Steven B.C.",
+     "resource_url": "https://api.discogs.com/artists/4928842",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "Nice & Slow",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4767586,
+     "join": "",
+     "name": "Deejay Astral",
+     "resource_url": "https://api.discogs.com/artists/4767586",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "Never Gonna Let You Go",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8382022-Various-SNFW001",
+ "videos": [
+  {
+   "duration": 302,
+   "title": "Deejay Astral - Never Gonna Let U Go",
+   "uri": "https://www.youtube.com/watch?v=YFjp4hpbc98"
+  },
+  {
+   "duration": 365,
+   "title": "Aries - You Make Me Wanna (SNFW001)",
+   "uri": "https://www.youtube.com/watch?v=3WsnVu7BCKc"
+  },
+  {
+   "duration": 302,
+   "title": "Deejay Astral - Let You Go",
+   "uri": "https://www.youtube.com/watch?v=RUMf4q_81uc"
+  }
+ ],
+ "year": 2016
+}

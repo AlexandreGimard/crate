@@ -1,0 +1,339 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 657259,
+   "join": "",
+   "name": "Inga Rumpf",
+   "resource_url": "https://api.discogs.com/artists/657259",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/yuYxhIpXHBY4F1JgFuKWNskcMmM2myCKyukU8qb2N5Y/rs:fit/g:sm/q:90/h:600/w:332/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY1NzI1/OS0xNTA3MzgxNzk3/LTIyNDguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 4080573,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/VE_DZiMcBVKE8tERmy5x9ohiZkuHbdmd_NV1SyrGPjg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODA1/NzMtMTQ2MTk3OTk4/MC02ODcwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/VE_DZiMcBVKE8tERmy5x9ohiZkuHbdmd_NV1SyrGPjg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODA1/NzMtMTQ2MTk3OTk4/MC02ODcwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/1oRPIn9cmvxXwj4spTNwRaUa-XM1e8cP0QDcT5IYiPU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODA1/NzMtMTQ2MTk3OTk4/MC02ODcwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AFL1-3499",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 895,
+   "name": "RCA",
+   "resource_url": "https://api.discogs.com/labels/895",
+   "thumbnail_url": "https://i.discogs.com/q-zL2IXAAZL18V9Ova8MTy7NXCoGMloDEKM1yaHpays/rs:fit/g:sm/q:90/h:287/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg5NS0x/NzY4MDgxMjYxLTMw/NDIuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Recording Location: New York City & Toronto\r\n\r\n℗© 1979 RCA Records\r\n",
+ "released": "1979",
+ "styles": [
+  "Jazz-Rock",
+  "Pop Rock"
+ ],
+ "title": "Inga",
+ "tracklist": [
+  {
+   "duration": "2:51",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 657259,
+     "join": "",
+     "name": "Inga Rumpf",
+     "resource_url": "https://api.discogs.com/artists/657259",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 229984,
+     "join": "",
+     "name": "Richard T. Bear",
+     "resource_url": "https://api.discogs.com/artists/229984",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "It's Only Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:38",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 657259,
+     "join": "",
+     "name": "Inga Rumpf",
+     "resource_url": "https://api.discogs.com/artists/657259",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "City Jungle",
+   "type_": "track"
+  },
+  {
+   "duration": "3:48",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 657259,
+     "join": "",
+     "name": "Inga Rumpf",
+     "resource_url": "https://api.discogs.com/artists/657259",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 229984,
+     "join": "",
+     "name": "Richard T. Bear",
+     "resource_url": "https://api.discogs.com/artists/229984",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Ice Cold",
+   "type_": "track"
+  },
+  {
+   "duration": "3:24",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 281667,
+     "join": "",
+     "name": "Leiber & Stoller",
+     "resource_url": "https://api.discogs.com/artists/281667",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Love Potion Number 9",
+   "type_": "track"
+  },
+  {
+   "duration": "3:45",
+   "extraartists": [
+    {
+     "anv": "Carol Pope",
+     "id": 101159,
+     "join": "",
+     "name": "Carole Pope",
+     "resource_url": "https://api.discogs.com/artists/101159",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kevin Staples",
+     "id": 279596,
+     "join": "",
+     "name": "Kevan Staples",
+     "resource_url": "https://api.discogs.com/artists/279596",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Grade B Movie (Don't Stop Johnny)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:49",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 657259,
+     "join": "",
+     "name": "Inga Rumpf",
+     "resource_url": "https://api.discogs.com/artists/657259",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "I Know Who I Am",
+   "type_": "track"
+  },
+  {
+   "duration": "2:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13961,
+     "join": "",
+     "name": "Sting",
+     "resource_url": "https://api.discogs.com/artists/13961",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Roxanne",
+   "type_": "track"
+  },
+  {
+   "duration": "3:43",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 657259,
+     "join": "",
+     "name": "Inga Rumpf",
+     "resource_url": "https://api.discogs.com/artists/657259",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 229984,
+     "join": "",
+     "name": "Richard T. Bear",
+     "resource_url": "https://api.discogs.com/artists/229984",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "I'm A Woman",
+   "type_": "track"
+  },
+  {
+   "duration": "3:24",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 523602,
+     "join": "",
+     "name": "Marin",
+     "resource_url": "https://api.discogs.com/artists/523602",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 229984,
+     "join": "",
+     "name": "Richard T. Bear",
+     "resource_url": "https://api.discogs.com/artists/229984",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Pain In My Heart (Love And Pain)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 260575,
+     "join": "",
+     "name": "Tom Petty",
+     "resource_url": "https://api.discogs.com/artists/260575",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Breakdown",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4080573-Inga-Rumpf-Inga",
+ "videos": [
+  {
+   "duration": 173,
+   "title": "It's Only Love",
+   "uri": "https://www.youtube.com/watch?v=CGHbo3moBJs"
+  },
+  {
+   "duration": 0,
+   "title": "Inga Rumpf - I Know Who I Am [Full Album] (1979)",
+   "uri": "https://www.youtube.com/watch?v=zNVy_WaHy5Q"
+  },
+  {
+   "duration": 286,
+   "title": "City Jungle",
+   "uri": "https://www.youtube.com/watch?v=Bwh9ZS8cvZQ"
+  },
+  {
+   "duration": 239,
+   "title": "Ice-Cold",
+   "uri": "https://www.youtube.com/watch?v=RV9Cd4nLnaQ"
+  },
+  {
+   "duration": 217,
+   "title": "Love Potion Number 9",
+   "uri": "https://www.youtube.com/watch?v=QxoWxUGuq48"
+  },
+  {
+   "duration": 235,
+   "title": "Grade-B Movie",
+   "uri": "https://www.youtube.com/watch?v=9mioo3X6Fzc"
+  },
+  {
+   "duration": 233,
+   "title": "I Know Who I Am",
+   "uri": "https://www.youtube.com/watch?v=OJpMT2i3LE8"
+  },
+  {
+   "duration": 181,
+   "title": "Roxanne",
+   "uri": "https://www.youtube.com/watch?v=cri4HgSo18k"
+  },
+  {
+   "duration": 228,
+   "title": "I'm a Woman",
+   "uri": "https://www.youtube.com/watch?v=cbycmx_UZcI"
+  },
+  {
+   "duration": 214,
+   "title": "Pain in My Heart",
+   "uri": "https://www.youtube.com/watch?v=2mRRfuk6DaI"
+  },
+  {
+   "duration": 272,
+   "title": "Breakdown",
+   "uri": "https://www.youtube.com/watch?v=gqfQnZU4n_0"
+  },
+  {
+   "duration": 257,
+   "title": "Inga Rumpf - Breakdown",
+   "uri": "https://www.youtube.com/watch?v=al5ll8Jdyu4"
+  }
+ ],
+ "year": 1979
+}

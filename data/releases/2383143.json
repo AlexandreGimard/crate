@@ -1,0 +1,151 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17551,
+   "join": "",
+   "name": "The Gap Band",
+   "resource_url": "https://api.discogs.com/artists/17551",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/-VS2tBVfXRxEBAufAGqh45Es6I4TwMhkIcVG6wnoBco/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NTUx/LTE0OTk5MjQ2Njct/NDQ5Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 2383143,
+ "images": [
+  {
+   "height": 420,
+   "resource_url": "https://i.discogs.com/TwsNtlm9NsgnPjKvtfyotUQvkQ8hT4RRLjvNMDO49ZM/rs:fit/g:sm/q:90/h:420/w:415/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODMx/NDMtMTI4MDgxNjc3/Mi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/TwsNtlm9NsgnPjKvtfyotUQvkQ8hT4RRLjvNMDO49ZM/rs:fit/g:sm/q:90/h:420/w:415/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODMx/NDMtMTI4MDgxNjc3/Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/upWPqHUJjAApnB7XyaVSAEH1m7NHGFv3-_nbU1pOUWs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODMx/NDMtMTI4MDgxNjc3/Mi5qcGVn.jpeg",
+   "width": 415
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TED1-2632",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 10481,
+   "name": "Total Experience Records",
+   "resource_url": "https://api.discogs.com/labels/10481",
+   "thumbnail_url": "https://i.discogs.com/-bVsgBbdhY9ow__hhlfEEkQwMeTBJ8652fubZ7Ajchc/rs:fit/g:sm/q:90/h:196/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNDgx/LTE0MTYxNjExNzMt/MTI2OS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Side A :From The Album TEL8-5714 \"Gap Band 7\"\nSide B :From The Album TEL8-5705 \"Gap Band 6\"\n\n℗ 1985 Total Experience Record Co., Inc.\n",
+ "released": "1985",
+ "styles": [
+  "Soul"
+ ],
+ "title": "Going In Circles",
+ "tracklist": [
+  {
+   "duration": "4:31",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 477695,
+     "join": "",
+     "name": "Mark Shifman",
+     "resource_url": "https://api.discogs.com/artists/477695",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 168939,
+     "join": "",
+     "name": "Jonah Ellis",
+     "resource_url": "https://api.discogs.com/artists/168939",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Peters",
+     "id": 211634,
+     "join": "",
+     "name": "Jerry Peters",
+     "resource_url": "https://api.discogs.com/artists/211634",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Going In Circles",
+   "type_": "track"
+  },
+  {
+   "duration": "4:28",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 123885,
+     "join": "",
+     "name": "Michael Evans",
+     "resource_url": "https://api.discogs.com/artists/123885",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 131656,
+     "join": "",
+     "name": "Lonnie Simmons",
+     "resource_url": "https://api.discogs.com/artists/131656",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Simmons",
+     "id": 131656,
+     "join": "",
+     "name": "Lonnie Simmons",
+     "resource_url": "https://api.discogs.com/artists/131656",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Taylor",
+     "id": 329988,
+     "join": "",
+     "name": "Rudy Taylor",
+     "resource_url": "https://api.discogs.com/artists/329988",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "I Believe",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2383143-The-Gap-Band-Going-In-Circles",
+ "videos": [
+  {
+   "duration": 270,
+   "title": "The Gap Band - Going In Circles (1985)",
+   "uri": "https://www.youtube.com/watch?v=s4n9ItdWfVY"
+  },
+  {
+   "duration": 280,
+   "title": "The Gap Band - I Believe (1985)",
+   "uri": "https://www.youtube.com/watch?v=wvxOSAo020w"
+  }
+ ],
+ "year": 1985
+}

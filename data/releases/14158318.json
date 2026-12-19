@@ -1,0 +1,269 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3869640,
+   "join": "",
+   "name": "Men I Trust",
+   "resource_url": "https://api.discogs.com/artists/3869640",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/pIvyeGVnG1zrOqWznSYRGss-kvrZlbtwvLxwbau-Yes/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM4Njk2/NDAtMTcxMDUyNjU1/Ni05Mjg4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": null,
+ "formats": [
+  {
+   "descriptions": [
+    "AAC",
+    "Album",
+    "Stereo"
+   ],
+   "name": "File",
+   "qty": "24"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 14158318,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Ip-YkCmTqiI3gBgqWsQEcQD2t0mMbAsHT76Tzzf9RA4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTU4/MzE4LTE1Njg5MjEy/NjktNDg4Ni5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/Ip-YkCmTqiI3gBgqWsQEcQD2t0mMbAsHT76Tzzf9RA4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTU4/MzE4LTE1Njg5MjEy/NjktNDg4Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/gAZzpmPd9zCX7rzm5j1PMJfxbTgUZSPtnsWTjvqYitw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTU4/MzE4LTE1Njg5MjEy/NjktNDg4Ni5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "none",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1393348,
+   "name": "Not On Label (Men I Trust Self-released)",
+   "resource_url": "https://api.discogs.com/labels/1393348"
+  }
+ ],
+ "notes": null,
+ "released": "2019-09-13",
+ "styles": [
+  "Indie Pop",
+  "Downtempo",
+  "Minimal"
+ ],
+ "title": "Oncle Jazz",
+ "tracklist": [
+  {
+   "duration": "0:57",
+   "position": "1",
+   "title": "Oncle Jazz",
+   "type_": "track"
+  },
+  {
+   "duration": "3:26",
+   "position": "2",
+   "title": "Norton Commander (Album V)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:17",
+   "position": "3",
+   "title": "Days Go By",
+   "type_": "track"
+  },
+  {
+   "duration": "3:48",
+   "position": "4",
+   "title": "Tailwhip (Album V)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:31",
+   "position": "5",
+   "title": "Found Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:39",
+   "position": "6",
+   "title": "Numb (album v)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:09",
+   "position": "7",
+   "title": "Say Can You Hear (Album V)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:08",
+   "position": "8",
+   "title": "All Night",
+   "type_": "track"
+  },
+  {
+   "duration": "3:26",
+   "position": "9",
+   "title": "I Hope To Be Around (Album V)",
+   "type_": "track"
+  },
+  {
+   "duration": "2:51",
+   "position": "10",
+   "title": "Dorian",
+   "type_": "track"
+  },
+  {
+   "duration": "3:42",
+   "position": "11",
+   "title": "Pines",
+   "type_": "track"
+  },
+  {
+   "duration": "2:19",
+   "position": "12",
+   "title": "Slap Pie",
+   "type_": "track"
+  },
+  {
+   "duration": "0:51",
+   "position": "13",
+   "title": "Fiero GT",
+   "type_": "track"
+  },
+  {
+   "duration": "3:45",
+   "position": "14",
+   "title": "Seven (Album V)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:35",
+   "position": "15",
+   "title": "Show Me How (Album V)",
+   "type_": "track"
+  },
+  {
+   "duration": "2:37",
+   "position": "16",
+   "title": "Alright",
+   "type_": "track"
+  },
+  {
+   "duration": "3:05",
+   "position": "17",
+   "title": "You Deserve This (Album V)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:26",
+   "position": "18",
+   "title": "Pierre",
+   "type_": "track"
+  },
+  {
+   "duration": "3:14",
+   "position": "19",
+   "title": "Air",
+   "type_": "track"
+  },
+  {
+   "duration": "3:32",
+   "position": "20",
+   "title": "Porcelain",
+   "type_": "track"
+  },
+  {
+   "duration": "1:19",
+   "position": "21",
+   "title": "Poodle Of Mud",
+   "type_": "track"
+  },
+  {
+   "duration": "3:18",
+   "position": "22",
+   "title": "Something In Water",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "position": "23",
+   "title": "Tailwhip Revisited",
+   "type_": "track"
+  },
+  {
+   "duration": "1:14",
+   "position": "24",
+   "title": "Poplar Tree",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/14158318-Men-I-Trust-Oncle-Jazz",
+ "videos": [
+  {
+   "duration": 226,
+   "title": "Men I Trust - Tailwhip",
+   "uri": "https://www.youtube.com/watch?v=9IZKcb3LndA"
+  },
+  {
+   "duration": 207,
+   "title": "Men I Trust - I hope to be around",
+   "uri": "https://www.youtube.com/watch?v=DviID8Ni7Ns"
+  },
+  {
+   "duration": 203,
+   "title": "Men I Trust - Norton Commander (All We Need)",
+   "uri": "https://www.youtube.com/watch?v=qmVeQEysvtk"
+  },
+  {
+   "duration": 220,
+   "title": "Men I Trust - Seven",
+   "uri": "https://www.youtube.com/watch?v=pnY7m5CK-as"
+  },
+  {
+   "duration": 182,
+   "title": "Men I Trust - You Deserve This",
+   "uri": "https://www.youtube.com/watch?v=e6k4-S4HlHk"
+  },
+  {
+   "duration": 192,
+   "title": "Men I Trust - Days Go By",
+   "uri": "https://www.youtube.com/watch?v=bCDQN8iDCzo"
+  },
+  {
+   "duration": 218,
+   "title": "Men I Trust - Numb",
+   "uri": "https://www.youtube.com/watch?v=xAz_DzPUjrM"
+  },
+  {
+   "duration": 216,
+   "title": "Men I Trust - Dorian",
+   "uri": "https://www.youtube.com/watch?v=4_wKOL20bIM"
+  },
+  {
+   "duration": 323,
+   "title": "Men I Trust - Pines",
+   "uri": "https://www.youtube.com/watch?v=yYRRVwnQxSM"
+  },
+  {
+   "duration": 223,
+   "title": "Men I Trust - Show Me How",
+   "uri": "https://www.youtube.com/watch?v=OZRYzH0Q0pU"
+  },
+  {
+   "duration": 204,
+   "title": "Men I Trust - Pierre",
+   "uri": "https://www.youtube.com/watch?v=GalT7X3azLU"
+  },
+  {
+   "duration": 4282,
+   "title": "Men I Trust - Oncle Jazz (Full Album HQ)",
+   "uri": "https://www.youtube.com/watch?v=iVg30U6O764"
+  }
+ ],
+ "year": 2019
+}

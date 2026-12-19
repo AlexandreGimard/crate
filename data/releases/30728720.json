@@ -1,0 +1,116 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6450549,
+   "join": "",
+   "name": "Pete Blaker",
+   "resource_url": "https://api.discogs.com/artists/6450549",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/cbrNt3ZWDl2wkdl17Fv5Pl0ce2AayCHlQhAs86z0CEM/rs:fit/g:sm/q:90/h:600/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY0NTA1/NDktMTUyNTM0MzY3/MC01ODE4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 30728720,
+ "images": [
+  {
+   "height": 240,
+   "resource_url": "https://i.discogs.com/5hk1LPhN7wPlwjgMEiU3vVeGBoEb8fftZ6v8IOAdWHU/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzI4/NzIwLTE3MTYxODgy/MzMtNjMyNC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/5hk1LPhN7wPlwjgMEiU3vVeGBoEb8fftZ6v8IOAdWHU/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzI4/NzIwLTE3MTYxODgy/MzMtNjMyNC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/WgMny6bhnaEfY_Wk4nnRs_tZU7uwUsTpmwFZzXHSVcI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzI4/NzIwLTE3MTYxODgy/MzMtNjMyNC5qcGVn.jpeg",
+   "width": 240
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PETE003HBR",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2751017,
+   "name": "Hot Biscuit Recordings",
+   "resource_url": "https://api.discogs.com/labels/2751017",
+   "thumbnail_url": "https://i.discogs.com/Am1E7okiBHWDCow8PHr1MAByMmsrrhnO0VRy5J9BMLk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3NTEw/MTctMTY2MjkzMjM4/My0xMDkxLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2024-05-16",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Harry's Little Vocoder / Neverending (Cosmic Version)",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 6450549,
+     "join": "",
+     "name": "Pete Blaker",
+     "resource_url": "https://api.discogs.com/artists/6450549",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A",
+   "title": "Harry's Little Vocoder",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 6450549,
+     "join": "&",
+     "name": "Pete Blaker",
+     "resource_url": "https://api.discogs.com/artists/6450549",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "Dionisos",
+     "id": 11139080,
+     "join": "",
+     "name": "Le Dionisos",
+     "resource_url": "https://api.discogs.com/artists/11139080",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B",
+   "title": "Neverending (Cosmic Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/30728720-Pete-Blaker-Harrys-Little-Vocoder-Neverending-Cosmic-Version",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Pete Blaker – Harry's Little Vocoder (2024) [PETE003HBR]",
+   "uri": "https://www.youtube.com/watch?v=u0_yps3BvcQ"
+  },
+  {
+   "duration": 466,
+   "title": "Pete Blaker HARRYS LITTLE VOCODER / b-Neverending Cosmic Version Feat. Dionisos-Hot Biscuit Records",
+   "uri": "https://www.youtube.com/watch?v=zwcXmHQOkZI"
+  }
+ ],
+ "year": 2024
+}

@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6775679,
+   "join": "",
+   "name": "Daniel Monaco",
+   "resource_url": "https://api.discogs.com/artists/6775679",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zsfK2kGRcOxyjM8jrJ6GyFJsu1a9G7a3Y-bOL6KxsqI/rs:fit/g:sm/q:90/h:600/w:558/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY3NzU2/NzktMTc1NzQxODM5/MS01MTM1LnBuZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 32064690,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/AkbJS-0Wx8xxs2c6EgZDmW37VUuEHqiR5OujntNaxvY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDY0/NjkwLTE3Njk2MTE3/NzQtMzE4My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/AkbJS-0Wx8xxs2c6EgZDmW37VUuEHqiR5OujntNaxvY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDY0/NjkwLTE3Njk2MTE3/NzQtMzE4My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/qwz75EByydQgGd8Pxa6j6Rh6vIk0XR6FPciTQLV0z_o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDY0/NjkwLTE3Njk2MTE3/NzQtMzE4My5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RH-STORE JAMS 028",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 560729,
+   "name": "Rush Hour Store Jams",
+   "resource_url": "https://api.discogs.com/labels/560729",
+   "thumbnail_url": "https://i.discogs.com/XU0i43LWjC6FwCbuV3LuvRAuaY6vmmGPy8fGMv7fTo8/rs:fit/g:sm/q:90/h:186/w:239/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2MDcy/OS0xNTcxOTA2MTE0/LTgzMDMuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2024-10-00",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Mamela",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Mamela",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Kalam Kalam",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/32064690-Daniel-Monaco-Mamela",
+ "videos": [
+  {
+   "duration": 420,
+   "title": "Daniel Monaco - Mamela [RH-STOREJAMS028]",
+   "uri": "https://www.youtube.com/watch?v=-wE1RNJRVNA"
+  },
+  {
+   "duration": 365,
+   "title": "Daniel Monaco - Kalam Kalam [RH-STOREJAMS028]",
+   "uri": "https://www.youtube.com/watch?v=rJXRip3gPcw"
+  }
+ ],
+ "year": 2024
+}

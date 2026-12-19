@@ -1,0 +1,475 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 292539,
+   "join": "",
+   "name": "Mason Williams",
+   "resource_url": "https://api.discogs.com/artists/292539",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/a6E0qStiMbSYSDENd-pUx7pKy-RwoS1tihVOcoDiLZU/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5MjUz/OS0xNTA5MDAzMjA3/LTEyNzguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Terre Haute Pressing"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1665781,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/_BNQV_HmzftFGPCZgbC3Xkcfy52sLSCyG4bvUxs_sE8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjU3/ODEtMTM3NjI2NDk5/NC03ODEzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_BNQV_HmzftFGPCZgbC3Xkcfy52sLSCyG4bvUxs_sE8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjU3/ODEtMTM3NjI2NDk5/NC03ODEzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/RnLG2RbACuFO3UQC_5nReruhytIJDeINR45ZV-I2p7A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjU3/ODEtMTM3NjI2NDk5/NC03ODEzLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WS 1788",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 102249,
+   "name": "Warner Bros. - Seven Arts Records",
+   "resource_url": "https://api.discogs.com/labels/102249",
+   "thumbnail_url": "https://i.discogs.com/Gnnr2-6FlOK3a315hQPhLwDaiNdfBATcXfGfy2SExR4/rs:fit/g:sm/q:90/h:466/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMjI0/OS0xNjQ2NDMzODk2/LTMzODguanBlZw.jpeg"
+  },
+  {
+   "catno": "1788",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 102249,
+   "name": "Warner Bros. - Seven Arts Records",
+   "resource_url": "https://api.discogs.com/labels/102249",
+   "thumbnail_url": "https://i.discogs.com/Gnnr2-6FlOK3a315hQPhLwDaiNdfBATcXfGfy2SExR4/rs:fit/g:sm/q:90/h:466/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMjI0/OS0xNjQ2NDMzODk2/LTMzODguanBlZw.jpeg"
+  }
+ ],
+ "notes": "Catalog numbers:\n1788 - Front Cover, Spine\nWS 1788 - Back Cover, Label\nComes with 12\"x12\" 2pg insert.\n\nRunouts are etched except 'o' is stamped.",
+ "released": "1969",
+ "styles": [
+  "Folk Rock",
+  "Pop Rock"
+ ],
+ "title": "Music By Mason Williams",
+ "tracklist": [
+  {
+   "duration": "2:45",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 292539,
+     "join": "",
+     "name": "Mason Williams",
+     "resource_url": "https://api.discogs.com/artists/292539",
+     "role": "Adapted By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292539,
+     "join": "",
+     "name": "Mason Williams",
+     "resource_url": "https://api.discogs.com/artists/292539",
+     "role": "Arranged By [Guitar]",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Greensleeves",
+   "type_": "track"
+  },
+  {
+   "duration": "2:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 406954,
+     "join": "",
+     "name": "John Hartford",
+     "resource_url": "https://api.discogs.com/artists/406954",
+     "role": "Banjo",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1072597,
+     "join": "",
+     "name": "Bill Cunningham (2)",
+     "resource_url": "https://api.discogs.com/artists/1072597",
+     "role": "Fiddle",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292539,
+     "join": "",
+     "name": "Mason Williams",
+     "resource_url": "https://api.discogs.com/artists/292539",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Bucko's Memoirs",
+   "type_": "track"
+  },
+  {
+   "duration": "4:08",
+   "extraartists": [
+    {
+     "anv": "Denny Vaughn",
+     "id": 1037719,
+     "join": "",
+     "name": "Denis Vaughan",
+     "resource_url": "https://api.discogs.com/artists/1037719",
+     "role": "Musette",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 398623,
+     "join": "",
+     "name": "Harry Hyams",
+     "resource_url": "https://api.discogs.com/artists/398623",
+     "role": "Strings [String Quartet]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5141892,
+     "join": "",
+     "name": "Jesse Elrich",
+     "resource_url": "https://api.discogs.com/artists/5141892",
+     "role": "Strings [String Quartet]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 362931,
+     "join": "",
+     "name": "Leonard Malarsky",
+     "resource_url": "https://api.discogs.com/artists/362931",
+     "role": "Strings [String Quartet]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 362932,
+     "join": "",
+     "name": "Sidney Sharp",
+     "resource_url": "https://api.discogs.com/artists/362932",
+     "role": "Strings [String Quartet]",
+     "tracks": ""
+    },
+    {
+     "anv": "Longet",
+     "id": 260322,
+     "join": "",
+     "name": "Claudine Longet",
+     "resource_url": "https://api.discogs.com/artists/260322",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Williams",
+     "id": 292539,
+     "join": "",
+     "name": "Mason Williams",
+     "resource_url": "https://api.discogs.com/artists/292539",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "La Chanson De Claudine",
+   "type_": "track"
+  },
+  {
+   "duration": "2:52",
+   "extraartists": [
+    {
+     "anv": "Michael Deasy",
+     "id": 264987,
+     "join": "",
+     "name": "Mike Deasy",
+     "resource_url": "https://api.discogs.com/artists/264987",
+     "role": "Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1215358,
+     "join": "",
+     "name": "The Clinger Sisters",
+     "resource_url": "https://api.discogs.com/artists/1215358",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1016362,
+     "join": "",
+     "name": "Jim Yester",
+     "resource_url": "https://api.discogs.com/artists/1016362",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gary Alexander",
+     "id": 1230679,
+     "join": "",
+     "name": "Jules Alexander",
+     "resource_url": "https://api.discogs.com/artists/1230679",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Come To Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:45",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 276738,
+     "join": "",
+     "name": "James Burton",
+     "resource_url": "https://api.discogs.com/artists/276738",
+     "role": "Dobro",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1072597,
+     "join": "",
+     "name": "Bill Cunningham (2)",
+     "resource_url": "https://api.discogs.com/artists/1072597",
+     "role": "Fiddle",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 406954,
+     "join": "",
+     "name": "John Hartford",
+     "resource_url": "https://api.discogs.com/artists/406954",
+     "role": "Fiddle",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292539,
+     "join": "",
+     "name": "Mason Williams",
+     "resource_url": "https://api.discogs.com/artists/292539",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Cowboy Buckaroo",
+   "type_": "track"
+  },
+  {
+   "duration": "2:20",
+   "extraartists": [
+    {
+     "anv": "Tom Smothers",
+     "id": 415652,
+     "join": "",
+     "name": "Tommy Smothers",
+     "resource_url": "https://api.discogs.com/artists/415652",
+     "role": "Harmonica",
+     "tracks": ""
+    },
+    {
+     "anv": "Michael Melvoin",
+     "id": 281341,
+     "join": "",
+     "name": "Mike Melvoin",
+     "resource_url": "https://api.discogs.com/artists/281341",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 362932,
+     "join": "",
+     "name": "Sidney Sharp",
+     "resource_url": "https://api.discogs.com/artists/362932",
+     "role": "Violin",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292539,
+     "join": "",
+     "name": "Mason Williams",
+     "resource_url": "https://api.discogs.com/artists/292539",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 257904,
+     "join": "",
+     "name": "Nancy Ames",
+     "resource_url": "https://api.discogs.com/artists/257904",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "The Brothers Theme",
+   "type_": "track"
+  },
+  {
+   "duration": "3:35",
+   "extraartists": [
+    {
+     "anv": "Alvin Casey",
+     "id": 1153585,
+     "join": "",
+     "name": "Al Casey (2)",
+     "resource_url": "https://api.discogs.com/artists/1153585",
+     "role": "Guitar [Guitar Breaks]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292539,
+     "join": "",
+     "name": "Mason Williams",
+     "resource_url": "https://api.discogs.com/artists/292539",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "J. Edgar Swoop",
+   "type_": "track"
+  },
+  {
+   "duration": "2:02",
+   "extraartists": [
+    {
+     "anv": "Denny Vaughn",
+     "id": 1037719,
+     "join": "",
+     "name": "Denis Vaughan",
+     "resource_url": "https://api.discogs.com/artists/1037719",
+     "role": "Musette",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292539,
+     "join": "",
+     "name": "Mason Williams",
+     "resource_url": "https://api.discogs.com/artists/292539",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Sunflower",
+   "type_": "track"
+  },
+  {
+   "duration": "3:18",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 406954,
+     "join": "",
+     "name": "John Hartford",
+     "resource_url": "https://api.discogs.com/artists/406954",
+     "role": "Banjo, Fiddle",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 229494,
+     "join": "",
+     "name": "Hal Blaine",
+     "resource_url": "https://api.discogs.com/artists/229494",
+     "role": "Drums, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292539,
+     "join": "",
+     "name": "Mason Williams",
+     "resource_url": "https://api.discogs.com/artists/292539",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "A Major Thang",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 7730260,
+     "join": "",
+     "name": "St. Mark's Presbyterian Church, Van Nuys, California",
+     "resource_url": "https://api.discogs.com/artists/7730260",
+     "role": "Choir",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1376559,
+     "join": "",
+     "name": "Patty Ingles",
+     "resource_url": "https://api.discogs.com/artists/1376559",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "A Gift Of Song",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1665781-Mason-Williams-Music-By-Mason-Williams",
+ "videos": [
+  {
+   "duration": 166,
+   "title": "Greensleeves - Mason Williams",
+   "uri": "https://www.youtube.com/watch?v=pr1DUn28N-w"
+  },
+  {
+   "duration": 125,
+   "title": "Smothers Brothers Theme Music - Mason Williams",
+   "uri": "https://www.youtube.com/watch?v=VdyBJoM22cI"
+  },
+  {
+   "duration": 203,
+   "title": "Mason Williams - Sunflower",
+   "uri": "https://www.youtube.com/watch?v=SZ5C9PU6vKE"
+  }
+ ],
+ "year": 1969
+}

@@ -1,0 +1,179 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 42179,
+   "join": "",
+   "name": "Al Hudson & The Partners",
+   "resource_url": "https://api.discogs.com/artists/42179",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/P3Gqb9wllcRWyXLL24S0cwflfSNaE8vZ-YbIPrm1S9o/rs:fit/g:sm/q:90/h:600/w:467/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQyMTc5/LTE0NzA2NDk2MDMt/OTE4Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gloversville Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 324514,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/xNGdbfQKme-j8ZtIx3OgfmZhSdjCxMfZ437G2z9OcaY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDUx/NC0xNTU0MDczODc0/LTY4OTcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/xNGdbfQKme-j8ZtIx3OgfmZhSdjCxMfZ437G2z9OcaY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDUx/NC0xNTU0MDczODc0/LTY4OTcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/o-AtyCYCp_r8ts-D4rJZ8OGiY0EkP5VN-cK3ew0pMUA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDUx/NC0xNTU0MDczODc0/LTY4OTcuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCA-13926",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  }
+ ],
+ "notes": "From the LP AA-1136, \"Happy Feet\"\nPerks Music (BMI)\n(P) 1979 MCA Records, Inc.\n© 1977 MCA Records, Inc.\nPrinted in U.S.A.",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "You Can Do It / I Don't Want You To Leave Me",
+ "tracklist": [
+  {
+   "duration": "7:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 324711,
+     "join": "",
+     "name": "Dave Roberson",
+     "resource_url": "https://api.discogs.com/artists/324711",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 349883,
+     "join": "",
+     "name": "Gordon Camp",
+     "resource_url": "https://api.discogs.com/artists/349883",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 83376,
+     "join": "",
+     "name": "Kevin McCord",
+     "resource_url": "https://api.discogs.com/artists/83376",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 191216,
+     "join": "",
+     "name": "Rudy Robinson",
+     "resource_url": "https://api.discogs.com/artists/191216",
+     "role": "Arranged By [Strings]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 62826,
+     "join": "",
+     "name": "Alicia Myers",
+     "resource_url": "https://api.discogs.com/artists/62826",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 83376,
+     "join": "",
+     "name": "Kevin McCord",
+     "resource_url": "https://api.discogs.com/artists/83376",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "You Can Do It",
+   "type_": "track"
+  },
+  {
+   "duration": "3:46",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 191216,
+     "join": "",
+     "name": "Rudy Robinson",
+     "resource_url": "https://api.discogs.com/artists/191216",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "Al Perkins",
+     "resource_url": "",
+     "role": "Executive Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 419993,
+     "join": "",
+     "name": "Leroy Hyter",
+     "resource_url": "https://api.discogs.com/artists/419993",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 712111,
+     "join": "",
+     "name": "Pamala Hyter",
+     "resource_url": "https://api.discogs.com/artists/712111",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "I Don't Want You To Leave Me",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/324514-Al-Hudson-The-Partners-You-Can-Do-It-I-Dont-Want-You-To-Leave-Me",
+ "videos": [
+  {
+   "duration": 427,
+   "title": "AL HUDSON & THE PARTNERS * YOU CAN DO IT * HAPPY FEET (ALICIA MYERS / KEVIN McCORD)",
+   "uri": "https://www.youtube.com/watch?v=iwgBIvhZ5Wc"
+  },
+  {
+   "duration": 221,
+   "title": "Al Hudson & The Partners - I Don't Want You To Leave Me",
+   "uri": "https://www.youtube.com/watch?v=sLpWc1D8z9c"
+  }
+ ],
+ "year": 1979
+}

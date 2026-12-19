@@ -1,0 +1,112 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 57618,
+   "join": "",
+   "name": "Carol Williams",
+   "resource_url": "https://api.discogs.com/artists/57618",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/utMEQNlpzXilOto1W43A_O4i7HR-3B4nHiKKcBCb2Rg/rs:fit/g:sm/q:90/h:600/w:408/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU3NjE4/LTEzMzA0MjM4MjQu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Promo",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1163028,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/RIou6oddXEe3EzAK4XRtkEOkF-Z0JiJF76EnCLAVoPo/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjMw/MjgtMTE5NzI5NTg0/My5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/RIou6oddXEe3EzAK4XRtkEOkF-Z0JiJF76EnCLAVoPo/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjMw/MjgtMTE5NzI5NTg0/My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/o5riZIrluPRZvg-v4de2SNrTQfg0L1Tb12d18N7Qs50/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjMw/MjgtMTE5NzI5NTg0/My5qcGVn.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SPV 47",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 472571,
+   "name": "Vanguard Disco",
+   "resource_url": "https://api.discogs.com/labels/472571",
+   "thumbnail_url": "https://i.discogs.com/lTi5Ft2CXlvW12oKDv-pqPEa4mzQ7yEm4tMPPpgQ1ys/rs:fit/g:sm/q:90/h:180/w:331/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ3MjU3/MS0xMzU0MDI3ODYy/LTcyNjUucG5n.jpeg"
+  }
+ ],
+ "notes": "BPM: 112\n\nPromotion Copy\nNot For Sale\n\n℗ 1981 Vanguard Recording Society, Inc.\nRecorded in USA",
+ "released": "1981",
+ "styles": [
+  "Disco"
+ ],
+ "title": "No One Can Do It (Like You)",
+ "tracklist": [
+  {
+   "duration": "6:57",
+   "position": "A",
+   "title": "No One Can Do It (Like You)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:41",
+   "position": "B",
+   "title": "No One Can Do It (Like You) (Instrumental Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1163028-Carol-Williams-No-One-Can-Do-It-Like-You",
+ "videos": [
+  {
+   "duration": 406,
+   "title": "\"No One Can Do It Like You\" (12\" Shep Pettibone Remix) by Carol Williams from For Discos Only",
+   "uri": "https://www.youtube.com/watch?v=_fVWSSZMOMw"
+  },
+  {
+   "duration": 413,
+   "title": "Carol Williams - No One Can Do It Like You (12 Inch 1981)",
+   "uri": "https://www.youtube.com/watch?v=K8iy-xtjMHI"
+  },
+  {
+   "duration": 411,
+   "title": "Carol Williams - No One Can Do It (Like You) (Remix) 1981",
+   "uri": "https://www.youtube.com/watch?v=Qag4CZhxekY"
+  },
+  {
+   "duration": 492,
+   "title": "Carol Williams - No One Can Do It (Like You) (Special Remix Instrumental Version) ✨Hi-Res Audio✨",
+   "uri": "https://www.youtube.com/watch?v=GR_0xoFReRA"
+  },
+  {
+   "duration": 303,
+   "title": "Carol Williams - No One Can Do It (Like You) (Instrumental Version) - 1981 (Cut)",
+   "uri": "https://www.youtube.com/watch?v=jWyeQ8WDIEM"
+  },
+  {
+   "duration": 421,
+   "title": "CAROL WILLIAMS  - NO ONE CAN DO IT (like you) SPECIAL RE-MIX: SHEP PETTIBONE",
+   "uri": "https://www.youtube.com/watch?v=mSmHR4ZQjnM"
+  },
+  {
+   "duration": 402,
+   "title": "Carol Williams - No One Can Do It (Like You) (Special Remix) ✨Hi-Res Audio✨",
+   "uri": "https://www.youtube.com/watch?v=Uh7QjDvWUjw"
+  }
+ ],
+ "year": 1981
+}

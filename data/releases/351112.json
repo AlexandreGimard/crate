@@ -1,0 +1,138 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 33203,
+   "join": "",
+   "name": "Voyage",
+   "resource_url": "https://api.discogs.com/artists/33203",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/_fgT4DfaHI9HoFf4a-qUKR7pvw2qup2ucGxEpVU79Xs/rs:fit/g:sm/q:90/h:394/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzMjAz/LTE3OTE4Mzc4NjIt/MzIwMi5wbmc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 351112,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/8i1zQ1zKSB2e2d85WYa6LxvGLFdGNbxSfILJkgVAIV8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTEx/Mi0xNjAzMDMyODMy/LTM3MTIuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/8i1zQ1zKSB2e2d85WYa6LxvGLFdGNbxSfILJkgVAIV8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTEx/Mi0xNjAzMDMyODMy/LTM3MTIuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/-uHn8kZRRn4P6GNyNw5HJ_Yh8GjIoH5ly94daaqgJao/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTEx/Mi0xNjAzMDMyODMy/LTM3MTIuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2473 302",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 28560,
+   "name": "Sirocco",
+   "resource_url": "https://api.discogs.com/labels/28560",
+   "thumbnail_url": "https://i.discogs.com/eJweShGmqu_-itbXP6MppGTH_sEYnZ1wk4G0mimZjqw/rs:fit/g:sm/q:90/h:152/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTYw/LTExODcwMTA0OTIu/Z2lm.jpeg"
+  }
+ ],
+ "notes": "French reissue with price code POL 350, not before 1979. \n[url=https://www.discogs.com/Voyage-Fly-Away/release/16077636]Original 1978 French issue[/url] has earlier price code SE.\n\nMusical editions Sforzando / Sirocco\nRecorded & mixed at Studios Trident, London.\nAdditional recording at Studios Ferber, Paris.\n℗ 1978 Sirocco Productions\n© 1978 Editions Sirocco\nExclusive distribution Polydor S.A.\n\nMade and printed in France",
+ "released": null,
+ "styles": [
+  "Disco"
+ ],
+ "title": "Fly Away",
+ "tracklist": [
+  {
+   "duration": "6:18",
+   "position": "A1",
+   "title": "Souvenirs",
+   "type_": "track"
+  },
+  {
+   "duration": "3:02",
+   "position": "A2",
+   "title": "Kechak Fantasy",
+   "type_": "track"
+  },
+  {
+   "duration": "2:09",
+   "position": "A3",
+   "title": "Eastern Trip",
+   "type_": "track"
+  },
+  {
+   "duration": "5:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 581383,
+     "join": "",
+     "name": "Pete Willsher",
+     "resource_url": "https://api.discogs.com/artists/581383",
+     "role": "Steel Guitar",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Tahiti, Tahiti...",
+   "type_": "track"
+  },
+  {
+   "duration": "5:07",
+   "position": "B1",
+   "title": "Let's Fly Away",
+   "type_": "track"
+  },
+  {
+   "duration": "4:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 61483,
+     "join": "",
+     "name": "Pierre Dutour",
+     "resource_url": "https://api.discogs.com/artists/61483",
+     "role": "Trumpet",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Golden Eldorado",
+   "type_": "track"
+  },
+  {
+   "duration": "6:42",
+   "position": "B3",
+   "title": "Gone With The Music",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/351112-Voyage-Fly-Away",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Voyage: Fly Away [Full Album + Bonus] (1978)",
+   "uri": "https://www.youtube.com/watch?v=ne5EK1h_5Dc"
+  },
+  {
+   "duration": 390,
+   "title": "Voyage - Souvenirs ( let's fly away ) 1978 ( Disco )",
+   "uri": "https://www.youtube.com/watch?v=pnI1biUPvBc"
+  }
+ ],
+ "year": 0
+}

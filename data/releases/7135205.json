@@ -1,0 +1,112 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2139457,
+   "join": "",
+   "name": "Homework (4)",
+   "resource_url": "https://api.discogs.com/artists/2139457",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/DlBNBmUTgUB8cphSgakWadmXJ9nf6ZU4_Z7HBXVKT7M/rs:fit/g:sm/q:90/h:333/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIxMzk0/NTctMTM4MTE0NjAy/MS0zNzg4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 7135205,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Ze5Olt_cNQSaVnDNPxq_N2D4nC9hXfIIjLF3Kg4nJWA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzUy/MDUtMTQ0NTUzNDMw/NS03NTk3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Ze5Olt_cNQSaVnDNPxq_N2D4nC9hXfIIjLF3Kg4nJWA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzUy/MDUtMTQ0NTUzNDMw/NS03NTk3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/T54l0OqCSL0HNBiPftWK0J-B2dtShENb8neX4XOXM2g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzUy/MDUtMTQ0NTUzNDMw/NS03NTk3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "LPHWHT07",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 567852,
+   "name": "LPH WHITE",
+   "resource_url": "https://api.discogs.com/labels/567852",
+   "thumbnail_url": "https://i.discogs.com/rAUtvYYjpaI7UDxDe_s1RAKWFao3mpuSLo9uu8s9ueo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU2Nzg1/Mi0xMzg2MjAzNjM5/LTY2NzQuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2015-06-15",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Palindrome 1",
+ "tracklist": [
+  {
+   "duration": "6:00",
+   "position": "A1",
+   "title": "Palindrome 1",
+   "type_": "track"
+  },
+  {
+   "duration": "6:04",
+   "position": "A2",
+   "title": "The Way Back",
+   "type_": "track"
+  },
+  {
+   "duration": "7:10",
+   "position": "B1",
+   "title": "Nonlinear Collapse",
+   "type_": "track"
+  },
+  {
+   "duration": "6:05",
+   "position": "B2",
+   "title": "Yakushima Dreams",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7135205-Homework-4-Palindrome-1",
+ "videos": [
+  {
+   "duration": 279,
+   "title": "Homework - \"Palindrome 1\" (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=wkLpXfgKPk8"
+  },
+  {
+   "duration": 361,
+   "title": "Homework, \"Palindrome 1\"",
+   "uri": "https://www.youtube.com/watch?v=XG4N5yw1L7A"
+  },
+  {
+   "duration": 365,
+   "title": "Homework, \"The Way Back\"",
+   "uri": "https://www.youtube.com/watch?v=SvIVwOLE8og"
+  },
+  {
+   "duration": 431,
+   "title": "Homework, \"Nonlinear Collapse\"",
+   "uri": "https://www.youtube.com/watch?v=GTV7PY1xo10"
+  },
+  {
+   "duration": 366,
+   "title": "Homework, \"Yakushima Dreams\"",
+   "uri": "https://www.youtube.com/watch?v=pSsGlgai1gY"
+  }
+ ],
+ "year": 2015
+}

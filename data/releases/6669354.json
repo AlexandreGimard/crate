@@ -1,0 +1,98 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1655046,
+   "join": "",
+   "name": "Smallpeople",
+   "resource_url": "https://api.discogs.com/artists/1655046",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/MiIvXHSZEn0eNHLFjw-tF0SNWeqNOiMbYLoQZDyytL8/rs:fit/g:sm/q:90/h:447/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2NTUw/NDYtMTMzNTU3NjY2/NC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 6669354,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/-O56ru-mlOtcbXA7qMRqPOsM0tOiZ-a9zm4p45-Miwo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2Njkz/NTQtMTQyNDI2Mzg5/Mi03OTgzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/-O56ru-mlOtcbXA7qMRqPOsM0tOiZ-a9zm4p45-Miwo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2Njkz/NTQtMTQyNDI2Mzg5/Mi03OTgzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/FSjL0Cui36YeSp488d6ew9rwHfQICcZ5hCHRnJRmtCE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2Njkz/NTQtMTQyNDI2Mzg5/Mi03OTgzLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SMALLVILLE 40",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 77423,
+   "name": "Smallville Records",
+   "resource_url": "https://api.discogs.com/labels/77423",
+   "thumbnail_url": "https://i.discogs.com/JwBDx7A3TwpfFtRH1156pITVckDt2Quz5EqgursUlNM/rs:fit/g:sm/q:90/h:301/w:216/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc3NDIz/LTExNzA4ODcyODUu/anBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2015-02-16",
+ "styles": [
+  "Deep House",
+  "Tech House",
+  "Minimal"
+ ],
+ "title": "Lowrider Anarchy",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Blissful Limbo",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Lowrider Anarchy",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Lazy Lama Legend",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6669354-Smallpeople-Lowrider-Anarchy",
+ "videos": [
+  {
+   "duration": 408,
+   "title": "Smallpeople - Blissful Limbo",
+   "uri": "https://www.youtube.com/watch?v=7bY0zgTBzBY"
+  },
+  {
+   "duration": 361,
+   "title": "Lowrider Anarchy",
+   "uri": "https://www.youtube.com/watch?v=3_z7HcB_bX4"
+  },
+  {
+   "duration": 400,
+   "title": "Smallpeople - Lazy Lama Legend",
+   "uri": "https://www.youtube.com/watch?v=h6pOZ0GGyn4"
+  }
+ ],
+ "year": 2015
+}

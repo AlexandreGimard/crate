@@ -1,0 +1,190 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 40360,
+   "join": "",
+   "name": "Howard Jones",
+   "resource_url": "https://api.discogs.com/artists/40360",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/5jR8DwlBZvjJm9z99lksd7kVGdgG5zYfZkrI2qlyIm0/rs:fit/g:sm/q:90/h:600/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQwMzYw/LTE2MzcyMzYwNjYt/MjE5Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Club Edition",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 6924181,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/ijscSg8WOQjCte6ahHFSnaAbFfGPioXt_VfiGceZ1Sg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MjQx/ODEtMTQyOTYxODcy/Mi03NzQyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ijscSg8WOQjCte6ahHFSnaAbFfGPioXt_VfiGceZ1Sg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MjQx/ODEtMTQyOTYxODcy/Mi03NzQyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/LsiUPEBVaa_EaEhxZYbItyJjk2-7jxOsq5WQPcGLaPs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MjQx/ODEtMTQyOTYxODcy/Mi03NzQyLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "40 794 0",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 40396,
+   "name": "WEA",
+   "resource_url": "https://api.discogs.com/labels/40396",
+   "thumbnail_url": "https://i.discogs.com/OlLwGisPXDEwA1k8-419CIjQres0mcFeQEIN2MlsKi8/rs:fit/g:sm/q:90/h:235/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwMzk2/LTE1ODgyNjc2MTMt/OTY0Mi5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1984",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Human's Lib",
+ "tracklist": [
+  {
+   "duration": "4:32",
+   "position": "A1",
+   "title": "Conditioning",
+   "type_": "track"
+  },
+  {
+   "duration": "3:45",
+   "position": "A2",
+   "title": "What Is Love?",
+   "type_": "track"
+  },
+  {
+   "duration": "4:03",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 382123,
+     "join": "",
+     "name": "Davey Payne",
+     "resource_url": "https://api.discogs.com/artists/382123",
+     "role": "Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 75910,
+     "join": "",
+     "name": "Stephen W. Tayler",
+     "resource_url": "https://api.discogs.com/artists/75910",
+     "role": "Saxophone",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Pearl In The Shell",
+   "type_": "track"
+  },
+  {
+   "duration": "5:34",
+   "position": "A4",
+   "title": "Hide And Seek",
+   "type_": "track"
+  },
+  {
+   "duration": "3:42",
+   "position": "A5",
+   "title": "Hunt The Self",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60619,
+     "join": "",
+     "name": "Colin Thurston",
+     "resource_url": "https://api.discogs.com/artists/60619",
+     "role": "Producer, Engineer",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "New Song",
+   "type_": "track"
+  },
+  {
+   "duration": "4:13",
+   "position": "B2",
+   "title": "Don't Always Look At The Rain",
+   "type_": "track"
+  },
+  {
+   "duration": "4:26",
+   "position": "B3",
+   "title": "Equality",
+   "type_": "track"
+  },
+  {
+   "duration": "4:25",
+   "position": "B4",
+   "title": "Natural",
+   "type_": "track"
+  },
+  {
+   "duration": "4:03",
+   "position": "B5",
+   "title": "Human's Lib",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6924181-Howard-Jones-Humans-Lib",
+ "videos": [
+  {
+   "duration": 256,
+   "title": "New Song",
+   "uri": "https://www.youtube.com/watch?v=f6joXZ6Zl6w"
+  },
+  {
+   "duration": 246,
+   "title": "Human's Lib",
+   "uri": "https://www.youtube.com/watch?v=JsnHcsa1a4Y"
+  },
+  {
+   "duration": 275,
+   "title": "Conditioning",
+   "uri": "https://www.youtube.com/watch?v=Nq42XcPMjhg"
+  },
+  {
+   "duration": 199,
+   "title": "Law Of The Jungle",
+   "uri": "https://www.youtube.com/watch?v=A3pgw0tDZeU"
+  },
+  {
+   "duration": 268,
+   "title": "Natural",
+   "uri": "https://www.youtube.com/watch?v=1D8ZKI_Rg6Q"
+  },
+  {
+   "duration": 394,
+   "title": "What Is Love? (2018 Remaster)",
+   "uri": "https://www.youtube.com/watch?v=qB4ULcRVfyM"
+  },
+  {
+   "duration": 242,
+   "title": "Pearl in the Shell (2008 Remastered Version)",
+   "uri": "https://www.youtube.com/watch?v=w2b0G5RSygk"
+  }
+ ],
+ "year": 1984
+}

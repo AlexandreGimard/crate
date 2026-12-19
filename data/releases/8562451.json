@@ -1,0 +1,130 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 5066155,
+   "join": "",
+   "name": "Felix Leifur",
+   "resource_url": "https://api.discogs.com/artists/5066155",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Oj41IYjn-oZLSfpWtgvSSrB4L3eObiIboJWo-Hx8nuA/rs:fit/g:sm/q:90/h:398/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTUwNjYx/NTUtMTQ2OTQ3ODc1/OC05OTgxLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 8562451,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/50hY_k18w-W3VWEZJA1UmZZH32zRZAtthnHcU5cwjEg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NjI0/NTEtMTQ2NDYyMDcy/NC04NDQ3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/50hY_k18w-W3VWEZJA1UmZZH32zRZAtthnHcU5cwjEg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NjI0/NTEtMTQ2NDYyMDcy/NC04NDQ3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/cw8bcbE0-tt2mPwfJdZ2CuIVWihhuiGl8uz9htuu4oE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NjI0/NTEtMTQ2NDYyMDcy/NC04NDQ3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DIRT097",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 31242,
+   "name": "Dirt Crew Recordings",
+   "resource_url": "https://api.discogs.com/labels/31242",
+   "thumbnail_url": "https://i.discogs.com/7kWdVUoakIYRT5qKhKGAEQjyWLIwDVFINhN5Y3eaYzo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMjQy/LTE0MDg0MzQ2NjYt/NDg4Mi5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2016-05-23",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "The Sunday Club EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "That Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "7:54",
+   "position": "A1",
+   "title": "Berg Toppur",
+   "type_": "track"
+  },
+  {
+   "duration": "6:17",
+   "position": "A2",
+   "title": "Giving",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "This Side",
+   "type_": "heading"
+  },
+  {
+   "duration": "6:27",
+   "position": "B1",
+   "title": "The Sunday Club",
+   "type_": "track"
+  },
+  {
+   "duration": "5:26",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4001150,
+     "join": "",
+     "name": "Hidden Spheres",
+     "resource_url": "https://api.discogs.com/artists/4001150",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Berg Toppur (Hidden Spheres \"Rocky Top\" Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8562451-Felix-Leifur-The-Sunday-Club-EP",
+ "videos": [
+  {
+   "duration": 476,
+   "title": "Felix Leifur - Berg Toppur",
+   "uri": "https://www.youtube.com/watch?v=mPBV2Em4mkY"
+  },
+  {
+   "duration": 377,
+   "title": "Felix Leifur - Giving",
+   "uri": "https://www.youtube.com/watch?v=BTqyThmFSGA"
+  },
+  {
+   "duration": 391,
+   "title": "Felix Leifur - The Sunday Club |Dirt Crew|",
+   "uri": "https://www.youtube.com/watch?v=qwUjE-wF2Dg"
+  },
+  {
+   "duration": 327,
+   "title": "Felix Leifur - Berg Toppur (Hidden Spheres Rocky Top Remix)",
+   "uri": "https://www.youtube.com/watch?v=ZItTgIT7E_4"
+  }
+ ],
+ "year": 2016
+}

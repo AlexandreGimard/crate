@@ -1,0 +1,123 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 145420,
+   "join": "",
+   "name": "Johnny Kemp",
+   "resource_url": "https://api.discogs.com/artists/145420",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/i2_-dUJQbd0iY6pfrP3cY9uTc_YYreDXS-6El1wlXmU/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0NTQy/MC0xNTM5ODA0OTU4/LTgyMjcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Hip Hop",
+  "Funk / Soul"
+ ],
+ "id": 421003,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/BeuO7qRYGu1mnTfzD4zVht9hrhOIuFS4JueSpuUJUYY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTAw/My0xNjk1OTk5NDA5/LTYwMDcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/BeuO7qRYGu1mnTfzD4zVht9hrhOIuFS4JueSpuUJUYY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTAw/My0xNjk1OTk5NDA5/LTYwMDcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/qk_wiFVUIE2EtU9SqYM1_HCUeTXSmrYo21No_gnoztM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTAw/My0xNjk1OTk5NDA5/LTYwMDcuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "44 07588",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Special Version From The Columbia Lp: \"Secrets Of Flying\" BFC 40770\n\nRecorded at New Music Group Studios, Stamford, CT\nRemixed at Soundworks Recording Studios, Ltd. New York, NY\nMastered at Frankford Wayne Mastering Labs, New York, NY\n\nPromo copies came in a black die-cut sleeve with a hype sticker on the front & with a gold embossed promo stamp on the back.",
+ "released": "1988",
+ "styles": [
+  "New Jack Swing"
+ ],
+ "title": "Just Got Paid",
+ "tracklist": [
+  {
+   "duration": "5:25",
+   "position": "A1",
+   "title": "Just Got Paid",
+   "type_": "track"
+  },
+  {
+   "duration": "3:35",
+   "position": "A2",
+   "title": "Just Got Paid (7\" Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:20",
+   "position": "B1",
+   "title": "Just Got Paid (Dub Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:25",
+   "position": "B2",
+   "title": "Just Got Paid (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/421003-Johnny-Kemp-Just-Got-Paid",
+ "videos": [
+  {
+   "duration": 323,
+   "title": "Johnny Kemp - Just Got Paid (1988)",
+   "uri": "https://www.youtube.com/watch?v=Q06P7KTJ-6A"
+  },
+  {
+   "duration": 221,
+   "title": "Johnny Kemp - Just Got Paid (Countdown,1988)",
+   "uri": "https://www.youtube.com/watch?v=pCAEFoRSuQc"
+  },
+  {
+   "duration": 212,
+   "title": "Johnny Kemp - Just Got Paid (Short Version)",
+   "uri": "https://www.youtube.com/watch?v=Tx-i8PJFaIc"
+  },
+  {
+   "duration": 328,
+   "title": "Johnny Kemp - Just Got Paid",
+   "uri": "https://www.youtube.com/watch?v=jl1mQASHc48"
+  },
+  {
+   "duration": 459,
+   "title": "JOHNNY KEMP - JUST GOT PAID The Democratic 3 Counterfeit Mix * Columbia Records XPR1366",
+   "uri": "https://www.youtube.com/watch?v=68TCVAyyR7Q"
+  },
+  {
+   "duration": 355,
+   "title": "Johnny Kemp - Just Got Paid (The Count The Feet Mix)",
+   "uri": "https://www.youtube.com/watch?v=K4lciiF8HSA"
+  },
+  {
+   "duration": 325,
+   "title": "Johnny Kemp \"Just Got Paid\" (Dub Mix)*",
+   "uri": "https://www.youtube.com/watch?v=m13RwC_pw50"
+  }
+ ],
+ "year": 1988
+}

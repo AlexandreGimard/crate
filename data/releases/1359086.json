@@ -1,0 +1,138 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 936809,
+   "join": "",
+   "name": "Babytalk",
+   "resource_url": "https://api.discogs.com/artists/936809",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1359086,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/TN3lwLyDLyRG6QxMjuNE9gM4_CyYSUWmK4pCZ4EcP88/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTkw/ODYtMTIyMzQ5NDk3/Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/TN3lwLyDLyRG6QxMjuNE9gM4_CyYSUWmK4pCZ4EcP88/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTkw/ODYtMTIyMzQ5NDk3/Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/zzlf9cFRmmk5gxsNm1NRwVnE4_qn8i0Ev32ovzAbb_U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTkw/ODYtMTIyMzQ5NDk3/Ny5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "STD 002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 105119,
+   "name": "Stickydisc Recordings",
+   "resource_url": "https://api.discogs.com/labels/105119",
+   "thumbnail_url": "https://i.discogs.com/GxLeQPAB8I6PHi9MZ1IPrXnqjx_pcrljNiBpzqP1BQI/rs:fit/g:sm/q:90/h:196/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNTEx/OS0xNzUyNzQ0MzE3/LTI5NTMuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Side A plays at 45 RPM.\r\nSide B plays at 33 ⅓ RPM.\r\n",
+ "released": "2008-06-00",
+ "styles": [
+  "House",
+  "Nu-Disco"
+ ],
+ "title": "Chance",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 770227,
+     "join": "",
+     "name": "Morgan Wiley",
+     "resource_url": "https://api.discogs.com/artists/770227",
+     "role": "Keyboards [Additional]",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Chance",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 172650,
+     "join": "",
+     "name": "Eric Broucek",
+     "resource_url": "https://api.discogs.com/artists/172650",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 904910,
+     "join": "",
+     "name": "Hercules & Love Affair",
+     "resource_url": "https://api.discogs.com/artists/904910",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Chance (Hercules & Love Affair Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 936809,
+     "join": "",
+     "name": "Babytalk",
+     "resource_url": "https://api.discogs.com/artists/936809",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Chance (Babytalk Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1359086-Babytalk-Chance",
+ "videos": [
+  {
+   "duration": 565,
+   "title": "babytalk  - chance (original mix)",
+   "uri": "https://www.youtube.com/watch?v=wzljecxxjZU"
+  },
+  {
+   "duration": 311,
+   "title": "Babytalk | Chance (Hercules & Love Affair Remix)",
+   "uri": "https://www.youtube.com/watch?v=ZcnQZ_eiu0M"
+  },
+  {
+   "duration": 392,
+   "title": "Chance (Babytalk Remix)",
+   "uri": "https://www.youtube.com/watch?v=B_OljJa5_Cg"
+  }
+ ],
+ "year": 2008
+}

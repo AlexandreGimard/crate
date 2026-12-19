@@ -1,0 +1,321 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 70828,
+   "join": "",
+   "name": "King Crimson",
+   "resource_url": "https://api.discogs.com/artists/70828",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/v3MaD3V7IrdpdHpqUU2bqQV_y8Ow9sPOPzxfCGmhOBI/rs:fit/g:sm/q:90/h:600/w:438/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcwODI4/LTE0NTE2MTA2Mjct/NzI2OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 4897780,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/_8lFjvKVZ5wbIuoKCgmy_TAUOsOt359cwRKfHBQyvBQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTc3/ODAtMTM3ODgxNjE0/Mi0xNTMyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_8lFjvKVZ5wbIuoKCgmy_TAUOsOt359cwRKfHBQyvBQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTc3/ODAtMTM3ODgxNjE0/Mi0xNTMyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/dPIdyoNFOZhTTremzUAEIVyg9mZHABa-nVu0EKtHRmQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTc3/ODAtMTM3ODgxNjE0/Mi0xNTMyLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6396 027",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8377,
+   "name": "Island Records",
+   "resource_url": "https://api.discogs.com/labels/8377",
+   "thumbnail_url": "https://i.discogs.com/Fxrre24n1gnsNRrmjrwjMC79o2Sp-rGzcuYQ-yqUyUU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzNzct/MTYzNjU4Mjc0NC04/MDg5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Some copies have been released with a \"King Crimson\" sticker on front cover, some without.\n\nOriginal French first issue, with palm tree & pink rim labels.\nReissue [r=1763251] has different labels, but the same sleeve.\n\nRecorded at Command Studios, London - Jan & Feb 1973.\n\nAll runouts are machine stamped.\n\nA King Crimson Production for E.G. Records (David & Mark).\n\n℗ 1973.\n\nMade and Printed in France.",
+ "released": "1973",
+ "styles": [
+  "Prog Rock"
+ ],
+ "title": "Larks' Tongues In Aspic",
+ "tracklist": [
+  {
+   "duration": "13:36",
+   "extraartists": [
+    {
+     "anv": "Bruford",
+     "id": 129858,
+     "join": "",
+     "name": "Bill Bruford",
+     "resource_url": "https://api.discogs.com/artists/129858",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Cross",
+     "id": 215685,
+     "join": "",
+     "name": "David Cross",
+     "resource_url": "https://api.discogs.com/artists/215685",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Muir",
+     "id": 252062,
+     "join": "",
+     "name": "Jamie Muir",
+     "resource_url": "https://api.discogs.com/artists/252062",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Wetton",
+     "id": 252061,
+     "join": "",
+     "name": "John Wetton",
+     "resource_url": "https://api.discogs.com/artists/252061",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Larks' Tongues In Aspic, Part One",
+   "type_": "track"
+  },
+  {
+   "duration": "2:49",
+   "extraartists": [
+    {
+     "anv": "Wetton",
+     "id": 252061,
+     "join": "",
+     "name": "John Wetton",
+     "resource_url": "https://api.discogs.com/artists/252061",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Palmer-James",
+     "id": 403072,
+     "join": "",
+     "name": "Richard Palmer-James",
+     "resource_url": "https://api.discogs.com/artists/403072",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Book Of Saturday",
+   "type_": "track"
+  },
+  {
+   "duration": "7:40",
+   "extraartists": [
+    {
+     "anv": "Cross",
+     "id": 215685,
+     "join": "",
+     "name": "David Cross",
+     "resource_url": "https://api.discogs.com/artists/215685",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Palmer-James",
+     "id": 403072,
+     "join": "",
+     "name": "Richard Palmer-James",
+     "resource_url": "https://api.discogs.com/artists/403072",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Exiles",
+   "type_": "track"
+  },
+  {
+   "duration": "7:54",
+   "extraartists": [
+    {
+     "anv": "Wetton",
+     "id": 252061,
+     "join": "",
+     "name": "John Wetton",
+     "resource_url": "https://api.discogs.com/artists/252061",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Palmer-James",
+     "id": 403072,
+     "join": "",
+     "name": "Richard Palmer-James",
+     "resource_url": "https://api.discogs.com/artists/403072",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Easy Money",
+   "type_": "track"
+  },
+  {
+   "duration": "7:26",
+   "extraartists": [
+    {
+     "anv": "Bruford",
+     "id": 129858,
+     "join": "",
+     "name": "Bill Bruford",
+     "resource_url": "https://api.discogs.com/artists/129858",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Cross",
+     "id": 215685,
+     "join": "",
+     "name": "David Cross",
+     "resource_url": "https://api.discogs.com/artists/215685",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Muir",
+     "id": 252062,
+     "join": "",
+     "name": "Jamie Muir",
+     "resource_url": "https://api.discogs.com/artists/252062",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Wetton",
+     "id": 252061,
+     "join": "",
+     "name": "John Wetton",
+     "resource_url": "https://api.discogs.com/artists/252061",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "The Talking Drum",
+   "type_": "track"
+  },
+  {
+   "duration": "7:12",
+   "extraartists": [
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Larks' Tongues In Aspic, Part Two",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4897780-King-Crimson-Larks-Tongues-In-Aspic",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Larks' Tongues In Aspic (Part I)",
+   "uri": "https://www.youtube.com/watch?v=pxJdld076ok"
+  },
+  {
+   "duration": 176,
+   "title": "Book Of Saturday",
+   "uri": "https://www.youtube.com/watch?v=ANmsk_QbZGs"
+  },
+  {
+   "duration": 462,
+   "title": "Exiles",
+   "uri": "https://www.youtube.com/watch?v=X9mzSwXInbA"
+  },
+  {
+   "duration": 475,
+   "title": "Easy Money",
+   "uri": "https://www.youtube.com/watch?v=ZoOXzvEceeI"
+  },
+  {
+   "duration": 445,
+   "title": "The Talking Drum",
+   "uri": "https://www.youtube.com/watch?v=COK14w9_U2I"
+  },
+  {
+   "duration": 440,
+   "title": "Larks' Tongues In Aspic Pt. II",
+   "uri": "https://www.youtube.com/watch?v=moxXT2rRedo"
+  }
+ ],
+ "year": 1973
+}

@@ -1,0 +1,296 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 267008,
+   "join": "",
+   "name": "Little River Band",
+   "resource_url": "https://api.discogs.com/artists/267008",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/DwncrkD0J_-yrb6pxgxd6c2EIG3QzGGgSG-dOznVlOY/rs:fit/g:sm/q:90/h:363/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2NzAw/OC0xNjIzNTkxNjg2/LTIxMDIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition",
+    "Reissue",
+    "Remastered",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 2907346,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/X1zSJMO0OtSk-BE8T-ek2jQNSGXXDGxJ7h7aIFz9294/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDcz/NDYtMTU0MTU5ODY5/NS04ODczLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/X1zSJMO0OtSk-BE8T-ek2jQNSGXXDGxJ7h7aIFz9294/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDcz/NDYtMTU0MTU5ODY5/NS04ODczLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/a8B_Y1pK8-kW1-cawyQDX-hDYIDIlLbwisHwVgBByF8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDcz/NDYtMTU0MTU5ODY5/NS04ODczLmpwZWc.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MFSL 1-036",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 35095,
+   "name": "Mobile Fidelity Sound Lab",
+   "resource_url": "https://api.discogs.com/labels/35095",
+   "thumbnail_url": "https://i.discogs.com/a5p6jWNVQWhYCQUr2Xy2TlGOfWGXGxxGhmCPMk6l9I0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM1MDk1/LTE0NjMwNzQ4NDYt/NzQ3NC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Issued with a 12x12\" color lyric and credits/photo insert. Two additional inserts may be included - catalog of \"Original Master Recording™\", and defect return form.\n\n[From cover back]\nProduced in Australia by John Boylan and Little River Band\nManufactured and distributed by MFSL, Inc., Chatsworth, CA91311\n©℗1979 Capitol Records, Inc.\n\n[From lyric/credits insert]\nRecorded at AAV Australia, South Melbourne\nAdditional recording at TCS Studios\nAll songs copyright © 1979 by Fiberchem International B. V. All Administrative rights for U.S.A. and Canada controlled by Screen Gems-EMI Music Inc./BMI.\nHalf-speed production and mastering by Original Mastering Works™\nSpecially plated and pressed on high definition super vinyl by Victor Company of Japan Ltd.\nSpecial static free-dust free inner sleeve.\nSpecial Heavy Duty Protective Packaging.\nSource: The original stereo master tape.\nMastered with the ortofon cutting system.\n[Mobile Fidelity Sound Lab logo] a division of MFSL, Inc.\n\n[From labels]\nManufactured and distributed by MFSL, Inc.\n℗1979 Capitol Records, Inc.\n\nRunouts are etched except on variant 2 '112 ⁜' and 'G' are stamped",
+ "released": "1980-08-00",
+ "styles": [
+  "Country Rock"
+ ],
+ "title": "First Under The Wire",
+ "tracklist": [
+  {
+   "duration": "3:58",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 445641,
+     "join": "",
+     "name": "David Briggs (3)",
+     "resource_url": "https://api.discogs.com/artists/445641",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Lonesome Loser",
+   "type_": "track"
+  },
+  {
+   "duration": "4:18",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 207027,
+     "join": "",
+     "name": "John Boylan",
+     "resource_url": "https://api.discogs.com/artists/207027",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 664228,
+     "join": "",
+     "name": "Glenn Shorrock",
+     "resource_url": "https://api.discogs.com/artists/664228",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "The Rumor",
+   "type_": "track"
+  },
+  {
+   "duration": "4:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 933737,
+     "join": "",
+     "name": "Barry Quinn",
+     "resource_url": "https://api.discogs.com/artists/933737",
+     "role": "Vibraphone",
+     "tracks": ""
+    },
+    {
+     "anv": "B. Birtles-G. Goble",
+     "id": 1543442,
+     "join": "",
+     "name": "Birtles & Goble",
+     "resource_url": "https://api.discogs.com/artists/1543442",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "By My Side",
+   "type_": "track"
+  },
+  {
+   "duration": "5:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 383810,
+     "join": "",
+     "name": "Bill Harrower",
+     "resource_url": "https://api.discogs.com/artists/383810",
+     "role": "Tenor Saxophone [Tenor Sax]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 664228,
+     "join": "",
+     "name": "Glenn Shorrock",
+     "resource_url": "https://api.discogs.com/artists/664228",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Cool Change",
+   "type_": "track"
+  },
+  {
+   "duration": "3:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 630174,
+     "join": "",
+     "name": "Graham Goble",
+     "resource_url": "https://api.discogs.com/artists/630174",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "It's Not A Wonder",
+   "type_": "track"
+  },
+  {
+   "duration": "2:42",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 445641,
+     "join": "",
+     "name": "David Briggs (3)",
+     "resource_url": "https://api.discogs.com/artists/445641",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Hard Life (Prelude)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:46",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 630174,
+     "join": "",
+     "name": "Graham Goble",
+     "resource_url": "https://api.discogs.com/artists/630174",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Hard Life",
+   "type_": "track"
+  },
+  {
+   "duration": "4:24",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 383810,
+     "join": "",
+     "name": "Bill Harrower",
+     "resource_url": "https://api.discogs.com/artists/383810",
+     "role": "Alto Saxophone [Alto Sax]",
+     "tracks": ""
+    },
+    {
+     "anv": "B. Birtles-G. Goble",
+     "id": 1543442,
+     "join": "",
+     "name": "Birtles & Goble",
+     "resource_url": "https://api.discogs.com/artists/1543442",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Middle Man",
+   "type_": "track"
+  },
+  {
+   "duration": "4:16",
+   "extraartists": [
+    {
+     "anv": "B. Birtles-G. Goble",
+     "id": 1543442,
+     "join": "",
+     "name": "Birtles & Goble",
+     "resource_url": "https://api.discogs.com/artists/1543442",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Man On The Run",
+   "type_": "track"
+  },
+  {
+   "duration": "5:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 445641,
+     "join": "",
+     "name": "David Briggs (3)",
+     "resource_url": "https://api.discogs.com/artists/445641",
+     "role": "Electric Sitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 630174,
+     "join": "",
+     "name": "Graham Goble",
+     "resource_url": "https://api.discogs.com/artists/630174",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Mistress Of Mine",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2907346-Little-River-Band-First-Under-The-Wire",
+ "videos": [
+  {
+   "duration": 300,
+   "title": "Cool Change Little River Band",
+   "uri": "https://www.youtube.com/watch?v=9bKwRW0l-Qk"
+  },
+  {
+   "duration": 236,
+   "title": "Little River Band - Lonesome Loser",
+   "uri": "https://www.youtube.com/watch?v=MNqqs4h4M7c"
+  },
+  {
+   "duration": 266,
+   "title": "Little River Band - \"Middle Man\"",
+   "uri": "https://www.youtube.com/watch?v=YWFVUOQg2DI"
+  }
+ ],
+ "year": 1980
+}

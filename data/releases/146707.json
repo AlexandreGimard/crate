@@ -1,0 +1,231 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 5310,
+   "join": "",
+   "name": "Ten City",
+   "resource_url": "https://api.discogs.com/artists/5310",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/yqgmgYcSx2x64JgY_eCEdpA8ZtxRwG5edOFm_3mFw_k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTUzMTAt/MTc5MzQ3NjE0MS05/MDc2LnBuZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "SP - Specialty Pressing"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 146707,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/IvsPgh5iOoLGVcCvU7sWxEep2ciNg5CSU47xwY-HD4M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njcw/Ny0xMzAzMjI1ODg5/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/IvsPgh5iOoLGVcCvU7sWxEep2ciNg5CSU47xwY-HD4M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njcw/Ny0xMzAzMjI1ODg5/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/0WMiL9BMB71TkEfemh-jx9i2qOahLgG-UYcGGt2jmos/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njcw/Ny0xMzAzMjI1ODg5/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "0-86409",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": "SBK April Music, Inc./Ackee Music, Guy Vaughn Music, ASCAP/SBK Blackwood Music, Inc./Been Stung Music, BMI",
+ "released": "1989",
+ "styles": [
+  "Garage House"
+ ],
+ "title": "Where Do We Go?",
+ "tracklist": [
+  {
+   "duration": "4:52",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13808,
+     "join": "",
+     "name": "Boyd Jarvis",
+     "resource_url": "https://api.discogs.com/artists/13808",
+     "role": "Overdubbed By [Overdubs]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 46212,
+     "join": "",
+     "name": "Gordon Williams",
+     "resource_url": "https://api.discogs.com/artists/46212",
+     "role": "Overdubbed By [Overdubs]",
+     "tracks": ""
+    },
+    {
+     "anv": "Terry Burros",
+     "id": 59551,
+     "join": "",
+     "name": "Terry Burrus",
+     "resource_url": "https://api.discogs.com/artists/59551",
+     "role": "Overdubbed By [Overdubs]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 17934,
+     "join": "",
+     "name": "Timmy Regisford",
+     "resource_url": "https://api.discogs.com/artists/17934",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Where Do We Go? (Dance Remix Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:37",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 207982,
+     "join": "",
+     "name": "Steve \"Silk\" Hurley",
+     "resource_url": "https://api.discogs.com/artists/207982",
+     "role": "Overdubbed By [Overdubs], Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Where Do We Go? (House Of Trix Piano Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:04",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 160667,
+     "join": "",
+     "name": "Earl Young",
+     "resource_url": "https://api.discogs.com/artists/160667",
+     "role": "Drums [Live Drums By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1104,
+     "join": "",
+     "name": "Marshall Jefferson",
+     "resource_url": "https://api.discogs.com/artists/1104",
+     "role": "Overdubbed By [Overdubs], Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Where Do We Go? (Earl Young's Revenge)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/146707-Ten-City-Where-Do-We-Go",
+ "videos": [
+  {
+   "duration": 241,
+   "title": "Ten City - Where Do We Go?",
+   "uri": "https://www.youtube.com/watch?v=dIapN1gCZFM"
+  },
+  {
+   "duration": 334,
+   "title": "Ten City | Where Do We Go? (House Of Trix Piano Remix)",
+   "uri": "https://www.youtube.com/watch?v=mUuGhQHGn9I"
+  },
+  {
+   "duration": 336,
+   "title": "Where Do We Go (House Of Trix Piano Remix) - Ten City | 80s Club Mixes | 80s Dance Music | 80s House",
+   "uri": "https://www.youtube.com/watch?v=9JJZ7uczXrA"
+  },
+  {
+   "duration": 0,
+   "title": "Ten City - Where Do We Go? (Drive Time Extended Club Version)",
+   "uri": "https://www.youtube.com/watch?v=T7ZdVIPAiJ0"
+  },
+  {
+   "duration": 459,
+   "title": "Ten City - Where Do We Go? (Steve \"Silk\" Hurley  & Timmy Regisford 12\" U.K. Remix)",
+   "uri": "https://www.youtube.com/watch?v=_FWcim54BX0"
+  },
+  {
+   "duration": 242,
+   "title": "Ten City - Where Do We Go? (Edit)",
+   "uri": "https://www.youtube.com/watch?v=__m5ggTaeRw"
+  },
+  {
+   "duration": 513,
+   "title": "Ten City - Where Do We Go? (Dance Remix)",
+   "uri": "https://www.youtube.com/watch?v=WFpAprN6X-8"
+  },
+  {
+   "duration": 326,
+   "title": "Where Do We Go?",
+   "uri": "https://www.youtube.com/watch?v=Ez40HZHlul0"
+  },
+  {
+   "duration": 243,
+   "title": "Ten City \"Where Do We Go\" (Steve 'Silk' Hurley Edit)",
+   "uri": "https://www.youtube.com/watch?v=HnE8o53XnAI"
+  },
+  {
+   "duration": 59,
+   "title": "Ten City – Where Do We Go? [Atlantic] (1989)",
+   "uri": "https://www.youtube.com/watch?v=_-KRDsZYGHs"
+  },
+  {
+   "duration": 326,
+   "title": "ten city ( where do we go ? )  1989",
+   "uri": "https://www.youtube.com/watch?v=yMcPscoVMnM"
+  },
+  {
+   "duration": 254,
+   "title": "Ten City - Where Do We Go? 45 RPM vinyl",
+   "uri": "https://www.youtube.com/watch?v=cEHa5Nhm15Q"
+  },
+  {
+   "duration": 22,
+   "title": "(Ten City) Where do we go?",
+   "uri": "https://www.youtube.com/watch?v=Rep_6KTHr7E"
+  },
+  {
+   "duration": 451,
+   "title": "Ten City - Where Do We Go? (Timmy Regisford 12” Extended Remix)",
+   "uri": "https://www.youtube.com/watch?v=1X78jkUcZyg"
+  },
+  {
+   "duration": 322,
+   "title": "ten city ( where do go ) 1989",
+   "uri": "https://www.youtube.com/watch?v=kDzrcyUIn1s"
+  },
+  {
+   "duration": 485,
+   "title": "Ten City | Where Do We Go? (Earl Young's Revenge)",
+   "uri": "https://www.youtube.com/watch?v=FnD3vPR1tP0"
+  }
+ ],
+ "year": 1989
+}

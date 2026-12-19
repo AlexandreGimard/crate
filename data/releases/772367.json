@@ -1,0 +1,172 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 84752,
+   "join": "",
+   "name": "AC/DC",
+   "resource_url": "https://api.discogs.com/artists/84752",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/k1BmmKuVOUGiKCGGVwXL5YFRe_4mPxf77HdPbgjKwCA/rs:fit/g:sm/q:90/h:424/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg0NzUy/LTE1MzI1NTAwNjUt/ODg0NC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 772367,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/sOb6cyi27tQMPDAX9x8VNhIQzzca_QWXqTdUDh5_wyA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MjM2/Ny0xNTM3NjM5NTE3/LTY4NDIuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/sOb6cyi27tQMPDAX9x8VNhIQzzca_QWXqTdUDh5_wyA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MjM2/Ny0xNTM3NjM5NTE3/LTY4NDIuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/0UZj-hNmLmw8Nvd04p4WLDCTRxlFjbXpR8nxKma2oJM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MjM2/Ny0xNTM3NjM5NTE3/LTY4NDIuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ATL 50 735",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  },
+  {
+   "catno": "SD 16018",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": "Sleeve:\n℗ 1980 Leidseplein Presse B.V. © 1980 Atlantic Recording Corporation\nMade in Germany by WEA Musik GmbH\n\nInner sleeve: \nRecorded at Compass Point Studios, April-May 1980\nAlbert Productions\n____________\n\nThe inner sleeve shows black-and-white live pictures of the band members, except for Brian Johnson, who was new in the band at the time and had not performed yet with AC/DC.\n\nDifferent Versions:\n- This one -: Printed inner sleeve | Labels: Albert Productions\n[url=http://www.discogs.com/release/5507351]ATL 50 735[/url]: Printed insert sheet | Labels: Albert Productions\n[url=http://www.discogs.com/release/7081886]ATL 50 735[/url]: Printed inner sleeve | Labels: Produced By Robert John Lange | Mastered At: Tonstudio Pfanz\n[url=http://www.discogs.com/release/14383807]ATL 50 735[/url]: Printed inner sleeve | Labels: Produced By Robert John Lange | Mastered At: Strawberry Mastering\n\nCatalogue number SD 16018 appears in smaller fonts and parentheses and refers to the recording.\nTracklisting on the back of the cover is in wrong order.\n\nRunouts are etched.\nPressing plant and lacquer cut identified based on the runout areas.\n",
+ "released": "1980",
+ "styles": [
+  "Hard Rock"
+ ],
+ "title": "Back In Black",
+ "tracklist": [
+  {
+   "duration": "5:10",
+   "position": "A1",
+   "title": "Hells Bells",
+   "type_": "track"
+  },
+  {
+   "duration": "5:17",
+   "position": "A2",
+   "title": "Shoot To Thrill",
+   "type_": "track"
+  },
+  {
+   "duration": "3:36",
+   "position": "A3",
+   "title": "What Do You Do For Money Honey",
+   "type_": "track"
+  },
+  {
+   "duration": "3:31",
+   "position": "A4",
+   "title": "Given The Dog A Bone",
+   "type_": "track"
+  },
+  {
+   "duration": "4:12",
+   "position": "A5",
+   "title": "Let Me Put My Love Into You",
+   "type_": "track"
+  },
+  {
+   "duration": "4:17",
+   "position": "B1",
+   "title": "Back In Black",
+   "type_": "track"
+  },
+  {
+   "duration": "3:29",
+   "position": "B2",
+   "title": "You Shook Me All Night Long",
+   "type_": "track"
+  },
+  {
+   "duration": "4:01",
+   "position": "B3",
+   "title": "Have A Drink On Me",
+   "type_": "track"
+  },
+  {
+   "duration": "4:04",
+   "position": "B4",
+   "title": "Shake A Leg",
+   "type_": "track"
+  },
+  {
+   "duration": "4:12",
+   "position": "B5",
+   "title": "Rock And Roll Ain't Noise Pollution",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/772367-ACDC-Back-In-Black",
+ "videos": [
+  {
+   "duration": 254,
+   "title": "AC/DC - Back In Black (Official 4K Video)",
+   "uri": "https://www.youtube.com/watch?v=pAgnJDJN4VA"
+  },
+  {
+   "duration": 65,
+   "title": "Genesis Back In Black",
+   "uri": "https://www.youtube.com/watch?v=yqSzH4J4JNc"
+  },
+  {
+   "duration": 209,
+   "title": "AC/DC - You Shook Me All Night Long (Official 4K Video)",
+   "uri": "https://www.youtube.com/watch?v=Lo2qQmj0_h4"
+  },
+  {
+   "duration": 310,
+   "title": "AC/DC - Hells Bells (Official 4K Video)",
+   "uri": "https://www.youtube.com/watch?v=etAIpkdhU9Q"
+  },
+  {
+   "duration": 333,
+   "title": "AC/DC - Shoot To Thrill (Iron Man 2 Version)",
+   "uri": "https://www.youtube.com/watch?v=xRQnJyP77tY"
+  },
+  {
+   "duration": 214,
+   "title": "AC/DC - What Do You Do for Money Honey (Official 4K Video)",
+   "uri": "https://www.youtube.com/watch?v=7iF26wKF-_M"
+  },
+  {
+   "duration": 252,
+   "title": "AC/DC - Let Me Put My Love Into You (Official 4K Video)",
+   "uri": "https://www.youtube.com/watch?v=ehS5qtwA9OY"
+  },
+  {
+   "duration": 252,
+   "title": "AC/DC - Rock And Roll Ain't Noise Pollution (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=X_IWlPHMziU"
+  }
+ ],
+ "year": 1980
+}

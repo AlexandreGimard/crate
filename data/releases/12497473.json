@@ -1,0 +1,108 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6491194,
+   "join": "",
+   "name": "Vanity Project",
+   "resource_url": "https://api.discogs.com/artists/6491194",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/FHR1p_J0kNAYEsTaLDKVETtmmZ4FZ8Z-irK6f-VWIj4/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY0OTEx/OTQtMTc2ODU4OTgw/MC0zMTE4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "LP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 12497473,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/3lIh-8bWkWzpevfPH2CeWUIW0Ttt38PPgC5ovhnGs4I/rs:fit/g:sm/q:90/h:500/w:502/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDk3/NDczLTE1MzY0NTAz/OTgtMjc2NC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/3lIh-8bWkWzpevfPH2CeWUIW0Ttt38PPgC5ovhnGs4I/rs:fit/g:sm/q:90/h:500/w:502/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDk3/NDczLTE1MzY0NTAz/OTgtMjc2NC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/bA9v_DnJCtmA0-cCSIFYbi2-pvGk1zeKVirgfpcA5X0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDk3/NDczLTE1MzY0NTAz/OTgtMjc2NC5qcGVn.jpeg",
+   "width": 502
+  }
+ ],
+ "labels": [
+  {
+   "catno": "clptrp002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1333070,
+   "name": "Claptrap",
+   "resource_url": "https://api.discogs.com/labels/1333070",
+   "thumbnail_url": "https://i.discogs.com/yvZeH7W58DNe_MTITSHzeN9y5tPS0i6klD7hlGzp72w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzMzMw/NzAtMTc2ODU4OTQz/OC03NjcwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2018",
+ "styles": [
+  "Downtempo",
+  "Acid",
+  "Ambient"
+ ],
+ "title": "Vanity Project ",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Deliberate ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Snake Skin",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "No Flowers ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1 ",
+   "title": "Pom Pom ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2 ",
+   "title": "How You Close ",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/12497473-Vanity-Project-Vanity-Project-",
+ "videos": [
+  {
+   "duration": 297,
+   "title": "Vanity Project - Deliberate (Claptrap)",
+   "uri": "https://www.youtube.com/watch?v=TavrBwXkvfc"
+  },
+  {
+   "duration": 453,
+   "title": "Snakeskin",
+   "uri": "https://www.youtube.com/watch?v=4kqN1sEiGyw"
+  },
+  {
+   "duration": 379,
+   "title": "How You Close",
+   "uri": "https://www.youtube.com/watch?v=MSOiL18-4xg"
+  }
+ ],
+ "year": 2018
+}

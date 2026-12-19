@@ -1,0 +1,253 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8708,
+   "join": "",
+   "name": "Bonobo",
+   "resource_url": "https://api.discogs.com/artists/8708",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/V-KTI--UscjY3D1WyTP5x-__fvvZX1BGfw1pi27wj8E/rs:fit/g:sm/q:90/h:600/w:522/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg3MDgt/MTUxNDU2ODgyNC02/MDc0LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 21723940,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/izitMpo4R6yQgOjHGMf2XLcs4MbC0Jtjwjn45kj3mw0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzIz/OTQwLTE3NDgxNzY5/MzgtNzAyMC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/izitMpo4R6yQgOjHGMf2XLcs4MbC0Jtjwjn45kj3mw0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzIz/OTQwLTE3NDgxNzY5/MzgtNzAyMC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/rrYCY--xzV4Nb6QIWrxpeceIZoUESj76iOZMbyEsfko/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzIz/OTQwLTE3NDgxNzY5/MzgtNzAyMC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ZEN279",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 109,
+   "name": "Ninja Tune",
+   "resource_url": "https://api.discogs.com/labels/109",
+   "thumbnail_url": "https://i.discogs.com/6Ak_MtJpsdovwj3vv2S8TG6AL8JuDVxNBa13-k-TvlM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwOS0x/NTY1MDE5MDc0LTU2/NjcucG5n.jpeg"
+  }
+ ],
+ "notes": "Standard black vinyl edition\nIncludes a digital download sticker on inner sleeve",
+ "released": "2022-01-14",
+ "styles": [
+  "Deep House",
+  "Electro",
+  "House",
+  "Downtempo"
+ ],
+ "title": "Fragments",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 506443,
+     "join": "",
+     "name": "Miguel Atwood-Ferguson",
+     "resource_url": "https://api.discogs.com/artists/506443",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Polyghost",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3914757,
+     "join": "",
+     "name": "Jordan Rakei",
+     "resource_url": "https://api.discogs.com/artists/3914757",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Shadows",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Rosewood",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1028043,
+     "join": "",
+     "name": "O'Flynn",
+     "resource_url": "https://api.discogs.com/artists/1028043",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Otomo",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4440881,
+     "join": "",
+     "name": "Jamila Woods",
+     "resource_url": "https://api.discogs.com/artists/4440881",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Tides",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5356392,
+     "join": "",
+     "name": "Joji",
+     "resource_url": "https://api.discogs.com/artists/5356392",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "From You",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C1",
+   "title": "Closer",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C2",
+   "title": "Age Of Phase",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C3",
+   "title": "Elysian",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D1",
+   "title": "Counterpart",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D2",
+   "title": "Sapien",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4904826,
+     "join": "",
+     "name": "Kadhja Bonet",
+     "resource_url": "https://api.discogs.com/artists/4904826",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "D3",
+   "title": "Day By Day",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/21723940-Bonobo-Fragments",
+ "videos": [
+  {
+   "duration": 218,
+   "title": "Bonobo - Landforms [Ninja Tune, 2022]",
+   "uri": "https://www.youtube.com/watch?v=9NOV4-O868Q"
+  },
+  {
+   "duration": 372,
+   "title": "Bonobo - 'Otomo (feat. O’Flynn)' (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=MLP487SE2Mg"
+  },
+  {
+   "duration": 334,
+   "title": "Bonobo - Counterpart (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=axx6pqciZXo"
+  },
+  {
+   "duration": 0,
+   "title": "Bonobo - Fragments (Full Album) 2022",
+   "uri": "https://www.youtube.com/watch?v=B1lAX8PFPO8"
+  },
+  {
+   "duration": 244,
+   "title": "Bonobo - 'Rosewood' (Official)",
+   "uri": "https://www.youtube.com/watch?v=o86icu6iI2U"
+  },
+  {
+   "duration": 344,
+   "title": "Bonobo - Age of Phase (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=93upmRGRN2M"
+  },
+  {
+   "duration": 227,
+   "title": "Bonobo - 'Tides (feat. Jamila Woods)' (Official)",
+   "uri": "https://www.youtube.com/watch?v=PctUKuCVCD8"
+  },
+  {
+   "duration": 184,
+   "title": "Bonobo - Elysian (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=fDJf232023M"
+  },
+  {
+   "duration": 286,
+   "title": "Bonobo - 'Shadows (feat Jordan Rakei)' (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=mzj927xUG3I"
+  },
+  {
+   "duration": 211,
+   "title": "Bonobo - 'From You (feat. Joji)' (Official)",
+   "uri": "https://www.youtube.com/watch?v=TTwXKuUvTMc"
+  }
+ ],
+ "year": 2022
+}

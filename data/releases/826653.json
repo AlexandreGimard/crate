@@ -1,0 +1,323 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 38563,
+   "join": "",
+   "name": "Commodores",
+   "resource_url": "https://api.discogs.com/artists/38563",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Qy5JQwgzX_bRmLVtUu9mBaxnlJJ63g5rA3ABmIxskkY/rs:fit/g:sm/q:90/h:500/w:497/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM4NTYz/LTEyMzE3ODc4NDUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Monarch Press"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 826653,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/R4XKCvimV0HENQO5qbrUAqFEYrcd1TjSrXp2yDyG8oQ/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNjY1/My0xNzY3OTgwMzg1/LTQ4MzcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/R4XKCvimV0HENQO5qbrUAqFEYrcd1TjSrXp2yDyG8oQ/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNjY1/My0xNzY3OTgwMzg1/LTQ4MzcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/a88E1vuOH13IJbrtbkN4dB7RQu8d3erO98aQavJ688Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNjY1/My0xNzY3OTgwMzg1/LTQ4MzcuanBlZw.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "M6-867S1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": "[l264380] pressing denoted by (MR) stamp in runouts.\n△20995 is used for Side A, while △21038 is used for Side B.\n\nAll tunes published through Jobete Music Co. Inc. & Commodores Entertainment Publishing Corp. (ASCAP) \nRecorded, Mixed and Mastered At Motown Recording Studios, Hollywood, CA \n℗ 1976 Motown Record Corporation © 1976 Motown Record Corporation. Hollywood, California 90028. \nPrinted in U.S.A. \n\nRunouts are etched except for the encircled MR.",
+ "released": "1976-06-15",
+ "styles": [
+  "Funk"
+ ],
+ "title": "Hot On The Tracks",
+ "tracklist": [
+  {
+   "duration": "3:55",
+   "extraartists": [
+    {
+     "anv": "L. Richie",
+     "id": 69722,
+     "join": "",
+     "name": "Lionel Richie",
+     "resource_url": "https://api.discogs.com/artists/69722",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Williams",
+     "id": 369533,
+     "join": "",
+     "name": "Milan Williams",
+     "resource_url": "https://api.discogs.com/artists/369533",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. LaPread",
+     "id": 472533,
+     "join": "",
+     "name": "Ronald LaPread",
+     "resource_url": "https://api.discogs.com/artists/472533",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. McClary",
+     "id": 528644,
+     "join": "",
+     "name": "Thomas McClary",
+     "resource_url": "https://api.discogs.com/artists/528644",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "W. Orange",
+     "id": 538152,
+     "join": "",
+     "name": "Walter Orange",
+     "resource_url": "https://api.discogs.com/artists/538152",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "W. King",
+     "id": 369228,
+     "join": "",
+     "name": "William King (3)",
+     "resource_url": "https://api.discogs.com/artists/369228",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Let's Get Started",
+   "type_": "track"
+  },
+  {
+   "duration": "4:33",
+   "extraartists": [
+    {
+     "anv": "L. Richie",
+     "id": 69722,
+     "join": "",
+     "name": "Lionel Richie",
+     "resource_url": "https://api.discogs.com/artists/69722",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. McClary",
+     "id": 528644,
+     "join": "",
+     "name": "Thomas McClary",
+     "resource_url": "https://api.discogs.com/artists/528644",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Girl, I Think The World About You",
+   "type_": "track"
+  },
+  {
+   "duration": "4:25",
+   "extraartists": [
+    {
+     "anv": "L. Richie",
+     "id": 69722,
+     "join": "",
+     "name": "Lionel Richie",
+     "resource_url": "https://api.discogs.com/artists/69722",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. McClary",
+     "id": 528644,
+     "join": "",
+     "name": "Thomas McClary",
+     "resource_url": "https://api.discogs.com/artists/528644",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "High On Sunshine",
+   "type_": "track"
+  },
+  {
+   "duration": "6:23",
+   "extraartists": [
+    {
+     "anv": "L. Richie",
+     "id": 69722,
+     "join": "",
+     "name": "Lionel Richie",
+     "resource_url": "https://api.discogs.com/artists/69722",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Just To Be Close To You",
+   "type_": "track"
+  },
+  {
+   "duration": "3:51",
+   "extraartists": [
+    {
+     "anv": "L. Richie",
+     "id": 69722,
+     "join": "",
+     "name": "Lionel Richie",
+     "resource_url": "https://api.discogs.com/artists/69722",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. LaPread",
+     "id": 472533,
+     "join": "",
+     "name": "Ronald LaPread",
+     "resource_url": "https://api.discogs.com/artists/472533",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Fancy Dancer",
+   "type_": "track"
+  },
+  {
+   "duration": "4:26",
+   "extraartists": [
+    {
+     "anv": "L. Richie",
+     "id": 69722,
+     "join": "",
+     "name": "Lionel Richie",
+     "resource_url": "https://api.discogs.com/artists/69722",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. McClary",
+     "id": 528644,
+     "join": "",
+     "name": "Thomas McClary",
+     "resource_url": "https://api.discogs.com/artists/528644",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Come Inside",
+   "type_": "track"
+  },
+  {
+   "duration": "3:26",
+   "extraartists": [
+    {
+     "anv": "W. King",
+     "id": 369228,
+     "join": "",
+     "name": "William King (3)",
+     "resource_url": "https://api.discogs.com/artists/369228",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Thumpin' Music",
+   "type_": "track"
+  },
+  {
+   "duration": "4:20",
+   "extraartists": [
+    {
+     "anv": "M. Williams",
+     "id": 369533,
+     "join": "",
+     "name": "Milan Williams",
+     "resource_url": "https://api.discogs.com/artists/369533",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Quick Draw",
+   "type_": "track"
+  },
+  {
+   "duration": "3:18",
+   "extraartists": [
+    {
+     "anv": "W. Orange",
+     "id": 538152,
+     "join": "",
+     "name": "Walter Orange",
+     "resource_url": "https://api.discogs.com/artists/538152",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Can't Let You Tease Me",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/826653-Commodores-Hot-On-The-Tracks",
+ "videos": [
+  {
+   "duration": 236,
+   "title": "Let's Get Started",
+   "uri": "https://www.youtube.com/watch?v=fbQnJ97LfgU"
+  },
+  {
+   "duration": 205,
+   "title": "Thumpin' Music",
+   "uri": "https://www.youtube.com/watch?v=Z_WSE2y1C40"
+  },
+  {
+   "duration": 259,
+   "title": "Captain Quickdraw",
+   "uri": "https://www.youtube.com/watch?v=Cd-ddDrAdSw"
+  },
+  {
+   "duration": 273,
+   "title": "Girl, I Think The World About You",
+   "uri": "https://www.youtube.com/watch?v=Ro-YfHXR9ZE"
+  },
+  {
+   "duration": 230,
+   "title": "Come Inside",
+   "uri": "https://www.youtube.com/watch?v=AkNRoUf6qV4"
+  }
+ ],
+ "year": 1976
+}

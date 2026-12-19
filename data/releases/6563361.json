@@ -1,0 +1,168 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 4372464,
+   "join": "",
+   "name": "Brame & Hamo",
+   "resource_url": "https://api.discogs.com/artists/4372464",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/N2NH5ydQ--tfLDBpGDL2ugwd3qQ7g3LGmZYU8OF7vww/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQzNzI0/NjQtMTUzNDI0MjIx/NS0yMDk0LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "180 grams"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 6563361,
+ "images": [
+  {
+   "height": 578,
+   "resource_url": "https://i.discogs.com/UCmGVjMBsxHj_KRmXDkJVC5SBTov9SyLnME5EVwh_MU/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NjMz/NjEtMTQyMjI2NjUx/MC03ODU0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/UCmGVjMBsxHj_KRmXDkJVC5SBTov9SyLnME5EVwh_MU/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NjMz/NjEtMTQyMjI2NjUx/MC03ODU0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/-VJDq8kSvo-53YHU04sxJzvPCUbYA5FfEjprqThti2E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NjMz/NjEtMTQyMjI2NjUx/MC03ODU0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SP&SQ 001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 793667,
+   "name": "Splendor & Squalour",
+   "resource_url": "https://api.discogs.com/labels/793667",
+   "thumbnail_url": "https://i.discogs.com/RXalu3RFRO-8R6930ZuKoKERL2x4NkhOt4kiRd0kk5A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc5MzY2/Ny0xNDIyNDY1NDAz/LTQ5OTkuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Manufactured in the EU\n\nMade in Germany",
+ "released": "2015-01-19",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Clockwerk",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4372464,
+     "join": "",
+     "name": "Brame & Hamo",
+     "resource_url": "https://api.discogs.com/artists/4372464",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Clockwerk ",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4372464,
+     "join": "",
+     "name": "Brame & Hamo",
+     "resource_url": "https://api.discogs.com/artists/4372464",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 843457,
+     "join": "",
+     "name": "Session Victim",
+     "resource_url": "https://api.discogs.com/artists/843457",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Clockwerk (Session Victim Remix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3817698,
+     "join": "",
+     "name": "Hamo (2)",
+     "resource_url": "https://api.discogs.com/artists/3817698",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "S.O.U.L",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2840246,
+     "join": "",
+     "name": "Brame",
+     "resource_url": "https://api.discogs.com/artists/2840246",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "Full Custody ",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6563361-Brame-Hamo-Clockwerk",
+ "videos": [
+  {
+   "duration": 198,
+   "title": "BRAME & HAMO - CLOCKWERK (SESSION VICTIM REMIX) (SP&SQ 001)",
+   "uri": "https://www.youtube.com/watch?v=pbhDi_QTNcI"
+  },
+  {
+   "duration": 383,
+   "title": "Brame & Hamo - Clockwerk",
+   "uri": "https://www.youtube.com/watch?v=2sbIvTxocqo"
+  },
+  {
+   "duration": 428,
+   "title": "Brame & Hamo - Clockwerk (Session Victim Remix)",
+   "uri": "https://www.youtube.com/watch?v=NRDz8TEMx5k"
+  },
+  {
+   "duration": 338,
+   "title": "Hamo - S.O.U.L.",
+   "uri": "https://www.youtube.com/watch?v=b4mwu2Rgn8Y"
+  },
+  {
+   "duration": 381,
+   "title": "Brame - Full Custody",
+   "uri": "https://www.youtube.com/watch?v=HbOM3LMxd4U"
+  }
+ ],
+ "year": 2015
+}

@@ -1,0 +1,332 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 46727,
+   "join": "",
+   "name": "Wild Cherry",
+   "resource_url": "https://api.discogs.com/artists/46727",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/DYy-E0Ii2rVTIloDOLk4-466LuIN-RfywDaXcI-yoHM/rs:fit/g:sm/q:90/h:469/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ2NzI3/LTE1NTcxNTk4NTYt/OTE3MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Terre Haute Pressing"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Funk / Soul"
+ ],
+ "id": 346778,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/4dcEiMWQH71ZBDLufX-fwHx14ksuUDnpvFZDluTvvIU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Njc3/OC0xNDY3MjM2OTQ4/LTExNDQucG5n.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/4dcEiMWQH71ZBDLufX-fwHx14ksuUDnpvFZDluTvvIU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Njc3/OC0xNDY3MjM2OTQ4/LTExNDQucG5n.jpeg",
+   "uri150": "https://i.discogs.com/t_M0kvpUc1BUyECwcB44LQHyO-gxGgj-pmZB8XJ7e5Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Njc3/OC0xNDY3MjM2OTQ4/LTExNDQucG5n.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PE 34195",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "PE 34195",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1714426,
+   "name": "Sweet City (4)",
+   "resource_url": "https://api.discogs.com/labels/1714426",
+   "thumbnail_url": "https://i.discogs.com/J2jFB9RrrEDv9Yf_FhxHEn5fZoLMok85xVC7ckkOodE/rs:fit/g:sm/q:90/h:234/w:235/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MTQ0/MjYtMTU3MjI2Mjk0/MS0zNjE3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Recorded & mixed at [l447813], Cleveland, Ohio.\n\n℗© 1976 [l211334] \nManufactured by [l61835]/[l211334]\n\nThis Album is Dedicated to Joyce and Robby.\n\nPrinted In U.S.A.",
+ "released": "1976",
+ "styles": [
+  "Funk",
+  "Disco"
+ ],
+ "title": "Wild Cherry",
+ "tracklist": [
+  {
+   "duration": "5:00",
+   "extraartists": [
+    {
+     "anv": "R. Parissi",
+     "id": 242140,
+     "join": "",
+     "name": "Robert Parissi",
+     "resource_url": "https://api.discogs.com/artists/242140",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Play That Funky Music",
+   "type_": "track"
+  },
+  {
+   "duration": "4:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 230088,
+     "join": "",
+     "name": "Mark Avsec",
+     "resource_url": "https://api.discogs.com/artists/230088",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Parissi",
+     "id": 242140,
+     "join": "",
+     "name": "Robert Parissi",
+     "resource_url": "https://api.discogs.com/artists/242140",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "The Lady Wants Your Money",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "extraartists": [
+    {
+     "anv": "S. Cropper",
+     "id": 292375,
+     "join": "",
+     "name": "Steve Cropper",
+     "resource_url": "https://api.discogs.com/artists/292375",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "W. Pickett",
+     "id": 83396,
+     "join": "",
+     "name": "Wilson Pickett",
+     "resource_url": "https://api.discogs.com/artists/83396",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "99½",
+   "type_": "track"
+  },
+  {
+   "duration": "3:15",
+   "extraartists": [
+    {
+     "anv": "R. Parissi",
+     "id": 242140,
+     "join": "",
+     "name": "Robert Parissi",
+     "resource_url": "https://api.discogs.com/artists/242140",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Don't Go Near The Water",
+   "type_": "track"
+  },
+  {
+   "duration": "3:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 230088,
+     "join": "",
+     "name": "Mark Avsec",
+     "resource_url": "https://api.discogs.com/artists/230088",
+     "role": "Synthesizer, Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "Holland, Dozier, Holland",
+     "id": 476910,
+     "join": "",
+     "name": "Holland-Dozier-Holland",
+     "resource_url": "https://api.discogs.com/artists/476910",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Nowhere To Run",
+   "type_": "track"
+  },
+  {
+   "duration": "3:45",
+   "extraartists": [
+    {
+     "anv": "B. Miller",
+     "id": 774899,
+     "join": "",
+     "name": "Bill Miller (4)",
+     "resource_url": "https://api.discogs.com/artists/774899",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "The Commodores",
+     "id": 38563,
+     "join": "",
+     "name": "Commodores",
+     "resource_url": "https://api.discogs.com/artists/38563",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Bowen",
+     "id": 159486,
+     "join": "",
+     "name": "Jeffrey Bowen",
+     "resource_url": "https://api.discogs.com/artists/159486",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "I Feel Sanctified",
+   "type_": "track"
+  },
+  {
+   "duration": "4:11",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 774898,
+     "join": "",
+     "name": "Jerry Pollack",
+     "resource_url": "https://api.discogs.com/artists/774898",
+     "role": "Vibraphone",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Parissi",
+     "id": 242140,
+     "join": "",
+     "name": "Robert Parissi",
+     "resource_url": "https://api.discogs.com/artists/242140",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Hold On",
+   "type_": "track"
+  },
+  {
+   "duration": "3:01",
+   "extraartists": [
+    {
+     "anv": "R. Parissi",
+     "id": 242140,
+     "join": "",
+     "name": "Robert Parissi",
+     "resource_url": "https://api.discogs.com/artists/242140",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Get It Up",
+   "type_": "track"
+  },
+  {
+   "duration": "3:35",
+   "extraartists": [
+    {
+     "anv": "R. Parissi",
+     "id": 242140,
+     "join": "",
+     "name": "Robert Parissi",
+     "resource_url": "https://api.discogs.com/artists/242140",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "What In The Funk Do You See",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/346778-Wild-Cherry-Wild-Cherry",
+ "videos": [
+  {
+   "duration": 178,
+   "title": "Get It Up",
+   "uri": "https://www.youtube.com/watch?v=iv_9g5IupjM"
+  },
+  {
+   "duration": 300,
+   "title": "Play That Funky Music",
+   "uri": "https://www.youtube.com/watch?v=yILr8KdTPsU"
+  },
+  {
+   "duration": 251,
+   "title": "The Lady Wants Your Money",
+   "uri": "https://www.youtube.com/watch?v=jWlmdW7qkGE"
+  },
+  {
+   "duration": 178,
+   "title": "99 1/2",
+   "uri": "https://www.youtube.com/watch?v=QCbeUvhVFyo"
+  },
+  {
+   "duration": 197,
+   "title": "Don't Go Near the Water",
+   "uri": "https://www.youtube.com/watch?v=VTBA8zA9RJs"
+  },
+  {
+   "duration": 183,
+   "title": "Nowhere To Run",
+   "uri": "https://www.youtube.com/watch?v=mlcpnBFgVJI"
+  },
+  {
+   "duration": 228,
+   "title": "I Feel Sanctified",
+   "uri": "https://www.youtube.com/watch?v=8BV8zFoXshY"
+  },
+  {
+   "duration": 249,
+   "title": "Hold On",
+   "uri": "https://www.youtube.com/watch?v=88Sr0fseL88"
+  },
+  {
+   "duration": 0,
+   "title": "Wildcherry- Wildcherry(1976) Vinilo Completo",
+   "uri": "https://www.youtube.com/watch?v=p2P7uIdsMvo"
+  },
+  {
+   "duration": 255,
+   "title": "Wild Cherry - Play That Funky Music",
+   "uri": "https://www.youtube.com/watch?v=MDZsNksbw2Q"
+  }
+ ],
+ "year": 1976
+}

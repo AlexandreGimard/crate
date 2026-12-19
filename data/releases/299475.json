@@ -1,0 +1,76 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 71147,
+   "join": "",
+   "name": "Basic Black",
+   "resource_url": "https://api.discogs.com/artists/71147",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/rYGWd1LJQ4hlQ63NCes0xc7OCu-JNojtb6nOlmnSknA/rs:fit/g:sm/q:90/h:348/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcxMTQ3/LTE1NTE0NTk0NDIt/MTUzOS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Single Sided",
+    "Reissue",
+    "White Label"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Stickered"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 299475,
+ "images": [
+  {
+   "height": 480,
+   "resource_url": "https://i.discogs.com/YIH8DffX3vLp9A2q1ifs0znfiDDJwmSaJFoRU0NMdk8/rs:fit/g:sm/q:90/h:480/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5OTQ3/NS0xNDU3Njk3ODA2/LTQ2NjMuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/YIH8DffX3vLp9A2q1ifs0znfiDDJwmSaJFoRU0NMdk8/rs:fit/g:sm/q:90/h:480/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5OTQ3/NS0xNDU3Njk3ODA2/LTQ2NjMuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/QvjKgYwqKYULbKDQZFBOafwWsh0hLbMYFPprE2cAXBc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5OTQ3/NS0xNDU3Njk3ODA2/LTQ2NjMuanBlZw.jpeg",
+   "width": 466
+  }
+ ],
+ "labels": [
+  {
+   "catno": "none",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1818,
+   "name": "Not On Label",
+   "resource_url": "https://api.discogs.com/labels/1818"
+  }
+ ],
+ "notes": "Has a patterned etched b-side which is unplayable.",
+ "released": "2001",
+ "styles": [
+  "House",
+  "Garage House"
+ ],
+ "title": "Don't Make Me Fall In Love",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Don't Make Me Fall In Love (Timmy Regisford Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/299475-Basic-Black-Dont-Make-Me-Fall-In-Love",
+ "videos": [
+  {
+   "duration": 563,
+   "title": "Basic Black - Don't Make Me Fall In Love (Timmy Regisford Unreleased Mix) [Not On Label, 1991]",
+   "uri": "https://www.youtube.com/watch?v=DOEVeMv0Eho"
+  }
+ ],
+ "year": 2001
+}

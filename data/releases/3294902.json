@@ -1,0 +1,590 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 30542,
+   "join": "",
+   "name": "Whitney Houston",
+   "resource_url": "https://api.discogs.com/artists/30542",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/1hsJs_3Wzi8WI3lDopYsvlh_Y6rL8kL-Cl25RwGGYPQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwNTQy/LTE2NTg3NTg4NDkt/NzUxMC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 3294902,
+ "images": [
+  {
+   "height": 589,
+   "resource_url": "https://i.discogs.com/x2xvpmVNwGQI4g_STR3BFhPUNK-Ky_M7beFc492TTc8/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTQ5/MDItMTM3NTAwMDEz/Ny01ODI1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/x2xvpmVNwGQI4g_STR3BFhPUNK-Ky_M7beFc492TTc8/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTQ5/MDItMTM3NTAwMDEz/Ny01ODI1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/thL-exAE_q-evL4-DU14xtOlTA6TNPV9nqVOdwb-Xjs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTQ5/MDItMTM3NTAwMDEz/Ny01ODI1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "206 978",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 362,
+   "name": "Arista",
+   "resource_url": "https://api.discogs.com/labels/362",
+   "thumbnail_url": "https://i.discogs.com/LtFQ5vk9L_iX2QuscmOFE0TAcLtsQB7olAcijyQUZdA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2Mi0x/NTUwNzg3ODg4LTc0/ODguanBlZw.jpeg"
+  }
+ ],
+ "notes": "European pressings of the album on LPs inverted Side 1 & 2, though it is the correct tracklisting order on the back cover.\n\nTeddy Pendergrass Appears Courtesy of Elektra/Asylum Records\nTom Scott Appears Courtesy of Elektra/Musician Records\n\nPublishers from Back Cover:\nA1: Irving Music (BMI)\nA2: Almo Music Corp (ASCAP)/March 9 Music (ASCAP)/Prince Street Music (ASCAP)\nA3: April Music, Inc./And New And Used Music (ASCAP)/Peso Music (BMI)\nA4: Golden Torch Music Corp. (ASCAP)/Gold Horizon Music Corp. (BMI)\nA5: Prince St. Music (ASCAP)/DeCreed Music Publishing Company/Music Corp. Of America, Inc. (BMI)\nB1: The New Music Group/MCA Music (BMI)\nB2: Kashif Music/The New Music Group/MCA Music (BMI)\nB3: Warner Brother Music (ASCAP)\nB4: Prince St. Music (ASCAP)/Screen Gems-EMI Music Inc. (BMI)\nB5: Ensign Music Corporation (BMI)\n\nPublishers from Labels,\nA1, A2 & A5: Rondor Music (London) Ltd.\nA3: CBS Songs Ltd./MCPS\nA4: CBS Songs Ltd.\nB1 & B2: MCA Music Ltd.\nB3: Warner Bros. Music Ltd.\nB4: Rondor Music (London) Ltd./Screen Gems-EMI Music Ltd.\nB5: Famous Chappell\n\nA2, A4, A5 & B4: Produced for Prince Street Production Inc.\nA1: Produced for Perfection Light Productions Inc.\n\nBack Cover states: \n℗ & © 1985 Arista Records, Inc.\nDistributed in Europe by RCA/Ariola-Ariola/RCA \nDistribué en Europe par RCA/Ariola-Ariola/RCA \nVertrieb in Europa durch Ariola/RCA-RCA/Ariola \nPrinted in Germany.\n\nStamped runouts, except last etched Roman Numerals",
+ "released": "1985",
+ "styles": [
+  "Soul",
+  "Funk",
+  "Contemporary R&B",
+  "Ballad"
+ ],
+ "title": "Whitney Houston",
+ "tracklist": [
+  {
+   "duration": "4:28",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 49530,
+     "join": "",
+     "name": "Narada Michael Walden",
+     "resource_url": "https://api.discogs.com/artists/49530",
+     "role": "Arranged By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "Mike Barbiero",
+     "id": 41643,
+     "join": "",
+     "name": "Michael Barbiero",
+     "resource_url": "https://api.discogs.com/artists/41643",
+     "role": "Engineer, Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 450827,
+     "join": "",
+     "name": "George Merrill",
+     "resource_url": "https://api.discogs.com/artists/450827",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 685160,
+     "join": "",
+     "name": "Shannon Rubicam",
+     "resource_url": "https://api.discogs.com/artists/685160",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "How Will I Know",
+   "type_": "track"
+  },
+  {
+   "duration": "4:26",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 41106,
+     "join": "",
+     "name": "Bill Schnee",
+     "resource_url": "https://api.discogs.com/artists/41106",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41107,
+     "join": "",
+     "name": "Michael Masser",
+     "resource_url": "https://api.discogs.com/artists/41107",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 80019,
+     "join": "",
+     "name": "Jeffrey Osborne",
+     "resource_url": "https://api.discogs.com/artists/80019",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41107,
+     "join": "",
+     "name": "Michael Masser",
+     "resource_url": "https://api.discogs.com/artists/41107",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "All At Once",
+   "type_": "track"
+  },
+  {
+   "duration": "4:13",
+   "extraartists": [
+    {
+     "anv": "Billy Bottrell",
+     "id": 27468,
+     "join": "",
+     "name": "Bill Bottrell",
+     "resource_url": "https://api.discogs.com/artists/27468",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 17971,
+     "join": "",
+     "name": "Jermaine Jackson",
+     "resource_url": "https://api.discogs.com/artists/17971",
+     "role": "Producer, Vocals [Duet]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 367237,
+     "join": "",
+     "name": "Peter McCann",
+     "resource_url": "https://api.discogs.com/artists/367237",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 195397,
+     "join": "",
+     "name": "Steve Dorff",
+     "resource_url": "https://api.discogs.com/artists/195397",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Take Good Care Of My Heart",
+   "type_": "track"
+  },
+  {
+   "duration": "4:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 456249,
+     "join": "",
+     "name": "Michael Mancini",
+     "resource_url": "https://api.discogs.com/artists/456249",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 456250,
+     "join": "",
+     "name": "Russell Schmitt",
+     "resource_url": "https://api.discogs.com/artists/456250",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41106,
+     "join": "",
+     "name": "Bill Schnee",
+     "resource_url": "https://api.discogs.com/artists/41106",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41107,
+     "join": "",
+     "name": "Michael Masser",
+     "resource_url": "https://api.discogs.com/artists/41107",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 387498,
+     "join": "",
+     "name": "Linda Creed",
+     "resource_url": "https://api.discogs.com/artists/387498",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41107,
+     "join": "",
+     "name": "Michael Masser",
+     "resource_url": "https://api.discogs.com/artists/41107",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Greatest Love Of All",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 41106,
+     "join": "",
+     "name": "Bill Schnee",
+     "resource_url": "https://api.discogs.com/artists/41106",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41107,
+     "join": "",
+     "name": "Michael Masser",
+     "resource_url": "https://api.discogs.com/artists/41107",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41105,
+     "join": "",
+     "name": "Teddy Pendergrass",
+     "resource_url": "https://api.discogs.com/artists/41105",
+     "role": "Vocals [Duet]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 387498,
+     "join": "",
+     "name": "Linda Creed",
+     "resource_url": "https://api.discogs.com/artists/387498",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41107,
+     "join": "",
+     "name": "Michael Masser",
+     "resource_url": "https://api.discogs.com/artists/41107",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Hold Me",
+   "type_": "track"
+  },
+  {
+   "duration": "4:33",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 165496,
+     "join": "",
+     "name": "Michael O'Reilly",
+     "resource_url": "https://api.discogs.com/artists/165496",
+     "role": "Engineer, Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 64489,
+     "join": "",
+     "name": "Kashif",
+     "resource_url": "https://api.discogs.com/artists/64489",
+     "role": "Producer, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "LaLa",
+     "id": 112470,
+     "join": "",
+     "name": "La La",
+     "resource_url": "https://api.discogs.com/artists/112470",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "You Give Good Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:27",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 165496,
+     "join": "",
+     "name": "Michael O'Reilly",
+     "resource_url": "https://api.discogs.com/artists/165496",
+     "role": "Engineer, Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 64489,
+     "join": "",
+     "name": "Kashif",
+     "resource_url": "https://api.discogs.com/artists/64489",
+     "role": "Producer, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 64489,
+     "join": "",
+     "name": "Kashif",
+     "resource_url": "https://api.discogs.com/artists/64489",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "LaLa",
+     "id": 112470,
+     "join": "",
+     "name": "La La",
+     "resource_url": "https://api.discogs.com/artists/112470",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Thinking About You",
+   "type_": "track"
+  },
+  {
+   "duration": "4:57",
+   "extraartists": [
+    {
+     "anv": "Billy Bottrell",
+     "id": 27468,
+     "join": "",
+     "name": "Bill Bottrell",
+     "resource_url": "https://api.discogs.com/artists/27468",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 165496,
+     "join": "",
+     "name": "Michael O'Reilly",
+     "resource_url": "https://api.discogs.com/artists/165496",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 17971,
+     "join": "",
+     "name": "Jermaine Jackson",
+     "resource_url": "https://api.discogs.com/artists/17971",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 253976,
+     "join": "",
+     "name": "Freddie Washington",
+     "resource_url": "https://api.discogs.com/artists/253976",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 268616,
+     "join": "",
+     "name": "Raymond Jones",
+     "resource_url": "https://api.discogs.com/artists/268616",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Someone For Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:57",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 456249,
+     "join": "",
+     "name": "Michael Mancini",
+     "resource_url": "https://api.discogs.com/artists/456249",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 456250,
+     "join": "",
+     "name": "Russell Schmitt",
+     "resource_url": "https://api.discogs.com/artists/456250",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41106,
+     "join": "",
+     "name": "Bill Schnee",
+     "resource_url": "https://api.discogs.com/artists/41106",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41107,
+     "join": "",
+     "name": "Michael Masser",
+     "resource_url": "https://api.discogs.com/artists/41107",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 69621,
+     "join": "",
+     "name": "Tom Scott",
+     "resource_url": "https://api.discogs.com/artists/69621",
+     "role": "Soloist, Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 241547,
+     "join": "",
+     "name": "Gerry Goffin",
+     "resource_url": "https://api.discogs.com/artists/241547",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41107,
+     "join": "",
+     "name": "Michael Masser",
+     "resource_url": "https://api.discogs.com/artists/41107",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Saving All My Love For You",
+   "type_": "track"
+  },
+  {
+   "duration": "3:46",
+   "extraartists": [
+    {
+     "anv": "Billy Bottrell",
+     "id": 27468,
+     "join": "",
+     "name": "Bill Bottrell",
+     "resource_url": "https://api.discogs.com/artists/27468",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 165496,
+     "join": "",
+     "name": "Michael O'Reilly",
+     "resource_url": "https://api.discogs.com/artists/165496",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 17971,
+     "join": "",
+     "name": "Jermaine Jackson",
+     "resource_url": "https://api.discogs.com/artists/17971",
+     "role": "Producer, Vocals [Duet]",
+     "tracks": ""
+    },
+    {
+     "anv": "James P. Dunne",
+     "id": 702977,
+     "join": "",
+     "name": "James Dunne",
+     "resource_url": "https://api.discogs.com/artists/702977",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 734184,
+     "join": "",
+     "name": "Pamela Phillips",
+     "resource_url": "https://api.discogs.com/artists/734184",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Nobody Loves Me Like You Do",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3294902-Whitney-Houston-Whitney-Houston",
+ "videos": [
+  {
+   "duration": 247,
+   "title": "Whitney Houston - You Give Good Love (Official HD Video)",
+   "uri": "https://www.youtube.com/watch?v=dY7PmX6Oz58"
+  },
+  {
+   "duration": 238,
+   "title": "Whitney Houston - Saving All My Love For You (Official HD Video)",
+   "uri": "https://www.youtube.com/watch?v=ewxmv2tyeRs"
+  },
+  {
+   "duration": 273,
+   "title": "Whitney Houston - How Will I Know (Official HD Video)",
+   "uri": "https://www.youtube.com/watch?v=m3-hY-hlhBg"
+  },
+  {
+   "duration": 292,
+   "title": "Whitney Houston - Greatest Love Of All (Official 4K Video)",
+   "uri": "https://www.youtube.com/watch?v=IYzlVDlE72w"
+  }
+ ],
+ "year": 1985
+}

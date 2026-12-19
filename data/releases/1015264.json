@@ -1,0 +1,100 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6270,
+   "join": "",
+   "name": "Donna Summer",
+   "resource_url": "https://api.discogs.com/artists/6270",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/x0csLKt3q3GYc1ej4PJDZKuNCa9u1BTo35si01TVjac/rs:fit/g:sm/q:90/h:600/w:524/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYyNzAt/MTc4MTg5MzUwNS0z/NTY3LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1015264,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/7CPQLHSsp5fTmo_bQzSYBdvVaXZ9ZYB-JRVDOQMySWo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTUy/NjQtMTMzMjE2MzE2/OC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/7CPQLHSsp5fTmo_bQzSYBdvVaXZ9ZYB-JRVDOQMySWo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTUy/NjQtMTMzMjE2MzE2/OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/xC8H9Y0deSIizhJ60sAAwt1UaW4AtPc2JXD5FLnqZqs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTUy/NjQtMTMzMjE2MzE2/OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "45. CB. 1224",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 26938,
+   "name": "Casablanca",
+   "resource_url": "https://api.discogs.com/labels/26938",
+   "thumbnail_url": "https://i.discogs.com/Q6TuLO4267XTkAhhhwT96dQ1RGwJdl3AAnBPj4qOw0Y/rs:fit/g:sm/q:90/h:107/w:197/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2OTM4/LTE0NjI2MDI5NTgt/NTEyMi5qcGVn.jpeg"
+  },
+  {
+   "catno": "45 CB 1224",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 26938,
+   "name": "Casablanca",
+   "resource_url": "https://api.discogs.com/labels/26938",
+   "thumbnail_url": "https://i.discogs.com/Q6TuLO4267XTkAhhhwT96dQ1RGwJdl3AAnBPj4qOw0Y/rs:fit/g:sm/q:90/h:107/w:197/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2OTM4/LTE0NjI2MDI5NTgt/NTEyMi5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Cat# on sleeve: 45. CB. 1224\r\nCat# on labels: 45 CB 1224\r\n\r\nOn back sleeve:\r\n℗ 1979 - Casablanca Record & FilmWorks Inc.\r\nExtraits du double album 30 cms ''[url=/master/25893]Bad Girls[/url]\" - 33 T. CB.72007/8 / Cassette. B.VODD.73005\r\nImprimerie : P.P.P. France\r\nDistribution Vogue P.I.P. 93430 Villetaneuse\r\nGravé et pressé en France\r\n\r\nOn centre labels:\r\nMade in France by Disques Vogue P.I.P.",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Dim All The Lights",
+ "tracklist": [
+  {
+   "duration": "3:58",
+   "position": "A",
+   "title": "Dim All The Lights",
+   "type_": "track"
+  },
+  {
+   "duration": "5:03",
+   "position": "B",
+   "title": "There Will Always Be A You",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1015264-Donna-Summer-Dim-All-The-Lights",
+ "videos": [
+  {
+   "duration": 252,
+   "title": "Dim All The Lights",
+   "uri": "https://www.youtube.com/watch?v=qt2GJeXv6hM"
+  },
+  {
+   "duration": 304,
+   "title": "There Will Always Be A You",
+   "uri": "https://www.youtube.com/watch?v=DBHnPHztmJI"
+  },
+  {
+   "duration": 252,
+   "title": "Donna Summer Dim All The Lights HQ)  YouTube",
+   "uri": "https://www.youtube.com/watch?v=aaaxld1ugu0"
+  }
+ ],
+ "year": 1979
+}

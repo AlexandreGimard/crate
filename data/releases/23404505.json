@@ -1,0 +1,158 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 6721504,
+   "join": "",
+   "name": "The Balek Band",
+   "resource_url": "https://api.discogs.com/artists/6721504",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/WXr7jxr5o9N4hvVApIHGN8merITSZtupZN1JqAKLWR0/rs:fit/g:sm/q:90/h:443/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY3MjE1/MDQtMTY1MjI5NDc3/MC04NTI2LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 23404505,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/6hOBZEBRX2NcQr8FT7PzAIo7Jn1cWXRIck1uEDOkT7E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDA0/NTA1LTE2NTM4OTI5/OTYtNTQ3MS5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/6hOBZEBRX2NcQr8FT7PzAIo7Jn1cWXRIck1uEDOkT7E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDA0/NTA1LTE2NTM4OTI5/OTYtNTQ3MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/j0aOsODlIlzQ-gYBmh-Gf5yJbNnmbtAqWjohtTwJeME/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDA0/NTA1LTE2NTM4OTI5/OTYtNTQ3MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TBB001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1525747,
+   "name": "Abstrack Records",
+   "resource_url": "https://api.discogs.com/labels/1525747",
+   "thumbnail_url": "https://i.discogs.com/-uWpMi-rTXyeK27DgIsYjsm781VO6tCK-NJu_NfTzAA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1MjU3/NDctMTU2MDI0NTcy/NC00NzMwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2022-06-02",
+ "styles": [
+  "Disco",
+  "Dub",
+  "Balearic"
+ ],
+ "title": "Médecines",
+ "tracklist": [
+  {
+   "duration": "3:47",
+   "position": "A1",
+   "title": "Introspection",
+   "type_": "track"
+  },
+  {
+   "duration": "6:42",
+   "position": "A2",
+   "title": "Charbon Alcool",
+   "type_": "track"
+  },
+  {
+   "duration": "6:34",
+   "position": "A3",
+   "title": "Balek Zouk",
+   "type_": "track"
+  },
+  {
+   "duration": "6:49",
+   "position": "B1",
+   "title": "Blanc Nuit",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "position": "B2",
+   "title": "Hagen & Again",
+   "type_": "track"
+  },
+  {
+   "duration": "6:04",
+   "position": "C1",
+   "title": "The Balek Bad",
+   "type_": "track"
+  },
+  {
+   "duration": "6:25",
+   "position": "C2",
+   "title": "Lenteur",
+   "type_": "track"
+  },
+  {
+   "duration": "6:18",
+   "position": "D1",
+   "title": "Cosmic Barry",
+   "type_": "track"
+  },
+  {
+   "duration": "6:56",
+   "position": "D2",
+   "title": "Kenesam",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/23404505-The-Balek-Band-Médecines",
+ "videos": [
+  {
+   "duration": 228,
+   "title": "Introspection",
+   "uri": "https://www.youtube.com/watch?v=JmMtway9CI4"
+  },
+  {
+   "duration": 405,
+   "title": "The Balek Band - Charbon Alcool",
+   "uri": "https://www.youtube.com/watch?v=7Fw8Xn2Rlic"
+  },
+  {
+   "duration": 396,
+   "title": "The Balek Band - Balek Zouk",
+   "uri": "https://www.youtube.com/watch?v=uqU4EzatNpI"
+  },
+  {
+   "duration": 410,
+   "title": "Blanc nuit",
+   "uri": "https://www.youtube.com/watch?v=Nshk8QVBhQ4"
+  },
+  {
+   "duration": 350,
+   "title": "Hagen & Again",
+   "uri": "https://www.youtube.com/watch?v=WGyEat6GMCg"
+  },
+  {
+   "duration": 439,
+   "title": "Lenteur",
+   "uri": "https://www.youtube.com/watch?v=vt_a5SQ8IvI"
+  },
+  {
+   "duration": 365,
+   "title": "The Balek Bad",
+   "uri": "https://www.youtube.com/watch?v=Pe5Wm4PEqEk"
+  },
+  {
+   "duration": 416,
+   "title": "Kenesam",
+   "uri": "https://www.youtube.com/watch?v=vsxYOiMRQXk"
+  }
+ ],
+ "year": 2022
+}

@@ -1,0 +1,211 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 39018,
+   "join": "",
+   "name": "Joe Thomas",
+   "resource_url": "https://api.discogs.com/artists/39018",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wZQpuOL4zzDrToCDtLmVkdlXsL7WHlW2tI9mlzZu2ao/rs:fit/g:sm/q:90/h:600/w:403/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM5MDE4/LTE0MDg0ODQxODct/NzM4OC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 48365,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/4NUJ3UcgtW5mn7x-CknIVmi2IUWeaCIGq2ybx4rKdEA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MzY1/LTExODMwNzQ2NDUu/anBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/4NUJ3UcgtW5mn7x-CknIVmi2IUWeaCIGq2ybx4rKdEA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MzY1/LTExODMwNzQ2NDUu/anBlZw.jpeg",
+   "uri150": "https://i.discogs.com/mmzZ2BnoPZ7DaqU-20DR5ptMBq8gxlG758Ar8lU676s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MzY1/LTExODMwNzQ2NDUu/anBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "94",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6310,
+   "name": "T.K. Disco",
+   "resource_url": "https://api.discogs.com/labels/6310",
+   "thumbnail_url": "https://i.discogs.com/IK5c1eE_HJ3tthgeF2o7ekwZDjI5DWN5FV4bgT253og/rs:fit/g:sm/q:90/h:121/w:368/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYzMTAt/MTM2OTc0MTgzMi01/OTIxLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "℗ 1978, T. K. Productions, Inc.\r\nDist. by T. K. Productions, Inc.\r\nAlotagood Music Pub., Inc. (ASCAP)\r\n\r\nA side: From the Album \"Get In The Wind\" (LRC 9321)\r\nB side: From the Album \"Here I Come\" (LRC 9318)\r\n",
+ "released": "1978",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Plato's Retreat / A Place In Space",
+ "tracklist": [
+  {
+   "duration": "6:54",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 366457,
+     "join": "",
+     "name": "Brad Baker",
+     "resource_url": "https://api.discogs.com/artists/366457",
+     "role": "Conductor",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252394,
+     "join": "",
+     "name": "Lance Quinn",
+     "resource_url": "https://api.discogs.com/artists/252394",
+     "role": "Conductor",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292807,
+     "join": "",
+     "name": "Diva Gray",
+     "resource_url": "https://api.discogs.com/artists/292807",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 10582,
+     "join": "",
+     "name": "Gwen Guthrie",
+     "resource_url": "https://api.discogs.com/artists/10582",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2264,
+     "join": "",
+     "name": "Jocelyn Brown",
+     "resource_url": "https://api.discogs.com/artists/2264",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Baker",
+     "id": 366457,
+     "join": "",
+     "name": "Brad Baker",
+     "resource_url": "https://api.discogs.com/artists/366457",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Grody",
+     "id": 178990,
+     "join": "",
+     "name": "Gordon Grody",
+     "resource_url": "https://api.discogs.com/artists/178990",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Quinn",
+     "id": 252394,
+     "join": "",
+     "name": "Lance Quinn",
+     "resource_url": "https://api.discogs.com/artists/252394",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hill",
+     "id": 842986,
+     "join": "",
+     "name": "Phylis Hill",
+     "resource_url": "https://api.discogs.com/artists/842986",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 842985,
+     "join": "",
+     "name": "Tillie",
+     "resource_url": "https://api.discogs.com/artists/842985",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Plato´s Retreat",
+   "type_": "track"
+  },
+  {
+   "duration": "5:30",
+   "extraartists": [
+    {
+     "anv": "B. Baker",
+     "id": 366457,
+     "join": "",
+     "name": "Brad Baker",
+     "resource_url": "https://api.discogs.com/artists/366457",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Quinn",
+     "id": 252394,
+     "join": "",
+     "name": "Lance Quinn",
+     "resource_url": "https://api.discogs.com/artists/252394",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "A Place In Space",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/48365-Joe-Thomas-Platos-Retreat-A-Place-In-Space",
+ "videos": [
+  {
+   "duration": 395,
+   "title": "Joe Thomas Plato s Retreat 1978 DISCO Oct 26",
+   "uri": "https://www.youtube.com/watch?v=hhXsvGowEpM"
+  },
+  {
+   "duration": 288,
+   "title": "Joe Thomas 70s   Plato's Retreat 1978",
+   "uri": "https://www.youtube.com/watch?v=Dk1v3vH4uh4"
+  },
+  {
+   "duration": 326,
+   "title": "A Place In Space - Joe Thomas",
+   "uri": "https://www.youtube.com/watch?v=AJUys0NLfCs"
+  },
+  {
+   "duration": 401,
+   "title": "Joe Thomas - Plato's Retreat 12\"",
+   "uri": "https://www.youtube.com/watch?v=Bnv8aDdV5Tg"
+  },
+  {
+   "duration": 338,
+   "title": "JOE THOMAS - A PLACE IN SPACE (SINGLE - 1976)",
+   "uri": "https://www.youtube.com/watch?v=SMduNgrPUT8"
+  }
+ ],
+ "year": 1978
+}

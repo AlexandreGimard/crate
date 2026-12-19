@@ -1,0 +1,126 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 67928,
+   "join": "",
+   "name": "France Joli",
+   "resource_url": "https://api.discogs.com/artists/67928",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/7qbm5jAY0ajK01Ye5lF2bf-z8yZnfIBjK3Aavgw8vNQ/rs:fit/g:sm/q:90/h:600/w:405/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY3OTI4/LTE1MDYxMDQ3MTMt/NjMzNy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 405136,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/CGa2eC3Tj9mfIASfA0CteEO_-nqD2G8kb-10jAWiGr8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNTEz/Ni0xNzY1MTU3MDk4/LTcyMjMuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/CGa2eC3Tj9mfIASfA0CteEO_-nqD2G8kb-10jAWiGr8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNTEz/Ni0xNzY1MTU3MDk4/LTcyMjMuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/lmCUmRfkj4uoUlr3Aph6sC3wtbrxcMmeaUD5rzW5Ii8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNTEz/Ni0xNzY1MTU3MDk4/LTcyMjMuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "PRL 12170",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4081,
+   "name": "Prelude Records",
+   "resource_url": "https://api.discogs.com/labels/4081",
+   "thumbnail_url": "https://i.discogs.com/2f9P6ENEFTRZp6Y0kHev8iG0DXjxXIzsFv2izoWKC9A/rs:fit/g:sm/q:90/h:358/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwODEt/MTI4MDAzNjQ2Ni5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Pressing variation with different label text.",
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "France Joli",
+ "tracklist": [
+  {
+   "duration": "9:34",
+   "position": "A1",
+   "title": "Come To Me",
+   "type_": "track"
+  },
+  {
+   "duration": "9:29",
+   "position": "A2",
+   "title": "Let Go",
+   "type_": "track"
+  },
+  {
+   "duration": "7:47",
+   "position": "B1",
+   "title": "Don't Stop Dancing",
+   "type_": "track"
+  },
+  {
+   "duration": "8:11",
+   "position": "B2",
+   "title": "Playboy",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/405136-France-Joli-France-Joli",
+ "videos": [
+  {
+   "duration": 276,
+   "title": "France Joli - \"Come To Me\" 1979",
+   "uri": "https://www.youtube.com/watch?v=vcIXBJJeozM"
+  },
+  {
+   "duration": 588,
+   "title": "France Joli - Come to Me",
+   "uri": "https://www.youtube.com/watch?v=5-eC_RS54Xg"
+  },
+  {
+   "duration": 580,
+   "title": "France Joli - Let Go",
+   "uri": "https://www.youtube.com/watch?v=gDO8J82_QWk"
+  },
+  {
+   "duration": 252,
+   "title": "France Joli - Come To Me (7\" Single Edit)",
+   "uri": "https://www.youtube.com/watch?v=IwGy9YvX_F4"
+  },
+  {
+   "duration": 474,
+   "title": "France Joli . \" Don't Stop Dancing \" ( Album Version ) HQ",
+   "uri": "https://www.youtube.com/watch?v=htBcET31slU"
+  },
+  {
+   "duration": 484,
+   "title": "France Joli. \" Playboy \" ( Album Version ) HQ",
+   "uri": "https://www.youtube.com/watch?v=TWg8KEyRg34"
+  },
+  {
+   "duration": 468,
+   "title": "France Joli - Don't Stop Dancing",
+   "uri": "https://www.youtube.com/watch?v=i-KtVIpT5YA"
+  },
+  {
+   "duration": 480,
+   "title": "France Joli - Playboy",
+   "uri": "https://www.youtube.com/watch?v=DjsJ06IkUFg"
+  }
+ ],
+ "year": 1979
+}

@@ -1,0 +1,266 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 374203,
+   "join": "",
+   "name": "Babik Reinhardt",
+   "resource_url": "https://api.discogs.com/artists/374203",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/fHR3VPPwAKoChTGEaCy566Nhty5kntns-o_zTa71Ch4/rs:fit/g:sm/q:90/h:158/w:230/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM3NDIw/My0xMTk1OTM0OTg3/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz"
+ ],
+ "id": 1350299,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/6NczepMATvGzKttgT32nwgwV4ojSvtr7L-2Crx4ZXRo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTAy/OTktMTUwODQxNjM5/MS0zMTQ5LnBuZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/6NczepMATvGzKttgT32nwgwV4ojSvtr7L-2Crx4ZXRo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTAy/OTktMTUwODQxNjM5/MS0zMTQ5LnBuZw.jpeg",
+   "uri150": "https://i.discogs.com/yMHExLRiVQIsua8jMHq0aqERVGgXXcUQGJWYq0-Nsu8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTAy/OTktMTUwODQxNjM5/MS0zMTQ5LnBuZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "400011",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 128968,
+   "name": "RDC Records (2)",
+   "resource_url": "https://api.discogs.com/labels/128968",
+   "thumbnail_url": "https://i.discogs.com/toyLDBMFHQvnuISqwIFm2YYl-s53nnPRF-p4q2MV4KQ/rs:fit/g:sm/q:90/h:283/w:313/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyODk2/OC0xMzk0MzIyNTM3/LTQxOTUuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Made in France.",
+ "released": "1988",
+ "styles": [
+  "Modern Classical",
+  "Contemporary Jazz"
+ ],
+ "title": "All Love",
+ "tracklist": [
+  {
+   "duration": "5:36",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 374203,
+     "join": "",
+     "name": "Babik Reinhardt",
+     "resource_url": "https://api.discogs.com/artists/374203",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "All Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:38",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 374203,
+     "join": "",
+     "name": "Babik Reinhardt",
+     "resource_url": "https://api.discogs.com/artists/374203",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Incertitude",
+   "type_": "track"
+  },
+  {
+   "duration": "4:57",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 374203,
+     "join": "",
+     "name": "Babik Reinhardt",
+     "resource_url": "https://api.discogs.com/artists/374203",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Mister Swing",
+   "type_": "track"
+  },
+  {
+   "duration": "2:09",
+   "extraartists": [
+    {
+     "anv": "Hélène Banks",
+     "id": 1115705,
+     "join": "",
+     "name": "Helen Bank",
+     "resource_url": "https://api.discogs.com/artists/1115705",
+     "role": "Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 374203,
+     "join": "",
+     "name": "Babik Reinhardt",
+     "resource_url": "https://api.discogs.com/artists/374203",
+     "role": "Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "One More Time",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 374203,
+     "join": "",
+     "name": "Babik Reinhardt",
+     "resource_url": "https://api.discogs.com/artists/374203",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J.Claude Bonaventure",
+     "id": 287132,
+     "join": "",
+     "name": "Jean-Claude Bonaventure",
+     "resource_url": "https://api.discogs.com/artists/287132",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Wild Things",
+   "type_": "track"
+  },
+  {
+   "duration": "5:44",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 374203,
+     "join": "",
+     "name": "Babik Reinhardt",
+     "resource_url": "https://api.discogs.com/artists/374203",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Baccara",
+   "type_": "track"
+  },
+  {
+   "duration": "2:33",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 374203,
+     "join": "",
+     "name": "Babik Reinhardt",
+     "resource_url": "https://api.discogs.com/artists/374203",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Coltrane Memory",
+   "type_": "track"
+  },
+  {
+   "duration": "5:49",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 374203,
+     "join": "",
+     "name": "Babik Reinhardt",
+     "resource_url": "https://api.discogs.com/artists/374203",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 374210,
+     "join": "",
+     "name": "Didier Makaga",
+     "resource_url": "https://api.discogs.com/artists/374210",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Free Way",
+   "type_": "track"
+  },
+  {
+   "duration": "4:57",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 374203,
+     "join": "",
+     "name": "Babik Reinhardt",
+     "resource_url": "https://api.discogs.com/artists/374203",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Samois",
+   "type_": "track"
+  },
+  {
+   "duration": "4:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 374203,
+     "join": "",
+     "name": "Babik Reinhardt",
+     "resource_url": "https://api.discogs.com/artists/374203",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Canada Valse",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1350299-Babik-Reinhardt-All-Love",
+ "videos": [
+  {
+   "duration": 328,
+   "title": "ALL LOVE (Babik Reinhardt)",
+   "uri": "https://www.youtube.com/watch?v=eJ4naGDkNSY"
+  }
+ ],
+ "year": 1988
+}

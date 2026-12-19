@@ -1,0 +1,104 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 169154,
+   "join": "",
+   "name": "The Jacksons",
+   "resource_url": "https://api.discogs.com/artists/169154",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/R4PlLH5iYtIfwpinqtc_bz0mgCCbIh6vzwIIsxpcLYc/rs:fit/g:sm/q:90/h:600/w:556/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2OTE1/NC0xNDQ4MDI0Njkz/LTQ2MTkuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Styrene",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Orange Label"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 3901485,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Di6rBj1AMfNAbqlvFunXwo-RhprjxT8pGMTmg7TFiE8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDE0/ODUtMTQxMDYwMDAy/My0xMzE0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Di6rBj1AMfNAbqlvFunXwo-RhprjxT8pGMTmg7TFiE8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDE0/ODUtMTQxMDYwMDAy/My0xMzE0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/GRo9z3dHQGkqQJmgTiGT-XE-lcaWmNObKSUUZ4Vixx0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDE0/ODUtMTQxMDYwMDAy/My0xMzE0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "8-50656",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "1C / 1D pressing on styrene at CSM. An earlier 1A/1B pressing at same CSM plant but on vinyl found here: [r=13846815]\n\nSide A is an edit of the album version\n\n℗ 1978 CBS Inc.\nTaken from the Epic Lp: [url=http://www.discogs.com/master/68497]\"DESTINY\"[/url] JE 35552\n\nLater reissued with the new blue Epic label just a few weeks later [r214845]",
+ "released": "1979-01-00",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "Shake Your Body (Down To The Ground)",
+ "tracklist": [
+  {
+   "duration": "3:43",
+   "position": "A",
+   "title": "Shake Your Body (Down To The Ground)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:56",
+   "position": "B",
+   "title": "That's What You Get (For Being Polite)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3901485-The-Jacksons-Shake-Your-Body-Down-To-The-Ground",
+ "videos": [
+  {
+   "duration": 225,
+   "title": "1979 HITS ARCHIVE: Shake Your Body (Down To The Ground) - Jacksons (stereo 45 single version)",
+   "uri": "https://www.youtube.com/watch?v=Ygc9iXhlryY"
+  },
+  {
+   "duration": 229,
+   "title": "The Jacksons - Shake Your Body (Down to the Ground) (7\" Version - Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=MiL3qGoAHL0"
+  },
+  {
+   "duration": 520,
+   "title": "The Jacksons - Shake Your Body (Down to the Ground) (12\" John Luongo Disco Mix - Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=BSGlDSCacAM"
+  },
+  {
+   "duration": 482,
+   "title": "The Jacksons - Shake Your Body (Down to the Ground) (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=-qBqHnevIn4"
+  },
+  {
+   "duration": 221,
+   "title": "Jacksons ft. Michael Jackson - Shake Your Body (Down To The Ground) • TopPop",
+   "uri": "https://www.youtube.com/watch?v=kldVOhKe4rg"
+  }
+ ],
+ "year": 1979
+}

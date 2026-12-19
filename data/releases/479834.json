@@ -1,0 +1,90 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 451293,
+   "join": "",
+   "name": "One On One (4)",
+   "resource_url": "https://api.discogs.com/artists/451293",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 479834,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/euQ-_evUpELxw5dorsfKx-y4I2IsKh1zvfRlghp0__s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTgz/NC0xNzMxMDI0NjU3/LTE1MzguanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/euQ-_evUpELxw5dorsfKx-y4I2IsKh1zvfRlghp0__s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTgz/NC0xNzMxMDI0NjU3/LTE1MzguanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/CQhuFmasactgTb5t9uvhyMFg9cJeLxL-ISP2Wm9ngk0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTgz/NC0xNzMxMDI0NjU3/LTE1MzguanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "KW 8409",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 21762,
+   "name": "Kee Wee Records",
+   "resource_url": "https://api.discogs.com/labels/21762",
+   "thumbnail_url": "https://i.discogs.com/XB_Yj1n7X03MC5MGTLUgASigPejiU7ut_2ZSSOV6bhc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxNzYy/LTEzMzQwNTY2NTUu/anBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1984",
+ "styles": [
+  "Disco",
+  "Boogie"
+ ],
+ "title": "Gotta Thang",
+ "tracklist": [
+  {
+   "duration": "5:52",
+   "position": "A",
+   "title": "Gotta Thang (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:52",
+   "position": "B",
+   "title": "Gotta Thang (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/479834-One-On-One-4-Gotta-Thang",
+ "videos": [
+  {
+   "duration": 353,
+   "title": "One On One - Gotta Thang (1984) [Boogie-Funk]",
+   "uri": "https://www.youtube.com/watch?v=UxHx3suzUKw"
+  },
+  {
+   "duration": 356,
+   "title": "One On One - Gotta Thang (Instrumental) 1984",
+   "uri": "https://www.youtube.com/watch?v=qW7j3rYm6nc"
+  },
+  {
+   "duration": 254,
+   "title": "One on One - Gotta thang",
+   "uri": "https://www.youtube.com/watch?v=mCE5fXZFBjY"
+  }
+ ],
+ "year": 1984
+}

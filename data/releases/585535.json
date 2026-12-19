@@ -1,0 +1,172 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 348258,
+   "join": "",
+   "name": "Boule Noire",
+   "resource_url": "https://api.discogs.com/artists/348258",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/x6WeEisKmvzDJSo9OffWfDs1gE_AUDzodXPhKOzrSEQ/rs:fit/g:sm/q:90/h:360/w:370/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0ODI1/OC0xNTE0NzQ0NDY3/LTE4MjEuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 585535,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/iP6u9YMTR2yHtNPe-oUp_bjH9xJS4IF1TUVFjgLhXHI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NTUz/NS0xMTQzNTgzMzg0/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/iP6u9YMTR2yHtNPe-oUp_bjH9xJS4IF1TUVFjgLhXHI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NTUz/NS0xMTQzNTgzMzg0/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/R9p8gKWykmf-ffbsrZvjCcl6SCE5B1lpiiaAUSqLS8g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NTUz/NS0xMTQzNTgzMzg0/LmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "14 956",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 7440,
+   "name": "Kimono",
+   "resource_url": "https://api.discogs.com/labels/7440",
+   "thumbnail_url": "https://i.discogs.com/xnVyuPRUHnc8BW9noIcy2I78Wx0NtMCkml4NDBe-qBI/rs:fit/g:sm/q:90/h:73/w:304/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc0NDAt/MTUyOTg2OTkzMy04/ODg2LmpwZWc.jpeg"
+  },
+  {
+   "catno": "14 956",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 28549,
+   "name": "Carrere",
+   "resource_url": "https://api.discogs.com/labels/28549",
+   "thumbnail_url": "https://i.discogs.com/qa_9UGaW-WCLI935KwVci6Bmdsmobb7-qqmHopG-jmc/rs:fit/g:sm/q:90/h:138/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTQ5/LTEyMzEwNzI5Mjcu/anBlZw.jpeg"
+  },
+  {
+   "catno": "14956",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 7440,
+   "name": "Kimono",
+   "resource_url": "https://api.discogs.com/labels/7440",
+   "thumbnail_url": "https://i.discogs.com/xnVyuPRUHnc8BW9noIcy2I78Wx0NtMCkml4NDBe-qBI/rs:fit/g:sm/q:90/h:73/w:304/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc0NDAt/MTUyOTg2OTkzMy04/ODg2LmpwZWc.jpeg"
+  },
+  {
+   "catno": "14956",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 28549,
+   "name": "Carrere",
+   "resource_url": "https://api.discogs.com/labels/28549",
+   "thumbnail_url": "https://i.discogs.com/qa_9UGaW-WCLI935KwVci6Bmdsmobb7-qqmHopG-jmc/rs:fit/g:sm/q:90/h:138/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTQ5/LTEyMzEwNzI5Mjcu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Published by Chrysalis Music.\nEditions Kimono.\nA side: ℗ 1990 Licensed to Facto Communication from Unidisc Productions Int'l LTD.\nB side: ℗ 1990 Facto Communication © Facto Music.\n\nCat# appears as 14956 (label) & 14 956 (front & back cover)\n\nMade in France\n\n[Runouts:]\nRunouts are etched except [SNA logo] which is stamped.\n",
+ "released": "1990",
+ "styles": [
+  "Chanson",
+  "Soul",
+  "Disco"
+ ],
+ "title": "Aimer D'amour",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 348258,
+     "join": "",
+     "name": "Boule Noire",
+     "resource_url": "https://api.discogs.com/artists/348258",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 416921,
+     "join": "",
+     "name": "Tony Roman",
+     "resource_url": "https://api.discogs.com/artists/416921",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252786,
+     "join": "",
+     "name": "Albert Hammond",
+     "resource_url": "https://api.discogs.com/artists/252786",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 128516,
+     "join": "",
+     "name": "Leo Sayer",
+     "resource_url": "https://api.discogs.com/artists/128516",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Aimer D'amour",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 416922,
+     "join": "",
+     "name": "Channel (2)",
+     "resource_url": "https://api.discogs.com/artists/416922",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1016606,
+     "join": "",
+     "name": "M. Oronce",
+     "resource_url": "https://api.discogs.com/artists/1016606",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Prélude",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/585535-Boule-Noire-Aimer-Damour",
+ "videos": [
+  {
+   "duration": 407,
+   "title": "Boule Noire \"Aimer d'amour\" (Extended vocal mix) 1978/1990 Unidisc",
+   "uri": "https://www.youtube.com/watch?v=dZ43IAPsPEo"
+  }
+ ],
+ "year": 1990
+}

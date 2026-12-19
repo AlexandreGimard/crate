@@ -1,0 +1,125 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 13576753,
+   "join": "",
+   "name": "mattrogg",
+   "resource_url": "https://api.discogs.com/artists/13576753",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/tAEjIiqo-HWG06VyvNKvLKJDjVN5ZGfFzEJfRv_NFZs/rs:fit/g:sm/q:90/h:300/w:155/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNTc2/NzUzLTE2OTU5NzU4/NDAtMjg0My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Switzerland",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 34895048,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/PPrMqg7M0nf_teYwDvMxtP3tN4z4CsYpBTfRh-u_6a4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODk1/MDQ4LTE3NTU4OTc5/ODQtMzg4MC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/PPrMqg7M0nf_teYwDvMxtP3tN4z4CsYpBTfRh-u_6a4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODk1/MDQ4LTE3NTU4OTc5/ODQtMzg4MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/LRTI6Znm-sVOWdqmuoWyqji3t-1x9Hc5FIepyptorUA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODk1/MDQ4LTE3NTU4OTc5/ODQtMzg4MC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ROG 02",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3422587,
+   "name": "Roggtrax",
+   "resource_url": "https://api.discogs.com/labels/3422587",
+   "thumbnail_url": "https://i.discogs.com/W_60sn1VxACe_9of7DQ7kG4cceqh2jcUGTvdyzT1Kdc/rs:fit/g:sm/q:90/h:160/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM0MjI1/ODctMTY5NTk3NTA3/Ni0xNTA2LnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2025",
+ "styles": [
+  "Balearic"
+ ],
+ "title": "Willerian",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Ouh Yai Yai",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Gotta Be Love",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Appolo Control",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Only One Of Him",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "On The List",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Anythin' Can Happen",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/34895048-mattrogg-Willerian",
+ "videos": [
+  {
+   "duration": 271,
+   "title": "Mattrogg - Ouh Yaï Yaï",
+   "uri": "https://www.youtube.com/watch?v=z0LltOyCT3Q"
+  },
+  {
+   "duration": 240,
+   "title": "Mattrogg - Gotta Be Love",
+   "uri": "https://www.youtube.com/watch?v=zYIWr4-8ZcU"
+  },
+  {
+   "duration": 273,
+   "title": "Mattrogg - Only One Of Him",
+   "uri": "https://www.youtube.com/watch?v=ZNKDuHVXcLg"
+  },
+  {
+   "duration": 289,
+   "title": "Apollo Control",
+   "uri": "https://www.youtube.com/watch?v=m7vltbYjveM"
+  },
+  {
+   "duration": 241,
+   "title": "Mattrogg - Anythin' Can Happen",
+   "uri": "https://www.youtube.com/watch?v=e9nuQb8f2uE"
+  }
+ ],
+ "year": 2025
+}

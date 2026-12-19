@@ -1,0 +1,132 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17641,
+   "join": "",
+   "name": "Wham!",
+   "resource_url": "https://api.discogs.com/artists/17641",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/3SSDOQlEaCSdfYr8GQjyZTkyLE2KIwphK-qJEe33Pss/rs:fit/g:sm/q:90/h:469/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3NjQx/LTE0MzM5ODQyMjct/Mjk5My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Maxi-Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 20913,
+ "images": [
+  {
+   "height": 595,
+   "resource_url": "https://i.discogs.com/HzzU7CSd3DMlB5tPKODwg4KwAvNDMV4P9qxWRldrD_w/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTEz/LTE1NzM0OTY3MDMt/MjQ5MS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/HzzU7CSd3DMlB5tPKODwg4KwAvNDMV4P9qxWRldrD_w/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTEz/LTE1NzM0OTY3MDMt/MjQ5MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/xt7P3pMjJDxdgF9UE3EDP5FjzkXkIwAgQuMn8T38TJU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTEz/LTE1NzM0OTY3MDMt/MjQ5MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPCA 12.4973",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "A 12-4973",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "QTA 4949",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "This entry is for the version of which the front sleeve also mentions \"Last Christmas\". Also issued as an [url=http://www.discogs.com/release/3952735]otherwise identical version[/url] without \"Last Christmas\" on the front.\nAlso not to be mixed up with the otherwise same version [r15379233], which is with lacquer cut at TimTom!\n\nSide B is listed as \"Last Christmas\" 4:34 but actuallly plays the 4:45 version\n\nSpine:\ncat# EPCA 12.4973\nBack cover:\ncat# A 12-4973\nLabes:\ncat# EPCA 12.4973 (QTA 4949)\n\nThe runouts are machine-stamped, except for variant 3 side B which is etched and has the \"A\" scratched out.\n",
+ "released": "1984",
+ "styles": [
+  "Synth-pop",
+  "Disco",
+  "Holiday"
+ ],
+ "title": "Everything She Wants (Remix)",
+ "tracklist": [
+  {
+   "duration": "6:30",
+   "position": "A",
+   "title": "Everything She Wants (Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:45",
+   "position": "B",
+   "title": "Last Christmas",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/20913-Wham-Everything-She-Wants-Remix",
+ "videos": [
+  {
+   "duration": 391,
+   "title": "Wham! - Everything She Wants (Remix)[Official Audio]",
+   "uri": "https://www.youtube.com/watch?v=ydvOuoK67lE"
+  },
+  {
+   "duration": 398,
+   "title": "Wham! - Everything She Wants (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=Yf_Lwe6p-Cg"
+  },
+  {
+   "duration": 390,
+   "title": "Everything She Wants (Remix)",
+   "uri": "https://www.youtube.com/watch?v=5YAVpHzM5iE"
+  },
+  {
+   "duration": 329,
+   "title": "Everything She Wants",
+   "uri": "https://www.youtube.com/watch?v=vDYw__at664"
+  },
+  {
+   "duration": 275,
+   "title": "Wham! - Last Christmas (VINYL 7\", Hi-Res Audio)",
+   "uri": "https://www.youtube.com/watch?v=v6Ln1dmnt8I"
+  },
+  {
+   "duration": 283,
+   "title": "Wham! - Last Christmas Alternate Pudding Mix (1984)",
+   "uri": "https://www.youtube.com/watch?v=0PPQn18lWYI"
+  },
+  {
+   "duration": 401,
+   "title": "Wham! - Last Christmas (Pudding Mix)",
+   "uri": "https://www.youtube.com/watch?v=rdBF5seCfwg"
+  }
+ ],
+ "year": 1984
+}

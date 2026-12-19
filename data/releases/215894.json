@@ -1,0 +1,135 @@
+{
+ "artists": [
+  {
+   "anv": "Nancy Martin",
+   "id": 110089,
+   "join": "",
+   "name": "Nancy Martinez",
+   "resource_url": "https://api.discogs.com/artists/110089",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/lscSkeEvav7QLOWrYge9Z6r9-meaY1T_rZ0PV5jE278/rs:fit/g:sm/q:90/h:314/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMDA4/OS0xNjIyNzQwNjE3/LTc3NTIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "SP"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 215894,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/bdirj0XJJ_IQTKCe7pU6_uHXWcS-JOfR1DgAhOTIdRU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTg5/NC0xNzE3NjgwNjQx/LTM0MTQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/bdirj0XJJ_IQTKCe7pU6_uHXWcS-JOfR1DgAhOTIdRU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTg5/NC0xNzE3NjgwNjQx/LTM0MTQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/IX8G96lc91dhiAWl5SCAdJSvb0VhcszAQwLNdQu4S6Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTg5/NC0xNzE3NjgwNjQx/LTM0MTQuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "0-89971",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  },
+  {
+   "catno": "0-89971",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 17700,
+   "name": "RFC Records",
+   "resource_url": "https://api.discogs.com/labels/17700",
+   "thumbnail_url": "https://i.discogs.com/FHCbB2pH0vLwbCM7yUl1EQUHXr-Rn3Rvj9ZLSfRPZb0/rs:fit/g:sm/q:90/h:386/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3NzAw/LTEyNzM0NDkwNTIu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Produced for Domec Productions\r\nRecorded and mixed at Studio Universal \"OM\"\r\nPub., Few Minutes Publishing/Brunetti Publishing, PROCAN | Memory Lane Music Corp., BMI\r\n℗ 1982 Atlantic Recording Corp. \r\n© 1980 Atlantic Recording Corporation\r\nPrinted in U.S.A.",
+ "released": "1982",
+ "styles": [
+  "Synth-pop",
+  "Disco"
+ ],
+ "title": "Can't Believe",
+ "tracklist": [
+  {
+   "duration": "6:30",
+   "position": "A",
+   "title": "Can't Believe (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:07",
+   "position": "B",
+   "title": "Can't Believe (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/215894-Nancy-Martin-Cant-Believe",
+ "videos": [
+  {
+   "duration": 370,
+   "title": "Nancy Martin - Can't Believe (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=4LmO-TKepag"
+  },
+  {
+   "duration": 224,
+   "title": "Nancy Martin on Musi-Video Show ( Can't Believe ) in HD",
+   "uri": "https://www.youtube.com/watch?v=bWC_pPauWNw"
+  },
+  {
+   "duration": 391,
+   "title": "Nancy Martin - Can't Believe",
+   "uri": "https://www.youtube.com/watch?v=Sx8D0xw4Z1U"
+  },
+  {
+   "duration": 400,
+   "title": "Nancy Martin - Can't Believe / Gta 5 / The Black Madonna LSUR",
+   "uri": "https://www.youtube.com/watch?v=re9Fw8_puzI"
+  },
+  {
+   "duration": 389,
+   "title": "Nancy Martin - Can't Believe - 12'' 1982",
+   "uri": "https://www.youtube.com/watch?v=OUHXk8QtsS4"
+  },
+  {
+   "duration": 368,
+   "title": "Nancy Martin - Can't Believe - Instrumental - 1982",
+   "uri": "https://www.youtube.com/watch?v=vilaOzbOA3s"
+  },
+  {
+   "duration": 431,
+   "title": "Nancy Martin ~ Can't Believe [ Vocal ]",
+   "uri": "https://www.youtube.com/watch?v=f4Q4TIcoCfk"
+  },
+  {
+   "duration": 451,
+   "title": "Can't Believe",
+   "uri": "https://www.youtube.com/watch?v=iww5mNkpGMk"
+  },
+  {
+   "duration": 369,
+   "title": "Can't Believe (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=amflRwiS4MI"
+  },
+  {
+   "duration": 225,
+   "title": "Nancy Martinez - Can't Believe (early dance-pop single of 1982)",
+   "uri": "https://www.youtube.com/watch?v=5mXMa1dvgks"
+  }
+ ],
+ "year": 1982
+}

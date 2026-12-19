@@ -1,0 +1,141 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 59792,
+   "join": "",
+   "name": "Bob Dylan",
+   "resource_url": "https://api.discogs.com/artists/59792",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/p-a2xiD-FXggNpG5jcaiRPXOuWdnqfgSOZm3vY-2vpA/rs:fit/g:sm/q:90/h:600/w:458/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU5Nzky/LTE1OTgxNTU1MzMt/OTE4NS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Folk, World, & Country"
+ ],
+ "id": 28856599,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/_P7y3D18TPzg8-HYifAt2-WszgdBkG88IVnB5C7xb8E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODU2/NTk5LTE2OTk2MjE1/MjctNTM5MS5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/_P7y3D18TPzg8-HYifAt2-WszgdBkG88IVnB5C7xb8E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODU2/NTk5LTE2OTk2MjE1/MjctNTM5MS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/v5aytDHKxMSa_EsJD1s6qfqxLz63wny2J5PaHFLjV3o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODU2/NTk5LTE2OTk2MjE1/MjctNTM5MS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "86003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1976",
+ "styles": [
+  "Folk"
+ ],
+ "title": "Desire",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Hurricane",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Isis",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Mozambique",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "One More Cup Of Coffee",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Oh, Sister",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Joey",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Romance In Durango",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Black Diamond Bay",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Sara",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/28856599-Bob-Dylan-Desire",
+ "videos": [
+  {
+   "duration": 515,
+   "title": "Bob Dylan - Hurricane (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=bpZvg_FjL3Q"
+  },
+  {
+   "duration": 0,
+   "title": "Bob Dylan - Desire (Full Album)",
+   "uri": "https://www.youtube.com/watch?v=6O7rngh2LCo"
+  },
+  {
+   "duration": 420,
+   "title": "Bob Dylan - Isis (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=INilAY6aJTc"
+  },
+  {
+   "duration": 334,
+   "title": "Bob Dylan - Sara (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=Ma7BK2MJNqo"
+  },
+  {
+   "duration": 451,
+   "title": "Bob Dylan - Black Diamond Bay (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=73N211qQCZU"
+  }
+ ],
+ "year": 1976
+}

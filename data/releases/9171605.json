@@ -1,0 +1,431 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2266,
+   "join": "",
+   "name": "George Benson",
+   "resource_url": "https://api.discogs.com/artists/2266",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/-TAwJsNja-TUD6RmuiEaINrNhep-EZ_B4zRyLgbOo2I/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyNjYt/MTc0OTc5NjA1MS01/MzUzLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 9171605,
+ "images": [
+  {
+   "height": 567,
+   "resource_url": "https://i.discogs.com/ebNSCjw_kuYP4mCJorjitYIUyPPpG27tF8TVFrt4zjM/rs:fit/g:sm/q:90/h:567/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNzE2/MDUtMTQ3NjAyNzUy/Ni04MzE5LnBuZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ebNSCjw_kuYP4mCJorjitYIUyPPpG27tF8TVFrt4zjM/rs:fit/g:sm/q:90/h:567/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNzE2/MDUtMTQ3NjAyNzUy/Ni04MzE5LnBuZw.jpeg",
+   "uri150": "https://i.discogs.com/ANkFO1MvWU9VLXQaKr3SyB5SLx-O_9e2vf0BLqgm5Ao/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNzE2/MDUtMTQ3NjAyNzUy/Ni04MzE5LnBuZw.jpeg",
+   "width": 567
+  }
+ ],
+ "labels": [
+  {
+   "catno": "925 178-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "© 1984, 1985 Warner Bros. Records Inc. ℗ 1984, 1985 Warner Bros. Records Inc. for the U.S. & WEA International Inc. for the world outside of the U.S.\nMade in Germany by WEA Musik GmbH [labels]\nManufactured in Germany by Record Service GmbH, Alsdorf [back sleeve]\n\nComes with printed inner sleeve containing lyrics and credits.\n\nAlso released [url=/release/663592]# 663592[/url] with GEMA / BIEM on labels, and as [url=/release/1097636]# 1097636[/url] without Right Society on labels.",
+ "released": "1985",
+ "styles": [
+  "Soul",
+  "Soul-Jazz",
+  "Contemporary R&B"
+ ],
+ "title": "20/20",
+ "tracklist": [
+  {
+   "duration": "3:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 136469,
+     "join": "",
+     "name": "Clif Magness",
+     "resource_url": "https://api.discogs.com/artists/136469",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 544309,
+     "join": "",
+     "name": "Mark Mueller",
+     "resource_url": "https://api.discogs.com/artists/544309",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 268516,
+     "join": "",
+     "name": "Tom Keane",
+     "resource_url": "https://api.discogs.com/artists/268516",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "No One Emotion",
+   "type_": "track"
+  },
+  {
+   "duration": "3:51",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 239054,
+     "join": "",
+     "name": "James Newton Howard",
+     "resource_url": "https://api.discogs.com/artists/239054",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 272796,
+     "join": "",
+     "name": "Steve Lukather",
+     "resource_url": "https://api.discogs.com/artists/272796",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Please Don't Walk Away",
+   "type_": "track"
+  },
+  {
+   "duration": "4:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 418247,
+     "join": "",
+     "name": "Cruz Sembello",
+     "resource_url": "https://api.discogs.com/artists/418247",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Daniel Sembello",
+     "id": 115942,
+     "join": "",
+     "name": "Danny Sembello",
+     "resource_url": "https://api.discogs.com/artists/115942",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Jon Sembello",
+     "id": 674864,
+     "join": "",
+     "name": "John Sembello",
+     "resource_url": "https://api.discogs.com/artists/674864",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 94940,
+     "join": "",
+     "name": "Michael Sembello",
+     "resource_url": "https://api.discogs.com/artists/94940",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "I Just Wanna Hang Around You",
+   "type_": "track"
+  },
+  {
+   "duration": "4:04",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 241547,
+     "join": "",
+     "name": "Gerry Goffin",
+     "resource_url": "https://api.discogs.com/artists/241547",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41107,
+     "join": "",
+     "name": "Michael Masser",
+     "resource_url": "https://api.discogs.com/artists/41107",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Nothing's Gonna Change My Love For You",
+   "type_": "track"
+  },
+  {
+   "duration": "4:10",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 638169,
+     "join": "",
+     "name": "Jack Lawrence (2)",
+     "resource_url": "https://api.discogs.com/artists/638169",
+     "role": "Lyrics By [English]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 287785,
+     "join": "",
+     "name": "Charles Trenet",
+     "resource_url": "https://api.discogs.com/artists/287785",
+     "role": "Lyrics By [French]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 287785,
+     "join": "",
+     "name": "Charles Trenet",
+     "resource_url": "https://api.discogs.com/artists/287785",
+     "role": "Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Beyond The Sea (La Mer)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 357116,
+     "join": "",
+     "name": "Randy Goodrum",
+     "resource_url": "https://api.discogs.com/artists/357116",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 126975,
+     "join": "",
+     "name": "Steve Kipner",
+     "resource_url": "https://api.discogs.com/artists/126975",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "20/20",
+   "type_": "track"
+  },
+  {
+   "duration": "4:27",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 302525,
+     "join": "",
+     "name": "Cecil Womack",
+     "resource_url": "https://api.discogs.com/artists/302525",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 391627,
+     "join": "",
+     "name": "Linda Womack",
+     "resource_url": "https://api.discogs.com/artists/391627",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "New Day",
+   "type_": "track"
+  },
+  {
+   "duration": "4:02",
+   "extraartists": [
+    {
+     "anv": "Daniel Sembello",
+     "id": 115942,
+     "join": "",
+     "name": "Danny Sembello",
+     "resource_url": "https://api.discogs.com/artists/115942",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 94940,
+     "join": "",
+     "name": "Michael Sembello",
+     "resource_url": "https://api.discogs.com/artists/94940",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Hold Me",
+   "type_": "track"
+  },
+  {
+   "duration": "5:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 227790,
+     "join": "",
+     "name": "Neil Larsen",
+     "resource_url": "https://api.discogs.com/artists/227790",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Stand Up",
+   "type_": "track"
+  },
+  {
+   "duration": "2:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 387498,
+     "join": "",
+     "name": "Linda Creed",
+     "resource_url": "https://api.discogs.com/artists/387498",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41107,
+     "join": "",
+     "name": "Michael Masser",
+     "resource_url": "https://api.discogs.com/artists/41107",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "You Are The Love Of My Life",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9171605-George-Benson-2020",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "VENTA: George Benson - 20/20 | Cassette",
+   "uri": "https://www.youtube.com/watch?v=GwKZQkCNJRU"
+  },
+  {
+   "duration": 253,
+   "title": "George Benson – Beyond The Sea (La Mer)",
+   "uri": "https://www.youtube.com/watch?v=BlxsKYrbnns"
+  },
+  {
+   "duration": 250,
+   "title": "George Benson  -  20. 20",
+   "uri": "https://www.youtube.com/watch?v=2De5rlG9KUo"
+  },
+  {
+   "duration": 240,
+   "title": "GEORGE BENSON - No One Emotion (1984)",
+   "uri": "https://www.youtube.com/watch?v=Sh7HCSqlfnQ"
+  },
+  {
+   "duration": 239,
+   "title": "George Benson - 20/20 (1985) - A1 - No One Emotion",
+   "uri": "https://www.youtube.com/watch?v=KOo2ggmQ1IU"
+  },
+  {
+   "duration": 232,
+   "title": "George Benson - 20/20 (1985) - A2 - Please Don't Walk Away",
+   "uri": "https://www.youtube.com/watch?v=qaKG7tLrY8I"
+  },
+  {
+   "duration": 282,
+   "title": "George Benson - 20/20 (1985) - A3 - I Just Wanna Hang Around You",
+   "uri": "https://www.youtube.com/watch?v=rDQHrWl6ndg"
+  },
+  {
+   "duration": 245,
+   "title": "George Benson - 20/20 (1985) - A4 - Nothing's Gonna Change My Love For You",
+   "uri": "https://www.youtube.com/watch?v=jLUbS01yHeM"
+  },
+  {
+   "duration": 251,
+   "title": "George Benson - 20/20 (1985) - A5 - Beyond The Sea (La Mer)",
+   "uri": "https://www.youtube.com/watch?v=dTdSewsgUlU"
+  },
+  {
+   "duration": 250,
+   "title": "George Benson - 20/20 (1985) - B1 - 20/20",
+   "uri": "https://www.youtube.com/watch?v=MRP1mImnFzE"
+  },
+  {
+   "duration": 269,
+   "title": "George Benson - 20/20 (1985) - B2 - New Day",
+   "uri": "https://www.youtube.com/watch?v=XMYkiCh3jEE"
+  },
+  {
+   "duration": 246,
+   "title": "George Benson - 20/20 (1985) - B3 - Hold Me",
+   "uri": "https://www.youtube.com/watch?v=aYsIyQWyk74"
+  },
+  {
+   "duration": 309,
+   "title": "George Benson - 20/20 (1985) - B4 - Stand Up",
+   "uri": "https://www.youtube.com/watch?v=Rovk0gapiuc"
+  },
+  {
+   "duration": 170,
+   "title": "George Benson - 20/20 (1985) - B5 - You Are The Love Of My Life",
+   "uri": "https://www.youtube.com/watch?v=ApyAjnnl5UA"
+  },
+  {
+   "duration": 268,
+   "title": "George Benson - New Day (with lyrics below)",
+   "uri": "https://www.youtube.com/watch?v=ntpVnN8ZU2Y"
+  },
+  {
+   "duration": 309,
+   "title": "George Benson – Stand Up",
+   "uri": "https://www.youtube.com/watch?v=pXnUXo4pdKQ"
+  }
+ ],
+ "year": 1985
+}

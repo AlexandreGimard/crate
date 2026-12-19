@@ -1,0 +1,170 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 493084,
+   "join": "",
+   "name": "Kagny & The Dirty Rats",
+   "resource_url": "https://api.discogs.com/artists/493084",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/CTduRRjH_-MwS2gomVjtfZFX70Pp060U-V7UjPftfC0/rs:fit/g:sm/q:90/h:585/w:439/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ5MzA4/NC0xMzQ5Nzk5ODgw/LTgwMjEuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 4348705,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/n6aUg2arXe26HHJAfs-3fZ4fWqitiizf48usm8baRKg/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDg3/MDUtMTM3MDk2Njcw/NS0xODE4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/n6aUg2arXe26HHJAfs-3fZ4fWqitiizf48usm8baRKg/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDg3/MDUtMTM3MDk2Njcw/NS0xODE4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/i98jcCNPImzoPE3Q3IJsLsi3DJv3xyoSw6be_nvgPyo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDg3/MDUtMTM3MDk2Njcw/NS0xODE4LmpwZWc.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "542036",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1723,
+   "name": "Motown",
+   "resource_url": "https://api.discogs.com/labels/1723",
+   "thumbnail_url": "https://i.discogs.com/jM1vQlRNLteMWR1T9z6Nlc5gvbNTn5H2fDJYNl6wSDI/rs:fit/g:sm/q:90/h:538/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3MjMt/MTM0Mzc4MTQ3OS0y/NzIxLmdpZg.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1983",
+ "styles": [
+  "Funk"
+ ],
+ "title": "Kagny & The Dirty Rats",
+ "tracklist": [
+  {
+   "duration": "4:43",
+   "position": "A1",
+   "title": "Dirty Rats",
+   "type_": "track"
+  },
+  {
+   "duration": "3:21",
+   "position": "A2",
+   "title": "Watchout (Somebody's Watching You)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:27",
+   "position": "A3",
+   "title": "At 15",
+   "type_": "track"
+  },
+  {
+   "duration": "4:50",
+   "position": "A4",
+   "title": "Put Up Or Shut Up",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "position": "B1",
+   "title": "Pocket Rocker",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "position": "B2",
+   "title": "Playin' With Fire",
+   "type_": "track"
+  },
+  {
+   "duration": "5:08",
+   "position": "B3",
+   "title": "Emotions",
+   "type_": "track"
+  },
+  {
+   "duration": "3:34",
+   "position": "B4",
+   "title": "F.M. (Don'tcha Turn It Down)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4348705-Kagny-The-Dirty-Rats-Kagny-The-Dirty-Rats",
+ "videos": [
+  {
+   "duration": 322,
+   "title": "kagny & the dirty rats - at 15",
+   "uri": "https://www.youtube.com/watch?v=M7Cfr3aePvc"
+  },
+  {
+   "duration": 302,
+   "title": "Kagny & The Dirty Rats - Emotions",
+   "uri": "https://www.youtube.com/watch?v=0Y3w8eJc3Tw"
+  },
+  {
+   "duration": 253,
+   "title": "KAGNY & THE DIRTY RATS-POCKET ROCKER",
+   "uri": "https://www.youtube.com/watch?v=oXzbX14M4dI"
+  },
+  {
+   "duration": 274,
+   "title": "Kagny & The Dirty Rats - Playin's With Fire",
+   "uri": "https://www.youtube.com/watch?v=-4g1PgHYgpc"
+  },
+  {
+   "duration": 284,
+   "title": "Kagny & The Dirty Rats - Pull Up or Shut Up",
+   "uri": "https://www.youtube.com/watch?v=ryH7ilHPgF0"
+  },
+  {
+   "duration": 90,
+   "title": "Kagny & The Dirty Rats - Pocket Rocker",
+   "uri": "https://www.youtube.com/watch?v=hFVx1o5AgLE"
+  },
+  {
+   "duration": 320,
+   "title": "Kagny & The Dirty Rats   At 15",
+   "uri": "https://www.youtube.com/watch?v=Mitm9-5_iL4"
+  },
+  {
+   "duration": 282,
+   "title": "Kagney And The Dirty Rats - Dirty Rat (M2)",
+   "uri": "https://www.youtube.com/watch?v=vT2ONr2APy0"
+  },
+  {
+   "duration": 121,
+   "title": "Kagny & The Dirty Rats - Put Up Or Shut Up",
+   "uri": "https://www.youtube.com/watch?v=vZFu5a_iZR0"
+  },
+  {
+   "duration": 274,
+   "title": "Kagny and The Dirty Rats - Playin' With Fire (1983)",
+   "uri": "https://www.youtube.com/watch?v=WWWZHOOQhho"
+  },
+  {
+   "duration": 213,
+   "title": "Kagny & The Dirty Rats - F.M. (Don'tcha Turn It Down)",
+   "uri": "https://www.youtube.com/watch?v=UIHc_R3miyY"
+  },
+  {
+   "duration": 202,
+   "title": "Kagny & The Dirty Rats - Watchout (Somebody's Watching You)",
+   "uri": "https://www.youtube.com/watch?v=3EXuh7f2M5A"
+  }
+ ],
+ "year": 1983
+}

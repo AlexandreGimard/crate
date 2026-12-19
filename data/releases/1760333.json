@@ -1,0 +1,282 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 61822,
+   "join": "",
+   "name": "Lillo Thomas",
+   "resource_url": "https://api.discogs.com/artists/61822",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/vjWEmGZIF7eNrdJo50xwamDRR-TRI-CIByLsDNrWrWs/rs:fit/g:sm/q:90/h:385/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYxODIy/LTE2MjExMTkxNjMt/MzI4MS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Winchester Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1760333,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/jXJYBzXXCfeHSAu-apLKUmLj6evQwqMa8fG3aIP0d4k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjAz/MzMtMTM2ODAzODcy/OC0xNTI5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/jXJYBzXXCfeHSAu-apLKUmLj6evQwqMa8fG3aIP0d4k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjAz/MzMtMTM2ODAzODcy/OC0xNTI5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/W-E7-HPvTVbml5ougwYQ4IlrnevcoEVfi6pAV8rep4Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjAz/MzMtMTM2ODAzODcy/OC0xNTI5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ST-12290",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 654,
+   "name": "Capitol Records",
+   "resource_url": "https://api.discogs.com/labels/654",
+   "thumbnail_url": "https://i.discogs.com/jOm50Ncnop3VOhKg0rYbdvq7epxn5mnXdOWfVQNjOBg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1NC0x/NzgxODU0Mzk3LTU2/MzcuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Winchester pressing, as indicated by ·—◁ etched in runouts.\n\nRecorded at Celestial Sounds Recording Studio, N.Y.; Park South Recording Studio, N.Y.\nMixed at Media Sound Studio, N.Y.\n\n℗ 1983 Capitol Records, Inc.\n© 1983 Capitol Records, Inc.\nPrinted in U.S.A.\n\nKashif appears courtesy of Arista Records, Inc.",
+ "released": "1983",
+ "styles": [
+  "Soul",
+  "Contemporary R&B",
+  "Boogie"
+ ],
+ "title": "Let Me Be Yours",
+ "tracklist": [
+  {
+   "duration": "5:23",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 201465,
+     "join": "",
+     "name": "Paul Lawrence Jones III",
+     "resource_url": "https://api.discogs.com/artists/201465",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "I Love It",
+   "type_": "track"
+  },
+  {
+   "duration": "3:59",
+   "extraartists": [
+    {
+     "anv": "Freddy Jackson",
+     "id": 90591,
+     "join": "",
+     "name": "Freddie Jackson",
+     "resource_url": "https://api.discogs.com/artists/90591",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 201465,
+     "join": "",
+     "name": "Paul Lawrence Jones III",
+     "resource_url": "https://api.discogs.com/artists/201465",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Trust Me",
+   "type_": "track"
+  },
+  {
+   "duration": "5:10",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 201465,
+     "join": "",
+     "name": "Paul Lawrence Jones III",
+     "resource_url": "https://api.discogs.com/artists/201465",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Who Do You Think You Are?",
+   "type_": "track"
+  },
+  {
+   "duration": "4:53",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 268137,
+     "join": "",
+     "name": "Barrett Strong",
+     "resource_url": "https://api.discogs.com/artists/268137",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 101822,
+     "join": "",
+     "name": "Norman Whitfield",
+     "resource_url": "https://api.discogs.com/artists/101822",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Just My Imagination (Running Away With Me)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:43",
+   "extraartists": [
+    {
+     "anv": "Lillo",
+     "id": 61822,
+     "join": "",
+     "name": "Lillo Thomas",
+     "resource_url": "https://api.discogs.com/artists/61822",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 201465,
+     "join": "",
+     "name": "Paul Lawrence Jones III",
+     "resource_url": "https://api.discogs.com/artists/201465",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Hot Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 201465,
+     "join": "",
+     "name": "Paul Lawrence Jones III",
+     "resource_url": "https://api.discogs.com/artists/201465",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "(You're A) Good Girl",
+   "type_": "track"
+  },
+  {
+   "duration": "4:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 201465,
+     "join": "",
+     "name": "Paul Lawrence Jones III",
+     "resource_url": "https://api.discogs.com/artists/201465",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Joy Of Your Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "extraartists": [
+    {
+     "anv": "Lillo",
+     "id": 61822,
+     "join": "",
+     "name": "Lillo Thomas",
+     "resource_url": "https://api.discogs.com/artists/61822",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 201465,
+     "join": "",
+     "name": "Paul Lawrence Jones III",
+     "resource_url": "https://api.discogs.com/artists/201465",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Let Me Be Yours",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1760333-Lillo-Thomas-Let-Me-Be-Yours",
+ "videos": [
+  {
+   "duration": 324,
+   "title": "I Love It",
+   "uri": "https://www.youtube.com/watch?v=M9n3TFOBrYo"
+  },
+  {
+   "duration": 316,
+   "title": "LILLO THOMAS - \"LET ME BE YOURS\" -- Mid-Tempo & Boogie",
+   "uri": "https://www.youtube.com/watch?v=GrfUo9jXEZA"
+  },
+  {
+   "duration": 238,
+   "title": "Trust Me",
+   "uri": "https://www.youtube.com/watch?v=BsAs8fDB_zc"
+  },
+  {
+   "duration": 311,
+   "title": "Who Do You Think You Are",
+   "uri": "https://www.youtube.com/watch?v=8n3UMWJZX4w"
+  },
+  {
+   "duration": 296,
+   "title": "Just My Imagination",
+   "uri": "https://www.youtube.com/watch?v=JAd_NUwpuDI"
+  },
+  {
+   "duration": 286,
+   "title": "Hot Love",
+   "uri": "https://www.youtube.com/watch?v=QnHZXI6mXbk"
+  },
+  {
+   "duration": 323,
+   "title": "You're a Good Girl",
+   "uri": "https://www.youtube.com/watch?v=Xw48ZgYxZaU"
+  },
+  {
+   "duration": 294,
+   "title": "Joy of Your Love",
+   "uri": "https://www.youtube.com/watch?v=RAaolwajv5U"
+  },
+  {
+   "duration": 318,
+   "title": "Let Me Be Yours",
+   "uri": "https://www.youtube.com/watch?v=kIUEC38Reic"
+  }
+ ],
+ "year": 1983
+}

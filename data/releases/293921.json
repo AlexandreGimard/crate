@@ -1,0 +1,109 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10504,
+   "join": "",
+   "name": "Taka Boom",
+   "resource_url": "https://api.discogs.com/artists/10504",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/oMLlFir3T29npakAsHpK4BrUiarkraviCCjeQbESgZ0/rs:fit/g:sm/q:90/h:595/w:419/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNTA0/LTEyNzMzNDAyMjUu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 293921,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/1JdzwkFRZrIBKOMVHghY3iD9eCPq6Rkheu4Qu3LSqRk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mzky/MS0xMzM0MjY5NTI3/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/1JdzwkFRZrIBKOMVHghY3iD9eCPq6Rkheu4Qu3LSqRk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mzky/MS0xMzM0MjY5NTI3/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/8q7CwH6Rha5vdOxGku92e-yVQjl76h6MET19b44QLAk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mzky/MS0xMzM0MjY5NTI3/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AR-9010",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 21822,
+   "name": "Ariola Records America",
+   "resource_url": "https://api.discogs.com/labels/21822",
+   "thumbnail_url": "https://i.discogs.com/NMhbDbf9PXwGkUL_WxjdG5bGBXRylR5VNOY0iosKSwk/rs:fit/g:sm/q:90/h:429/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxODIy/LTE1NTczMTMxMTMt/MjI5MS5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Night Dancin'",
+ "tracklist": [
+  {
+   "duration": "7:36",
+   "position": "A",
+   "title": "Night Dancin' (Long Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:40",
+   "position": "B",
+   "title": "Cloud Dancer",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/293921-Taka-Boom-Night-Dancin",
+ "videos": [
+  {
+   "duration": 457,
+   "title": "Taka Boom - Night Dancin' (1979 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=LiuWG5yG_g8"
+  },
+  {
+   "duration": 411,
+   "title": "Taka Boom - Night Dancin' (1979)",
+   "uri": "https://www.youtube.com/watch?v=6CJZRjxHPro"
+  },
+  {
+   "duration": 218,
+   "title": "1979_396 - Taka Boom - Night Dancin' - (45)(3.31)",
+   "uri": "https://www.youtube.com/watch?v=OOLBmV31G10"
+  },
+  {
+   "duration": 281,
+   "title": "Taka Boom - Cloud Dancer (1979 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=khFmOVND5Po"
+  },
+  {
+   "duration": 361,
+   "title": "Taka Boom - Red Hot 1979",
+   "uri": "https://www.youtube.com/watch?v=NRVGqH-fimc"
+  },
+  {
+   "duration": 465,
+   "title": "Taka Boom - Night Dancin' Original 12 inch Version 1979",
+   "uri": "https://www.youtube.com/watch?v=apJrblgUXEs"
+  },
+  {
+   "duration": 150,
+   "title": "taka boom - cloud dancer",
+   "uri": "https://www.youtube.com/watch?v=RUCCRnsXfFQ"
+  }
+ ],
+ "year": 1979
+}

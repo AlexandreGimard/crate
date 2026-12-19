@@ -1,0 +1,200 @@
+{
+ "artists": [
+  {
+   "anv": "Reynald \"Crazy Frenchman\" Deschamps",
+   "id": 34341,
+   "join": "/",
+   "name": "Reynald Deschamps",
+   "resource_url": "https://api.discogs.com/artists/34341",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/6TNXZDxcq3AgnjrzvI-AwjOQmqdjU9DhTwXz799ZpX4/rs:fit/g:sm/q:90/h:509/w:346/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0MzQx/LTE1ODg2OTY4Mjct/NDY0Ny5wbmc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 4605,
+   "join": "",
+   "name": "Earth People",
+   "resource_url": "https://api.discogs.com/artists/4605",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/8pxIn1tpGLVNQlBzob1oURgEkaYLD3CdGClNM075oPM/rs:fit/g:sm/q:90/h:472/w:391/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ2MDUt/MTY0NzE2OTU2My0z/NDMzLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 374474,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/LLRbxsbDM-iCOF3LRI8YM65KylgkDtC5PMObD1TG1YA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDQ3/NC0xNDM0NTY5MDc1/LTY2NDAuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/LLRbxsbDM-iCOF3LRI8YM65KylgkDtC5PMObD1TG1YA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDQ3/NC0xNDM0NTY5MDc1/LTY2NDAuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/B0ayaPEw2RVQ8_515SUQbaf2pNWXzTbcTJmkmq_NszU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDQ3/NC0xNDM0NTY5MDc1/LTY2NDAuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RD 1964",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5716,
+   "name": "Rey-D Records",
+   "resource_url": "https://api.discogs.com/labels/5716",
+   "thumbnail_url": "https://i.discogs.com/JJu6PnTYM8EjHUpRqmL9GFFFbGppHVgTx6-XfVGucJs/rs:fit/g:sm/q:90/h:397/w:327/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3MTYt/MTQyOTU0MzUxMS0z/NDE5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Taken from the DJ Breaks Classics Vol. I & II available on CD.\nB1, B2: Pal Joey Music (ASCAP)",
+ "released": "1992",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "DJ Groove - Vol. 2",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "Reynald \"Crazy Frenchman\" Deschamps",
+     "id": 34341,
+     "join": "",
+     "name": "Reynald Deschamps",
+     "resource_url": "https://api.discogs.com/artists/34341",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:50",
+   "position": "A1",
+   "title": "Favor Groove",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Reynald \"Crazy Frenchman\" Deschamps",
+     "id": 34341,
+     "join": "",
+     "name": "Reynald Deschamps",
+     "resource_url": "https://api.discogs.com/artists/34341",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:50",
+   "position": "A2",
+   "title": "Jazz Rendezvous",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Reynald \"Crazy Frenchman\" Deschamps",
+     "id": 34341,
+     "join": "",
+     "name": "Reynald Deschamps",
+     "resource_url": "https://api.discogs.com/artists/34341",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:30",
+   "position": "A3",
+   "title": "Soul Party 1992",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4605,
+     "join": "",
+     "name": "Earth People",
+     "resource_url": "https://api.discogs.com/artists/4605",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:05",
+   "position": "B1",
+   "title": "Dance (Groove)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4605,
+     "join": "",
+     "name": "Earth People",
+     "resource_url": "https://api.discogs.com/artists/4605",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "5:10",
+   "position": "B2",
+   "title": "Dance (Party Mix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Reynald \"Crazy Frenchman\" Deschamps",
+     "id": 34341,
+     "join": "",
+     "name": "Reynald Deschamps",
+     "resource_url": "https://api.discogs.com/artists/34341",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:19",
+   "position": "B3",
+   "title": "Soul Party (Back Into Time)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/374474-Reynald-Crazy-Frenchman-Deschamps-Earth-People-DJ-Groove-Vol-2",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Reynald \"Crazy Frenchman\" Deschamps / Earth People – DJ Groove - Vol. 2",
+   "uri": "https://www.youtube.com/watch?v=uRTLkVmz-3g"
+  },
+  {
+   "duration": 275,
+   "title": "DJ Groove (Vol. 2) - Favor Groove",
+   "uri": "https://www.youtube.com/watch?v=4KKHJwxudsA"
+  },
+  {
+   "duration": 270,
+   "title": "Reynald \"Crazy Frenchman\" Deschamps - Jazz Rendezvous",
+   "uri": "https://www.youtube.com/watch?v=VIYMX3VqEmo"
+  },
+  {
+   "duration": 247,
+   "title": "Earth People - Dance Groove",
+   "uri": "https://www.youtube.com/watch?v=HlxGh8N2cVE"
+  },
+  {
+   "duration": 321,
+   "title": "Earth People - Dance (Party Mix)",
+   "uri": "https://www.youtube.com/watch?v=6fq2Zz4za7w"
+  }
+ ],
+ "year": 1992
+}

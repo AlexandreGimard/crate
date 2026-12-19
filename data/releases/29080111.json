@@ -1,0 +1,95 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8993848,
+   "join": "",
+   "name": "GALXTC",
+   "resource_url": "https://api.discogs.com/artists/8993848",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 29080111,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/tTa3KZCgdp2Jw5RVZQkpinoX4Ouj9domuWGWxFJSEI0/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDgw/MTExLTE3MDE0NTMz/NjctODEyMS5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/tTa3KZCgdp2Jw5RVZQkpinoX4Ouj9domuWGWxFJSEI0/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDgw/MTExLTE3MDE0NTMz/NjctODEyMS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/9u60Dhcgv_XRvbCGPff_0g0JD23N03H_qaJ78U8lxGY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDgw/MTExLTE3MDE0NTMz/NjctODEyMS5qcGVn.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SGP002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1934211,
+   "name": "Space Grapes",
+   "resource_url": "https://api.discogs.com/labels/1934211",
+   "thumbnail_url": "https://i.discogs.com/euUBcUj0v1nqNG-1vYx1ziqqvnXmd4Jwr_brTPk5ss4/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MzQy/MTEtMTY4MzgzMjky/My04NTIyLnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2023-12-01",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Life Is A Mirror",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Life Is A Mirror",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Life Is A Mirror (Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Life Is A Mirror (Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/29080111-GALXTC-Life-Is-A-Mirror",
+ "videos": [
+  {
+   "duration": 666,
+   "title": "GALXTC - Life Is A Mirror",
+   "uri": "https://www.youtube.com/watch?v=Q-tyUsvmNas"
+  },
+  {
+   "duration": 302,
+   "title": "GALXTC - Life Is a Mirror (dub)",
+   "uri": "https://www.youtube.com/watch?v=_uIUuxQDh0A"
+  },
+  {
+   "duration": 561,
+   "title": "GALXTC - Life Is A Mirror (Version)",
+   "uri": "https://www.youtube.com/watch?v=FV8d7mn2VfA"
+  }
+ ],
+ "year": 2023
+}

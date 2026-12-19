@@ -1,0 +1,157 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2264,
+   "join": "",
+   "name": "Jocelyn Brown",
+   "resource_url": "https://api.discogs.com/artists/2264",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/iRjEc5HbC4C96DPUXXeZlrH5zmqdGM3sHiKIrC7Q5A8/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyNjQt/MTQ3NTYxNjA5NS0z/ODI5LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Maxi-Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 181251,
+ "images": [
+  {
+   "height": 550,
+   "resource_url": "https://i.discogs.com/UVEfyBYt2RqDIvZ240XXPGaGT7CCuWH1RYs10CfL9x4/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTI1/MS0xMTI1MTM1NTAw/LmpwZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/UVEfyBYt2RqDIvZ240XXPGaGT7CCuWH1RYs10CfL9x4/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTI1/MS0xMTI1MTM1NTAw/LmpwZw.jpeg",
+   "uri150": "https://i.discogs.com/6y25sz84sc_vuVInKYXiKTVU9eq5dj0Ikd4FonOrQIA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTI1/MS0xMTI1MTM1NTAw/LmpwZw.jpeg",
+   "width": 550
+  }
+ ],
+ "labels": [
+  {
+   "catno": "0-20469",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  },
+  {
+   "catno": "9 20469-0 A",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  },
+  {
+   "catno": "0-20469",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 410060,
+   "name": "Jellybean Productions, Inc.",
+   "resource_url": "https://api.discogs.com/labels/410060"
+  }
+ ],
+ "notes": "Top opening sleeve",
+ "released": "1987",
+ "styles": [
+  "Funk",
+  "Synth-pop"
+ ],
+ "title": "Ego Maniac",
+ "tracklist": [
+  {
+   "duration": "6:44",
+   "extraartists": [
+    {
+     "anv": "Little Louie Vega",
+     "id": 161487,
+     "join": "",
+     "name": "Louie Vega",
+     "resource_url": "https://api.discogs.com/artists/161487",
+     "role": "Edited By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Ego Maniac (Dance Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:11",
+   "position": "A2",
+   "title": "Ego Maniac (A Capella)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:29",
+   "position": "B1",
+   "title": "Ego Maniac (Dub Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:03",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 115492,
+     "join": "",
+     "name": "Toni C.",
+     "resource_url": "https://api.discogs.com/artists/115492",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "Jellybean",
+     "id": 214625,
+     "join": "",
+     "name": "John \"Jellybean\" Benitez",
+     "resource_url": "https://api.discogs.com/artists/214625",
+     "role": "Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Love's Gonna Get You (A Capella)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/181251-Jocelyn-Brown-Ego-Maniac",
+ "videos": [
+  {
+   "duration": 233,
+   "title": "Jocelyn Brown - Ego Maniac",
+   "uri": "https://www.youtube.com/watch?v=HFXE-rO5zUc"
+  },
+  {
+   "duration": 460,
+   "title": "Jocelyn Brown - Ego Maniac (Ultimix Version)",
+   "uri": "https://www.youtube.com/watch?v=GpuEtrBCEig"
+  },
+  {
+   "duration": 407,
+   "title": "Jocelyn Brown - Ego Maniac (Dance Version)",
+   "uri": "https://www.youtube.com/watch?v=OpUPoyfdPiw"
+  },
+  {
+   "duration": 322,
+   "title": "Jocelyn Brown - Ego Maniac (Dub Version) [80s Boogie Funk]",
+   "uri": "https://www.youtube.com/watch?v=PZCVv20gWLM"
+  }
+ ],
+ "year": 1987
+}

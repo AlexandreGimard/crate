@@ -1,0 +1,117 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 68194,
+   "join": "",
+   "name": "Escape From New York (2)",
+   "resource_url": "https://api.discogs.com/artists/68194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Australia",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 8569023,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/CvF_n7l0aNDE-vdUcNop1p7woLaPVoTML8etuNfA2vE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1Njkw/MjMtMTQ2NDIyNjQ1/Ny04NzYxLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/CvF_n7l0aNDE-vdUcNop1p7woLaPVoTML8etuNfA2vE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1Njkw/MjMtMTQ2NDIyNjQ1/Ny04NzYxLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/0PswQjIF0CXsNviLGU3OeqQxXCuHrS9pmSZl1jbAHbE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1Njkw/MjMtMTQ2NDIyNjQ1/Ny04NzYxLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ISLE001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2198332,
+   "name": "Isle Of Jura",
+   "resource_url": "https://api.discogs.com/labels/2198332",
+   "thumbnail_url": "https://i.discogs.com/9bsusFQSBk60xaztgebmiBRnTEorn9yy9CO40sVu5ZI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxOTgz/MzItMTY3MjIyMjU5/OS00OTIwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Side A: 45 RPM.\nSide B: 33 ⅓ RPM.\n\nSpecial thanks to Mike Whitford.\n\nRepressed in May 2017.\nAdditionally repressed in November 2022.",
+ "released": "2016-05-25",
+ "styles": [
+  "Electro",
+  "Synth-pop"
+ ],
+ "title": "Fire In My Heart",
+ "tracklist": [
+  {
+   "duration": "5:14",
+   "position": "A1",
+   "title": "Fire In My Heart (Original Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:23",
+   "position": "B1 ",
+   "title": "Won't Be Your Fool (Original Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:15",
+   "position": "B2",
+   "title": "Fire In My Heart (Instrumental Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8569023-Escape-From-New-York-2-Fire-In-My-Heart",
+ "videos": [
+  {
+   "duration": 319,
+   "title": "Escape From New York – Fire In My Heart",
+   "uri": "https://www.youtube.com/watch?v=Yt9-CdkzU7I"
+  },
+  {
+   "duration": 260,
+   "title": "Escape From New York - Won't Be Your Fool (1984)",
+   "uri": "https://www.youtube.com/watch?v=h1Xq4Yk2LGk"
+  },
+  {
+   "duration": 314,
+   "title": "Fire in My Heart",
+   "uri": "https://www.youtube.com/watch?v=BbslGg_lAVs"
+  },
+  {
+   "duration": 316,
+   "title": "Escape From New York - Fire In My Heart",
+   "uri": "https://www.youtube.com/watch?v=8hM_84-k3h4"
+  },
+  {
+   "duration": 221,
+   "title": "Escape From New York ‎– Fire In My Heart (Orig. 7\" Edit) 1984",
+   "uri": "https://www.youtube.com/watch?v=Jam5xK2L46o"
+  },
+  {
+   "duration": 322,
+   "title": "Won't Be Your Fool",
+   "uri": "https://www.youtube.com/watch?v=7Uf4KQwBDqQ"
+  },
+  {
+   "duration": 315,
+   "title": "Fire in My Heart (Instrumental Dub)",
+   "uri": "https://www.youtube.com/watch?v=_GGu8rkiJtk"
+  }
+ ],
+ "year": 2016
+}

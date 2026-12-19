@@ -1,0 +1,223 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 29968,
+   "join": "/",
+   "name": "Bobby Hutcherson",
+   "resource_url": "https://api.discogs.com/artists/29968",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/38HoBpzubyvaqZnopbJz-HlQoG7YPqhizpM8bGLQsvE/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5OTY4/LTE3MzYxNTQ1MDMt/MzUyNS5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 29966,
+   "join": "",
+   "name": "Gene Harris",
+   "resource_url": "https://api.discogs.com/artists/29966",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/iaXFDc9Ic5TQLvIQhIxQkyy5i5y6pJnPUNmvhG86bmU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5OTY2/LTE3MjE2MzIzMjgt/NDk5MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Jazz"
+ ],
+ "id": 238863,
+ "images": [
+  {
+   "height": 450,
+   "resource_url": "https://i.discogs.com/LKsZS8PJM1CqjPuB1ZG8pgV130Ha1L1r0U2jezC_3ik/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODg2/My0xNTE5NDkxMDgy/LTc5OTcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/LKsZS8PJM1CqjPuB1ZG8pgV130Ha1L1r0U2jezC_3ik/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODg2/My0xNTE5NDkxMDgy/LTc5OTcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/4BqGxoRgDNr-loxyDRtVq9F9XRUwwSmk9ka5H8Iynjs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODg2/My0xNTE5NDkxMDgy/LTc5OTcuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "7243 5 48110 1 2",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 281,
+   "name": "Blue Note",
+   "resource_url": "https://api.discogs.com/labels/281",
+   "thumbnail_url": "https://i.discogs.com/3HpIGTTfcLBKDF0WKsdSygbdfgirR7shFM3kGhgArBI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4MS0x/NTAyNjQwNjY3LTQ4/MzMucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2004",
+ "styles": [
+  "Future Jazz",
+  "Downtempo",
+  "Latin"
+ ],
+ "title": "Blue Note Revisited",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 29968,
+     "join": "",
+     "name": "Bobby Hutcherson",
+     "resource_url": "https://api.discogs.com/artists/29968",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:01",
+   "extraartists": [
+    {
+     "anv": "Kenny Dope",
+     "id": 356288,
+     "join": "",
+     "name": "Kenny \"Dope\" Gonzalez",
+     "resource_url": "https://api.discogs.com/artists/356288",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "La Malanga (Kenny Dope Remix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 29968,
+     "join": "",
+     "name": "Bobby Hutcherson",
+     "resource_url": "https://api.discogs.com/artists/29968",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:01",
+   "extraartists": [
+    {
+     "anv": "Kenny Dope",
+     "id": 356288,
+     "join": "",
+     "name": "Kenny \"Dope\" Gonzalez",
+     "resource_url": "https://api.discogs.com/artists/356288",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "La Malanga (Kenny Dope Remix) (Instrumental)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 29968,
+     "join": "",
+     "name": "Bobby Hutcherson",
+     "resource_url": "https://api.discogs.com/artists/29968",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:17",
+   "position": "A3",
+   "title": "La Malanga",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 29966,
+     "join": "",
+     "name": "Gene Harris",
+     "resource_url": "https://api.discogs.com/artists/29966",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "7:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 2889,
+     "join": "",
+     "name": "Bugz In The Attic",
+     "resource_url": "https://api.discogs.com/artists/2889",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Los Alamitos Latinfunklovesong (Bugz In The Attic Rework)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 29966,
+     "join": "",
+     "name": "Gene Harris",
+     "resource_url": "https://api.discogs.com/artists/29966",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:17",
+   "position": "B2",
+   "title": "Los Alamitos Latinfunklovesong",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/238863-Bobby-Hutcherson-Gene-Harris-Blue-Note-Revisited",
+ "videos": [
+  {
+   "duration": 360,
+   "title": "Bobby Hutcherson - La Malanga (Kenny Dope Remix) (OVJ)",
+   "uri": "https://www.youtube.com/watch?v=kAo7gc3Qap0"
+  },
+  {
+   "duration": 184,
+   "title": "Gene Harris - LosalamitosLatinfunklovesong",
+   "uri": "https://www.youtube.com/watch?v=-f0saVrTMgk"
+  },
+  {
+   "duration": 361,
+   "title": "Kenny Dope & Bobby Hutcherson - La Malanga-Various Artists-B",
+   "uri": "https://www.youtube.com/watch?v=N7XXiblBitk"
+  },
+  {
+   "duration": 422,
+   "title": "Losalamitoslatinfunklovesong (Re-Work)",
+   "uri": "https://www.youtube.com/watch?v=u10r2KYge4g"
+  },
+  {
+   "duration": 419,
+   "title": "Gene Harris - Los Alamitos LatinFunkLoveSong Bugz in the Attic remix",
+   "uri": "https://www.youtube.com/watch?v=Nlz5bS7qms0"
+  },
+  {
+   "duration": 415,
+   "title": "Bugz In The Attic - Blue Note Revisited  \"Los Alamitos Latinfunklovesong\"",
+   "uri": "https://www.youtube.com/watch?v=L1rQSrTGSPA"
+  }
+ ],
+ "year": 2004
+}

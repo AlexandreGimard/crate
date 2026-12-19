@@ -1,0 +1,97 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 32990,
+   "join": "",
+   "name": "George Michael",
+   "resource_url": "https://api.discogs.com/artists/32990",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RaEZ5_Gs_bXoA_QM8Viykl9Z4xXrwvv0nL4jFTK7_vw/rs:fit/g:sm/q:90/h:600/w:486/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMyOTkw/LTE2MDc1MDY3MTYt/NTg0My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 754252,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Vaeb8K5gp7AXHAXTZt2-WrvwdZ0swPNJ9ZBCjlJgsgg/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDI1/Mi0xMjY2ODMyNzgx/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Vaeb8K5gp7AXHAXTZt2-WrvwdZ0swPNJ9ZBCjlJgsgg/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDI1/Mi0xMjY2ODMyNzgx/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Fibwe0AeayLITCNKhif75TsskAfEkIQMGSN_4TrkAuw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDI1/Mi0xMjY2ODMyNzgx/LmpwZWc.jpeg",
+   "width": 587
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPCA 7033",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "A7033",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "EU version with photo at the top of the sleeve.\n\nThe catalog# \"EPCA 7033\" is only printed on the labels. The catalogue number A7033 is printed on cover's front and back. \n\nMorrison Leahy Music Ltd.\n℗ + © 1986 CBS Records\nMade in Holland. Printed in Holland.\n\nMay be released without or with extra hype-sticker, with artist name and song title, the position of the hype-sticker may vary, see images.\n\nRunouts are etched.\n\n[r=1427796] (r1427796): other EU version with alternative cover, e.g. photo underneath the title. \n\n\n",
+ "released": "1986",
+ "styles": [
+  "Downtempo",
+  "Synth-pop"
+ ],
+ "title": "A Different Corner",
+ "tracklist": [
+  {
+   "duration": "3:57",
+   "position": "A",
+   "title": "A Different Corner",
+   "type_": "track"
+  },
+  {
+   "duration": "4:13",
+   "position": "B",
+   "title": "A Different Corner (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/754252-George-Michael-A-Different-Corner",
+ "videos": [
+  {
+   "duration": 273,
+   "title": "George Michael - A Different Corner (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=IPWHkK-_a_A"
+  },
+  {
+   "duration": 253,
+   "title": "George Michael - A Different Corner (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=d55XzP4q6cI"
+  }
+ ],
+ "year": 1986
+}

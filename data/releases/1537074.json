@@ -1,0 +1,103 @@
+{
+ "artists": [
+  {
+   "anv": "Crazy P",
+   "id": 82,
+   "join": "",
+   "name": "Crazy Penis",
+   "resource_url": "https://api.discogs.com/artists/82",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/cJYfXtPiJjOzfoGTDfDEz3gEY4tjjkpb200V5BQyusY/rs:fit/g:sm/q:90/h:600/w:491/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTgyLTE3/MjUyOTgyMTEtNTI4/Mi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1537074,
+ "images": [
+  {
+   "height": 403,
+   "resource_url": "https://i.discogs.com/_MNFwcuZmZ6VTQ-aVN0yBWeTTPAO-nNVsdYfUGXjqVI/rs:fit/g:sm/q:90/h:403/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzcw/NzQtMTMxNDE5Mzk2/OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_MNFwcuZmZ6VTQ-aVN0yBWeTTPAO-nNVsdYfUGXjqVI/rs:fit/g:sm/q:90/h:403/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzcw/NzQtMTMxNDE5Mzk2/OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/xStRpjsEgbB12SB1xsPmPQkpt3m95wVlqBoiT8kkVWQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzcw/NzQtMTMxNDE5Mzk2/OS5qcGVn.jpeg",
+   "width": 400
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CRAZYP 002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 15,
+   "name": "20:20 Vision",
+   "resource_url": "https://api.discogs.com/labels/15",
+   "thumbnail_url": "https://i.discogs.com/USUZb2iZQBHOWlrDsvS3sg1xeG-lGEAtk9YstsqdVSQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1LTE1/MTg0MzU2NzktMTA4/Ny5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Cat# appears etched in the runout groove.",
+ "released": "2008",
+ "styles": [
+  "House"
+ ],
+ "title": "Love On The Line",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Love On The Line (Unabombers Vox Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Love On The Line (Unabombers Dub Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1537074-Crazy-P-Love-On-The-Line",
+ "videos": [
+  {
+   "duration": 214,
+   "title": "Crazy P - Love On The Line",
+   "uri": "https://www.youtube.com/watch?v=gsq3iNW60us"
+  },
+  {
+   "duration": 422,
+   "title": "Crazy P - Love On The Line [Pete Herbert Edit]",
+   "uri": "https://www.youtube.com/watch?v=l_bv5A3AwZs"
+  },
+  {
+   "duration": 501,
+   "title": "Crazy P - Love On The Line (Unabombers Vox Mix)",
+   "uri": "https://www.youtube.com/watch?v=dIEbWfX5TBc"
+  },
+  {
+   "duration": 501,
+   "title": "Crazy P - Love On The Line (Unabombers Dub Mix)",
+   "uri": "https://www.youtube.com/watch?v=tFDEBF3CSbQ"
+  },
+  {
+   "duration": 554,
+   "title": "Love On The Line (Art Of Tones Photon Dub)",
+   "uri": "https://www.youtube.com/watch?v=4ctripK10dM"
+  },
+  {
+   "duration": 201,
+   "title": "Crazy P ‎– Love On The Line Art Of Tones Remixes   Sampler",
+   "uri": "https://www.youtube.com/watch?v=9el1z0klzvw"
+  }
+ ],
+ "year": 2008
+}

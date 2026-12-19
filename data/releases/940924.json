@@ -1,0 +1,89 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 782841,
+   "join": "",
+   "name": "Sofonda C.",
+   "resource_url": "https://api.discogs.com/artists/782841",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 940924,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/KNy-ZvPRttfgTAaUxyFFWQ8Dm1XwNn2cWp5O-QNPhvI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MDky/NC0xMzQ4OTQyNTY0/LTQwNzYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/KNy-ZvPRttfgTAaUxyFFWQ8Dm1XwNn2cWp5O-QNPhvI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MDky/NC0xMzQ4OTQyNTY0/LTQwNzYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/ZqVis2qP6CZG9gUY_gGEf8RV1w7U_FCxlNWfSDs1ufo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MDky/NC0xMzQ4OTQyNTY0/LTQwNzYuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BS-11111",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 85046,
+   "name": "Klub Records (2)",
+   "resource_url": "https://api.discogs.com/labels/85046",
+   "thumbnail_url": "https://i.discogs.com/01y1NZaFl8YKrh8girxvTcYuwZcYsjQg3t44gNN2nvQ/rs:fit/g:sm/q:90/h:330/w:405/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg1MDQ2/LTE3NjgxNDQxMjUt/NTQxMi5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Recorded at  \"The Studio\"\nSpecial thanx to Eric Kishlicky\n\n© 1988",
+ "released": "1988",
+ "styles": [
+  "House"
+ ],
+ "title": "Say The Word",
+ "tracklist": [
+  {
+   "duration": "7:44",
+   "position": "A",
+   "title": "Say The Word (Last Night At Garage Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:44",
+   "position": "B1",
+   "title": "Say The Word (The Groove Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "position": "B2",
+   "title": "Say The Word (Radio)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/940924-Sofonda-C-Say-The-Word",
+ "videos": [
+  {
+   "duration": 446,
+   "title": "Nicky Siano w/ Sofonda C. - Say The Word (GARAGE HOUSE)",
+   "uri": "https://www.youtube.com/watch?v=dwMcBFDZPok"
+  },
+  {
+   "duration": 315,
+   "title": "Sofonda C. - Pick It Up (The Groove Dub)",
+   "uri": "https://www.youtube.com/watch?v=bX-ASE3avwE"
+  }
+ ],
+ "year": 1988
+}

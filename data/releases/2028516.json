@@ -1,0 +1,362 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 33762,
+   "join": "",
+   "name": "Claudja Barry",
+   "resource_url": "https://api.discogs.com/artists/33762",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/W4kWWc1JHRlDa2dmDy-rCTip6izJp6XESBWylsGAZjQ/rs:fit/g:sm/q:90/h:600/w:531/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzNzYy/LTE0NzI5MjAxNjEt/MjY0NS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 2028516,
+ "images": [
+  {
+   "height": 468,
+   "resource_url": "https://i.discogs.com/5Qz-x77FuRfNhMMycHHH4VRejS2jGavNjmy-S5WCm3o/rs:fit/g:sm/q:90/h:468/w:473/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjg1/MTYtMTQ4Nzc4Nzg3/NS0zNzc4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/5Qz-x77FuRfNhMMycHHH4VRejS2jGavNjmy-S5WCm3o/rs:fit/g:sm/q:90/h:468/w:473/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjg1/MTYtMTQ4Nzc4Nzg3/NS0zNzc4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/5L-gYxjuS6hK2sOODkQouKaokBR2iik4TWt6yKpVHX0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjg1/MTYtMTQ4Nzc4Nzg3/NS0zNzc4LmpwZWc.jpeg",
+   "width": 473
+  }
+ ],
+ "labels": [
+  {
+   "catno": "9286-364",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 7704,
+   "name": "Philips",
+   "resource_url": "https://api.discogs.com/labels/7704",
+   "thumbnail_url": "https://i.discogs.com/BY7mNngwEuD3bNOAGPUYtjO9qCpDys2iwpP8hwhnWLk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc3MDQt/MTU5Njc0Mjg3Mi0y/MzQ1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "An original Lollipop Recording\r\n(P) 1976\n",
+ "released": "1976",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "Sweet Dynamite",
+ "tracklist": [
+  {
+   "duration": "4:06",
+   "extraartists": [
+    {
+     "anv": "Evers",
+     "id": 245285,
+     "join": "",
+     "name": "Jörg Evers",
+     "resource_url": "https://api.discogs.com/artists/245285",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Korduletsch",
+     "id": 261732,
+     "join": "",
+     "name": "Jürgen S. Korduletsch",
+     "resource_url": "https://api.discogs.com/artists/261732",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Sweet Dynamite",
+   "type_": "track"
+  },
+  {
+   "duration": "4:07",
+   "extraartists": [
+    {
+     "anv": "Evers",
+     "id": 245285,
+     "join": "",
+     "name": "Jörg Evers",
+     "resource_url": "https://api.discogs.com/artists/245285",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Korduletsch",
+     "id": 261732,
+     "join": "",
+     "name": "Jürgen S. Korduletsch",
+     "resource_url": "https://api.discogs.com/artists/261732",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Why Must A Girl Like Me",
+   "type_": "track"
+  },
+  {
+   "duration": "5:34",
+   "extraartists": [
+    {
+     "anv": "Evers",
+     "id": 245285,
+     "join": "",
+     "name": "Jörg Evers",
+     "resource_url": "https://api.discogs.com/artists/245285",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Korduletsch",
+     "id": 261732,
+     "join": "",
+     "name": "Jürgen S. Korduletsch",
+     "resource_url": "https://api.discogs.com/artists/261732",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Dance, Dance, Dance",
+   "type_": "track"
+  },
+  {
+   "duration": "3:51",
+   "extraartists": [
+    {
+     "anv": "Evers",
+     "id": 245285,
+     "join": "",
+     "name": "Jörg Evers",
+     "resource_url": "https://api.discogs.com/artists/245285",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Korduletsch",
+     "id": 261732,
+     "join": "",
+     "name": "Jürgen S. Korduletsch",
+     "resource_url": "https://api.discogs.com/artists/261732",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Live A Little Bit",
+   "type_": "track"
+  },
+  {
+   "duration": "4:26",
+   "extraartists": [
+    {
+     "anv": "Evers",
+     "id": 245285,
+     "join": "",
+     "name": "Jörg Evers",
+     "resource_url": "https://api.discogs.com/artists/245285",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Korduletsch",
+     "id": 261732,
+     "join": "",
+     "name": "Jürgen S. Korduletsch",
+     "resource_url": "https://api.discogs.com/artists/261732",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "This Taste Of Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:16",
+   "extraartists": [
+    {
+     "anv": "Evers",
+     "id": 245285,
+     "join": "",
+     "name": "Jörg Evers",
+     "resource_url": "https://api.discogs.com/artists/245285",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Korduletsch",
+     "id": 261732,
+     "join": "",
+     "name": "Jürgen S. Korduletsch",
+     "resource_url": "https://api.discogs.com/artists/261732",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Love For The Sake Of Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:07",
+   "extraartists": [
+    {
+     "anv": "Evers",
+     "id": 245285,
+     "join": "",
+     "name": "Jörg Evers",
+     "resource_url": "https://api.discogs.com/artists/245285",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Korduletsch",
+     "id": 261732,
+     "join": "",
+     "name": "Jürgen S. Korduletsch",
+     "resource_url": "https://api.discogs.com/artists/261732",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Ride On My Fire",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "extraartists": [
+    {
+     "anv": "De Sylva",
+     "id": 680985,
+     "join": "",
+     "name": "Buddy G. De Sylva",
+     "resource_url": "https://api.discogs.com/artists/680985",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gershwin",
+     "id": 261293,
+     "join": "",
+     "name": "George Gershwin",
+     "resource_url": "https://api.discogs.com/artists/261293",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Becker",
+     "id": 93280,
+     "join": "",
+     "name": "Walter Becker",
+     "resource_url": "https://api.discogs.com/artists/93280",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Do It Again (Part) I",
+   "type_": "track"
+  },
+  {
+   "duration": "4:23",
+   "extraartists": [
+    {
+     "anv": "De Sylva",
+     "id": 680985,
+     "join": "",
+     "name": "Buddy G. De Sylva",
+     "resource_url": "https://api.discogs.com/artists/680985",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gershwin",
+     "id": 261293,
+     "join": "",
+     "name": "George Gershwin",
+     "resource_url": "https://api.discogs.com/artists/261293",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Becker",
+     "id": 93280,
+     "join": "",
+     "name": "Walter Becker",
+     "resource_url": "https://api.discogs.com/artists/93280",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Do It Again (Part) II",
+   "type_": "track"
+  },
+  {
+   "duration": "2:56",
+   "extraartists": [
+    {
+     "anv": "Casella",
+     "id": 512404,
+     "join": "",
+     "name": "Sonny Casella",
+     "resource_url": "https://api.discogs.com/artists/512404",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Nobody Loves Me Like You Do",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2028516-Claudja-Barry-Sweet-Dynamite",
+ "videos": [
+  {
+   "duration": 316,
+   "title": "CLAUDJA BARRY  Love For The Sake Of Love",
+   "uri": "https://www.youtube.com/watch?v=wCTMdtWuVjY"
+  },
+  {
+   "duration": 445,
+   "title": "Sweet Dynamite (A Tom Moulton Mix)",
+   "uri": "https://www.youtube.com/watch?v=OYlbMYAljjk"
+  },
+  {
+   "duration": 403,
+   "title": "Dance, Dance, Dance (A Tom Moulton Mix)",
+   "uri": "https://www.youtube.com/watch?v=k873MQfpUCI"
+  },
+  {
+   "duration": 474,
+   "title": "Love For The Sake Of Love (A Tom Moulton Mix)",
+   "uri": "https://www.youtube.com/watch?v=wQE10jVyAnE"
+  },
+  {
+   "duration": 209,
+   "title": "Live A Little Bit (A Tom Moulton Mix)",
+   "uri": "https://www.youtube.com/watch?v=Z-iQpAIDdLc"
+  },
+  {
+   "duration": 443,
+   "title": "Why Must A Girl Like Me (A Tom Moulton Mix)",
+   "uri": "https://www.youtube.com/watch?v=9DsaP4ZwF3A"
+  }
+ ],
+ "year": 1976
+}

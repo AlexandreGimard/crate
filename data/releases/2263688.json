@@ -1,0 +1,132 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 213400,
+   "join": "",
+   "name": "Neurotic Drum Band",
+   "resource_url": "https://api.discogs.com/artists/213400",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ylj9Zk3-Z2vGbN31yQylQiE9uHxLU2B80fwWyDNHMxA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIxMzQw/MC0xMjY4NzQ5Mjg0/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 2263688,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/hsh_xmlef-O4NQEZUrcbWMYLbqnQOwHeAJ7FZJ77ybo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjM2/ODgtMTI3MzE0MjMw/Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/hsh_xmlef-O4NQEZUrcbWMYLbqnQOwHeAJ7FZJ77ybo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjM2/ODgtMTI3MzE0MjMw/Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/N5yis3nlIRpHLqPEd9Bp8r7RjkURyqfkRZxz-Oki6lE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjM2/ODgtMTI3MzE0MjMw/Ny5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WET1011",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 204072,
+   "name": "Wurst",
+   "resource_url": "https://api.discogs.com/labels/204072",
+   "thumbnail_url": "https://i.discogs.com/F_xbfM3ukYWoApWQ_CwqR-DrTenxadWleUD70bzHGFw/rs:fit/g:sm/q:90/h:160/w:160/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIwNDA3/Mi0xMjgwNzAwNjM3/LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2010-05-00",
+ "styles": [
+  "Deep House",
+  "Nu-Disco"
+ ],
+ "title": "Robotic Hypnotic Adventure Remixes",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1528,
+     "join": "",
+     "name": "Abe Duque",
+     "resource_url": "https://api.discogs.com/artists/1528",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Robotic Hypnotic Adventure (Abe Duque Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Harkin",
+     "id": 1209519,
+     "join": "",
+     "name": "Eamon Harkin",
+     "resource_url": "https://api.discogs.com/artists/1209519",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "Raney",
+     "id": 1774130,
+     "join": "",
+     "name": "Steve Raney",
+     "resource_url": "https://api.discogs.com/artists/1774130",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Robotic Hypnotic Adventure (Harkin & Raney Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 741928,
+     "join": "",
+     "name": "Runaway",
+     "resource_url": "https://api.discogs.com/artists/741928",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Robotic Hypnotic Adventure (Runaway Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2263688-Neurotic-Drum-Band-Robotic-Hypnotic-Adventure-Remixes",
+ "videos": [
+  {
+   "duration": 481,
+   "title": "Neurotic Drum Band - Robotic Hypnotic Adventure (Harkin & Raney Remix)",
+   "uri": "https://www.youtube.com/watch?v=MvCOzIgOxFY"
+  },
+  {
+   "duration": 443,
+   "title": "Neurotic Drum Band - Robotic Hypnotic Adventure (Runaway Remix)",
+   "uri": "https://www.youtube.com/watch?v=p-Gxku0pQQk"
+  }
+ ],
+ "year": 2010
+}

@@ -1,0 +1,125 @@
+{
+ "artists": [
+  {
+   "anv": "GU",
+   "id": 696,
+   "join": "",
+   "name": "Glenn Underground",
+   "resource_url": "https://api.discogs.com/artists/696",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Zma6kl0t5JbMF2WygflCYeYsxSdn1DZUGNxZrBEPX9g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY5Ni0x/NDgxNDExMzQzLTg2/MDIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Unofficial Release"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 9552879,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/LxhWYYaW1B_Dg24_4pt9xi47tQ12ydnRT-nBK-ODfJ8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NTI4/NzktMTQ4MjYwMjAy/Ni01OTIwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/LxhWYYaW1B_Dg24_4pt9xi47tQ12ydnRT-nBK-ODfJ8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NTI4/NzktMTQ4MjYwMjAy/Ni01OTIwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/FTF-sejSF73-213k58JKr8Yhgci7NBjLbwgWcfou3Ro/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NTI4/NzktMTQ4MjYwMjAy/Ni01OTIwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GUCLSSQS12",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 538298,
+   "name": "Not On Label (Glenn Underground)",
+   "resource_url": "https://api.discogs.com/labels/538298"
+  }
+ ],
+ "notes": "The A side is actually 'Shake Your Body (GU Remaster)' by Made In The USA not 'Gotta Get A High' as printed on the label.",
+ "released": "2016-12-00",
+ "styles": [
+  "Electro",
+  "Funk",
+  "Soul"
+ ],
+ "title": "Classiques Volume Twelve",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "Made In The USA",
+     "id": 85900,
+     "join": "",
+     "name": "Made In USA",
+     "resource_url": "https://api.discogs.com/artists/85900",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Shake Your Body (GU Remaster)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 467357,
+     "join": "",
+     "name": "Vivian Reed",
+     "resource_url": "https://api.discogs.com/artists/467357",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "Don't Start Something You Can't Finish (GU Remaster)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 159998,
+     "join": "",
+     "name": "Lonnie Liston Smith And The Cosmic Echoes",
+     "resource_url": "https://api.discogs.com/artists/159998",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "A Chance For Peace (GU Timestretch)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/9552879-GU-Classiques-Volume-Twelve",
+ "videos": [
+  {
+   "duration": 463,
+   "title": "Made In U.S.A. (1977) Shake Your Body {De-Lite Records ‎-- DE-52026}",
+   "uri": "https://www.youtube.com/watch?v=D3dqMHYJHhA"
+  },
+  {
+   "duration": 330,
+   "title": "LONNIE LISTON SMITH & THE COSMIC ECHOES   A Chance For Peace   FLYING DUTCHMAN RECORDS   1975",
+   "uri": "https://www.youtube.com/watch?v=EKmpyp-nbhA"
+  }
+ ],
+ "year": 2016
+}

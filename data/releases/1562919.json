@@ -1,0 +1,80 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 77236,
+   "join": "",
+   "name": "Bailey & Bridges",
+   "resource_url": "https://api.discogs.com/artists/77236",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/EaN0gV0i5jYUNLQOmc8ok2GBIpY0y6wER_khe8rKFyY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc3MjM2/LTE0ODE0ODAwNTct/NzYyMy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1562919,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/WV4n6IV8p_xvuhmZQE5_vfA1ZFK93f6vCzu_yh4--d4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjI5/MTktMTI4OTQ5Mjcx/NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/WV4n6IV8p_xvuhmZQE5_vfA1ZFK93f6vCzu_yh4--d4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjI5/MTktMTI4OTQ5Mjcx/NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/WxUdzmoCl9zSBJfBRm6MM1jkRJSB2jaCNRUNGlCbPP4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjI5/MTktMTI4OTQ5Mjcx/NS5qcGVn.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CCR 001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 133317,
+   "name": "Cap City Records",
+   "resource_url": "https://api.discogs.com/labels/133317",
+   "thumbnail_url": "https://i.discogs.com/47gCu4at2XEjCCPThRZXWxBcPgUnObHvGFowVIqsayY/rs:fit/g:sm/q:90/h:339/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzMzMx/Ny0xMzEzNjE3NzQ3/LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1985",
+ "styles": [
+  "Boogie"
+ ],
+ "title": "Come And Get It",
+ "tracklist": [
+  {
+   "duration": "5:37",
+   "position": "A",
+   "title": "Come And Get It (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:59",
+   "position": "B",
+   "title": "Come And Get It (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1562919-Bailey-Bridges-Come-And-Get-It",
+ "videos": [
+  {
+   "duration": 341,
+   "title": "Bailey & Bridges - Come And Get It",
+   "uri": "https://www.youtube.com/watch?v=Lkz5iv8cJfU"
+  }
+ ],
+ "year": 1985
+}

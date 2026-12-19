@@ -1,0 +1,280 @@
+{
+ "artists": [
+  {
+   "anv": "Rodolfo Y Su Tipica",
+   "id": 2433073,
+   "join": "",
+   "name": "Rodolfo Y Su Típica RA 7",
+   "resource_url": "https://api.discogs.com/artists/2433073",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/0FW0T-JHtN5TXfmi1IB4ZGMCBDuHWgOI6I6eIikMsv0/rs:fit/g:sm/q:90/h:583/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI0MzMw/NzMtMTY3MjEzODU1/NS02OTY3LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Latin"
+ ],
+ "id": 1022162,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/MwMPlfL5tXYdhmj15JLJNR2dSooKs3pXE1FEiPq75cA/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjIx/NjItMTM1Mjk2NzA4/NC04NjAwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/MwMPlfL5tXYdhmj15JLJNR2dSooKs3pXE1FEiPq75cA/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjIx/NjItMTM1Mjk2NzA4/NC04NjAwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/4YQPVnuK3BuTxTgWcNY3KLPvswz6lzemtDNt_f1cBw4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjIx/NjItMTM1Mjk2NzA4/NC04NjAwLmpwZWc.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CM 61030",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11358,
+   "name": "RCA Victor",
+   "resource_url": "https://api.discogs.com/labels/11358",
+   "thumbnail_url": "https://i.discogs.com/ZCo68cHzmhLrSleTHNX_kOp4d2Rwy6waokVzr-sHxWs/rs:fit/g:sm/q:90/h:256/w:306/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMzU4/LTE1NDgyODQ5ODMt/OTY5OS5wbmc.jpeg"
+  }
+ ],
+ "notes": "Soundtrack from the \"Nescafé\" TV ad.\n\nMade and printed in France.\n\nPublishers\nSide A : Hollentay / Martinez-Lederman/ Bains Douches\nSide B : EDI-Musica / Martinez-Lederman/ Bains Douches\n\nAlso released [url=http://www.discogs.com/release/6529823]with the same sleeve and with a label variation.[/url]",
+ "released": "1982",
+ "styles": [
+  "Cumbia"
+ ],
+ "title": "La Colegiala (Version Intégrale)",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "Rodolfo Y Su Tipica",
+     "id": 2433073,
+     "join": "",
+     "name": "Rodolfo Y Su Típica RA 7",
+     "resource_url": "https://api.discogs.com/artists/2433073",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:43",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 731577,
+     "join": "",
+     "name": "Walter Leon",
+     "resource_url": "https://api.discogs.com/artists/731577",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "La Colegiala",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 859498,
+     "join": "",
+     "name": "Gabriel Romero",
+     "resource_url": "https://api.discogs.com/artists/859498",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:30",
+   "extraartists": [
+    {
+     "anv": "Senon Palacio",
+     "id": 2385136,
+     "join": "",
+     "name": "Senén Palacios",
+     "resource_url": "https://api.discogs.com/artists/2385136",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "La Subienda",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1022162-Rodolfo-Y-Su-Tipica-La-Colegiala-Version-Intégrale",
+ "videos": [
+  {
+   "duration": 242,
+   "title": "\"La Colegiala\"/Rodolfo y Su Tipica - VideoClip/1980",
+   "uri": "https://www.youtube.com/watch?v=11V0CYAbbnY"
+  },
+  {
+   "duration": 334,
+   "title": "Nescafé \"La colegiala \" publicité version longue cinéma",
+   "uri": "https://www.youtube.com/watch?v=HSvKKTRh3jk"
+  },
+  {
+   "duration": 227,
+   "title": "La Colegiala - Rodolfo Y Su Tipica (Vinyl 7\" Single)(Audiophile Audio) / Audio Technica AT-VM95SH",
+   "uri": "https://www.youtube.com/watch?v=0Zmo7E-zaiQ"
+  },
+  {
+   "duration": 220,
+   "title": "La Colegiala - Rodolfo Aicardi con La Típica RA7 (Video Oficial) | Discos Fuentes",
+   "uri": "https://www.youtube.com/watch?v=BOjuL8WxnE0"
+  },
+  {
+   "duration": 488,
+   "title": "La Colegiala/La Subienda - Rodolfo Y Su Tipica/Gabriel Romero 1984 (Facciate:2)",
+   "uri": "https://www.youtube.com/watch?v=TBDA0vx4h4E"
+  },
+  {
+   "duration": 215,
+   "title": "Rodolfo y su Tipica - La colegiala (1982)",
+   "uri": "https://www.youtube.com/watch?v=ND9KxZdWSVI"
+  },
+  {
+   "duration": 241,
+   "title": "RODOLFO AICARDI Y SU TIPICA   La Colegiala 1983  France",
+   "uri": "https://www.youtube.com/watch?v=TvVnHM6D_6E"
+  },
+  {
+   "duration": 222,
+   "title": "Rodolfo y su Tipica - La colegiala (original version,spanish,HQ",
+   "uri": "https://www.youtube.com/watch?v=Bg3pFjbCag0"
+  },
+  {
+   "duration": 278,
+   "title": "Gabriel Romero  - La Subienda",
+   "uri": "https://www.youtube.com/watch?v=TNadhUhJEX8"
+  },
+  {
+   "duration": 228,
+   "title": "La Colegiala by Rodolfo Y Su Tipica",
+   "uri": "https://www.youtube.com/watch?v=nigHivBKBCU"
+  },
+  {
+   "duration": 216,
+   "title": "*LA COLEGIALA* - RODOLFO AICARDI Ft. LA TÍPICA RA7 - 1980 (REMASTERIZADO)",
+   "uri": "https://www.youtube.com/watch?v=tVKv7_Abh3w"
+  },
+  {
+   "duration": 221,
+   "title": "La Colegiala - Rodolfo Aicardi y Su Típica RA7 (Letra) | Cumbia",
+   "uri": "https://www.youtube.com/watch?v=-dX1sGkW0GE"
+  },
+  {
+   "duration": 220,
+   "title": "Rodolfo Aicardi y La Tipica 7 \"Colegiala\"",
+   "uri": "https://www.youtube.com/watch?v=RWWY6JIA4Mo"
+  },
+  {
+   "duration": 222,
+   "title": "rodolfo y su tipica | la colegiala | lyrics | paroles | letra |",
+   "uri": "https://www.youtube.com/watch?v=fmbvvKtVwKU"
+  },
+  {
+   "duration": 220,
+   "title": "La Colegiala - Rodolfo Aicardi y su Tipica RA7",
+   "uri": "https://www.youtube.com/watch?v=xegqBddk6WE"
+  },
+  {
+   "duration": 223,
+   "title": "Rodolfo Y Su Tipica RA7 - La Cologiala (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=WF4YjtXtVxM"
+  },
+  {
+   "duration": 219,
+   "title": "Rodolfo Y Su Típica-La Colegiala, NdeM 650",
+   "uri": "https://www.youtube.com/watch?v=0AKgzSpxRcQ"
+  },
+  {
+   "duration": 220,
+   "title": "La Colegiala - Rodolfo Aicardi y su Típica RA7 (Audio) | Discos Fuentes",
+   "uri": "https://www.youtube.com/watch?v=JDKwLdZhqHY"
+  },
+  {
+   "duration": 219,
+   "title": "Rodolfo Y Su Tipica - La Colegiala (1982)",
+   "uri": "https://www.youtube.com/watch?v=9WYIa2mu_tQ"
+  },
+  {
+   "duration": 500,
+   "title": "Rodolfo Y Su Tipica - 1982 - La Colegiala - (Vinyl 45 Tours)",
+   "uri": "https://www.youtube.com/watch?v=stdkh1lSWQE"
+  },
+  {
+   "duration": 220,
+   "title": "Rodolfo Y Su Tipica - La Colegiala",
+   "uri": "https://www.youtube.com/watch?v=eWiUwUUWqyA"
+  },
+  {
+   "duration": 222,
+   "title": "Rodolfo y su Tipica   La colegiala original version,spanish,HQ",
+   "uri": "https://www.youtube.com/watch?v=9KG4jEaoCWs"
+  },
+  {
+   "duration": 220,
+   "title": "RODOLFO Y SU TIPICA - LA COLEGIALA",
+   "uri": "https://www.youtube.com/watch?v=EkfxdyC-4bU"
+  },
+  {
+   "duration": 280,
+   "title": "LA COLEGIALA - LATINO AFRO HOUSE REMIX 2026",
+   "uri": "https://www.youtube.com/watch?v=T5oJKurxu1Y"
+  },
+  {
+   "duration": 220,
+   "title": "La Colegiala - Rodolfo Aicardi (Video Letra) | Discos Fuentes",
+   "uri": "https://www.youtube.com/watch?v=UkNZOOeWnFM"
+  },
+  {
+   "duration": 248,
+   "title": "La Colegiala - Rodolfo Aicardi (Suarezz Tech House Groove Mix)",
+   "uri": "https://www.youtube.com/watch?v=ZfBrC8nzRI0"
+  },
+  {
+   "duration": 220,
+   "title": "La Colegiala - Rodolfo Aicardi Y La Típica RA7 [Letra]",
+   "uri": "https://www.youtube.com/watch?v=o8CBI90u0oY"
+  },
+  {
+   "duration": 221,
+   "title": "La Colegiala",
+   "uri": "https://www.youtube.com/watch?v=_nDSBJ6t1OQ"
+  },
+  {
+   "duration": 222,
+   "title": "La Colegiala",
+   "uri": "https://www.youtube.com/watch?v=UuYDNIBcLpQ"
+  },
+  {
+   "duration": 225,
+   "title": "La Colegiala - Rodolfo y su Tipica RA7",
+   "uri": "https://www.youtube.com/watch?v=BhhkXMl6XV8"
+  },
+  {
+   "duration": 225,
+   "title": "Colegiala - Rodolfo aicardi y su Tipica - Exitos del Tropitango",
+   "uri": "https://www.youtube.com/watch?v=8DVu86aPquI"
+  },
+  {
+   "duration": 363,
+   "title": "Rodolfo y su Tipica   La Colegiala  Ced remix",
+   "uri": "https://www.youtube.com/watch?v=AFkk0w5f6EM"
+  }
+ ],
+ "year": 1982
+}

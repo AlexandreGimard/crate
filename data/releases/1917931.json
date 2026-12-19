@@ -1,0 +1,134 @@
+{
+ "artists": [
+  {
+   "anv": "Smack Productions",
+   "id": 29780,
+   "join": "Feat.",
+   "name": "Smack",
+   "resource_url": "https://api.discogs.com/artists/29780",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/e3GzKQzG76eY5bd_BlikI32pjflfcpYdsFgokxhifnw/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5Nzgw/LTE1NTAwNzE3NTkt/MjcyNS5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 858086,
+   "join": "",
+   "name": "Trina Terry",
+   "resource_url": "https://api.discogs.com/artists/858086",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Test Pressing"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1917931,
+ "images": [
+  {
+   "height": 533,
+   "resource_url": "https://i.discogs.com/ox20-Ts5ccf0PVtfAr13LfUDRmKJzezMFb-xIbdtsI0/rs:fit/g:sm/q:90/h:533/w:555/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTc5/MzEtMTM4NjAyNTA5/Ni02NDMwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ox20-Ts5ccf0PVtfAr13LfUDRmKJzezMFb-xIbdtsI0/rs:fit/g:sm/q:90/h:533/w:555/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTc5/MzEtMTM4NjAyNTA5/Ni02NDMwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/h2DeqcZuS8RJlKVXUVNNKTgaewsJIGWSfBC624uAv0I/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTc5/MzEtMTM4NjAyNTA5/Ni02NDMwLmpwZWc.jpeg",
+   "width": 555
+  }
+ ],
+ "labels": [
+  {
+   "catno": "WR 1236",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3163,
+   "name": "Waako Records",
+   "resource_url": "https://api.discogs.com/labels/3163",
+   "thumbnail_url": "https://i.discogs.com/XAnmTCsZhZ-hmwfFVnWn8h-uh6R1wmQujBF4sicWJLg/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxNjMt/MTA3NDA0NDYzOC5q/cGc.jpeg"
+  }
+ ],
+ "notes": "\r\n",
+ "released": "1995",
+ "styles": [
+  "House",
+  "Garage House"
+ ],
+ "title": "Kiss Me",
+ "tracklist": [
+  {
+   "duration": "5:34",
+   "position": "A1",
+   "title": "Kiss Me (Vocal Tribe Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:30",
+   "position": "A2",
+   "title": "Kiss Me (Dub Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:04",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 121799,
+     "join": "",
+     "name": "Vicious Vic",
+     "resource_url": "https://api.discogs.com/artists/121799",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Kiss Me (Vic's \"Club Kiss\")",
+   "type_": "track"
+  },
+  {
+   "duration": "7:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 28236,
+     "join": "",
+     "name": "Nelson Rosado",
+     "resource_url": "https://api.discogs.com/artists/28236",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Kiss Me (Nelson Rosado's \"Bump & Grind Mix\")",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1917931-Smack-Productions-Feat-Trina-Terry-Kiss-Me",
+ "videos": [
+  {
+   "duration": 482,
+   "title": "Smack Productions - Kiss Me (Nel's Bump & Grind Mix)",
+   "uri": "https://www.youtube.com/watch?v=nkPdmSp9EbY"
+  },
+  {
+   "duration": 345,
+   "title": "Smack Productions Feat Trina Terry – Kiss Me (Dub Mix)",
+   "uri": "https://www.youtube.com/watch?v=nHb64Wkb7nE"
+  },
+  {
+   "duration": 339,
+   "title": "Smack Productions - Kiss Me (Vocal Tribe Mix)",
+   "uri": "https://www.youtube.com/watch?v=I0JaN7w-2_8"
+  }
+ ],
+ "year": 1995
+}

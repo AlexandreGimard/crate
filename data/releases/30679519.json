@@ -1,0 +1,106 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1352858,
+   "join": "",
+   "name": "Stephen Colebrooke",
+   "resource_url": "https://api.discogs.com/artists/1352858",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/H_AFVIFuK9eKGZrA14nBZcPy-pLy5uyof9PMx3Lk8LA/rs:fit/g:sm/q:90/h:360/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNTI4/NTgtMTQ5NDEwMDA1/MC0zMTU5LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 30679519,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/MYqyGwin_CV9JDLCpW3Kuq-Ga-TDeO4ssVW_89qAy60/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjc5/NTE5LTE3MTU3MTIy/NTItMzA4OC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/MYqyGwin_CV9JDLCpW3Kuq-Ga-TDeO4ssVW_89qAy60/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjc5/NTE5LTE3MTU3MTIy/NTItMzA4OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/0JP9busfQhbjzdVkKGbTN1MJ2-keOVuWd74Y2eb-WvE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjc5/NTE5LTE3MTU3MTIy/NTItMzA4OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ES-095",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 475394,
+   "name": "The Numero Group",
+   "resource_url": "https://api.discogs.com/labels/475394",
+   "thumbnail_url": "https://i.discogs.com/SUj1k7xSVjfXmHqCXxvshNtS5k2c94cXfPBlZS2iF9o/rs:fit/g:sm/q:90/h:189/w:180/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ3NTM5/NC0xNzExMjYxMzE0/LTU2NTYuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Comes in replica style WIRL \"hottest sounds around\" heavyweight reverse board sleeve",
+ "released": "2024",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Shake Your Chic Behind",
+ "tracklist": [
+  {
+   "duration": "3:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 243083,
+     "join": "",
+     "name": "Frank Penn",
+     "resource_url": "https://api.discogs.com/artists/243083",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Shake Your Chic Behind",
+   "type_": "track"
+  },
+  {
+   "duration": "3:37",
+   "extraartists": [
+    {
+     "anv": "S. Colebrooke",
+     "id": 1352858,
+     "join": "",
+     "name": "Stephen Colebrooke",
+     "resource_url": "https://api.discogs.com/artists/1352858",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Stay Away From Music",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/30679519-Stephen-Colebrooke-Shake-Your-Chic-Behind",
+ "videos": [
+  {
+   "duration": 190,
+   "title": "Shake Your Chic Behind",
+   "uri": "https://www.youtube.com/watch?v=Kpvt-A7NprU"
+  },
+  {
+   "duration": 244,
+   "title": "Stay Away From Music",
+   "uri": "https://www.youtube.com/watch?v=qnDsaWfafrY"
+  }
+ ],
+ "year": 2024
+}

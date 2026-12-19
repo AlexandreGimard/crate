@@ -1,0 +1,380 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 528362,
+   "join": "",
+   "name": "Los Machucambos",
+   "resource_url": "https://api.discogs.com/artists/528362",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/dDyu7RHfG-eFM2G8Wt5NnJ7oAtGEO2WM-uQwlqpmZV0/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTUyODM2/Mi0xNzUyMzI1Mzc4/LTYzNjAuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Latin"
+ ],
+ "id": 1909295,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/aesU3xy2wHou-ihqyS5bP1wov1R2pdlllSazAwAVtYc/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDky/OTUtMTM5MjM1MTIy/Ny0zNTUwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/aesU3xy2wHou-ihqyS5bP1wov1R2pdlllSazAwAVtYc/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDky/OTUtMTM5MjM1MTIy/Ny0zNTUwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/TigL_5e4UXoLNH4eZqQyv_5RZ3p-X_1JlCvlIiygkI0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDky/OTUtMTM5MjM1MTIy/Ny0zNTUwLmpwZWc.jpeg",
+   "width": 597
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SP 44012",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1060,
+   "name": "London Records",
+   "resource_url": "https://api.discogs.com/labels/1060",
+   "thumbnail_url": "https://i.discogs.com/ySoLQMpNKbElzwnl6JvDQ58vM6tf9GKA10UwPC5Lq98/rs:fit/g:sm/q:90/h:290/w:343/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNjAt/MTY4MTE3Nzc1Ni02/NzM4LnBuZw.jpeg"
+  },
+  {
+   "catno": "SP.44012",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1060,
+   "name": "London Records",
+   "resource_url": "https://api.discogs.com/labels/1060",
+   "thumbnail_url": "https://i.discogs.com/ySoLQMpNKbElzwnl6JvDQ58vM6tf9GKA10UwPC5Lq98/rs:fit/g:sm/q:90/h:290/w:343/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNjAt/MTY4MTE3Nzc1Ni02/NzM4LnBuZw.jpeg"
+  }
+ ],
+ "notes": "Record label cat # SP.44012\r\nSleeve Cat # SP 44012\r\n",
+ "released": null,
+ "styles": [
+  "Samba",
+  "Cha-Cha",
+  "Rumba"
+ ],
+ "title": "Percussive Latin Trio",
+ "tracklist": [
+  {
+   "duration": "2:25",
+   "extraartists": [
+    {
+     "anv": "Thomson",
+     "id": 2619888,
+     "join": "",
+     "name": "Y. Thomson",
+     "resource_url": "https://api.discogs.com/artists/2619888",
+     "role": "Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "La Cucaracha",
+   "type_": "track"
+  },
+  {
+   "duration": "2:30",
+   "extraartists": [
+    {
+     "anv": "Machucambos",
+     "id": 528362,
+     "join": "",
+     "name": "Los Machucambos",
+     "resource_url": "https://api.discogs.com/artists/528362",
+     "role": "Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "La Palomita",
+   "type_": "track"
+  },
+  {
+   "duration": "3:25",
+   "extraartists": [
+    {
+     "anv": "Ruiz",
+     "id": 727980,
+     "join": "",
+     "name": "Gabriel Ruiz",
+     "resource_url": "https://api.discogs.com/artists/727980",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Mendez",
+     "id": 727940,
+     "join": "",
+     "name": "Ricardo Lopez Mendez",
+     "resource_url": "https://api.discogs.com/artists/727940",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Skylar",
+     "id": 661417,
+     "join": "",
+     "name": "Sunny Skylar",
+     "resource_url": "https://api.discogs.com/artists/661417",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Amor Amor",
+   "type_": "track"
+  },
+  {
+   "duration": "3:10",
+   "extraartists": [
+    {
+     "anv": "Cardoso",
+     "id": 728336,
+     "join": "",
+     "name": "Felix Perez Cardozo",
+     "resource_url": "https://api.discogs.com/artists/728336",
+     "role": "Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Pajaro Campana",
+   "type_": "track"
+  },
+  {
+   "duration": "2:40",
+   "extraartists": [
+    {
+     "anv": "Salvet",
+     "id": 630053,
+     "join": "",
+     "name": "André Salvet",
+     "resource_url": "https://api.discogs.com/artists/630053",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Gayoso",
+     "id": 5210442,
+     "join": "",
+     "name": "Rafael Gayoso-Zuber",
+     "resource_url": "https://api.discogs.com/artists/5210442",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "El Otorrino (Laringologo)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:07",
+   "extraartists": [
+    {
+     "anv": "Lara",
+     "id": 266489,
+     "join": "",
+     "name": "Agustin Lara",
+     "resource_url": "https://api.discogs.com/artists/266489",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Lisbona",
+     "id": 781902,
+     "join": "",
+     "name": "Eddie Lisbona",
+     "resource_url": "https://api.discogs.com/artists/781902",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Poletto",
+     "id": 1433618,
+     "join": "",
+     "name": "Enzo Luigi Poletto",
+     "resource_url": "https://api.discogs.com/artists/1433618",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Granada",
+   "type_": "track"
+  },
+  {
+   "duration": "3:45",
+   "extraartists": [
+    {
+     "anv": "Gayoso",
+     "id": 5210442,
+     "join": "",
+     "name": "Rafael Gayoso-Zuber",
+     "resource_url": "https://api.discogs.com/artists/5210442",
+     "role": "Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "La Bamba",
+   "type_": "track"
+  },
+  {
+   "duration": "3:10",
+   "extraartists": [
+    {
+     "anv": "Truscott",
+     "id": 728340,
+     "join": "",
+     "name": "Arthur Truscott",
+     "resource_url": "https://api.discogs.com/artists/728340",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Taylor",
+     "id": 728339,
+     "join": "",
+     "name": "Carmen Taylor",
+     "resource_url": "https://api.discogs.com/artists/728339",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Pepito",
+   "type_": "track"
+  },
+  {
+   "duration": "3:05",
+   "extraartists": [
+    {
+     "anv": "Dominguez",
+     "id": 845399,
+     "join": "",
+     "name": "Alberto Dominguez",
+     "resource_url": "https://api.discogs.com/artists/845399",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Leeds",
+     "id": 727192,
+     "join": "",
+     "name": "Milton Leeds",
+     "resource_url": "https://api.discogs.com/artists/727192",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Perfidia",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "extraartists": [
+    {
+     "anv": "Garcia",
+     "id": 528430,
+     "join": "",
+     "name": "Digno Garcia",
+     "resource_url": "https://api.discogs.com/artists/528430",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Cascada",
+   "type_": "track"
+  },
+  {
+   "duration": "2:58",
+   "extraartists": [
+    {
+     "anv": "Machucambos",
+     "id": 528362,
+     "join": "",
+     "name": "Los Machucambos",
+     "resource_url": "https://api.discogs.com/artists/528362",
+     "role": "Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Subo Subo",
+   "type_": "track"
+  },
+  {
+   "duration": "2:45",
+   "extraartists": [
+    {
+     "anv": "Woods",
+     "id": 728698,
+     "join": "",
+     "name": "Eddie Woods",
+     "resource_url": "https://api.discogs.com/artists/728698",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Madriguera",
+     "id": 728699,
+     "join": "",
+     "name": "Enric Madriguera",
+     "resource_url": "https://api.discogs.com/artists/728699",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "Adios",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1909295-Los-Machucambos-Percussive-Latin-Trio",
+ "videos": [
+  {
+   "duration": 188,
+   "title": "Los Machucambos - Perfidia",
+   "uri": "https://www.youtube.com/watch?v=Zr7PIpEAwrk"
+  },
+  {
+   "duration": 186,
+   "title": "Los Machucambos   Pepito",
+   "uri": "https://www.youtube.com/watch?v=W2QUNsWf-hQ"
+  },
+  {
+   "duration": 0,
+   "title": "P.e.r.c.u.s.s.i.v.e L.a.t.i.n Trio",
+   "uri": "https://www.youtube.com/watch?v=AAzYD_aU78c"
+  },
+  {
+   "duration": 196,
+   "title": "Parajo Campana-Los Machucambos",
+   "uri": "https://www.youtube.com/watch?v=ooZJFy39T8o"
+  },
+  {
+   "duration": 230,
+   "title": "La Bamba",
+   "uri": "https://www.youtube.com/watch?v=9R5f4PFbW8E"
+  },
+  {
+   "duration": 153,
+   "title": "LA CUCARACHA LOS MACHUCAMBOS",
+   "uri": "https://www.youtube.com/watch?v=h5o3QW1rFis"
+  }
+ ],
+ "year": 0
+}

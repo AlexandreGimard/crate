@@ -1,0 +1,151 @@
+{
+ "artists": [
+  {
+   "anv": "Snap",
+   "id": 7698,
+   "join": "",
+   "name": "Snap!",
+   "resource_url": "https://api.discogs.com/artists/7698",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/ZEGeL46BBqW7AWF570uitXvPdZVNCh7GojYwmarNrxM/rs:fit/g:sm/q:90/h:490/w:393/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc2OTgt/MTM1Njg2Mzc4MC04/OTA2LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Hip Hop"
+ ],
+ "id": 11930512,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/SAL4AoN2KpoQ_XBHcosgELrshaBZLldzItkfPavw93c/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTMw/NTEyLTE2MDY5Mzc0/NjktNjY0OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/SAL4AoN2KpoQ_XBHcosgELrshaBZLldzItkfPavw93c/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTMw/NTEyLTE2MDY5Mzc0/NjktNjY0OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/N5oul2eTf4I4xRe5dks_zHmdYQ2xvJAoBoHWXSsRMZ8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTMw/NTEyLTE2MDY5Mzc0/NjktNjY0OS5qcGVn.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AD-2071",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 362,
+   "name": "Arista",
+   "resource_url": "https://api.discogs.com/labels/362",
+   "thumbnail_url": "https://i.discogs.com/LtFQ5vk9L_iX2QuscmOFE0TAcLtsQB7olAcijyQUZdA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM2Mi0x/NTUwNzg3ODg4LTc0/ODguanBlZw.jpeg"
+  }
+ ],
+ "notes": "Included a hype sticker added to the shrink.",
+ "released": "1990",
+ "styles": [
+  "House"
+ ],
+ "title": "Ooops Up",
+ "tracklist": [
+  {
+   "duration": "6:17",
+   "position": "A1",
+   "title": "Ooops Up (The Burn Rubber Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:45",
+   "position": "A2",
+   "title": "Ooops Up (AMV Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "position": "B",
+   "title": "Believe The Hype (Extended Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/11930512-Snap-Ooops-Up",
+ "videos": [
+  {
+   "duration": 380,
+   "title": "Snap! - Ooops Up (Vocal Version) / 1990 | Norbi's Vinyls",
+   "uri": "https://www.youtube.com/watch?v=yCO6caFVkgA"
+  },
+  {
+   "duration": 404,
+   "title": "Snap! - Ooops Up (Other Mix) / 1990 | Norbi's Vinyls",
+   "uri": "https://www.youtube.com/watch?v=th_-1_5oYMg"
+  },
+  {
+   "duration": 337,
+   "title": "Snap! - Ooops Up (Instrumental Version) / 1990 | Norbi's Vinyls",
+   "uri": "https://www.youtube.com/watch?v=23zsoXXqORQ"
+  },
+  {
+   "duration": 245,
+   "title": "SNAP! - Ooops Up (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=O_C8-5L989k"
+  },
+  {
+   "duration": 381,
+   "title": "Ooops Up (Vocal Version 12\" Mix)",
+   "uri": "https://www.youtube.com/watch?v=H5mA76rzvyA"
+  },
+  {
+   "duration": 402,
+   "title": "Ooops Up (Other Mix)",
+   "uri": "https://www.youtube.com/watch?v=Ed1B_5YpX_s"
+  },
+  {
+   "duration": 346,
+   "title": "Ooops Up (Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=T-7D1AetYK4"
+  },
+  {
+   "duration": 405,
+   "title": "Ooops Up (Sphinx Mix)",
+   "uri": "https://www.youtube.com/watch?v=ohk3Z0w_fvc"
+  },
+  {
+   "duration": 346,
+   "title": "Ooops Up (The Double Trouble Mix)",
+   "uri": "https://www.youtube.com/watch?v=PO506g007vA"
+  },
+  {
+   "duration": 365,
+   "title": "Ooops Up (Live at Albert Music Hall)",
+   "uri": "https://www.youtube.com/watch?v=Nuho6JdOEC0"
+  },
+  {
+   "duration": 379,
+   "title": "Snap! - Ooops Up (The Burn Rubber Remix)",
+   "uri": "https://www.youtube.com/watch?v=fGXsR93p5OA"
+  },
+  {
+   "duration": 346,
+   "title": "Snap! - Ooops Up Ooops Up (AMV Remix)",
+   "uri": "https://www.youtube.com/watch?v=TytWcL1Do3Y"
+  },
+  {
+   "duration": 387,
+   "title": "Snap! - Believe The Hype (US Edit)",
+   "uri": "https://www.youtube.com/watch?v=uMRV8Z5MpbA"
+  },
+  {
+   "duration": 234,
+   "title": "Snap!  -  Ooops Up (RADIO REMIX) (HD) mp3",
+   "uri": "https://www.youtube.com/watch?v=-6zAikW9Iy0"
+  }
+ ],
+ "year": 1990
+}

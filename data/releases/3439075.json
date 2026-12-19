@@ -1,0 +1,146 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 297533,
+   "join": "",
+   "name": "Magna Carta",
+   "resource_url": "https://api.discogs.com/artists/297533",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/REGjkA0EGBH3NFTZHvkHesx6SHijx_aAJVmiiLko9S0/rs:fit/g:sm/q:90/h:600/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5NzUz/My0xMjc1MzA5Njk0/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop",
+  "Folk, World, & Country"
+ ],
+ "id": 3439075,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/0l2KW8tZQtIC_vuvdMdP04d6SU6g1rrursMHt4RMTY4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mzkw/NzUtMTY0ODg1MTc2/NS01NzA0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/0l2KW8tZQtIC_vuvdMdP04d6SU6g1rrursMHt4RMTY4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mzkw/NzUtMTY0ODg1MTc2/NS01NzA0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/zreA6qVyjOnqqO7ZVGgeZanPrdEj-mTYamtS9RsQwuY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mzkw/NzUtMTY0ODg1MTc2/NS01NzA0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "INT 145.059",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 71234,
+   "name": "Intercord",
+   "resource_url": "https://api.discogs.com/labels/71234",
+   "thumbnail_url": "https://i.discogs.com/YtgnGcnJ4eaY7GmtRxnhqmimf6ol5NDHlJxtilHFLpE/rs:fit/g:sm/q:90/h:294/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcxMjM0/LTE0OTY0MDE5ODct/NTY3Mi5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Marketed by Intercord Ton GMBH, Licensee\n",
+ "released": "1982",
+ "styles": [
+  "Folk"
+ ],
+ "title": "Midnight Blue",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Slowbone",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Natural Lovin' Man",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "It's So Easy",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1127617,
+     "join": "",
+     "name": "Doug Morter",
+     "resource_url": "https://api.discogs.com/artists/1127617",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Have A Nice Day",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Until I See You Again",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A6",
+   "title": "Written In The Wind",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Midnight Blue",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Danny",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "I'll Walk Mine",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Strangers In The Land Of Ulysses",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Cajun Cannonball",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B6",
+   "title": "Little Bit Of My Heart",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3439075-Magna-Carta-Midnight-Blue",
+ "videos": [],
+ "year": 1982
+}

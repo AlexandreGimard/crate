@@ -1,0 +1,101 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 67681,
+   "join": "",
+   "name": "Super-Wolf",
+   "resource_url": "https://api.discogs.com/artists/67681",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/NlhJHb_J9WrBhvdFdF58MqrmNmReie2nkRqEDZaadAQ/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY3Njgx/LTE2OTgyNjkyMDct/NjE4Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul",
+  "Hip Hop"
+ ],
+ "id": 1422874,
+ "images": [
+  {
+   "height": 353,
+   "resource_url": "https://i.discogs.com/XgUfXrHdhQFZR-vmQzxxnmylISIAEFessNsAAdtw_Rg/rs:fit/g:sm/q:90/h:353/w:347/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjI4/NzQtMTIxODQ0ODkz/OS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/XgUfXrHdhQFZR-vmQzxxnmylISIAEFessNsAAdtw_Rg/rs:fit/g:sm/q:90/h:353/w:347/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjI4/NzQtMTIxODQ0ODkz/OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/RGFYCmiU8EWZSyRYpfVzFEn6GWy0cbqzBEXpEqYncnM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjI4/NzQtMTIxODQ0ODkz/OS5qcGVn.jpeg",
+   "width": 347
+  }
+ ],
+ "labels": [
+  {
+   "catno": "QDC 28",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 23316,
+   "name": "Quality",
+   "resource_url": "https://api.discogs.com/labels/23316",
+   "thumbnail_url": "https://i.discogs.com/7UjXSxjx5K4RO8vt-uRqdROKKWcbnKzBhjv18tlzNL8/rs:fit/g:sm/q:90/h:185/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMzE2/LTEzOTg3NzczMDQt/NTAxOC5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1980",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Super-Wolf Can Do It",
+ "tracklist": [
+  {
+   "duration": "6:20",
+   "position": "A1",
+   "title": "Super-Wolf Can Do It (Short Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:20",
+   "position": "A2",
+   "title": "Anybody Can Do It",
+   "type_": "track"
+  },
+  {
+   "duration": "9:30",
+   "position": "B",
+   "title": "Super-Wolf Can Do It (Long Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1422874-Super-Wolf-Super-Wolf-Can-Do-It",
+ "videos": [
+  {
+   "duration": 382,
+   "title": "Super-Wolf - Super-Wolf Can Do It (Short Version) (1980 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=CXvIJsBMOsM"
+  },
+  {
+   "duration": 382,
+   "title": "Super-Wolf -  Anybody Can Do It (1980 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=zftGRsOxzSU"
+  },
+  {
+   "duration": 577,
+   "title": "Super-Wolf - Super-Wolf Can Do It (Long Version) (1980 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=urrS6VWSOuU"
+  },
+  {
+   "duration": 567,
+   "title": "Super-Wolf \"Can Do It\" Old School Rap Classic",
+   "uri": "https://www.youtube.com/watch?v=f2BR0pHmizw"
+  }
+ ],
+ "year": 1980
+}

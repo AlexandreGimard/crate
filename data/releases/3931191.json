@@ -1,0 +1,1214 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 259352,
+   "join": "",
+   "name": "Ringo Starr",
+   "resource_url": "https://api.discogs.com/artists/259352",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RfDxS0t5NPDyULJ8ee8XOdDd_Y6wvBhaWH4zcf0kGng/rs:fit/g:sm/q:90/h:600/w:536/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1OTM1/Mi0xMzE5MzgyOTM3/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 3931191,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/hzQpI6bc8_QnuX7lSswjQ_JCtQ7uSnLsp0747qxvyFc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzEx/OTEtMTM3NTQ3MDgw/Mi0xMTc0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/hzQpI6bc8_QnuX7lSswjQ_JCtQ7uSnLsp0747qxvyFc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzEx/OTEtMTM3NTQ3MDgw/Mi0xMTc0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/ByjwnY7ssYvk1fDQdLXBgyyOG1Bq4kh0ZBVD4DXhoIo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzEx/OTEtMTM3NTQ3MDgw/Mi0xMTc0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "1 C 062-05 762",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 25693,
+   "name": "Apple Records",
+   "resource_url": "https://api.discogs.com/labels/25693",
+   "thumbnail_url": "https://i.discogs.com/-8y5EP9e3iReEkjpgSA5UbWbIMWobsFcRpc_yX6Lczs/rs:fit/g:sm/q:90/h:253/w:245/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1Njkz/LTExMzgwMjc3MjUu/anBlZw.jpeg"
+  },
+  {
+   "catno": "1 C062-05 762",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 25693,
+   "name": "Apple Records",
+   "resource_url": "https://api.discogs.com/labels/25693",
+   "thumbnail_url": "https://i.discogs.com/-8y5EP9e3iReEkjpgSA5UbWbIMWobsFcRpc_yX6Lczs/rs:fit/g:sm/q:90/h:253/w:245/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1Njkz/LTExMzgwMjc3MjUu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "John Lennon appears courtesy of Apple, E.M.I., Capitol and his fight against deportation\nElton John appears courtesy of DJM Records\nDr. John appears courtesy of Atlantic Records\nBilly Preston appears courtesy of A&M Records\nRobbie Robertson appears courtesy of Capitol Records\nHarry Nilsson appears courtesy of RCA Records\nLon and Derrek Van Eaton appear courtesy of A&M Records\nNicky Hopkins appears courtesy of Mercury Records\nClydie King appears courtesy of Chelsea Records\nSherlie Matthews, Venetta Fields and Flora Williams (The Blackberries) appear courtesy of A&M Records\nJames Newton Howard appears courtesy of Buddah Records\n\nTime misprint on label Snookeroo 23:24\nA5 Snookeroo 3:27 (self timed)\n\nMay come with a club edition sticker below the cat# on the sleeve back, reading \"032/14916-6\" (see pictures).",
+ "released": "1974",
+ "styles": [
+  "Pop Rock"
+ ],
+ "title": "Goodnight Vienna",
+ "tracklist": [
+  {
+   "duration": "2:32",
+   "extraartists": [
+    {
+     "anv": "Carl “Wedding And Bar Mitzahs” Fortina",
+     "id": 569067,
+     "join": "",
+     "name": "Carl Fortina",
+     "resource_url": "https://api.discogs.com/artists/569067",
+     "role": "Accordion",
+     "tracks": ""
+    },
+    {
+     "anv": "The Blackberries",
+     "id": 412047,
+     "join": "",
+     "name": "Blackberries",
+     "resource_url": "https://api.discogs.com/artists/412047",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258111,
+     "join": "",
+     "name": "Clydie King",
+     "resource_url": "https://api.discogs.com/artists/258111",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 3061141,
+     "join": "",
+     "name": "The Masst Alberts",
+     "resource_url": "https://api.discogs.com/artists/3061141",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 46767,
+     "join": "",
+     "name": "Billy Preston",
+     "resource_url": "https://api.discogs.com/artists/46767",
+     "role": "Clavinet",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 194118,
+     "join": "",
+     "name": "Jim Keltner",
+     "resource_url": "https://api.discogs.com/artists/194118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259352,
+     "join": "",
+     "name": "Ringo Starr",
+     "resource_url": "https://api.discogs.com/artists/259352",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 270581,
+     "join": "",
+     "name": "Jesse Ed Davis",
+     "resource_url": "https://api.discogs.com/artists/270581",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 562611,
+     "join": "",
+     "name": "Lon Van Eaton",
+     "resource_url": "https://api.discogs.com/artists/562611",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255176,
+     "join": "",
+     "name": "Bobby Keys",
+     "resource_url": "https://api.discogs.com/artists/255176",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 562611,
+     "join": "",
+     "name": "Lon Van Eaton",
+     "resource_url": "https://api.discogs.com/artists/562611",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 315485,
+     "join": "",
+     "name": "Steve Madaio",
+     "resource_url": "https://api.discogs.com/artists/315485",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 103802,
+     "join": "",
+     "name": "Trevor Lawrence",
+     "resource_url": "https://api.discogs.com/artists/103802",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 46481,
+     "join": "",
+     "name": "John Lennon",
+     "resource_url": "https://api.discogs.com/artists/46481",
+     "role": "Piano [And Inspiration]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 46481,
+     "join": "",
+     "name": "John Lennon",
+     "resource_url": "https://api.discogs.com/artists/46481",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Goodnight Vienna",
+   "type_": "track"
+  },
+  {
+   "duration": "2:51",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 258111,
+     "join": "",
+     "name": "Clydie King",
+     "resource_url": "https://api.discogs.com/artists/258111",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 674448,
+     "join": "",
+     "name": "Ira Hawkins",
+     "resource_url": "https://api.discogs.com/artists/674448",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Jimmy Gilstrap",
+     "id": 219823,
+     "join": "",
+     "name": "Jim Gilstrap",
+     "resource_url": "https://api.discogs.com/artists/219823",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 74097,
+     "join": "",
+     "name": "Joe Greene",
+     "resource_url": "https://api.discogs.com/artists/74097",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 194118,
+     "join": "",
+     "name": "Jim Keltner",
+     "resource_url": "https://api.discogs.com/artists/194118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259352,
+     "join": "",
+     "name": "Ringo Starr",
+     "resource_url": "https://api.discogs.com/artists/259352",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 15152,
+     "join": "",
+     "name": "Dr. John",
+     "resource_url": "https://api.discogs.com/artists/15152",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 270581,
+     "join": "",
+     "name": "Jesse Ed Davis",
+     "resource_url": "https://api.discogs.com/artists/270581",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 562611,
+     "join": "",
+     "name": "Lon Van Eaton",
+     "resource_url": "https://api.discogs.com/artists/562611",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255176,
+     "join": "",
+     "name": "Bobby Keys",
+     "resource_url": "https://api.discogs.com/artists/255176",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "Lou McCreary",
+     "id": 280072,
+     "join": "",
+     "name": "Lew McCreary",
+     "resource_url": "https://api.discogs.com/artists/280072",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 315485,
+     "join": "",
+     "name": "Steve Madaio",
+     "resource_url": "https://api.discogs.com/artists/315485",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 103802,
+     "join": "",
+     "name": "Trevor Lawrence",
+     "resource_url": "https://api.discogs.com/artists/103802",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 136135,
+     "join": "",
+     "name": "Allen Toussaint",
+     "resource_url": "https://api.discogs.com/artists/136135",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Occapella",
+   "type_": "track"
+  },
+  {
+   "duration": "3:40",
+   "extraartists": [
+    {
+     "anv": "The Blackberries",
+     "id": 412047,
+     "join": "",
+     "name": "Blackberries",
+     "resource_url": "https://api.discogs.com/artists/412047",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258111,
+     "join": "",
+     "name": "Clydie King",
+     "resource_url": "https://api.discogs.com/artists/258111",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 194118,
+     "join": "",
+     "name": "Jim Keltner",
+     "resource_url": "https://api.discogs.com/artists/194118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259352,
+     "join": "",
+     "name": "Ringo Starr",
+     "resource_url": "https://api.discogs.com/artists/259352",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 48392,
+     "join": "",
+     "name": "Dennis Coffey",
+     "resource_url": "https://api.discogs.com/artists/48392",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 239381,
+     "join": "",
+     "name": "Vini Poncia",
+     "resource_url": "https://api.discogs.com/artists/239381",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255176,
+     "join": "",
+     "name": "Bobby Keys",
+     "resource_url": "https://api.discogs.com/artists/255176",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "Lou McCreary",
+     "id": 280072,
+     "join": "",
+     "name": "Lew McCreary",
+     "resource_url": "https://api.discogs.com/artists/280072",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 315485,
+     "join": "",
+     "name": "Steve Madaio",
+     "resource_url": "https://api.discogs.com/artists/315485",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 103802,
+     "join": "",
+     "name": "Trevor Lawrence",
+     "resource_url": "https://api.discogs.com/artists/103802",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 15152,
+     "join": "",
+     "name": "Dr. John",
+     "resource_url": "https://api.discogs.com/artists/15152",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 298525,
+     "join": "",
+     "name": "Richard Starkey",
+     "resource_url": "https://api.discogs.com/artists/298525",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 239381,
+     "join": "",
+     "name": "Vini Poncia",
+     "resource_url": "https://api.discogs.com/artists/239381",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Oo-Wee",
+   "type_": "track"
+  },
+  {
+   "duration": "3:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 569067,
+     "join": "",
+     "name": "Carl Fortina",
+     "resource_url": "https://api.discogs.com/artists/569067",
+     "role": "Accordion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 562611,
+     "join": "",
+     "name": "Lon Van Eaton",
+     "resource_url": "https://api.discogs.com/artists/562611",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 239381,
+     "join": "",
+     "name": "Vini Poncia",
+     "resource_url": "https://api.discogs.com/artists/239381",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255390,
+     "join": "",
+     "name": "Richard Bennett",
+     "resource_url": "https://api.discogs.com/artists/255390",
+     "role": "Electric Guitar [Solo]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 441647,
+     "join": "",
+     "name": "Tom Hensley",
+     "resource_url": "https://api.discogs.com/artists/441647",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 239381,
+     "join": "",
+     "name": "Vini Poncia",
+     "resource_url": "https://api.discogs.com/artists/239381",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 75604,
+     "join": "",
+     "name": "Roger Miller",
+     "resource_url": "https://api.discogs.com/artists/75604",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Husbands And Wives",
+   "type_": "track"
+  },
+  {
+   "duration": "3:27",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 258111,
+     "join": "",
+     "name": "Clydie King",
+     "resource_url": "https://api.discogs.com/artists/258111",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 74097,
+     "join": "",
+     "name": "Joe Greene",
+     "resource_url": "https://api.discogs.com/artists/74097",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Linda Lawrence",
+     "id": 349117,
+     "join": "",
+     "name": "Lynda Laurence",
+     "resource_url": "https://api.discogs.com/artists/349117",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 194118,
+     "join": "",
+     "name": "Jim Keltner",
+     "resource_url": "https://api.discogs.com/artists/194118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259352,
+     "join": "",
+     "name": "Ringo Starr",
+     "resource_url": "https://api.discogs.com/artists/259352",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 90154,
+     "join": "",
+     "name": "Robbie Robertson",
+     "resource_url": "https://api.discogs.com/artists/90154",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255176,
+     "join": "",
+     "name": "Bobby Keys",
+     "resource_url": "https://api.discogs.com/artists/255176",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "Chuck Finley",
+     "id": 280033,
+     "join": "",
+     "name": "Chuck Findley",
+     "resource_url": "https://api.discogs.com/artists/280033",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 315485,
+     "join": "",
+     "name": "Steve Madaio",
+     "resource_url": "https://api.discogs.com/artists/315485",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 103802,
+     "join": "",
+     "name": "Trevor Lawrence",
+     "resource_url": "https://api.discogs.com/artists/103802",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 57103,
+     "join": "",
+     "name": "Elton John",
+     "resource_url": "https://api.discogs.com/artists/57103",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 239054,
+     "join": "",
+     "name": "James Newton Howard",
+     "resource_url": "https://api.discogs.com/artists/239054",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "Elton John And Bernie Taupin",
+     "id": 825268,
+     "join": "",
+     "name": "Elton John & Bernie Taupin",
+     "resource_url": "https://api.discogs.com/artists/825268",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Snookeroo",
+   "type_": "track"
+  },
+  {
+   "duration": "3:18",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 258111,
+     "join": "",
+     "name": "Clydie King",
+     "resource_url": "https://api.discogs.com/artists/258111",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 74097,
+     "join": "",
+     "name": "Joe Greene",
+     "resource_url": "https://api.discogs.com/artists/74097",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Linda Lawrence",
+     "id": 349117,
+     "join": "",
+     "name": "Lynda Laurence",
+     "resource_url": "https://api.discogs.com/artists/349117",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108461,
+     "join": "",
+     "name": "Richard Perry",
+     "resource_url": "https://api.discogs.com/artists/108461",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 239381,
+     "join": "",
+     "name": "Vini Poncia",
+     "resource_url": "https://api.discogs.com/artists/239381",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 194118,
+     "join": "",
+     "name": "Jim Keltner",
+     "resource_url": "https://api.discogs.com/artists/194118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259352,
+     "join": "",
+     "name": "Ringo Starr",
+     "resource_url": "https://api.discogs.com/artists/259352",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 506845,
+     "join": "",
+     "name": "Alvin Robinson",
+     "resource_url": "https://api.discogs.com/artists/506845",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 46481,
+     "join": "",
+     "name": "John Lennon",
+     "resource_url": "https://api.discogs.com/artists/46481",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255176,
+     "join": "",
+     "name": "Bobby Keys",
+     "resource_url": "https://api.discogs.com/artists/255176",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "Lou McCreary",
+     "id": 280072,
+     "join": "",
+     "name": "Lew McCreary",
+     "resource_url": "https://api.discogs.com/artists/280072",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 103802,
+     "join": "",
+     "name": "Trevor Lawrence",
+     "resource_url": "https://api.discogs.com/artists/103802",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 15152,
+     "join": "",
+     "name": "Dr. John",
+     "resource_url": "https://api.discogs.com/artists/15152",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 315485,
+     "join": "",
+     "name": "Steve Madaio",
+     "resource_url": "https://api.discogs.com/artists/315485",
+     "role": "Trumpet [Solo]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 298525,
+     "join": "",
+     "name": "Richard Starkey",
+     "resource_url": "https://api.discogs.com/artists/298525",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 239381,
+     "join": "",
+     "name": "Vini Poncia",
+     "resource_url": "https://api.discogs.com/artists/239381",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "All By Myself",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "extraartists": [
+    {
+     "anv": "“Sweet” Cynthia Webb",
+     "id": 1091927,
+     "join": "",
+     "name": "Cynthia Webb",
+     "resource_url": "https://api.discogs.com/artists/1091927",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 562609,
+     "join": "",
+     "name": "Derrek Van Eaton",
+     "resource_url": "https://api.discogs.com/artists/562609",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 562611,
+     "join": "",
+     "name": "Lon Van Eaton",
+     "resource_url": "https://api.discogs.com/artists/562611",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108461,
+     "join": "",
+     "name": "Richard Perry",
+     "resource_url": "https://api.discogs.com/artists/108461",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 239381,
+     "join": "",
+     "name": "Vini Poncia",
+     "resource_url": "https://api.discogs.com/artists/239381",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259352,
+     "join": "",
+     "name": "Ringo Starr",
+     "resource_url": "https://api.discogs.com/artists/259352",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292375,
+     "join": "",
+     "name": "Steve Cropper",
+     "resource_url": "https://api.discogs.com/artists/292375",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 79751,
+     "join": "",
+     "name": "David Foster",
+     "resource_url": "https://api.discogs.com/artists/79751",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 298525,
+     "join": "",
+     "name": "Richard Starkey",
+     "resource_url": "https://api.discogs.com/artists/298525",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Call Me",
+   "type_": "track"
+  },
+  {
+   "duration": "2:31",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 152685,
+     "join": "",
+     "name": "Harry Nilsson",
+     "resource_url": "https://api.discogs.com/artists/152685",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Klaus Voorman",
+     "id": 114969,
+     "join": "",
+     "name": "Klaus Voormann",
+     "resource_url": "https://api.discogs.com/artists/114969",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259352,
+     "join": "",
+     "name": "Ringo Starr",
+     "resource_url": "https://api.discogs.com/artists/259352",
+     "role": "Drums, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 270581,
+     "join": "",
+     "name": "Jesse Ed Davis",
+     "resource_url": "https://api.discogs.com/artists/270581",
+     "role": "Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255177,
+     "join": "",
+     "name": "Nicky Hopkins",
+     "resource_url": "https://api.discogs.com/artists/255177",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255176,
+     "join": "",
+     "name": "Bobby Keys",
+     "resource_url": "https://api.discogs.com/artists/255176",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 103802,
+     "join": "",
+     "name": "Trevor Lawrence",
+     "resource_url": "https://api.discogs.com/artists/103802",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 288390,
+     "join": "",
+     "name": "Hoyt Axton",
+     "resource_url": "https://api.discogs.com/artists/288390",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "No No Song",
+   "type_": "track"
+  },
+  {
+   "duration": "3:23",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 46481,
+     "join": "",
+     "name": "John Lennon",
+     "resource_url": "https://api.discogs.com/artists/46481",
+     "role": "Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 152685,
+     "join": "",
+     "name": "Harry Nilsson",
+     "resource_url": "https://api.discogs.com/artists/152685",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 194118,
+     "join": "",
+     "name": "Jim Keltner",
+     "resource_url": "https://api.discogs.com/artists/194118",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 259352,
+     "join": "",
+     "name": "Ringo Starr",
+     "resource_url": "https://api.discogs.com/artists/259352",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 270581,
+     "join": "",
+     "name": "Jesse Ed Davis",
+     "resource_url": "https://api.discogs.com/artists/270581",
+     "role": "Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292375,
+     "join": "",
+     "name": "Steve Cropper",
+     "resource_url": "https://api.discogs.com/artists/292375",
+     "role": "Electric Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 46767,
+     "join": "",
+     "name": "Billy Preston",
+     "resource_url": "https://api.discogs.com/artists/46767",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 666790,
+     "join": "",
+     "name": "Ande Rand",
+     "resource_url": "https://api.discogs.com/artists/666790",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 415783,
+     "join": "",
+     "name": "Buck Ram",
+     "resource_url": "https://api.discogs.com/artists/415783",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Only You",
+   "type_": "track"
+  },
+  {
+   "duration": "2:17",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 103802,
+     "join": "",
+     "name": "Trevor Lawrence",
+     "resource_url": "https://api.discogs.com/artists/103802",
+     "role": "Arranged By [Strings]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 239381,
+     "join": "",
+     "name": "Vini Poncia",
+     "resource_url": "https://api.discogs.com/artists/239381",
+     "role": "Arranged By [Strings]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108461,
+     "join": "",
+     "name": "Richard Perry",
+     "resource_url": "https://api.discogs.com/artists/108461",
+     "role": "Conductor",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 279188,
+     "join": "",
+     "name": "Lincoln Mayorga",
+     "resource_url": "https://api.discogs.com/artists/279188",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 152685,
+     "join": "",
+     "name": "Harry Nilsson",
+     "resource_url": "https://api.discogs.com/artists/152685",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Easy For Me",
+   "type_": "track"
+  },
+  {
+   "duration": "1:18",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 46481,
+     "join": "",
+     "name": "John Lennon",
+     "resource_url": "https://api.discogs.com/artists/46481",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "Goodnight Vienna (Reprise)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3931191-Ringo-Starr-Goodnight-Vienna",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Ringo Starr - Goodnight Vienna (1974) Part 1 (Full Album)",
+   "uri": "https://www.youtube.com/watch?v=oJgN9S3rVJ0"
+  },
+  {
+   "duration": 0,
+   "title": "Ringo Starr - Goodnight Vienna (1974) Part 2 (Full Album)",
+   "uri": "https://www.youtube.com/watch?v=m1yG03tS5U8"
+  }
+ ],
+ "year": 1974
+}

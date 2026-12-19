@@ -1,0 +1,197 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 59792,
+   "join": "",
+   "name": "Bob Dylan",
+   "resource_url": "https://api.discogs.com/artists/59792",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/p-a2xiD-FXggNpG5jcaiRPXOuWdnqfgSOZm3vY-2vpA/rs:fit/g:sm/q:90/h:600/w:458/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU5Nzky/LTE1OTgxNTU1MzMt/OTE4NS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Blues",
+  "Pop",
+  "Folk, World, & Country"
+ ],
+ "id": 793081,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/AXxAflOjE-xUk6C21wse3VeVFKVtBH7gVBgtcLzSMUo/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MzA4/MS0xMzE5MTAyOTA4/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/AXxAflOjE-xUk6C21wse3VeVFKVtBH7gVBgtcLzSMUo/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MzA4/MS0xMzE5MTAyOTA4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/lJw_1JdBo9XiTBRggUcAHDdU8cawDWQE2Jk81zPvLv0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MzA4/MS0xMzE5MTAyOTA4/LmpwZWc.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CBS 86067",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  },
+  {
+   "catno": "86067",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  },
+  {
+   "catno": "JC 35453",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3072,
+   "name": "CBS",
+   "resource_url": "https://api.discogs.com/labels/3072",
+   "thumbnail_url": "https://i.discogs.com/hdVZgS3PfiBkq73WsshirotfASFz8DqOTLbenaLJ--I/rs:fit/g:sm/q:90/h:428/w:436/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNzIt/MTIzNTE0NjI5My5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Printed inner sleeve with photos and lyrics sheet.\n\nOn labels:\n℗ 1978 CBS Inc.\nMade in Holland\n\nOn back cover:\nPrinted in Holland\n\nCat.# CBS 86067 on both labels and spine\nCat.# 86067 on back cover and inner sleeve\n\nSpecial thanks for helping out, [a271098], [a4949098], Bob Meyers, Rod Davis, [a3201344], Lou Kemp, [a6488590], [a2770287], David A. Braun, Larry Dur, [a281036], Don Williams, [a2170649]\n\nIn memoriam [a544419]",
+ "released": "1978-06-15",
+ "styles": [
+  "Folk Rock",
+  "Blues Rock",
+  "Classic Rock",
+  "Country Rock"
+ ],
+ "title": "Street-Legal",
+ "tracklist": [
+  {
+   "duration": "6:36",
+   "position": "A1",
+   "title": "Changing Of The Guards",
+   "type_": "track"
+  },
+  {
+   "duration": "4:28",
+   "position": "A2",
+   "title": "New Pony",
+   "type_": "track"
+  },
+  {
+   "duration": "8:19",
+   "position": "A3",
+   "title": "No Time To Think",
+   "type_": "track"
+  },
+  {
+   "duration": "5:17",
+   "position": "A4",
+   "title": "Baby Stop Crying",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 315485,
+     "join": "",
+     "name": "Steve Madaio",
+     "resource_url": "https://api.discogs.com/artists/315485",
+     "role": "Trumpet",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Is Your Love In Vain?",
+   "type_": "track"
+  },
+  {
+   "duration": "5:42",
+   "position": "B2",
+   "title": "Señor (Tales Of Yankee Power)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:14",
+   "position": "B3",
+   "title": "True Love Tends To Forget",
+   "type_": "track"
+  },
+  {
+   "duration": "4:04",
+   "position": "B4",
+   "title": "We Better Talk This Over",
+   "type_": "track"
+  },
+  {
+   "duration": "6:16",
+   "position": "B5",
+   "title": "Where Are You Tonight? (Journey Through Dark Heat)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/793081-Bob-Dylan-Street-Legal",
+ "videos": [
+  {
+   "duration": 248,
+   "title": "Bob Dylan - We Better Talk This Over (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=Vvbhzoo13Gc"
+  },
+  {
+   "duration": 399,
+   "title": "Bob Dylan - Changing of the Guards (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=qZhMvLuoMaM"
+  },
+  {
+   "duration": 272,
+   "title": "Bob Dylan - New Pony (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=Iu-s6aBDzUE"
+  },
+  {
+   "duration": 502,
+   "title": "Bob Dylan - No Time to Think (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=ommCRso46_Q"
+  },
+  {
+   "duration": 321,
+   "title": "Bob Dylan - Baby, Stop Crying (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=CdmfGlj6sCA"
+  },
+  {
+   "duration": 274,
+   "title": "Bob Dylan - Is Your Love in Vain? (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=pWlM790UJLk"
+  },
+  {
+   "duration": 342,
+   "title": "Bob Dylan - Señor (Tales of Yankee Power) (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=lrxzJL8z0W8"
+  },
+  {
+   "duration": 257,
+   "title": "Bob Dylan - True Love Tends to Forget (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=wsIr2V0L5t4"
+  },
+  {
+   "duration": 377,
+   "title": "Bob Dylan - Where Are You Tonight? (Journey Through Dark Heat) (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=9pVRt3FU6As"
+  }
+ ],
+ "year": 1978
+}

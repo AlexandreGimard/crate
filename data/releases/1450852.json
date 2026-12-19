@@ -1,0 +1,192 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 22009,
+   "join": "Presents",
+   "name": "Moz-Art",
+   "resource_url": "https://api.discogs.com/artists/22009",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/0J3iR0TRaIPS7Zp4A4sNZou-CjNuP2rdO8YNbW2PBSY/rs:fit/g:sm/q:90/h:557/w:375/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyMDA5/LTEyODcxNzY2NDUu/anBlZw.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 20752,
+   "join": "",
+   "name": "Mysterious Traveller",
+   "resource_url": "https://api.discogs.com/artists/20752",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/HYDr1b9SZ_yojmlwReH_oHb4Mu5xzIhmEyxSkdnvwPY/rs:fit/g:sm/q:90/h:394/w:394/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwNzUy/LTE0MTU1NDM0MjYt/NzMyNy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "LP"
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Reggae",
+  "Latin",
+  "Funk / Soul"
+ ],
+ "id": 1450852,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/MDkJjOHrxce2PmzmokUXtXVAkbuV7AQV7VR8dxwhaXY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTA4/NTItMTYwNjA1MTMy/NC03MTA5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/MDkJjOHrxce2PmzmokUXtXVAkbuV7AQV7VR8dxwhaXY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTA4/NTItMTYwNjA1MTMy/NC03MTA5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/dm4tR_w2W8ZSc3APDN5GInq-KubeblOc1lGgBWwPFuA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTA4/NTItMTYwNjA1MTMy/NC03MTA5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "IRMA 498362-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1575,
+   "name": "Irma",
+   "resource_url": "https://api.discogs.com/labels/1575",
+   "thumbnail_url": "https://i.discogs.com/QEKgnVcd5SKq8McUjJ81eMDVzU905UZytLY8W2LryWo/rs:fit/g:sm/q:90/h:48/w:173/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1NzUt/MTYyMDYwOTIzOS0x/OTY0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2001",
+ "styles": [
+  "Leftfield",
+  "House",
+  "Afro-Cuban",
+  "Reggae"
+ ],
+ "title": "Brazilart",
+ "tracklist": [
+  {
+   "duration": "5:48",
+   "position": "A1",
+   "title": "The Guitar, The Drums, The DJ",
+   "type_": "track"
+  },
+  {
+   "duration": "6:02",
+   "position": "A2",
+   "title": "Tropical Wave",
+   "type_": "track"
+  },
+  {
+   "duration": "5:49",
+   "position": "B1",
+   "title": "Common Destiny",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "position": "B2",
+   "title": "The Connection",
+   "type_": "track"
+  },
+  {
+   "duration": "5:13",
+   "position": "B3",
+   "title": "Funka Fuzz",
+   "type_": "track"
+  },
+  {
+   "duration": "6:06",
+   "position": "C1",
+   "title": "Maracatuca",
+   "type_": "track"
+  },
+  {
+   "duration": "7:14",
+   "position": "C2",
+   "title": "Long Way To Africa (Straight From The Soul)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:22",
+   "position": "D1",
+   "title": "Message From The City",
+   "type_": "track"
+  },
+  {
+   "duration": "5:52",
+   "position": "D2",
+   "title": "Berimballo",
+   "type_": "track"
+  },
+  {
+   "duration": "3:03",
+   "position": "D3",
+   "title": "Decontaminated Samba",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1450852-Moz-Art-Presents-Mysterious-Traveller-Brazilart",
+ "videos": [
+  {
+   "duration": 349,
+   "title": "The Guitar, The Drums, The Dj",
+   "uri": "https://www.youtube.com/watch?v=J4_5ZtnThhc"
+  },
+  {
+   "duration": 348,
+   "title": "Moz-art - The Guitar, The Drums, The DJ",
+   "uri": "https://www.youtube.com/watch?v=hkKFiZyLItA"
+  },
+  {
+   "duration": 363,
+   "title": "Tropical Wave",
+   "uri": "https://www.youtube.com/watch?v=kuCWfQBbPOY"
+  },
+  {
+   "duration": 349,
+   "title": "Common Destiny",
+   "uri": "https://www.youtube.com/watch?v=nUf7dQBHBHs"
+  },
+  {
+   "duration": 241,
+   "title": "The Connection",
+   "uri": "https://www.youtube.com/watch?v=geOUp_U8N1g"
+  },
+  {
+   "duration": 314,
+   "title": "Funka Fuzz",
+   "uri": "https://www.youtube.com/watch?v=IJQpOEc7O9E"
+  },
+  {
+   "duration": 366,
+   "title": "Maracatuca",
+   "uri": "https://www.youtube.com/watch?v=vOPW0G_7TnM"
+  },
+  {
+   "duration": 433,
+   "title": "Moz-Art presents Mysterious Traveller - Long Way To Africa (Straight From The Soul)",
+   "uri": "https://www.youtube.com/watch?v=8OPFspkLkrI"
+  },
+  {
+   "duration": 323,
+   "title": "Message From The City",
+   "uri": "https://www.youtube.com/watch?v=Fwesi-Ewvtw"
+  },
+  {
+   "duration": 353,
+   "title": "Berimballo",
+   "uri": "https://www.youtube.com/watch?v=0rckD6c1mXc"
+  },
+  {
+   "duration": 184,
+   "title": "Decontaminated Samba",
+   "uri": "https://www.youtube.com/watch?v=XKL7no_lEjU"
+  }
+ ],
+ "year": 2001
+}

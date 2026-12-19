@@ -1,0 +1,92 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 33836,
+   "join": "",
+   "name": "James Duncan",
+   "resource_url": "https://api.discogs.com/artists/33836",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/uDGhkhUAGdeHGEISboTIj0vwMJFJk5H0Wybwd6q7QCQ/rs:fit/g:sm/q:90/h:407/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzODM2/LTE1NDIyMzQzNjct/OTcyNi5wbmc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 391345,
+ "images": [
+  {
+   "height": 300,
+   "resource_url": "https://i.discogs.com/Fx-LzQtfrdASk8R14EGlBe5yVnTpnzfr1K6oabeT1f0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTM0/NS0xMTEyNTM4NTcw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Fx-LzQtfrdASk8R14EGlBe5yVnTpnzfr1K6oabeT1f0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTM0/NS0xMTEyNTM4NTcw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/JLe-lOHfdtiLWid75ES-NubL3u2Qr2Z64cKmXpH0dpA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTM0/NS0xMTEyNTM4NTcw/LmpwZWc.jpeg",
+   "width": 300
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RS-005",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 13352,
+   "name": "Real Soon",
+   "resource_url": "https://api.discogs.com/labels/13352",
+   "thumbnail_url": "https://i.discogs.com/asz_s2W-FWqLNWp0XLp_pRv-WVzNXVd3E0LiWhA06u8/rs:fit/g:sm/q:90/h:111/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzMzUy/LTEwODQzMDk3MzMu/Z2lm.jpeg"
+  }
+ ],
+ "notes": "A side plays 45 RPM and B side plays 33,3 RPM",
+ "released": "2005-04-00",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "Peoples Are Peoples",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "'D' Jam",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Yes I Can",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "You And Me",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/391345-James-Duncan-Peoples-Are-Peoples",
+ "videos": [
+  {
+   "duration": 375,
+   "title": "James Duncan - Yes I Can (Peoples Are Peoples)",
+   "uri": "https://www.youtube.com/watch?v=oKRMGh1NA-M"
+  },
+  {
+   "duration": 307,
+   "title": "James Duncan - You And Me",
+   "uri": "https://www.youtube.com/watch?v=umy89vDBXy4"
+  }
+ ],
+ "year": 2005
+}

@@ -1,0 +1,97 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 16992,
+   "join": "",
+   "name": "New Edition",
+   "resource_url": "https://api.discogs.com/artists/16992",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/R3mq8cUCqwPDEGdCRHxSNjD6MgKRIkUfxM8r8NoRvpw/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2OTky/LTE2NzM1MTYwMzEt/ODEyMS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 369193,
+ "images": [
+  {
+   "height": 590,
+   "resource_url": "https://i.discogs.com/6P3JZKDz9CGXTFNLY1i0gw6Mf6eBHejVMlWZsqIPDY4/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTE5/My0xMjQ4NzExNjkz/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/6P3JZKDz9CGXTFNLY1i0gw6Mf6eBHejVMlWZsqIPDY4/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTE5/My0xMjQ4NzExNjkz/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/kUOn5rqXgczPta-Uzl2deSoTWovW6wfZaGEKmbtXAi0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTE5/My0xMjQ4NzExNjkz/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCA-23934",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 878,
+   "name": "MCA Records",
+   "resource_url": "https://api.discogs.com/labels/878",
+   "thumbnail_url": "https://i.discogs.com/3Oi4E2FXGQ2IRBxJ7uZ5OxM4WQSXkBoqnwf_NYW66RI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTg3OC0x/NTkwNjg0OTg1LTQ2/ODYucG5n.jpeg"
+  }
+ ],
+ "notes": "Taken from the New Edition album \"[r=883698]\" MCF 3422\n\n\n",
+ "released": "1989",
+ "styles": [
+  "New Jack Swing",
+  "Contemporary R&B"
+ ],
+ "title": "Crucial",
+ "tracklist": [
+  {
+   "duration": "8:00",
+   "position": "A",
+   "title": "Crucial (Dance Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "position": "B1",
+   "title": "Crucial (Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "position": "B2",
+   "title": "Crucial (Acapella)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/369193-New-Edition-Crucial",
+ "videos": [
+  {
+   "duration": 494,
+   "title": "Crucial (Dance Remix)",
+   "uri": "https://www.youtube.com/watch?v=hOeAmkyatYg"
+  },
+  {
+   "duration": 274,
+   "title": "Crucial",
+   "uri": "https://www.youtube.com/watch?v=IzRlmtwQbHI"
+  },
+  {
+   "duration": 136,
+   "title": "New Edition - Crucial",
+   "uri": "https://www.youtube.com/watch?v=y1fhVIM1sj0"
+  }
+ ],
+ "year": 1989
+}

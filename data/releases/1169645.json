@@ -1,0 +1,133 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 103687,
+   "join": "",
+   "name": "Dire Straits",
+   "resource_url": "https://api.discogs.com/artists/103687",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/4akh63U9KGNd6VUSaSpy2w-IfCEbxv5hn6GTGClEnOc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMzY4/Ny0xNTQ3MDc1MzU5/LTkxNTEuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "EP",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1169645,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/o4aqdVjXWtREjAsF6-MEOOL1EjstPQf4kGdJ6TqYb4M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjk2/NDUtMTE5OTkxMjgx/Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/o4aqdVjXWtREjAsF6-MEOOL1EjstPQf4kGdJ6TqYb4M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjk2/NDUtMTE5OTkxMjgx/Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/NxLWb41T23IMkb_ZlA-14Qkq4tc4quHrizCTFneKqdM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjk2/NDUtMTE5OTkxMjgx/Ni5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6205 062",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2266,
+   "name": "Vertigo",
+   "resource_url": "https://api.discogs.com/labels/2266",
+   "thumbnail_url": "https://i.discogs.com/IXD4UNEl2ua_UhW-rwh3CbuGDQdNcF36aczeSH3P3f8/rs:fit/g:sm/q:90/h:600/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyNjYt/MTU4MjM3NjUxMy03/NDQzLnBuZw.jpeg"
+  }
+ ],
+ "notes": "Centre label info:\nRondor Music Ltd./Chariscourt Ltd.\n℗1982 PHONOGRAM Ltd.\nMade in West Germany\n\nCover info:\nAuch als [url=http://www.discogs.com/Dire-Straits-Extended-Dance-Play-EP/release/781910]Maxi-Version Nr. 6400 766[/url] erhältlich. (Translation: \"Also available as Maxi-Version No. 6400 766\")\nRecorded at jam studios oct 1,2,3 1982\nHerausgeber: Phonogram GmbH Hamburg\nPrinted in West Germany\n\nAll runouts are stamped and runout variant 1 side A . [90°-turned 'A 1'] and side B [90°-turned '1 B']\n\n",
+ "released": "1983",
+ "styles": [
+  "Classic Rock"
+ ],
+ "title": "ExtendeDancEPlay",
+ "tracklist": [
+  {
+   "duration": "3:30",
+   "position": "A1",
+   "title": "Twisting By The Pool",
+   "type_": "track"
+  },
+  {
+   "duration": "3:22",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 18160,
+     "join": "",
+     "name": "Mel Collins",
+     "resource_url": "https://api.discogs.com/artists/18160",
+     "role": "Saxophone [Sax]",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Two Young Lovers",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "position": "B",
+   "title": "If I Had You",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1169645-Dire-Straits-ExtendeDancEPlay",
+ "videos": [
+  {
+   "duration": 212,
+   "title": "Dire Straits - Twisting By The Pool (1983)",
+   "uri": "https://www.youtube.com/watch?v=7NiCssuNcPA"
+  },
+  {
+   "duration": 211,
+   "title": "Dire Straits - Twisting By The Pool",
+   "uri": "https://www.youtube.com/watch?v=0TrsXvg_PBM"
+  },
+  {
+   "duration": 0,
+   "title": "Extended Dance Play - Dire Straits (single)",
+   "uri": "https://www.youtube.com/watch?v=5IODzGQ-5iw"
+  },
+  {
+   "duration": 201,
+   "title": "Dire Straits - Two Young Lovers",
+   "uri": "https://www.youtube.com/watch?v=U6IIyUYM_nQ"
+  },
+  {
+   "duration": 256,
+   "title": "Dire Straits - If I Had You",
+   "uri": "https://www.youtube.com/watch?v=8uvZUukH9uQ"
+  },
+  {
+   "duration": 295,
+   "title": "Dire Straits - Badges, Posters, Stickers and T Shirts",
+   "uri": "https://www.youtube.com/watch?v=zhwuYiTOjWM"
+  },
+  {
+   "duration": 203,
+   "title": "Dire Straits   Two Young Lovers HQ with Lyrics in Description",
+   "uri": "https://www.youtube.com/watch?v=66ZQa3ObSVM"
+  },
+  {
+   "duration": 258,
+   "title": "Dire Straits - If I had You",
+   "uri": "https://www.youtube.com/watch?v=cVT4lwFp_tQ"
+  }
+ ],
+ "year": 1983
+}

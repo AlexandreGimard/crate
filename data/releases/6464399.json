@@ -1,0 +1,164 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 57103,
+   "join": ",",
+   "name": "Elton John",
+   "resource_url": "https://api.discogs.com/artists/57103",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/7U5GEK4WQR_N9F2Zdn82kYexE5qqMr2ShiXq9qbM1DI/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU3MTAz/LTE3ODA3MzU5Mjgt/NDA4Ny5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 107701,
+   "join": "",
+   "name": "Kiki Dee",
+   "resource_url": "https://api.discogs.com/artists/107701",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/0XiVZlcjf2eW4jujgqPv4C_HhShjSF_NAJbmYRral0E/rs:fit/g:sm/q:90/h:555/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNzcw/MS0xMjk1NDQ1MTUx/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Green paper label w/ made in Gt Britain"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 6464399,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Vk8kQkRvcD-BAH1FnkWOlBE7XGwRm5JK_Ih1WkN7rdA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NjQz/OTktMTQ1MTI0MDEw/Mi04MzgwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Vk8kQkRvcD-BAH1FnkWOlBE7XGwRm5JK_Ih1WkN7rdA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NjQz/OTktMTQ1MTI0MDEw/Mi04MzgwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/6jJubSc6uKRKHJ-ZJ2s8tjgz1NXKHDzqgo6himEkFJw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NjQz/OTktMTQ1MTI0MDEw/Mi04MzgwLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2C 010 - 97.939",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12125,
+   "name": "The Rocket Record Company",
+   "resource_url": "https://api.discogs.com/labels/12125",
+   "thumbnail_url": "https://i.discogs.com/UXTjExcS3yeqYqqFs5_fWi4BE5c74Ad8KHX0TarAmd4/rs:fit/g:sm/q:90/h:395/w:392/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMTI1/LTEyNjQ2MTUxODMu/anBlZw.jpeg"
+  },
+  {
+   "catno": "2C 010-97939",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12125,
+   "name": "The Rocket Record Company",
+   "resource_url": "https://api.discogs.com/labels/12125",
+   "thumbnail_url": "https://i.discogs.com/UXTjExcS3yeqYqqFs5_fWi4BE5c74Ad8KHX0TarAmd4/rs:fit/g:sm/q:90/h:395/w:392/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMTI1/LTEyNjQ2MTUxODMu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Also released with [url=http://www.discogs.com/release/831818]red paper labels[/url], [url=http://www.discogs.com/release/8645676]blue injection labels[/url] and similar labels to this release with [url=http://www.discogs.com/release/20941591]different text around the labels[/url].\n\nThis release uses label stocks aimed at the UK (rim text reads \"Emi Records Ltd.\" and \"Made in Gt Britain\") but the rear cover reads Pathé Marconi EMI and it has been pressed by a French plant.\n\nArtists appear with conjunction \"And\" on labels between them.",
+ "released": "1976",
+ "styles": [
+  "Soft Rock"
+ ],
+ "title": "Don't Go Breaking My Heart",
+ "tracklist": [
+  {
+   "duration": "4:23",
+   "extraartists": [
+    {
+     "anv": "Orson - Blanche",
+     "id": 1148041,
+     "join": "",
+     "name": "Ann Orson & Carte Blanche",
+     "resource_url": "https://api.discogs.com/artists/1148041",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Don't Go Breaking My Heart",
+   "type_": "track"
+  },
+  {
+   "duration": "5:50",
+   "extraartists": [
+    {
+     "anv": "Taupin",
+     "id": 217232,
+     "join": "",
+     "name": "Bernie Taupin",
+     "resource_url": "https://api.discogs.com/artists/217232",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Johnstone",
+     "id": 344807,
+     "join": "",
+     "name": "Davey Johnstone",
+     "resource_url": "https://api.discogs.com/artists/344807",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Nutter",
+     "id": 670490,
+     "join": "",
+     "name": "David Nutter",
+     "resource_url": "https://api.discogs.com/artists/670490",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "John",
+     "id": 57103,
+     "join": "",
+     "name": "Elton John",
+     "resource_url": "https://api.discogs.com/artists/57103",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Dee",
+     "id": 107701,
+     "join": "",
+     "name": "Kiki Dee",
+     "resource_url": "https://api.discogs.com/artists/107701",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Snow Queen",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6464399-Elton-John-Kiki-Dee-Dont-Go-Breaking-My-Heart",
+ "videos": [
+  {
+   "duration": 257,
+   "title": "Elton John, Kiki Dee - Don't Go Breaking My Heart (with Kiki Dee)",
+   "uri": "https://www.youtube.com/watch?v=z0qW9P-uYfM"
+  },
+  {
+   "duration": 204,
+   "title": "MG De Angelis -  O pateo - ost",
+   "uri": "https://www.youtube.com/watch?v=zpV29lJchX8"
+  }
+ ],
+ "year": 1976
+}

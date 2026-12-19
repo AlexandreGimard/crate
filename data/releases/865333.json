@@ -1,0 +1,269 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 571348,
+   "join": "",
+   "name": "Ange (4)",
+   "resource_url": "https://api.discogs.com/artists/571348",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/_3Gg-R7KlxO31qqomS-rvStd5VsKUni9UR4slGBdjmY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU3MTM0/OC0xNzcwODkzNTE3/LTUyMjkuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 865333,
+ "images": [
+  {
+   "height": 566,
+   "resource_url": "https://i.discogs.com/VZ4wClzQ9MFNmL5wMY2fSakVCORcAmWc5y0nsdXqW8A/rs:fit/g:sm/q:90/h:566/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NTMz/My0xMTkwMzk3NTg2/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/VZ4wClzQ9MFNmL5wMY2fSakVCORcAmWc5y0nsdXqW8A/rs:fit/g:sm/q:90/h:566/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NTMz/My0xMTkwMzk3NTg2/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/shE_3JKP_6bp_XrVO6SuBr0TJMQ-RiSwlRD5ABNWKyc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NTMz/My0xMTkwMzk3NTg2/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "9101 004",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 7704,
+   "name": "Philips",
+   "resource_url": "https://api.discogs.com/labels/7704",
+   "thumbnail_url": "https://i.discogs.com/BY7mNngwEuD3bNOAGPUYtjO9qCpDys2iwpP8hwhnWLk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc3MDQt/MTU5Njc0Mjg3Mi0y/MzQ1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "℗ 1974\nMade in France \n\nFold-out insert with lyrics.\nTitle variations:\n- On cover front: Au-delà Du Délire\n- On labels: Au Delà Du Délire\n- On insert: Au Delà...  ...Du Délire.\n\nNot to confuse with [r9477756] : different labels. The word \"STEREO\" has not the same font.",
+ "released": "1974-07-17",
+ "styles": [
+  "Space Rock",
+  "Prog Rock"
+ ],
+ "title": "Au-delà Du Délire",
+ "tracklist": [
+  {
+   "duration": "2:57",
+   "extraartists": [
+    {
+     "anv": "C. Décamps",
+     "id": 571345,
+     "join": "",
+     "name": "Christian Decamps",
+     "resource_url": "https://api.discogs.com/artists/571345",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Godevin Le Vilain",
+   "type_": "track"
+  },
+  {
+   "duration": "4:10",
+   "extraartists": [
+    {
+     "anv": "C. Décamps",
+     "id": 571345,
+     "join": "",
+     "name": "Christian Decamps",
+     "resource_url": "https://api.discogs.com/artists/571345",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Décamps",
+     "id": 571350,
+     "join": "",
+     "name": "Francis Decamps",
+     "resource_url": "https://api.discogs.com/artists/571350",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Les Longues Nuits D'Isaac",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "extraartists": [
+    {
+     "anv": "C. Décamps",
+     "id": 571345,
+     "join": "",
+     "name": "Christian Decamps",
+     "resource_url": "https://api.discogs.com/artists/571345",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Jielsch",
+     "id": 571349,
+     "join": "",
+     "name": "Gérard Jelsch",
+     "resource_url": "https://api.discogs.com/artists/571349",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Si J'étais Le Messie",
+   "type_": "track"
+  },
+  {
+   "duration": "3:22",
+   "extraartists": [
+    {
+     "anv": "C. Décamps",
+     "id": 571345,
+     "join": "",
+     "name": "Christian Decamps",
+     "resource_url": "https://api.discogs.com/artists/571345",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J.M. Brézovar",
+     "id": 1896578,
+     "join": "",
+     "name": "Jean-Michel Brézovar",
+     "resource_url": "https://api.discogs.com/artists/1896578",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Ballade Pour Une Orgie",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "extraartists": [
+    {
+     "anv": "C. Décamps",
+     "id": 571345,
+     "join": "",
+     "name": "Christian Decamps",
+     "resource_url": "https://api.discogs.com/artists/571345",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Décamps",
+     "id": 571350,
+     "join": "",
+     "name": "Francis Decamps",
+     "resource_url": "https://api.discogs.com/artists/571350",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Exode",
+   "type_": "track"
+  },
+  {
+   "duration": "6:30",
+   "extraartists": [
+    {
+     "anv": "C. Décamps",
+     "id": 571345,
+     "join": "",
+     "name": "Christian Decamps",
+     "resource_url": "https://api.discogs.com/artists/571345",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Haas",
+     "id": 571347,
+     "join": "",
+     "name": "Daniel Haas",
+     "resource_url": "https://api.discogs.com/artists/571347",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "La Bataille Du Sucre (Inclus: \"La Colère Des Dieux\")",
+   "type_": "track"
+  },
+  {
+   "duration": "3:20",
+   "extraartists": [
+    {
+     "anv": "C. Décamps",
+     "id": 571345,
+     "join": "",
+     "name": "Christian Decamps",
+     "resource_url": "https://api.discogs.com/artists/571345",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "F. Décamps",
+     "id": 571350,
+     "join": "",
+     "name": "Francis Decamps",
+     "resource_url": "https://api.discogs.com/artists/571350",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Fils De Lumière",
+   "type_": "track"
+  },
+  {
+   "duration": "8:20",
+   "extraartists": [
+    {
+     "anv": "C. Décamps",
+     "id": 571345,
+     "join": "",
+     "name": "Christian Decamps",
+     "resource_url": "https://api.discogs.com/artists/571345",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J.M. Brézovar",
+     "id": 1896578,
+     "join": "",
+     "name": "Jean-Michel Brézovar",
+     "resource_url": "https://api.discogs.com/artists/1896578",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Au Delà Du Délire",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/865333-Ange-4-Au-delà-Du-Délire",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Ange - Au-Delà Du Délire (1974) [Full Album]",
+   "uri": "https://www.youtube.com/watch?v=pRpp08TNv70"
+  }
+ ],
+ "year": 1974
+}

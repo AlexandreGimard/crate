@@ -1,0 +1,127 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 34829,
+   "join": "",
+   "name": "Eddy Grant",
+   "resource_url": "https://api.discogs.com/artists/34829",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/TCI2W70PZ7tPNDcAEMQyIgoV1EiqjmVa0jypTmUzgI0/rs:fit/g:sm/q:90/h:600/w:555/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0ODI5/LTE3OTYxMDYyOTkt/NzU1NS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Poland",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Red Label"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Reggae",
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 12135646,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/pFuS-Gp2ZO0r51uu7GzSwP2jexv3YK-MF5qiZzycqm8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTM1/NjQ2LTE3NTc4NzQ4/NDktMjcyMy5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/pFuS-Gp2ZO0r51uu7GzSwP2jexv3YK-MF5qiZzycqm8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTM1/NjQ2LTE3NTc4NzQ4/NDktMjcyMy5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/gHjlVVv6kwsugiaWYm8BvtApxm2TOt-Xvyu2NvmHthI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTM1/NjQ2LTE3NTc4NzQ4/NDktMjcyMy5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SX-T 45",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 16841,
+   "name": "Tonpress",
+   "resource_url": "https://api.discogs.com/labels/16841",
+   "thumbnail_url": "https://i.discogs.com/3Hv4u3Wp8VSOruzctpU1XDfEEzxG8fBpcKe_DyPZphY/rs:fit/g:sm/q:90/h:125/w:243/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2ODQx/LTE2Nzk0MjA4NTQt/NDEyNC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Made In Poland\nThis release has a retail price printed at the back sleeve.\nVery similar release where retail price is not printed is available here: [r898423]",
+ "released": "1985",
+ "styles": [
+  "Disco",
+  "Synth-pop",
+  "Dub"
+ ],
+ "title": "At His Best",
+ "tracklist": [
+  {
+   "duration": "3:01",
+   "position": "A1",
+   "title": "Living On The Frontline",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "position": "A2",
+   "title": "Do You Feel My Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:20",
+   "position": "A3",
+   "title": "It's All In You",
+   "type_": "track"
+  },
+  {
+   "duration": "3:37",
+   "position": "A4",
+   "title": "I Don't Wanna Dance",
+   "type_": "track"
+  },
+  {
+   "duration": "3:43",
+   "position": "B1",
+   "title": "Electric Avenue",
+   "type_": "track"
+  },
+  {
+   "duration": "5:20",
+   "position": "B2",
+   "title": "Walking On Sunshine",
+   "type_": "track"
+  },
+  {
+   "duration": "2:45",
+   "position": "B3",
+   "title": "'Till I Can't Take Love No More",
+   "type_": "track"
+  },
+  {
+   "duration": "3:58",
+   "position": "B4",
+   "title": "Can't Get Enough Of You",
+   "type_": "track"
+  },
+  {
+   "duration": "4:52",
+   "position": "B5",
+   "title": "Romancing The Stone",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/12135646-Eddy-Grant-At-His-Best",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Eddy Grant - All the hits - Full LP",
+   "uri": "https://www.youtube.com/watch?v=hHzPkUU2efQ"
+  }
+ ],
+ "year": 1985
+}

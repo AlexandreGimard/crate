@@ -1,0 +1,446 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Compilation",
+    "Remastered"
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 13671037,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/t77U0yCXnkcEV9ridz82lKQIgN3sR2QRtCdgVyswf7E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjcx/MDM3LTE1NTg3OTk1/NTAtNzk2My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/t77U0yCXnkcEV9ridz82lKQIgN3sR2QRtCdgVyswf7E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjcx/MDM3LTE1NTg3OTk1/NTAtNzk2My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/ltAQI8UkdJUdDIuMU7nWxemQrPFgQsdryS7E31PNeuk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjcx/MDM3LTE1NTg3OTk1/NTAtNzk2My5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MMLP001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1063545,
+   "name": "Mona Musique",
+   "resource_url": "https://api.discogs.com/labels/1063545",
+   "thumbnail_url": "https://i.discogs.com/oo9vrPw1TEgK5nYualRBup5--HsIAsb9zN9tuQooGzM/rs:fit/g:sm/q:90/h:271/w:271/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwNjM1/NDUtMTQ3NDkwNTE1/MC0zMDk2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Gatefold sleeve.\n\n8 tracks from the golden era of Italian House Music selected by Nick V.\n\nPhotos and flyers courtesy of Giorgio Canepa, Enrico Mantini, Ricky Montanari, Ivan Iacobucci, Gianfranco Bortolotti.",
+ "released": "2019-05-00",
+ "styles": [
+  "House",
+  "Deep House",
+  "Italo House"
+ ],
+ "title": "House Of Riviera 1991-1993",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 499263,
+     "join": "",
+     "name": "Groove Sense",
+     "resource_url": "https://api.discogs.com/artists/499263",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 55763,
+     "join": "",
+     "name": "Enrico Mantini",
+     "resource_url": "https://api.discogs.com/artists/55763",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 506445,
+     "join": "",
+     "name": "Pietro De Rosa",
+     "resource_url": "https://api.discogs.com/artists/506445",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "A Day With My Heart",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 43689,
+     "join": "",
+     "name": "Centric House",
+     "resource_url": "https://api.discogs.com/artists/43689",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 45484,
+     "join": "",
+     "name": "Davide Ruberto",
+     "resource_url": "https://api.discogs.com/artists/45484",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 169929,
+     "join": "",
+     "name": "Patrick Duvoisin",
+     "resource_url": "https://api.discogs.com/artists/169929",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 22744,
+     "join": "",
+     "name": "Ricky Montanari",
+     "resource_url": "https://api.discogs.com/artists/22744",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Alright Alright (Daydream Mix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 88889,
+     "join": "",
+     "name": "Underground Ghosts",
+     "resource_url": "https://api.discogs.com/artists/88889",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 35090,
+     "join": "",
+     "name": "Ivan Iacobucci",
+     "resource_url": "https://api.discogs.com/artists/35090",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 57754,
+     "join": "",
+     "name": "Nick Dragani",
+     "resource_url": "https://api.discogs.com/artists/57754",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Really",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 68949,
+     "join": "",
+     "name": "Subway Ground Master",
+     "resource_url": "https://api.discogs.com/artists/68949",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 2150396,
+     "join": "",
+     "name": "Andrea Acchioni",
+     "resource_url": "https://api.discogs.com/artists/2150396",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60999,
+     "join": "",
+     "name": "Marco Cordi",
+     "resource_url": "https://api.discogs.com/artists/60999",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 316353,
+     "join": "",
+     "name": "Max Artusi",
+     "resource_url": "https://api.discogs.com/artists/316353",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 82517,
+     "join": "",
+     "name": "Ricky Stecca",
+     "resource_url": "https://api.discogs.com/artists/82517",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Queensway",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 152911,
+     "join": "",
+     "name": "Syncopate",
+     "resource_url": "https://api.discogs.com/artists/152911",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 35090,
+     "join": "",
+     "name": "Ivan Iacobucci",
+     "resource_url": "https://api.discogs.com/artists/35090",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 57754,
+     "join": "",
+     "name": "Nick Dragani",
+     "resource_url": "https://api.discogs.com/artists/57754",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "C1",
+   "title": "Why? (Underground)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 7641,
+     "join": "",
+     "name": "Korda",
+     "resource_url": "https://api.discogs.com/artists/7641",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 19707,
+     "join": "",
+     "name": "Alex Lee",
+     "resource_url": "https://api.discogs.com/artists/19707",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 16483,
+     "join": "",
+     "name": "Alex Neri",
+     "resource_url": "https://api.discogs.com/artists/16483",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 51043,
+     "join": "",
+     "name": "Marco Baroni",
+     "resource_url": "https://api.discogs.com/artists/51043",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "C2",
+   "title": "Move Your Body (Club Remix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 18563,
+     "join": "",
+     "name": "Be Noir",
+     "resource_url": "https://api.discogs.com/artists/18563",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 355248,
+     "join": "",
+     "name": "Cesare Cera",
+     "resource_url": "https://api.discogs.com/artists/355248",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 173063,
+     "join": "",
+     "name": "Soundhands",
+     "resource_url": "https://api.discogs.com/artists/173063",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 85989,
+     "join": "",
+     "name": "Umbi Damiani",
+     "resource_url": "https://api.discogs.com/artists/85989",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "D1",
+   "title": "Give Me Your Love (New York Mix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 67315,
+     "join": "",
+     "name": "Optik",
+     "resource_url": "https://api.discogs.com/artists/67315",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 468720,
+     "join": "",
+     "name": "Giorgio Canepa",
+     "resource_url": "https://api.discogs.com/artists/468720",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 22744,
+     "join": "",
+     "name": "Ricky Montanari",
+     "resource_url": "https://api.discogs.com/artists/22744",
+     "role": "Written-By, Producer",
+     "tracks": ""
+    }
+   ],
+   "position": "D2",
+   "title": "Music, Harmony & Rhythm",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/13671037-Various-House-Of-Riviera-1991-1993",
+ "videos": [
+  {
+   "duration": 332,
+   "title": "Groove Sense - A Day With My Heart",
+   "uri": "https://www.youtube.com/watch?v=xFxyIvGghGk"
+  },
+  {
+   "duration": 416,
+   "title": "Centric House - Alright alright (Daydream Mix)",
+   "uri": "https://www.youtube.com/watch?v=q9VpCTXhn7o"
+  },
+  {
+   "duration": 402,
+   "title": "Underground Ghosts - Really",
+   "uri": "https://www.youtube.com/watch?v=4oaMSzQ9EIk"
+  },
+  {
+   "duration": 248,
+   "title": "Subway Ground Master - Queensway",
+   "uri": "https://www.youtube.com/watch?v=mHsTUEe5i9o"
+  },
+  {
+   "duration": 338,
+   "title": "Syncopate - Why (Underground)",
+   "uri": "https://www.youtube.com/watch?v=1l6gK9So-qE"
+  },
+  {
+   "duration": 324,
+   "title": "Korda - Move Your Body (To The Sound) (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=qbOokazpI84"
+  },
+  {
+   "duration": 350,
+   "title": "HOUSE: Be Noir - Give Me Your Love (New York Mix) [Mona Musique]",
+   "uri": "https://www.youtube.com/watch?v=w9tK2jARYcI"
+  },
+  {
+   "duration": 378,
+   "title": "Optik \"Music Harmony and Rhythm\"",
+   "uri": "https://www.youtube.com/watch?v=SqWG9iwNeDw"
+  }
+ ],
+ "year": 2019
+}

@@ -1,0 +1,214 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 30093,
+   "join": "",
+   "name": "Was (Not Was)",
+   "resource_url": "https://api.discogs.com/artists/30093",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/0ZH4oHJwzLdfRzI-nUGPC6qEAUan4W1AHfk9AA2rBDw/rs:fit/g:sm/q:90/h:234/w:362/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwMDkz/LTExMTgyNDI2NDcu/anBn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Australia",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 7383112,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/g1lI4Ur-Lzzh7KFSLQ4TGOY3tzvuk-fjWKycWs8TN98/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODMx/MTItMTQ0MDMyMDQ1/NC0xNDgxLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/g1lI4Ur-Lzzh7KFSLQ4TGOY3tzvuk-fjWKycWs8TN98/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODMx/MTItMTQ0MDMyMDQ1/NC0xNDgxLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Lfwzs_Qvn_no27IOKQnGnNrMkyM3TBANW4YNsNkQvFM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODMx/MTItMTQ0MDMyMDQ1/NC0xNDgxLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GEF 124178",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 821,
+   "name": "Geffen Records",
+   "resource_url": "https://api.discogs.com/labels/821",
+   "thumbnail_url": "https://i.discogs.com/vMl2XlWbLiwFc15tnFdFdDhrXIwTNHLUms1TMNKeP94/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgyMS0x/MzAwODc4NDM2Lmpw/ZWc.jpeg"
+  },
+  {
+   "catno": "TA4178",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 7785,
+   "name": "ZE Records",
+   "resource_url": "https://api.discogs.com/labels/7785",
+   "thumbnail_url": "https://i.discogs.com/2A5Dxdo8aTtoNqK2HK6BjqGZ0VIWuj1P4WdARqFcmZ8/rs:fit/g:sm/q:90/h:278/w:295/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc3ODUt/MTI5NjMyNTY0MC5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Australian promo copy\r\nOriginal sound recording made by The David Geffen Company \r\nFirst published ℗ in U.S.A. 1984",
+ "released": "1984",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "(Return To The Valley Of) Out Come The Freaks - Remixed Version",
+ "tracklist": [
+  {
+   "duration": "8:49",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 153219,
+     "join": "",
+     "name": "Frank Filipetti",
+     "resource_url": "https://api.discogs.com/artists/153219",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 73247,
+     "join": "",
+     "name": "Michael Zilkha",
+     "resource_url": "https://api.discogs.com/artists/73247",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 213859,
+     "join": "",
+     "name": "Harry Bowens",
+     "resource_url": "https://api.discogs.com/artists/213859",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Out Come The Freaks (Extended Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "12:20",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 377288,
+     "join": "",
+     "name": "The Detroit Wasmopolitan Mixing Squad",
+     "resource_url": "https://api.discogs.com/artists/377288",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Out Come The Freaks (Predominantly Funk Version",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7383112-Was-Not-Was-Return-To-The-Valley-Of-Out-Come-The-Freaks-Remixed-Version",
+ "videos": [
+  {
+   "duration": 746,
+   "title": "Out Come The Freaks (Predominantly Funk Version)",
+   "uri": "https://www.youtube.com/watch?v=SWpSJcRpp_k"
+  },
+  {
+   "duration": 529,
+   "title": "Was (Not Was) (Return To The Valley Of) Out Come The Freaks 12\" Remix",
+   "uri": "https://www.youtube.com/watch?v=d179pC36xZo"
+  },
+  {
+   "duration": 370,
+   "title": "Was (Not Was) - Out Come The Freaks (Predominantly Funk Version)",
+   "uri": "https://www.youtube.com/watch?v=Lt1sje3BPCU"
+  },
+  {
+   "duration": 0,
+   "title": "(WAS NOT WAS) - OUT COME THE FREAKS (PREDOMINANTLY FUNK VERSION)",
+   "uri": "https://www.youtube.com/watch?v=Ze6bkyMIocI"
+  },
+  {
+   "duration": 370,
+   "title": "Was (Not Was) - Out come the Freaks (Predominantly Funk version)",
+   "uri": "https://www.youtube.com/watch?v=q39JgKif9QA"
+  },
+  {
+   "duration": 202,
+   "title": "Was (Not Was) - Out Come The Freaks",
+   "uri": "https://www.youtube.com/watch?v=ItfWet5VoZs"
+  },
+  {
+   "duration": 389,
+   "title": "Out Come The Freaks (Dub) (Dub Version)",
+   "uri": "https://www.youtube.com/watch?v=LUMTdR0ifnQ"
+  },
+  {
+   "duration": 340,
+   "title": "Out Come The Freaks",
+   "uri": "https://www.youtube.com/watch?v=OUpDcZ204r0"
+  },
+  {
+   "duration": 526,
+   "title": "[Return To The Valley Of] Out Come The Freaks",
+   "uri": "https://www.youtube.com/watch?v=Wv_sPCAcMUE"
+  },
+  {
+   "duration": 279,
+   "title": "[Stuck inside of Detroit] Out Come The Freaks",
+   "uri": "https://www.youtube.com/watch?v=Fv7ltyOGO1Q"
+  },
+  {
+   "duration": 263,
+   "title": "[Return To The Valley Of] Out Come The Freaks",
+   "uri": "https://www.youtube.com/watch?v=0mwJdkh7RBk"
+  },
+  {
+   "duration": 326,
+   "title": "Out Come the Freaks (Dub Version)",
+   "uri": "https://www.youtube.com/watch?v=fd8AV840xAc"
+  },
+  {
+   "duration": 433,
+   "title": "Out Come The Freaks (12\" Classic Remix)",
+   "uri": "https://www.youtube.com/watch?v=AsURjMdIc_Y"
+  },
+  {
+   "duration": 431,
+   "title": "Out Come The Freaks (12\" Remix)",
+   "uri": "https://www.youtube.com/watch?v=SIRXUHmUGLc"
+  },
+  {
+   "duration": 389,
+   "title": "Out Comes the Freak (57 Th & 7 Th Edit)",
+   "uri": "https://www.youtube.com/watch?v=IR448uqj1kg"
+  },
+  {
+   "duration": 278,
+   "title": "Out Come The Freaks",
+   "uri": "https://www.youtube.com/watch?v=Jnjzi6gLoL0"
+  },
+  {
+   "duration": 263,
+   "title": "[Return to the Valley Of] Out Come the Freaks",
+   "uri": "https://www.youtube.com/watch?v=hWjTCBLxn8k"
+  },
+  {
+   "duration": 428,
+   "title": "Out Come The Freaks (Ze 12\" Version)",
+   "uri": "https://www.youtube.com/watch?v=sB2bwbbxaaM"
+  }
+ ],
+ "year": 1984
+}

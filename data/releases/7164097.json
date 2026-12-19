@@ -1,0 +1,119 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1825,
+   "join": "",
+   "name": "Joey Negro",
+   "resource_url": "https://api.discogs.com/artists/1825",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/gdZMwvwra5tjUaGtl-vJjF1ao7J8e7oSJn2BkuwODIA/rs:fit/g:sm/q:90/h:600/w:517/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4MjUt/MTU1MzA3MjE1NC0x/NzI4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "10\"",
+    "45 RPM",
+    "Limited Edition",
+    "White Label"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Orange, stamped"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 7164097,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Bhom3LGkBnlrPi7KDY_GiplDNN2p-_IjZKtgcZpgN_Q/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNjQw/OTctMTQzNTE1OTc4/OC02ODM2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Bhom3LGkBnlrPi7KDY_GiplDNN2p-_IjZKtgcZpgN_Q/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNjQw/OTctMTQzNTE1OTc4/OC02ODM2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/pHT23w9j30-J7IPKWBZp9cFv464Yto4mv3-RFUmdGhk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNjQw/OTctMTQzNTE1OTc4/OC02ODM2LmpwZWc.jpeg",
+   "width": 597
+  }
+ ],
+ "labels": [
+  {
+   "catno": "REBLTD012",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 68242,
+   "name": "Rebirth",
+   "resource_url": "https://api.discogs.com/labels/68242",
+   "thumbnail_url": "https://i.discogs.com/AHZMuL5kN6VIzJBqJj_M97q90DMPVLWvZvZ_IpoM3II/rs:fit/g:sm/q:90/h:256/w:256/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MjQy/LTE0MTMzOTk3NjUt/ODYyNC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Limited to 300 copies.",
+ "released": "2015-06-22",
+ "styles": [
+  "Disco",
+  "Deep House"
+ ],
+ "title": "Free Bass",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1825,
+     "join": "",
+     "name": "Joey Negro",
+     "resource_url": "https://api.discogs.com/artists/1825",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Free Bass (Joey Negro Funk Equation Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 2828583,
+     "join": "",
+     "name": "Corrado Bucci",
+     "resource_url": "https://api.discogs.com/artists/2828583",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 51360,
+     "join": "",
+     "name": "Shield",
+     "resource_url": "https://api.discogs.com/artists/51360",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Free Bass  (Shield & Corrado Bucci Re-edit)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/7164097-Joey-Negro-Free-Bass",
+ "videos": [
+  {
+   "duration": 386,
+   "title": "Joey Negro - Free Bass (Joey Negro Funk Equation Mix)",
+   "uri": "https://www.youtube.com/watch?v=QdPcoOqQIls"
+  },
+  {
+   "duration": 241,
+   "title": "Joey Negro - Free Bass feat  Julian Crampton",
+   "uri": "https://www.youtube.com/watch?v=jfY4aga3OS8"
+  }
+ ],
+ "year": 2015
+}

@@ -1,0 +1,124 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 33203,
+   "join": "",
+   "name": "Voyage",
+   "resource_url": "https://api.discogs.com/artists/33203",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/_fgT4DfaHI9HoFf4a-qUKR7pvw2qup2ucGxEpVU79Xs/rs:fit/g:sm/q:90/h:394/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzMjAz/LTE3OTE4Mzc4NjIt/MzIwMi5wbmc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 2901764,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/gyZNIU0WV4p3tM5x5y04xBl30VGV5rj1N5mGbmZniD0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDE3/NjQtMTMwNjQ5MDc4/OC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/gyZNIU0WV4p3tM5x5y04xBl30VGV5rj1N5mGbmZniD0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDE3/NjQtMTMwNjQ5MDc4/OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/JZMYJrNfYo3Db6m-NZfW8EUXRhsvt7Iq-Qv9djQTpds/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDE3/NjQtMTMwNjQ5MDc4/OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MARLIN-2213",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12186,
+   "name": "Marlin",
+   "resource_url": "https://api.discogs.com/labels/12186",
+   "thumbnail_url": "https://i.discogs.com/Arzzuh9LlcstXOyxX2RxCsdw3DKXs1iL7SKFvn_Gt6E/rs:fit/g:sm/q:90/h:171/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMTg2/LTE0NTEzMDg1NDEt/MTg4Mi5qcGVn.jpeg"
+  },
+  {
+   "catno": "2213",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12186,
+   "name": "Marlin",
+   "resource_url": "https://api.discogs.com/labels/12186",
+   "thumbnail_url": "https://i.discogs.com/Arzzuh9LlcstXOyxX2RxCsdw3DKXs1iL7SKFvn_Gt6E/rs:fit/g:sm/q:90/h:171/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMTg2/LTE0NTEzMDg1NDEt/MTg4Mi5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Recorded and mixed at Trident Studios, London\r\nAdditional recording: Studios Ferber, Paris\r\n\r\nAll titles published by Sforzando / Sirocco\r\n\r\nProduced for Sirocco Productions\r\n\r\n℗ 1978 T.K. Productions, Inc.\r\n\r\nBrillant Ekambi appears courtesy of S. Pezin Productions \r\n",
+ "released": "1978-03-00",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Voyage",
+ "tracklist": [
+  {
+   "duration": "7:08",
+   "position": "A1",
+   "title": "From East To West",
+   "type_": "track"
+  },
+  {
+   "duration": "4:35",
+   "position": "A2",
+   "title": "Point Zero",
+   "type_": "track"
+  },
+  {
+   "duration": "5:01",
+   "position": "A3",
+   "title": "Orient Express",
+   "type_": "track"
+  },
+  {
+   "duration": "3:27",
+   "position": "B1",
+   "title": "Scotch Machine",
+   "type_": "track"
+  },
+  {
+   "duration": "1:50",
+   "position": "B2",
+   "title": "Bayou Village",
+   "type_": "track"
+  },
+  {
+   "duration": "4:49",
+   "position": "B3",
+   "title": "Latin Odyssey",
+   "type_": "track"
+  },
+  {
+   "duration": "6:57",
+   "position": "B4",
+   "title": "Lady America",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2901764-Voyage-Voyage",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Voyage \"Voyage\" (Side A) 1977 Polydor",
+   "uri": "https://www.youtube.com/watch?v=82yEq3K-B1w"
+  },
+  {
+   "duration": 0,
+   "title": "Voyage \"Voyage\" (Side B) 1977 Polydor",
+   "uri": "https://www.youtube.com/watch?v=R4lWxx9R2Rc"
+  }
+ ],
+ "year": 1978
+}

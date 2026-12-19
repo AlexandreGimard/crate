@@ -1,0 +1,208 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 134054,
+   "join": "",
+   "name": "Marshall Hain",
+   "resource_url": "https://api.discogs.com/artists/134054",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/iXLiuMSvd98nbYPXkBlpf7HPkrUbon8-QNtwLN6tBa0/rs:fit/g:sm/q:90/h:394/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEzNDA1/NC0xNTE5MzI4NzYw/LTY0NDkuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Rock",
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 1522735,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/YLnmVP_jVSQvbMxDWtwXQ2VChGhV1-7StELcGhmTDoc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjI3/MzUtMTU3MjU2Mzc1/My00MjY1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/YLnmVP_jVSQvbMxDWtwXQ2VChGhV1-7StELcGhmTDoc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjI3/MzUtMTU3MjU2Mzc1/My00MjY1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/XWQv5tsW9b-ZglEOOREqqAufaAU3Sy9VKGnuX2m_bPc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjI3/MzUtMTU3MjU2Mzc1/My00MjY1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SHSP 4087",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2564,
+   "name": "Harvest",
+   "resource_url": "https://api.discogs.com/labels/2564",
+   "thumbnail_url": "https://i.discogs.com/V70cKw5XmG3aw3oTfxD39_6gXY0-bgZjFVyMQcy_kYE/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NjQt/MTY0MjU0NDU2MC02/MTMwLmpwZWc.jpeg"
+  },
+  {
+   "catno": "OC 062-06 716",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2564,
+   "name": "Harvest",
+   "resource_url": "https://api.discogs.com/labels/2564",
+   "thumbnail_url": "https://i.discogs.com/V70cKw5XmG3aw3oTfxD39_6gXY0-bgZjFVyMQcy_kYE/rs:fit/g:sm/q:90/h:600/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1NjQt/MTY0MjU0NDU2MC02/MTMwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Came with printed inner sleeve.\n\nMade and printed in Great Britain\n\nMatrix: Ʊ \"lyre symbol\" see [l266218].\n\n℗ 1978 EMI Records Ltd .\n\nMatrix on labels are in parentheses.\nRunouts stamped. Lyre symbol etched.",
+ "released": "1978",
+ "styles": [],
+ "title": "Free Ride",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Different Point",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Dancing In The City",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "You Two",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Real Satisfaction",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Coming Home",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Take My Rumber",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Free Ride",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Take My Number",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Mrs. The Train",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Back To The Green",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1522735-Marshall-Hain-Free-Ride",
+ "videos": [
+  {
+   "duration": 212,
+   "title": "Different Point",
+   "uri": "https://www.youtube.com/watch?v=KJewIHzpchg"
+  },
+  {
+   "duration": 203,
+   "title": "Marshall Hain - Dancing In The City • TopPop",
+   "uri": "https://www.youtube.com/watch?v=P7jeqAyYZME"
+  },
+  {
+   "duration": 214,
+   "title": "Marshall Hain - Dancing In The City (1978) HD 0815007",
+   "uri": "https://www.youtube.com/watch?v=2xUo4z-FO24"
+  },
+  {
+   "duration": 227,
+   "title": "Dancing in the City",
+   "uri": "https://www.youtube.com/watch?v=wGoP3ri5g2A"
+  },
+  {
+   "duration": 227,
+   "title": "Marshall Hain - Dancing In The City HD (Original Music Video)",
+   "uri": "https://www.youtube.com/watch?v=svAjz2Y4YaU"
+  },
+  {
+   "duration": 201,
+   "title": "TOPPOP: Marshall Hain - Coming Home",
+   "uri": "https://www.youtube.com/watch?v=Y1XLxU8ObS0"
+  },
+  {
+   "duration": 195,
+   "title": "You Two",
+   "uri": "https://www.youtube.com/watch?v=EVZ4o5I5yTM"
+  },
+  {
+   "duration": 215,
+   "title": "Real Satisfaction",
+   "uri": "https://www.youtube.com/watch?v=mvrZQaLaoso"
+  },
+  {
+   "duration": 255,
+   "title": "Coming Home",
+   "uri": "https://www.youtube.com/watch?v=UZJB0sEEM3Q"
+  },
+  {
+   "duration": 80,
+   "title": "Take My Rumber",
+   "uri": "https://www.youtube.com/watch?v=HcnmmVGf6d4"
+  },
+  {
+   "duration": 247,
+   "title": "Free Ride",
+   "uri": "https://www.youtube.com/watch?v=-gT2BwPHf-Y"
+  },
+  {
+   "duration": 172,
+   "title": "Take My Number",
+   "uri": "https://www.youtube.com/watch?v=XVLL62_9JMM"
+  },
+  {
+   "duration": 221,
+   "title": "Mrs the Train",
+   "uri": "https://www.youtube.com/watch?v=gOfBMRQaToA"
+  },
+  {
+   "duration": 405,
+   "title": "Back to Green",
+   "uri": "https://www.youtube.com/watch?v=Acuv0S7qeF4"
+  },
+  {
+   "duration": 397,
+   "title": "Dancing in the City - Summer City '87",
+   "uri": "https://www.youtube.com/watch?v=g0iZBtrYx2g"
+  }
+ ],
+ "year": 1978
+}

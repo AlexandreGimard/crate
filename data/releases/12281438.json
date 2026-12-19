@@ -1,0 +1,152 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 295181,
+   "join": "",
+   "name": "Bobbie Gentry",
+   "resource_url": "https://api.discogs.com/artists/295181",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/L0vzkEzPyACeQrrVdOoDSwlIW9N4m-_Si0SWLK2mmT0/rs:fit/g:sm/q:90/h:600/w:446/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI5NTE4/MS0xNTU3NTk3MTE0/LTEzMzUuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Blues",
+  "Folk, World, & Country"
+ ],
+ "id": 12281438,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/b9f06kmnCX6W8BYDEirqlHELnUQMzmeflAmy5GVp_GE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjgx/NDM4LTE1MzIwODky/MDUtMjAzNS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/b9f06kmnCX6W8BYDEirqlHELnUQMzmeflAmy5GVp_GE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjgx/NDM4LTE1MzIwODky/MDUtMjAzNS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/upVelegx9xE7HMet1gieUi2628FfKPeqQORk75aZwws/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjgx/NDM4LTE1MzIwODky/MDUtMjAzNS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "1 M 048-81 802",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 625624,
+   "name": "MFP Super",
+   "resource_url": "https://api.discogs.com/labels/625624",
+   "thumbnail_url": "https://i.discogs.com/iUFLUBUIZJJKIC2naBUDMmNFWPRs6Xvu2yaTgCydODo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYyNTYy/NC0xNDYzMzIzMTA4/LTY0MzMuanBlZw.jpeg"
+  },
+  {
+   "catno": "1C 048-81 802",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 625624,
+   "name": "MFP Super",
+   "resource_url": "https://api.discogs.com/labels/625624",
+   "thumbnail_url": "https://i.discogs.com/iUFLUBUIZJJKIC2naBUDMmNFWPRs6Xvu2yaTgCydODo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYyNTYy/NC0xNDYzMzIzMTA4/LTY0MzMuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": null,
+ "styles": [
+  "Country",
+  "Folk",
+  "Delta Blues"
+ ],
+ "title": "The Very Best Of Bobbie Gentry",
+ "tracklist": [
+  {
+   "duration": "4:12",
+   "position": "A1",
+   "title": "Ode To Billie Joe",
+   "type_": "track"
+  },
+  {
+   "duration": "2:55",
+   "position": "A2",
+   "title": "Okolona River Bottom Band",
+   "type_": "track"
+  },
+  {
+   "duration": "3:04",
+   "position": "A3",
+   "title": "Mississippi Delta",
+   "type_": "track"
+  },
+  {
+   "duration": "4:14",
+   "position": "A4",
+   "title": "Fancy",
+   "type_": "track"
+  },
+  {
+   "duration": "3:06",
+   "position": "A5",
+   "title": "Raindrops Keep Fallin' On My Head",
+   "type_": "track"
+  },
+  {
+   "duration": "1:55",
+   "position": "A6",
+   "title": "Penduli Pendulum",
+   "type_": "track"
+  },
+  {
+   "duration": "2:51",
+   "position": "B1",
+   "title": "I'll Never Fall In Love Again",
+   "type_": "track"
+  },
+  {
+   "duration": "3:31",
+   "position": "B2",
+   "title": "The Girl From Cincinnati",
+   "type_": "track"
+  },
+  {
+   "duration": "2:50",
+   "position": "B3",
+   "title": "Tobacco Road",
+   "type_": "track"
+  },
+  {
+   "duration": "2:44",
+   "position": "B4",
+   "title": "Chickasaw Country Child",
+   "type_": "track"
+  },
+  {
+   "duration": "2:03",
+   "position": "B5",
+   "title": "Son Of A Preacher Man",
+   "type_": "track"
+  },
+  {
+   "duration": "1:50",
+   "position": "B6",
+   "title": "Touch'em With Love",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/12281438-Bobbie-Gentry-The-Very-Best-Of-Bobbie-Gentry",
+ "videos": [
+  {
+   "duration": 286,
+   "title": "Ode to Billie Joe - Bobbie Gentry (BBC Live 1968)",
+   "uri": "https://www.youtube.com/watch?v=HaRacIzZSPo"
+  }
+ ],
+ "year": 0
+}

@@ -1,0 +1,86 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 12827015,
+   "join": "",
+   "name": "Ronnie Bond (3)",
+   "resource_url": "https://api.discogs.com/artists/12827015",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/2Aj0AsjzZFDmlsmOky_dUwiug2WeOer2x-lBr1KsIQE/rs:fit/g:sm/q:90/h:227/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyODI3/MDE1LTE2ODEyOTg5/OTYtNTE1Ni5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 576060,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/EPvYOLvBebHcLz5iSPpi8BwOuO7_vxbHD9pXHmd6NWk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NjA2/MC0xNDM5NjQzMjQy/LTMwNTguanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/EPvYOLvBebHcLz5iSPpi8BwOuO7_vxbHD9pXHmd6NWk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NjA2/MC0xNDM5NjQzMjQy/LTMwNTguanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/8bi8iz-V90E4tF6XFbtp-4Q4c5cdamyJovN2JVG7ad4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NjA2/MC0xNDM5NjQzMjQy/LTMwNTguanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "49.685",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 54423,
+   "name": "Force Records",
+   "resource_url": "https://api.discogs.com/labels/54423",
+   "thumbnail_url": "https://i.discogs.com/TgKAU8PgKoFUNF3-9F8uCEkxiT8sJg5Cmu0a5-n5Ydk/rs:fit/g:sm/q:90/h:141/w:207/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0NDIz/LTE1NDQ2MjcwNjkt/OTE0NC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "On cover :\n© 1980 An Applause Recording.\n\nOn labels :\n(P) 1980 Carrere\nRonnie bond Music/Heathwave Music Ltd \nMade in France",
+ "released": "1980",
+ "styles": [
+  "Synth-pop",
+  "Disco"
+ ],
+ "title": "Fly On The Wall",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Fly On The Wall",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "You Can't Expect Miracles To Happen Overnight",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/576060-Ronnie-Bond-3-Fly-On-The-Wall",
+ "videos": [
+  {
+   "duration": 207,
+   "title": "Ronnie Bond - 1.Fly On The Wall",
+   "uri": "https://www.youtube.com/watch?v=PnnnXvX3s5s"
+  },
+  {
+   "duration": 141,
+   "title": "Ronnie Bond - 2.You Can't Expect Miracles To Happen Overnight",
+   "uri": "https://www.youtube.com/watch?v=kTp6DWEF4m8"
+  }
+ ],
+ "year": 1980
+}

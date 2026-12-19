@@ -1,0 +1,129 @@
+{
+ "artists": [
+  {
+   "anv": "Bravo",
+   "id": 420820,
+   "join": "",
+   "name": "Bravò (8)",
+   "resource_url": "https://api.discogs.com/artists/420820",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 292791,
+ "images": [
+  {
+   "height": 573,
+   "resource_url": "https://i.discogs.com/i-koaQ_MgKn77A3FOxR4JdnKN_8i5oXnTjIXzswQb-s/rs:fit/g:sm/q:90/h:573/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjc5/MS0xMTc3MzI3NDEw/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/i-koaQ_MgKn77A3FOxR4JdnKN_8i5oXnTjIXzswQb-s/rs:fit/g:sm/q:90/h:573/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjc5/MS0xMTc3MzI3NDEw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/q3_6BsT7_IuouEtRYHwImsn-EX_Zwf9K_rQfqcLPqWE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjc5/MS0xMTc3MzI3NDEw/LmpwZWc.jpeg",
+   "width": 575
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AT NC 1002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 25971,
+   "name": "Launch",
+   "resource_url": "https://api.discogs.com/labels/25971",
+   "thumbnail_url": "https://i.discogs.com/FLsQLYbgqY56LiZl9VDLvbAZs4Nf_k-fiJQZ-ro5gOg/rs:fit/g:sm/q:90/h:415/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI1OTcx/LTExNzQ0MDA2OTgu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Publishing:\nA. uncredited\nB. SAAR \n ",
+ "released": "1980",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Touch Me Now / Look At Me Baby",
+ "tracklist": [
+  {
+   "duration": "5:29",
+   "extraartists": [
+    {
+     "anv": "R. Trevisani",
+     "id": 98727,
+     "join": "",
+     "name": "Romano Trevisani",
+     "resource_url": "https://api.discogs.com/artists/98727",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. May",
+     "id": 345487,
+     "join": "",
+     "name": "Serse May",
+     "resource_url": "https://api.discogs.com/artists/345487",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Touch Me Now",
+   "type_": "track"
+  },
+  {
+   "duration": "6:10",
+   "extraartists": [
+    {
+     "anv": "D. Kooperman",
+     "id": 1136720,
+     "join": "",
+     "name": "Deborah Kooperman",
+     "resource_url": "https://api.discogs.com/artists/1136720",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Malavasi",
+     "id": 106187,
+     "join": "",
+     "name": "Mauro Malavasi",
+     "resource_url": "https://api.discogs.com/artists/106187",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Look At Me Baby",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/292791-Bravo-Touch-Me-Now-Look-At-Me-Baby",
+ "videos": [
+  {
+   "duration": 353,
+   "title": "Bravo - Look at me baby",
+   "uri": "https://www.youtube.com/watch?v=Xg33AwZdrk4"
+  },
+  {
+   "duration": 453,
+   "title": "Bravo - Touch me now  (12\" version)",
+   "uri": "https://www.youtube.com/watch?v=9QiL7lk-zgY"
+  },
+  {
+   "duration": 334,
+   "title": "DISC SPOTLIGHT: \"Touch Me Now” by Bravo (1980)",
+   "uri": "https://www.youtube.com/watch?v=p2Lto91X7_8"
+  }
+ ],
+ "year": 1980
+}

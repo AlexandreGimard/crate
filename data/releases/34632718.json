@@ -1,0 +1,109 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2850107,
+   "join": "",
+   "name": "Garrett David",
+   "resource_url": "https://api.discogs.com/artists/2850107",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/kDLUpXT88zENIoU2J0HbdEZ6W0gqFbS16uHINEIVqYE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI4NTAx/MDctMTczMzEzOTAz/My0yNDc4LnBuZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 34632718,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/k66ofwMlSMXGWz8mgew-Ty0T-7Jyj17pKN9wVXJvTTs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjMy/NzE4LTE3NTMzOTAz/MDctOTkzNC5wbmc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/k66ofwMlSMXGWz8mgew-Ty0T-7Jyj17pKN9wVXJvTTs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjMy/NzE4LTE3NTMzOTAz/MDctOTkzNC5wbmc.jpeg",
+   "uri150": "https://i.discogs.com/6iG8ELjLQhDdFW9wvOJ-85E5arY9tw_vukdJPrHAcJ4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjMy/NzE4LTE3NTMzOTAz/MDctOTkzNC5wbmc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BSU013",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1509247,
+   "name": "Butter Side Up",
+   "resource_url": "https://api.discogs.com/labels/1509247",
+   "thumbnail_url": "https://i.discogs.com/ofbDHuLcX4_PhPD0SHSoq6Eo4hm4_AF1_qmoB74yqic/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1MDky/NDctMTc1Mzg5NDg1/OS0zMDI1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2025-07-24",
+ "styles": [
+  "Deep House",
+  "Tech House",
+  "House"
+ ],
+ "title": "Nu Relix EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Play2Win",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Grow Up",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Livin' Under Clouds (Zentitiv Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Subaqua",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/34632718-Garrett-David-Nu-Relix-EP",
+ "videos": [
+  {
+   "duration": 373,
+   "title": "Garrett David - Play 2 Win [BSU013]",
+   "uri": "https://www.youtube.com/watch?v=RAEq1EFBfx0"
+  },
+  {
+   "duration": 397,
+   "title": "Garrett David - Grow Up [BSU013]",
+   "uri": "https://www.youtube.com/watch?v=fy3lZ2RwKZg"
+  },
+  {
+   "duration": 360,
+   "title": "Garrett David  - Livin' Under Clouds (Zenzitiv Dub) [BSU013]",
+   "uri": "https://www.youtube.com/watch?v=Ei2U5aUz7r0"
+  },
+  {
+   "duration": 433,
+   "title": "Garrett David - Subaqua [BSU013]",
+   "uri": "https://www.youtube.com/watch?v=tszPJpIfO1I"
+  }
+ ],
+ "year": 2025
+}

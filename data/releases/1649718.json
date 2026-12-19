@@ -1,0 +1,379 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 124506,
+   "join": "",
+   "name": "Genesis",
+   "resource_url": "https://api.discogs.com/artists/124506",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/z0zMUi4CK4C8YPEUOKKzzU0pEOcA0zmZ_9ZHQ-p3Vz4/rs:fit/g:sm/q:90/h:200/w:273/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNDUw/Ni0xNDk4NjYwNjM0/LTg4MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "GYBR (Grey, Yellow, Blue, Red) Embossed Cover "
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1649718,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/KTs8HS9aCrWereGwVQmO-y4w8q6t45QUufE2Ew1ZR5Y/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDk3/MTgtMTIzNDUzODY0/Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/KTs8HS9aCrWereGwVQmO-y4w8q6t45QUufE2Ew1ZR5Y/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDk3/MTgtMTIzNDUzODY0/Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/LF8luWnpdg8P9RdeUiSB7zpH3a5Xj4wFtmPhDwR8Im4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDk3/MTgtMTIzNDUzODY0/Ny5qcGVn.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6302 162",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2266,
+   "name": "Vertigo",
+   "resource_url": "https://api.discogs.com/labels/2266",
+   "thumbnail_url": "https://i.discogs.com/IXD4UNEl2ua_UhW-rwh3CbuGDQdNcF36aczeSH3P3f8/rs:fit/g:sm/q:90/h:600/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyNjYt/MTU4MjM3NjUxMy03/NDQzLnBuZw.jpeg"
+  }
+ ],
+ "notes": "(P) 1981 Phonogram International B.V.\r\nMade in France (PG224)\r\n",
+ "released": "1981",
+ "styles": [
+  "Pop Rock",
+  "Prog Rock"
+ ],
+ "title": "Abacab",
+ "tracklist": [
+  {
+   "duration": "7:02",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Abacab",
+   "type_": "track"
+  },
+  {
+   "duration": "4:14",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 277890,
+     "join": "",
+     "name": "Tom Tom 84",
+     "resource_url": "https://api.discogs.com/artists/277890",
+     "role": "Arranged By [Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1917835,
+     "join": "",
+     "name": "EWF Horns",
+     "resource_url": "https://api.discogs.com/artists/1917835",
+     "role": "Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "No Reply At All",
+   "type_": "track"
+  },
+  {
+   "duration": "6:00",
+   "extraartists": [
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Me And Sarah Jane",
+   "type_": "track"
+  },
+  {
+   "duration": "4:34",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Keep It Dark",
+   "type_": "track"
+  },
+  {
+   "duration": "7:30",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Dodo / Lurker",
+   "type_": "track"
+  },
+  {
+   "duration": "3:22",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Who Dunnit",
+   "type_": "track"
+  },
+  {
+   "duration": "4:27",
+   "extraartists": [
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Man On The Corner",
+   "type_": "track"
+  },
+  {
+   "duration": "5:58",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Like It Or Not",
+   "type_": "track"
+  },
+  {
+   "duration": "4:30",
+   "extraartists": [
+    {
+     "anv": "Rutherford",
+     "id": 296372,
+     "join": "",
+     "name": "Mike Rutherford",
+     "resource_url": "https://api.discogs.com/artists/296372",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Collins",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Banks",
+     "id": 336885,
+     "join": "",
+     "name": "Tony Banks",
+     "resource_url": "https://api.discogs.com/artists/336885",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Another Record",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1649718-Genesis-Abacab",
+ "videos": [
+  {
+   "duration": 417,
+   "title": "Genesis - Abacab (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=M2WWftDV1oo"
+  },
+  {
+   "duration": 274,
+   "title": "Genesis - No Reply At All (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=2O249HU6tUA"
+  },
+  {
+   "duration": 361,
+   "title": "Genesis - Me And Sarah Jane (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=ivl5we8rW5E"
+  },
+  {
+   "duration": 273,
+   "title": "Genesis - Keep It Dark (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=cxYSPdQR4BI"
+  },
+  {
+   "duration": 450,
+   "title": "Genesis - Dodo / Lurker (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=UNP11TOGxyo"
+  },
+  {
+   "duration": 203,
+   "title": "Genesis - Who Dunnit? (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=hzDrFwttmrc"
+  },
+  {
+   "duration": 267,
+   "title": "Genesis - Man On The Corner (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=lobAf9x2Asg"
+  },
+  {
+   "duration": 298,
+   "title": "Genesis - Like It Or Not (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=RGpB0vEZ3cM"
+  },
+  {
+   "duration": 272,
+   "title": "Genesis - Another Record (Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=f9NIfVn_624"
+  }
+ ],
+ "year": 1981
+}

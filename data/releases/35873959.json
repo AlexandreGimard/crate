@@ -1,0 +1,85 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 12169987,
+   "join": "",
+   "name": "Jéroboam",
+   "resource_url": "https://api.discogs.com/artists/12169987",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/mwvfpjdrHgPnLMEqJHHAcl2GhB-1mWbsXy9C565Gadc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyMTY5/OTg3LTE3NzY0NDU1/NjAtNTk2OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 35873959,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/_ldP1-TXBE44jNOTAr9sor4iLc7AXU0kOFk9w8L_uCM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODcz/OTU5LTE3NzE4NTMx/MDItODIzMS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_ldP1-TXBE44jNOTAr9sor4iLc7AXU0kOFk9w8L_uCM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODcz/OTU5LTE3NzE4NTMx/MDItODIzMS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/errSATCPadIfEFZ5WVVBYcn76DaeudsJVxCj3xMr9PQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODcz/OTU5LTE3NzE4NTMx/MDItODIzMS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SGP014",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1934211,
+   "name": "Space Grapes",
+   "resource_url": "https://api.discogs.com/labels/1934211",
+   "thumbnail_url": "https://i.discogs.com/euUBcUj0v1nqNG-1vYx1ziqqvnXmd4Jwr_brTPk5ss4/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MzQy/MTEtMTY4MzgzMjky/My04NTIyLnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2025-12-08",
+ "styles": [
+  "Disco",
+  "Funk"
+ ],
+ "title": "Night Away",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Night Away",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Dive Into Darkness",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/35873959-Jéroboam-Night-Away",
+ "videos": [
+  {
+   "duration": 275,
+   "title": "Jéroboam - Night Away",
+   "uri": "https://www.youtube.com/watch?v=XZNCAKB2_CU"
+  },
+  {
+   "duration": 410,
+   "title": "Jéroboam - Dive Into Darkness",
+   "uri": "https://www.youtube.com/watch?v=XR3huVHp-wo"
+  }
+ ],
+ "year": 2025
+}

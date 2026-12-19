@@ -1,0 +1,115 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3452,
+   "join": "Featuring",
+   "name": "MFSB",
+   "resource_url": "https://api.discogs.com/artists/3452",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/1PY_ONrQz_mYQKAQZtGaXM8w2c2WNQ1ITfxGnrMBKDU/rs:fit/g:sm/q:90/h:481/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0NTIt/MTUzMTI1NzYxMC0z/MDE2LmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 36807,
+   "join": "",
+   "name": "The Three Degrees",
+   "resource_url": "https://api.discogs.com/artists/36807",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/p8hNARnlJ6-aJAdu6_pGqwMCPYiAIni8cHTCj0OK1as/rs:fit/g:sm/q:90/h:600/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM2ODA3/LTE3OTA0ODQ1NTQt/NTAzNy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 13930017,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/w62CJwcHutjuWeM3jGcXxnIGl7WhA0bCje6wcyQWkD8/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTMw/MDE3LTE1NjQzMTAw/MDYtNjkzMi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/w62CJwcHutjuWeM3jGcXxnIGl7WhA0bCje6wcyQWkD8/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTMw/MDE3LTE1NjQzMTAw/MDYtNjkzMi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/IvpOcQgyaT86dyUwlVGkGQC17BKvIAQVWLqPNJjeyC4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTMw/MDE3LTE1NjQzMTAw/MDYtNjkzMi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ZS8 3756",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  },
+  {
+   "catno": "ZS8 3756",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11910,
+   "name": "Philadelphia International Records",
+   "resource_url": "https://api.discogs.com/labels/11910",
+   "thumbnail_url": "https://i.discogs.com/Z63FRoCUgy4jHIs2PfG5l8FnMDZLw0-BYoCTFDv2m9o/rs:fit/g:sm/q:90/h:360/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExOTEw/LTE2NDAwNTU4NDIt/NjQzOC5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1975",
+ "styles": [
+  "Disco"
+ ],
+ "title": "TSOP (The Sound Of Philadelphia)",
+ "tracklist": [
+  {
+   "duration": "3:29",
+   "position": "A",
+   "title": "TSOP (The Sound Of Philadelphia)",
+   "type_": "track"
+  },
+  {
+   "duration": "2:40",
+   "position": "B",
+   "title": "Love Is The Message",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/13930017-MFSB-Featuring-The-Three-Degrees-TSOP-The-Sound-Of-Philadelphia",
+ "videos": [
+  {
+   "duration": 165,
+   "title": "MFSB featuring The Three Degrees - Love Is The Message - Modern Soul Classics",
+   "uri": "https://www.youtube.com/watch?v=VSos4kEoXao"
+  },
+  {
+   "duration": 213,
+   "title": "1974 HITS ARCHIVE: TSOP (The Sound Of Philadelphia) - MFSB & The 3 Degrees (a #1 record--stereo 45)",
+   "uri": "https://www.youtube.com/watch?v=lk566MpqB3U"
+  },
+  {
+   "duration": 342,
+   "title": "TSOP (The Sound of Philadelphia) [12\" version] - MFSB",
+   "uri": "https://www.youtube.com/watch?v=TYhgMI9Zx-g"
+  },
+  {
+   "duration": 693,
+   "title": "MFSB Ft. The Three Degrees - Love Is The Message (A Tom Moulton Mix)",
+   "uri": "https://www.youtube.com/watch?v=o3aLb3i1koc"
+  }
+ ],
+ "year": 1975
+}

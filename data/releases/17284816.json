@@ -1,0 +1,284 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 17284816,
+ "images": [
+  {
+   "height": 310,
+   "resource_url": "https://i.discogs.com/dcMqBM-WMVHb2P28DwlEG1v5PTvCnfB8-rS3CQoaUoo/rs:fit/g:sm/q:90/h:310/w:310/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjg0/ODE2LTE2MTI2MjA5/NDgtNTExMC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/dcMqBM-WMVHb2P28DwlEG1v5PTvCnfB8-rS3CQoaUoo/rs:fit/g:sm/q:90/h:310/w:310/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjg0/ODE2LTE2MTI2MjA5/NDgtNTExMC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/tMzKzZGFhxGdhCXhD7bHL-zkQRSeAoBIZHIA5pkOy7k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjg0/ODE2LTE2MTI2MjA5/NDgtNTExMC5qcGVn.jpeg",
+   "width": 310
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BB134",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 59831,
+   "name": "Born Bad Records",
+   "resource_url": "https://api.discogs.com/labels/59831",
+   "thumbnail_url": "https://i.discogs.com/5xN3IC5Zl7yuA0ee3Z-77AJ5yvyPyJsiAw3BVtxlXOQ/rs:fit/g:sm/q:90/h:437/w:437/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU5ODMx/LTEyNjU3MDUwNjMu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Remerciements : Vidal Benjamin, Fred Serendip, Anna Dotigny, Geert Sermon",
+ "released": "2021-02-05",
+ "styles": [
+  "House",
+  "Europop"
+ ],
+ "title": "Dynam'hit (Europop Version Française 1990-1995)",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1213711,
+     "join": "",
+     "name": "Marie Touchet",
+     "resource_url": "https://api.discogs.com/artists/1213711",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:29",
+   "position": "A1",
+   "title": "Collège Infernal (House Paradise Version)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 242396,
+     "join": "",
+     "name": "Michel Moers",
+     "resource_url": "https://api.discogs.com/artists/242396",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:40",
+   "position": "A2",
+   "title": "La Route",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1248440,
+     "join": "",
+     "name": "Anne Zamberlan",
+     "resource_url": "https://api.discogs.com/artists/1248440",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:19",
+   "position": "A3",
+   "title": "Attention Danger",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3833721,
+     "join": "",
+     "name": "Thalie",
+     "resource_url": "https://api.discogs.com/artists/3833721",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:50",
+   "position": "A4",
+   "title": "C'est Pas Sorcier",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 563784,
+     "join": "",
+     "name": "Histoires De Filles",
+     "resource_url": "https://api.discogs.com/artists/563784",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:27",
+   "position": "A5",
+   "title": "House Tube",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 509004,
+     "join": "",
+     "name": "Fred De Fred",
+     "resource_url": "https://api.discogs.com/artists/509004",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "5:52",
+   "position": "B1",
+   "title": "En Amour (Edit 2020)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4415825,
+     "join": "",
+     "name": "Techno 90",
+     "resource_url": "https://api.discogs.com/artists/4415825",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:40",
+   "position": "B2",
+   "title": "Everybody Dancing",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 416026,
+     "join": "",
+     "name": "Jean-François Maurice",
+     "resource_url": "https://api.discogs.com/artists/416026",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:14",
+   "position": "B3",
+   "title": "Top Model",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Claire An",
+     "id": 4159634,
+     "join": "",
+     "name": "Claire-An",
+     "resource_url": "https://api.discogs.com/artists/4159634",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:44",
+   "position": "B4",
+   "title": "Près De Toi (Je N'ai Pas Peur)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 228109,
+     "join": "",
+     "name": "Jacques Dutronc",
+     "resource_url": "https://api.discogs.com/artists/228109",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "6:52",
+   "position": "B5",
+   "title": "Opium (Pirate Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/17284816-Various-Dynamhit-Europop-Version-Française-1990-1995",
+ "videos": [
+  {
+   "duration": 393,
+   "title": "Marie Touchet - College Infernal (House Paradise Version) | ITALODANCE",
+   "uri": "https://www.youtube.com/watch?v=S8m4mvesNQs"
+  },
+  {
+   "duration": 222,
+   "title": "Michel Moers - La route",
+   "uri": "https://www.youtube.com/watch?v=fhFe8fJnieU"
+  },
+  {
+   "duration": 200,
+   "title": "Anne Zamberlan - Attention danger",
+   "uri": "https://www.youtube.com/watch?v=dDfTlKVdnaU"
+  },
+  {
+   "duration": 232,
+   "title": "Thalie - C'est pas sorcier",
+   "uri": "https://www.youtube.com/watch?v=JBrsq51qCmQ"
+  },
+  {
+   "duration": 209,
+   "title": "Histoires de filles - House tube' (Véronique Ferraro Remix)",
+   "uri": "https://www.youtube.com/watch?v=MGyicIKDJR4"
+  },
+  {
+   "duration": 355,
+   "title": "Fred de Fred - En Amour (Edit 2020)",
+   "uri": "https://www.youtube.com/watch?v=NZ7j5d3EMMU"
+  },
+  {
+   "duration": 222,
+   "title": "Techno 90 - Everybody Dancing (Thouvenot mix)",
+   "uri": "https://www.youtube.com/watch?v=QXV-9D8AaTA"
+  },
+  {
+   "duration": 135,
+   "title": "Jean-François Maurice - Top Model",
+   "uri": "https://www.youtube.com/watch?v=D6t6MPTea70"
+  },
+  {
+   "duration": 166,
+   "title": "Claire An - Près de toi (Je n'ai pas peur)",
+   "uri": "https://www.youtube.com/watch?v=qVY7eFr1Irk"
+  },
+  {
+   "duration": 414,
+   "title": "Pirate - Opium (Pirate Remix)",
+   "uri": "https://www.youtube.com/watch?v=yJVoUSUo4O4"
+  }
+ ],
+ "year": 2021
+}

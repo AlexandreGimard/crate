@@ -1,0 +1,1226 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 249597,
+   "join": "",
+   "name": "Don Henley",
+   "resource_url": "https://api.discogs.com/artists/249597",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/BOtSlqF_jsoAwVIswWsKy_GyA2BFwGX-PwxzuuOa6sU/rs:fit/g:sm/q:90/h:387/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI0OTU5/Ny0xNDUzNzI5OTIy/LTI2NTEuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Specialty Pressing"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1087635,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/AiGAlNHsM1JPd1Z5D1E8qJ9v8k1knF-bnExczDlr51k/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODc2/MzUtMTU3OTQ3MjMx/MC0xMjc1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/AiGAlNHsM1JPd1Z5D1E8qJ9v8k1knF-bnExczDlr51k/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODc2/MzUtMTU3OTQ3MjMx/MC0xMjc1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/Egg3e2wD2NXQQepmKPxhsExZd_uxodfNWq3qt9ArvBU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODc2/MzUtMTU3OTQ3MjMx/MC0xMjc1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GHS 24026",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 821,
+   "name": "Geffen Records",
+   "resource_url": "https://api.discogs.com/labels/821",
+   "thumbnail_url": "https://i.discogs.com/vMl2XlWbLiwFc15tnFdFdDhrXIwTNHLUms1TMNKeP94/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgyMS0x/MzAwODc4NDM2Lmpw/ZWc.jpeg"
+  }
+ ],
+ "notes": "[l=Specialty Records Corporation] pressing denoted by \"E A S T\" embossed around B-side center spindle hole and \"SP\" etched in runouts. Metal parts made at [l=Sheffield Lab Matrix] per \"SH\" and \"SLM\" in etched runouts for [l=Allied Record Company] per \"ɑ\" stamp. Remainder of runouts are mostly etched, except TML-# stamps.\n\nRecorded at Record One, Sherman Oaks, Ca.; Bill Schnee Studio, Universal City, Ca.; The Villa, North Hollywood, Ca.\nDisc Mastering [...] at The Mastering Lab, Los Angeles.\nTrack B3, horns recorded at Ocean Way Recording Studios.\n\nOn labels:\n©℗ 1984 The David Geffen Company \n\nOn jacket:\nManufactured exclusively by Warner Bros. Records Inc., a Warner Communication Company.\n©1984 The David Geffen Company ℗1984 The David Geffen Company. Made in USA.\nPrinted in USA\n\nIssued with printed inner sleeve with photos, lyrics and credits.\n\nTrack publishers on labels:\nA1: Cass County Music/Wild Gator Music ASCAP\nA2, A3, A5, B1, B3 to B5: Cass County Music/Kortchmar Music ASCAP\nA4, B2: Kortchmar Music ASCAP\n\nTrack copyrights on inner sleeve:\nA1: ©1984 Cass County Music/Wild Gator Music ASCAP\nA2, A3, A5, B1, B3 to B5: ©1984 Cass County Music/Kortchmar Music ASCAP\nA4, B2: ©1984 Kortchmar Music ASCAP",
+ "released": "1984-11-19",
+ "styles": [
+  "Pop Rock"
+ ],
+ "title": "Building The Perfect Beast",
+ "tracklist": [
+  {
+   "duration": "4:45",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 279174,
+     "join": "",
+     "name": "Larry Klein",
+     "resource_url": "https://api.discogs.com/artists/279174",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 173104,
+     "join": "",
+     "name": "Mike Campbell",
+     "resource_url": "https://api.discogs.com/artists/173104",
+     "role": "Guitar, Synthesizer, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Producer [Produced By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Producer [Produced By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258155,
+     "join": "",
+     "name": "Greg Ladanyi",
+     "resource_url": "https://api.discogs.com/artists/258155",
+     "role": "Producer [Produced By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 173104,
+     "join": "",
+     "name": "Mike Campbell",
+     "resource_url": "https://api.discogs.com/artists/173104",
+     "role": "Producer [Produced By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 299163,
+     "join": "",
+     "name": "Steve Porcaro",
+     "resource_url": "https://api.discogs.com/artists/299163",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Synthesizer, Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 173104,
+     "join": "",
+     "name": "Mike Campbell",
+     "resource_url": "https://api.discogs.com/artists/173104",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "Henley",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Campbell",
+     "id": 173104,
+     "join": "",
+     "name": "Mike Campbell",
+     "resource_url": "https://api.discogs.com/artists/173104",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "The Boys Of Summer",
+   "type_": "track"
+  },
+  {
+   "duration": "3:34",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 208234,
+     "join": "",
+     "name": "Pino Palladino",
+     "resource_url": "https://api.discogs.com/artists/208234",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 264436,
+     "join": "",
+     "name": "Lindsey Buckingham",
+     "resource_url": "https://api.discogs.com/artists/264436",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 264436,
+     "join": "",
+     "name": "Lindsey Buckingham",
+     "resource_url": "https://api.discogs.com/artists/264436",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Ben Tench",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kortchmar",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Henley",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "You Can't Make Love",
+   "type_": "track"
+  },
+  {
+   "duration": "2:43",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 297950,
+     "join": "",
+     "name": "Charlie Sexton",
+     "resource_url": "https://api.discogs.com/artists/297950",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Guitar, Synthesizer, Horns",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 56631,
+     "join": "",
+     "name": "Belinda Carlisle",
+     "resource_url": "https://api.discogs.com/artists/56631",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "J.D. Souther",
+     "id": 379742,
+     "join": "",
+     "name": "John David Souther",
+     "resource_url": "https://api.discogs.com/artists/379742",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kortchmar",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Henley",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Souther",
+     "id": 379742,
+     "join": "",
+     "name": "John David Souther",
+     "resource_url": "https://api.discogs.com/artists/379742",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Man With A Mission",
+   "type_": "track"
+  },
+  {
+   "duration": "4:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 308194,
+     "join": "",
+     "name": "Tim Drummond",
+     "resource_url": "https://api.discogs.com/artists/308194",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 274401,
+     "join": "",
+     "name": "Sam Moore",
+     "resource_url": "https://api.discogs.com/artists/274401",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Organ, Omnichord, Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 193582,
+     "join": "",
+     "name": "David Paich",
+     "resource_url": "https://api.discogs.com/artists/193582",
+     "role": "Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 299163,
+     "join": "",
+     "name": "Steve Porcaro",
+     "resource_url": "https://api.discogs.com/artists/299163",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kortchmar",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "You're Not Drinking Enough",
+   "type_": "track"
+  },
+  {
+   "duration": "3:54",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 308194,
+     "join": "",
+     "name": "Tim Drummond",
+     "resource_url": "https://api.discogs.com/artists/308194",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 337085,
+     "join": "",
+     "name": "Ian Wallace",
+     "resource_url": "https://api.discogs.com/artists/337085",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Ben Tench",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Keyboards",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Keyboards, Percussion, Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Ben Tench",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "Tench",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kortchmar",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Henley",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Not Enough Love In The World",
+   "type_": "track"
+  },
+  {
+   "duration": "4:59",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 306081,
+     "join": "",
+     "name": "Carla Olson",
+     "resource_url": "https://api.discogs.com/artists/306081",
+     "role": "Backing Vocals [Chants - \"The Occasionally Perfect Beasts\"]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Backing Vocals [Chants - \"The Occasionally Perfect Beasts\"]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Backing Vocals [Chants - \"The Occasionally Perfect Beasts\"]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 379742,
+     "join": "",
+     "name": "John David Souther",
+     "resource_url": "https://api.discogs.com/artists/379742",
+     "role": "Backing Vocals [Chants - \"The Occasionally Perfect Beasts\"]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 507458,
+     "join": "",
+     "name": "Martha Davis",
+     "resource_url": "https://api.discogs.com/artists/507458",
+     "role": "Backing Vocals [Chants - \"The Occasionally Perfect Beasts\"]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1563266,
+     "join": "",
+     "name": "Michael O'Donahue",
+     "resource_url": "https://api.discogs.com/artists/1563266",
+     "role": "Backing Vocals [Chants - \"The Occasionally Perfect Beasts\"]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267857,
+     "join": "",
+     "name": "Patty Smyth",
+     "resource_url": "https://api.discogs.com/artists/267857",
+     "role": "Backing Vocals [Chants - \"The Occasionally Perfect Beasts\"]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258154,
+     "join": "",
+     "name": "Waddy Wachtel",
+     "resource_url": "https://api.discogs.com/artists/258154",
+     "role": "Backing Vocals [Chants - \"The Occasionally Perfect Beasts\"]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Guitar, Synthesizer, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267857,
+     "join": "",
+     "name": "Patty Smyth",
+     "resource_url": "https://api.discogs.com/artists/267857",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 254510,
+     "join": "",
+     "name": "Kevin McCormick",
+     "resource_url": "https://api.discogs.com/artists/254510",
+     "role": "Percussion [African Drums]",
+     "tracks": ""
+    },
+    {
+     "anv": "Mike Boddicker",
+     "id": 279662,
+     "join": "",
+     "name": "Michael Boddicker",
+     "resource_url": "https://api.discogs.com/artists/279662",
+     "role": "Programmed By [Programming], Sequenced By [Sequencing]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 151384,
+     "join": "",
+     "name": "Albhy Galuten",
+     "resource_url": "https://api.discogs.com/artists/151384",
+     "role": "Synthesizer [Synclavier]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Synthesizer, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kortchmar",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Henley",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Building The Perfect Beast",
+   "type_": "track"
+  },
+  {
+   "duration": "4:28",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 507458,
+     "join": "",
+     "name": "Martha Davis",
+     "resource_url": "https://api.discogs.com/artists/507458",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267857,
+     "join": "",
+     "name": "Patty Smyth",
+     "resource_url": "https://api.discogs.com/artists/267857",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 299163,
+     "join": "",
+     "name": "Steve Porcaro",
+     "resource_url": "https://api.discogs.com/artists/299163",
+     "role": "Programmed By [Programming]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 193582,
+     "join": "",
+     "name": "David Paich",
+     "resource_url": "https://api.discogs.com/artists/193582",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kortchmar",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "All She Wants To Do Is Dance",
+   "type_": "track"
+  },
+  {
+   "duration": "6:22",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 255142,
+     "join": "",
+     "name": "Jerry Hey",
+     "resource_url": "https://api.discogs.com/artists/255142",
+     "role": "Arranged By [Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "Ben Tench",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Arranged By [Synthesizers, With]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Arranged By [Synthesizers, With]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Arranged By [Synthesizers, With]",
+     "tracks": ""
+    },
+    {
+     "anv": "Mike Boddicker",
+     "id": 279662,
+     "join": "",
+     "name": "Michael Boddicker",
+     "resource_url": "https://api.discogs.com/artists/279662",
+     "role": "Arranged By [Synthesizers, With]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 166320,
+     "join": "",
+     "name": "Randy Newman",
+     "resource_url": "https://api.discogs.com/artists/166320",
+     "role": "Arranged By [Synthesizers]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 208234,
+     "join": "",
+     "name": "Pino Palladino",
+     "resource_url": "https://api.discogs.com/artists/208234",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Guitar, Soloist, Guitar Synthesizer [Synthesizer Guitar (Horn) Solos]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267857,
+     "join": "",
+     "name": "Patty Smyth",
+     "resource_url": "https://api.discogs.com/artists/267857",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 682407,
+     "join": "",
+     "name": "Mark Ettinger",
+     "resource_url": "https://api.discogs.com/artists/682407",
+     "role": "Recorded By [Horns, Assisted By]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 215925,
+     "join": "",
+     "name": "Allen Sides",
+     "resource_url": "https://api.discogs.com/artists/215925",
+     "role": "Recorded By [Horns]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 193582,
+     "join": "",
+     "name": "David Paich",
+     "resource_url": "https://api.discogs.com/artists/193582",
+     "role": "Soloist, Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "Ben Tench",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Synthesizer",
+     "tracks": ""
+    },
+    {
+     "anv": "Mike Boddicker",
+     "id": 279662,
+     "join": "",
+     "name": "Michael Boddicker",
+     "resource_url": "https://api.discogs.com/artists/279662",
+     "role": "Synthesizer, Synthesizer [Emulator]",
+     "tracks": ""
+    },
+    {
+     "anv": "Ben Tench",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "Tench",
+     "id": 259392,
+     "join": "",
+     "name": "Benmont Tench",
+     "resource_url": "https://api.discogs.com/artists/259392",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kortchmar",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Henley",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Sunset Grill",
+   "type_": "track"
+  },
+  {
+   "duration": "3:41",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Guitar, Keyboards, Bass, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 925484,
+     "join": "",
+     "name": "Dominique Mancinelli",
+     "resource_url": "https://api.discogs.com/artists/925484",
+     "role": "Voice [The French Girls]",
+     "tracks": ""
+    },
+    {
+     "anv": "Marie Pascale Elfman",
+     "id": 7647953,
+     "join": "",
+     "name": "Marie-Pascale Elfman",
+     "resource_url": "https://api.discogs.com/artists/7647953",
+     "role": "Voice [The French Girls]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 292784,
+     "join": "",
+     "name": "Stan Lynch",
+     "resource_url": "https://api.discogs.com/artists/292784",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kortchmar",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Henley",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Lynch",
+     "id": 292784,
+     "join": "",
+     "name": "Stan Lynch",
+     "resource_url": "https://api.discogs.com/artists/292784",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Drivin' With Your Eyes Closed",
+   "type_": "track"
+  },
+  {
+   "duration": "3:24",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 208234,
+     "join": "",
+     "name": "Pino Palladino",
+     "resource_url": "https://api.discogs.com/artists/208234",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Guitar, Percussion, Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267857,
+     "join": "",
+     "name": "Patty Smyth",
+     "resource_url": "https://api.discogs.com/artists/267857",
+     "role": "Harmony Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 255445,
+     "join": "",
+     "name": "Bill Cuomo",
+     "resource_url": "https://api.discogs.com/artists/255445",
+     "role": "Synthesizer, Percussion, Programmed By [Programming]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Words By, Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kortchmar",
+     "id": 252395,
+     "join": "",
+     "name": "Danny Kortchmar",
+     "resource_url": "https://api.discogs.com/artists/252395",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Henley",
+     "id": 249597,
+     "join": "",
+     "name": "Don Henley",
+     "resource_url": "https://api.discogs.com/artists/249597",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Land Of The Living",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1087635-Don-Henley-Building-The-Perfect-Beast",
+ "videos": [
+  {
+   "duration": 273,
+   "title": "Don Henley - All She Wants To Do Is Dance (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=eud5AurOxm0"
+  },
+  {
+   "duration": 286,
+   "title": "Don Henley - The Boys Of Summer (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=6RUIeX6UCT8"
+  },
+  {
+   "duration": 244,
+   "title": "Don Henley - Not Enough Love In The World (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=Uyxku_gamBs"
+  },
+  {
+   "duration": 379,
+   "title": "Sunset Grill",
+   "uri": "https://www.youtube.com/watch?v=JRIKNINTFls"
+  }
+ ],
+ "year": 1984
+}

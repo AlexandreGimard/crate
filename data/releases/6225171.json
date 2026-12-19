@@ -1,0 +1,253 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 86317,
+   "join": "",
+   "name": "Vanessa Paradis",
+   "resource_url": "https://api.discogs.com/artists/86317",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/k-uZrMQXEIdKZ3q1Xr2a8owmxH3anNq3_qqmFB5sXhk/rs:fit/g:sm/q:90/h:600/w:462/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg2MzE3/LTE2NTIzNjA2MDUt/OTQzOS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Paper Labels, Morault"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Latin"
+ ],
+ "id": 6225171,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/dwxEFCkakZNE1DB78Uhui7MO5JRDBD4CpGyjL05Zalc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMjUx/NzEtMTQ4NTA3NjMw/Ni0zMzA0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/dwxEFCkakZNE1DB78Uhui7MO5JRDBD4CpGyjL05Zalc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMjUx/NzEtMTQ4NTA3NjMw/Ni0zMzA0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/dB-iv_7vQ54o9GKCkUpe8eD1JqiGyfScmAG-gVttaUI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMjUx/NzEtMTQ4NTA3NjMw/Ni0zMzA0LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "885 765-7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "On back cover:\n℗ 1987 Fa Productions France\n© 1987 Polydor Paris\nSide A: Éditions Warner / Veranda\nSide B: Éditions Warner\n\nFrench versions:\n1. [r=342512] Blue injection labels with sleeve by Imprimerie Morault.\n2. [r=6089508] Blue injection labels with sleeve by Montreuil Offset.\n3. THIS VERSION: Blue paper labels with sleeve by Imprimerie Morault.\n4. [r=4593360] Blue paper labels with sleeve by Montreuil Offset.\n\nTrack titles and zipper motif on front and back sleeve may vary from yellow to more orange due to print manufacturing differences.\nThe writer credits on the back sleeve are in blue on all versions, but may look more white due to image differences.\n\nRunouts are stamped.\nIn variant 2 PDO has been crossed out with horizontal circles or zeros",
+ "released": "1987",
+ "styles": [
+  "Latin",
+  "Synth-pop"
+ ],
+ "title": "Joe Le Taxi",
+ "tracklist": [
+  {
+   "duration": "3:54",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 640267,
+     "join": "",
+     "name": "Étienne Roda-Gil",
+     "resource_url": "https://api.discogs.com/artists/640267",
+     "role": "Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236705,
+     "join": "",
+     "name": "Franck Langolff",
+     "resource_url": "https://api.discogs.com/artists/236705",
+     "role": "Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Joe Le Taxi",
+   "type_": "track"
+  },
+  {
+   "duration": "3:28",
+   "extraartists": [
+    {
+     "anv": "Bertrand Chatenet",
+     "id": 537751,
+     "join": "",
+     "name": "Bertrand Châtenet",
+     "resource_url": "https://api.discogs.com/artists/537751",
+     "role": "Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236705,
+     "join": "",
+     "name": "Franck Langolff",
+     "resource_url": "https://api.discogs.com/artists/236705",
+     "role": "Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Varvara Pavlovna",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6225171-Vanessa-Paradis-Joe-Le-Taxi",
+ "videos": [
+  {
+   "duration": 204,
+   "title": "Vanessa Paradis Joe le taxi live.avi",
+   "uri": "https://www.youtube.com/watch?v=IKxMTFvo_0s"
+  },
+  {
+   "duration": 217,
+   "title": "Vanessa Paradis - Joe Le Taxi France 1987",
+   "uri": "https://www.youtube.com/watch?v=M29va0s3fkY"
+  },
+  {
+   "duration": 209,
+   "title": "Vanessa Paradis   1988 02 23   Joe Le Taxi 1st UK TV @ The Roxy",
+   "uri": "https://www.youtube.com/watch?v=SD6Kp-tvqoY"
+  },
+  {
+   "duration": 202,
+   "title": "Joe le Taxi - Vanessa Paradis  (1988) HD",
+   "uri": "https://www.youtube.com/watch?v=Mg8JwKyYYUw"
+  },
+  {
+   "duration": 236,
+   "title": "Vanessa Paradis - Joe Le Taxi (Clip Officiel remasterisé)",
+   "uri": "https://www.youtube.com/watch?v=Ulay2FvUEd8"
+  },
+  {
+   "duration": 323,
+   "title": "Vanessa Paradis - Joe Le Taxi (Version Longue)",
+   "uri": "https://www.youtube.com/watch?v=_vRnqAiO7qk"
+  },
+  {
+   "duration": 202,
+   "title": "Vanessa Paradis - Joe Le Taxi HQ 1988",
+   "uri": "https://www.youtube.com/watch?v=im6GD5YLzns"
+  },
+  {
+   "duration": 221,
+   "title": "Vanessa Paradis - Joe le taxi",
+   "uri": "https://www.youtube.com/watch?v=VF8_pkWAAkk"
+  },
+  {
+   "duration": 217,
+   "title": "Midi P.I.C. FR3 - \"Joe Le Taxi\" Vanessa Paradis le 10 septembre 1987",
+   "uri": "https://www.youtube.com/watch?v=WFVqZzgMK1I"
+  },
+  {
+   "duration": 224,
+   "title": "Vanessa Paradis \"Joe le taxi\" | Archive INA",
+   "uri": "https://www.youtube.com/watch?v=anfp5AWbdWU"
+  },
+  {
+   "duration": 206,
+   "title": "Vanessa Paradis - Joe Le Taxi",
+   "uri": "https://www.youtube.com/watch?v=OGAO9ILMKTU"
+  },
+  {
+   "duration": 341,
+   "title": "Vanessa Paradis - Joe Le Taxi - Top Of The Pops - Number 4 - 1988",
+   "uri": "https://www.youtube.com/watch?v=hl80tK4U82Q"
+  },
+  {
+   "duration": 35,
+   "title": "Vanessa Paradis - Joe Le Taxi (1987) #musica #80s #oldisgold #music #abba #80smusic #oldsong #disco",
+   "uri": "https://www.youtube.com/watch?v=4YTm_Zt1GT8"
+  },
+  {
+   "duration": 184,
+   "title": "Vanessa Paradis     Joe Le Taxi  Festivalbar 1988",
+   "uri": "https://www.youtube.com/watch?v=KlgD8Y9d6vM"
+  },
+  {
+   "duration": 238,
+   "title": "Vanessa Paradis - Joe Le Taxi [Audio HQ]",
+   "uri": "https://www.youtube.com/watch?v=KZUOTqVj4k8"
+  },
+  {
+   "duration": 204,
+   "title": "Vanessa Paradis - Varvara Pavlovna [Vinyl]",
+   "uri": "https://www.youtube.com/watch?v=bEiROkWD6Tk"
+  },
+  {
+   "duration": 221,
+   "title": "vanessa paradis - joe le taxi with lyrics",
+   "uri": "https://www.youtube.com/watch?v=o7Nyg-ZCgfo"
+  },
+  {
+   "duration": 212,
+   "title": "Vanessa Paradis Joe Le Taxi - Champs Élysées, 1987",
+   "uri": "https://www.youtube.com/watch?v=5RNpnQq_k_w"
+  },
+  {
+   "duration": 53,
+   "title": "Vanessa Paradis - Joe le taxi (Live) 1988",
+   "uri": "https://www.youtube.com/watch?v=Wwq1OmLgsss"
+  },
+  {
+   "duration": 222,
+   "title": "Vanessa Paradis - Joe le Taxi - (ENGLISH/FRENCH Lyrics)",
+   "uri": "https://www.youtube.com/watch?v=_h_ATTOMIt4"
+  },
+  {
+   "duration": 30,
+   "title": "Vanessa Paradis - Joe Le Taxi (Live 1987)",
+   "uri": "https://www.youtube.com/watch?v=QeOS-R0C5cU"
+  },
+  {
+   "duration": 236,
+   "title": "Vanessa Paradis - Joe le Taxi- HD",
+   "uri": "https://www.youtube.com/watch?v=vXklrlwNDXU"
+  },
+  {
+   "duration": 241,
+   "title": "40°c à l'ombre de la 3 - Vanessa Paradis - Joe le Taxi - Aout 1987",
+   "uri": "https://www.youtube.com/watch?v=e9Cebi-z1t4"
+  },
+  {
+   "duration": 336,
+   "title": "Vanessa Paradis - Joe Le Taxi (Extended Mix)",
+   "uri": "https://www.youtube.com/watch?v=PTBZwuM1Ycw"
+  },
+  {
+   "duration": 331,
+   "title": "Vanessa Paradis - Joe Le Taxi (Paradis Mix)",
+   "uri": "https://www.youtube.com/watch?v=7ZJtCAuSFQ0"
+  },
+  {
+   "duration": 334,
+   "title": "Vanessa Paradis – Joe Le Taxi (1987) (Maxi 45T)",
+   "uri": "https://www.youtube.com/watch?v=x3c6fR_N1lY"
+  },
+  {
+   "duration": 316,
+   "title": "Vanessa Paradis - Joe Le Taxi (German Single 12\")",
+   "uri": "https://www.youtube.com/watch?v=Mmfx-mEvnB0"
+  }
+ ],
+ "year": 1987
+}

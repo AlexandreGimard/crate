@@ -1,0 +1,138 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 111097,
+   "join": "",
+   "name": "Global Split",
+   "resource_url": "https://api.discogs.com/artists/111097",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 601382,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/IZDjtyIc8mpOTKXNjb0EYHP98SzhVWnJIXQuTADKiJE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMTM4/Mi0xNDYxMDkwMjk1/LTczMjcuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/IZDjtyIc8mpOTKXNjb0EYHP98SzhVWnJIXQuTADKiJE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMTM4/Mi0xNDYxMDkwMjk1/LTczMjcuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/wkeCaPSLE8Of8WjpCLb_UF5L2FXwW4i-dFuMsLUo20Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMTM4/Mi0xNDYxMDkwMjk1/LTczMjcuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "852 825-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1996",
+ "styles": [
+  "House"
+ ],
+ "title": "Power (I Want Some)",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 206043,
+     "join": "",
+     "name": "BT&T",
+     "resource_url": "https://api.discogs.com/artists/206043",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Power (I Want Some) (Physical Chemistry Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 50978,
+     "join": "",
+     "name": "Adrian & Alfarez",
+     "resource_url": "https://api.discogs.com/artists/50978",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Power (I Want Some) (Adrian & Alfarez Hard Dub Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 206043,
+     "join": "",
+     "name": "BT&T",
+     "resource_url": "https://api.discogs.com/artists/206043",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Power (I Want Some) (Unbounded Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 206043,
+     "join": "",
+     "name": "BT&T",
+     "resource_url": "https://api.discogs.com/artists/206043",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Power (I Want Some) (Planet Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/601382-Global-Split-Power-I-Want-Some",
+ "videos": [
+  {
+   "duration": 253,
+   "title": "Global Split - Power (I Want Some) (The Prophet's Hardcore Mix)",
+   "uri": "https://www.youtube.com/watch?v=QPGMjmMNLuE"
+  },
+  {
+   "duration": 409,
+   "title": "Global Split Feat  Carren G    Power I Want Some José Massarati Hardcore Mix 360p",
+   "uri": "https://www.youtube.com/watch?v=ubw3tCpBBLo"
+  }
+ ],
+ "year": 1996
+}

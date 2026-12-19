@@ -1,0 +1,123 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 32990,
+   "join": "",
+   "name": "George Michael",
+   "resource_url": "https://api.discogs.com/artists/32990",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RaEZ5_Gs_bXoA_QM8Viykl9Z4xXrwvv0nL4jFTK7_vw/rs:fit/g:sm/q:90/h:600/w:486/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMyOTkw/LTE2MDc1MDY3MTYt/NTg0My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Solid Centre"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock"
+ ],
+ "id": 529817,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/5ksxIjQe59xyU-qxYda3_I-BuNNlnaEt3MFX05ZMyEY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyOTgx/Ny0xNDU0MTkzNDI5/LTc1NTMuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/5ksxIjQe59xyU-qxYda3_I-BuNNlnaEt3MFX05ZMyEY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyOTgx/Ny0xNDU0MTkzNDI5/LTc1NTMuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/di3LFjMYCwXJcHRiuRO7fWbu2QKVsXeHpXEhjJajXEE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyOTgx/Ny0xNDU0MTkzNDI5/LTc1NTMuanBlZw.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "651119 7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "EPC 651119 7",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "The disc has small centre hole (solid centre).\n\n℗ 1987 CBS Records\n\nMade in Holland. Printed in Holland.",
+ "released": "1987",
+ "styles": [
+  "Pop Rock",
+  "Synth-pop"
+ ],
+ "title": "Faith",
+ "tracklist": [
+  {
+   "duration": "3:14",
+   "position": "A",
+   "title": "Faith",
+   "type_": "track"
+  },
+  {
+   "duration": "4:36",
+   "position": "B",
+   "title": "Hand To Mouth",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/529817-George-Michael-Faith",
+ "videos": [
+  {
+   "duration": 205,
+   "title": "👉📀 George Michael - Faith | 12'' Maxi Single Vinyl Rip 1987",
+   "uri": "https://www.youtube.com/watch?v=KGAhwEprbus"
+  },
+  {
+   "duration": 197,
+   "title": "George Michael - Faith (Remastered - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=gbOsK9by6Hc"
+  },
+  {
+   "duration": 193,
+   "title": "👉📀 George Michael - Faith (Instrumental) | 12'' Maxi Single Vinyl Rip 1987",
+   "uri": "https://www.youtube.com/watch?v=-Lbhk3qCeyo"
+  },
+  {
+   "duration": 224,
+   "title": "George Michael - Faith (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=6Cs3Pvmmv0E"
+  },
+  {
+   "duration": 284,
+   "title": "👉📀 George Michael - Hand to Mouth | 12'' Maxi Single Vinyl Rip 1987",
+   "uri": "https://www.youtube.com/watch?v=abH3KZZcqnM"
+  },
+  {
+   "duration": 276,
+   "title": "George Michael - Hand to Mouth (Remastered - Official Visualiser)",
+   "uri": "https://www.youtube.com/watch?v=HcqXmum5tTw"
+  },
+  {
+   "duration": 186,
+   "title": "George Michael - Faith (Instrumental - Official Audio)",
+   "uri": "https://www.youtube.com/watch?v=1PZBEXcw2wc"
+  }
+ ],
+ "year": 1987
+}

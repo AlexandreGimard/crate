@@ -1,0 +1,191 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 135083,
+   "join": "",
+   "name": "Soul To Love",
+   "resource_url": "https://api.discogs.com/artists/135083",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1208108,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/_9Ac7aW6v64StVHh0Hyn5ShDLMvR4GTz2OqxdmQ713w/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDgx/MDgtMTQxNDUyNjA0/MC0yNDQyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_9Ac7aW6v64StVHh0Hyn5ShDLMvR4GTz2OqxdmQ713w/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDgx/MDgtMTQxNDUyNjA0/MC0yNDQyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/ukz0MX2LTZwy3pjlOdhs_1kbygL44Vk8KqE3fDHkf-o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDgx/MDgtMTQxNDUyNjA0/MC0yNDQyLmpwZWc.jpeg",
+   "width": 596
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TRD 1134",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5704,
+   "name": "Time Records",
+   "resource_url": "https://api.discogs.com/labels/5704",
+   "thumbnail_url": "https://i.discogs.com/cNjQWcNgEZFm_QdzQgHLMGmvWt8BDfjsfrGM17X24Tc/rs:fit/g:sm/q:90/h:342/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3MDQt/MTU5NTI2MjgxMy03/MDE0LnBuZw.jpeg"
+  }
+ ],
+ "notes": "(C) 1989 SIAE\n(P) 1989 Lombardoni\n\nSoul Mix is a cover version of Art Of Noise's Moments In Love",
+ "released": "1990",
+ "styles": [
+  "Downtempo"
+ ],
+ "title": "Soul Mix",
+ "tracklist": [
+  {
+   "duration": "6:53",
+   "extraartists": [
+    {
+     "anv": "Langan",
+     "id": 89908,
+     "join": "",
+     "name": "Gary Langan",
+     "resource_url": "https://api.discogs.com/artists/89908",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Jeczalik",
+     "id": 65172,
+     "join": "",
+     "name": "J.J. Jeczalik",
+     "resource_url": "https://api.discogs.com/artists/65172",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Morley",
+     "id": 231640,
+     "join": "",
+     "name": "Paul Morley",
+     "resource_url": "https://api.discogs.com/artists/231640",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Horn",
+     "id": 32875,
+     "join": "",
+     "name": "Trevor Horn",
+     "resource_url": "https://api.discogs.com/artists/32875",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Soul Mix (Soul Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:55",
+   "extraartists": [
+    {
+     "anv": "Langan",
+     "id": 89908,
+     "join": "",
+     "name": "Gary Langan",
+     "resource_url": "https://api.discogs.com/artists/89908",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Jeczalik",
+     "id": 65172,
+     "join": "",
+     "name": "J.J. Jeczalik",
+     "resource_url": "https://api.discogs.com/artists/65172",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Morley",
+     "id": 231640,
+     "join": "",
+     "name": "Paul Morley",
+     "resource_url": "https://api.discogs.com/artists/231640",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Horn",
+     "id": 32875,
+     "join": "",
+     "name": "Trevor Horn",
+     "resource_url": "https://api.discogs.com/artists/32875",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Soul Mix (Hip Hop Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:40",
+   "extraartists": [
+    {
+     "anv": "R. Arduin",
+     "id": 399533,
+     "join": "",
+     "name": "Roberto Arduini",
+     "resource_url": "https://api.discogs.com/artists/399533",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. H. Jones",
+     "id": 142065,
+     "join": "",
+     "name": "Ronnie Jones",
+     "resource_url": "https://api.discogs.com/artists/142065",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Passion",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1208108-Soul-To-Love-Soul-Mix",
+ "videos": [
+  {
+   "duration": 412,
+   "title": "Soul Mix (Soul Version)",
+   "uri": "https://www.youtube.com/watch?v=QpZrSpOkE2Y"
+  },
+  {
+   "duration": 292,
+   "title": "Soul To Love -- Soul Mix (Hip Hop Version)",
+   "uri": "https://www.youtube.com/watch?v=FJFIVRQcwFw"
+  },
+  {
+   "duration": 288,
+   "title": "Soul To Love - Passion. 1989 Touch Of Gold Records - Polygram (France)",
+   "uri": "https://www.youtube.com/watch?v=OpJeC5xNSTc"
+  }
+ ],
+ "year": 1990
+}

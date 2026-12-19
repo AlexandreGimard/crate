@@ -1,0 +1,303 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 20701,
+   "join": "",
+   "name": "Burning Spear",
+   "resource_url": "https://api.discogs.com/artists/20701",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/DWI7XGiZrB9A7ZZYHmisSt1lBo9cb8X8i_nrcVLuQ04/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwNzAx/LTE3NTI0MTk5Njgt/Nzc4MS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Reggae"
+ ],
+ "id": 1560298,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/nDxlDm3YMHf3Kt2Nsvlbj4Q8fG0zE2ZyzyHIOenqI0Q/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjAy/OTgtMTI2OTAyNTk3/Mi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/nDxlDm3YMHf3Kt2Nsvlbj4Q8fG0zE2ZyzyHIOenqI0Q/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjAy/OTgtMTI2OTAyNTk3/Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Pmpv10ewlsAVsiw8rk96dPMUpfKLrKV9DLv1dQllgZY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjAy/OTgtMTI2OTAyNTk3/Mi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CTLP 858",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 67699,
+   "name": "Clocktower Records",
+   "resource_url": "https://api.discogs.com/labels/67699",
+   "thumbnail_url": "https://i.discogs.com/DFscos7abiAG_plDU5xyHnAnDszc6cApM0hYPXac0wg/rs:fit/g:sm/q:90/h:403/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY3Njk5/LTEzNjY0ODc2MTYt/Mzk1OC5qcGVn.jpeg"
+  },
+  {
+   "catno": "CTLP 858",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 54897,
+   "name": "Abraham",
+   "resource_url": "https://api.discogs.com/labels/54897",
+   "thumbnail_url": "https://i.discogs.com/xGTIgHxYcjFOhH8DXYmULYJe27c06O53AoMFu4xQyec/rs:fit/g:sm/q:90/h:416/w:563/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0ODk3/LTE2NTQ1NTk5MzQt/ODEzMS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Clocktower Records Productions 1974-1979\n\nErrata:\nTrack B6 plays [url=https://www.discogs.com/release/11550009]Leroy Sibbles - Love Me Girl[/url].\nTrack B7 Tower All Star - Good Dub appears to be the same identical version as [r4368412].\n",
+ "released": null,
+ "styles": [
+  "Roots Reggae",
+  "Dub"
+ ],
+ "title": "Travelling",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 20701,
+     "join": "",
+     "name": "Burning Spear",
+     "resource_url": "https://api.discogs.com/artists/20701",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Travelling",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 20701,
+     "join": "",
+     "name": "Burning Spear",
+     "resource_url": "https://api.discogs.com/artists/20701",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A2",
+   "title": "Walking In Dub",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Agustus Pablo",
+     "id": 41891,
+     "join": "",
+     "name": "Augustus Pablo",
+     "resource_url": "https://api.discogs.com/artists/41891",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A3",
+   "title": "Foggy Road Version",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Agustus Pablo",
+     "id": 41891,
+     "join": "",
+     "name": "Augustus Pablo",
+     "resource_url": "https://api.discogs.com/artists/41891",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A4",
+   "title": "Foggy Road - Melodica",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 88496,
+     "join": "",
+     "name": "Johnny Clarke",
+     "resource_url": "https://api.discogs.com/artists/88496",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A5",
+   "title": "Creation Rebel",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Tappa Zukie",
+     "id": 340525,
+     "join": "",
+     "name": "Tapper Zukie",
+     "resource_url": "https://api.discogs.com/artists/340525",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A6",
+   "title": "Ital Pot",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 25872,
+     "join": "",
+     "name": "King Tubby",
+     "resource_url": "https://api.discogs.com/artists/25872",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "Creation Dub",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 88496,
+     "join": "",
+     "name": "Johnny Clarke",
+     "resource_url": "https://api.discogs.com/artists/88496",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "He's Green And Gold",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 239316,
+     "join": "",
+     "name": "Ronnie Davis",
+     "resource_url": "https://api.discogs.com/artists/239316",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B3",
+   "title": "Tradition Song",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 25872,
+     "join": "",
+     "name": "King Tubby",
+     "resource_url": "https://api.discogs.com/artists/25872",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B4",
+   "title": "A Traditional Dub",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Agustus Pablo",
+     "id": 41891,
+     "join": "",
+     "name": "Augustus Pablo",
+     "resource_url": "https://api.discogs.com/artists/41891",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B5",
+   "title": "Mount Of Olives Dub (Marcus Garvey Version)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Uprising",
+     "id": 3448531,
+     "join": "",
+     "name": "The Uprising (5)",
+     "resource_url": "https://api.discogs.com/artists/3448531",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B6",
+   "title": "Pestilence",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "Tower All Star",
+     "id": 1540902,
+     "join": "",
+     "name": "Tower All Stars",
+     "resource_url": "https://api.discogs.com/artists/1540902",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B7",
+   "title": "Good Dub",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1560298-Burning-Spear-Travelling",
+ "videos": [
+  {
+   "duration": 189,
+   "title": "Traveling",
+   "uri": "https://www.youtube.com/watch?v=_aMFeITrcAU"
+  },
+  {
+   "duration": 203,
+   "title": "Burning Spear - Walking In Dub",
+   "uri": "https://www.youtube.com/watch?v=TXaSb_w7bQo"
+  }
+ ],
+ "year": 0
+}

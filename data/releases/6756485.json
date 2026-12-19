@@ -1,0 +1,114 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 735330,
+   "join": "",
+   "name": "Photonz",
+   "resource_url": "https://api.discogs.com/artists/735330",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qQGFHdic9-1pjInKw_V_-z5XlvfybPRpzoqK0oHocDs/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTczNTMz/MC0xNzU3MzMyOTQw/LTYxNzguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 6756485,
+ "images": [
+  {
+   "height": 300,
+   "resource_url": "https://i.discogs.com/gkmesm-WAf4PYSfRVsIQTYTWspKcooauWocdFU3rqJo/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NTY0/ODUtMTQyNTk3Nzk4/Mi0zODAyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/gkmesm-WAf4PYSfRVsIQTYTWspKcooauWocdFU3rqJo/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NTY0/ODUtMTQyNTk3Nzk4/Mi0zODAyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/WxI7osucufbjY9wqrNrrp4sdYSfGEdgKvF5Us0A5-L0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NTY0/ODUtMTQyNTk3Nzk4/Mi0zODAyLmpwZWc.jpeg",
+   "width": 300
+  }
+ ],
+ "labels": [
+  {
+   "catno": "Creme 12-81",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 5297,
+   "name": "Crème Organization",
+   "resource_url": "https://api.discogs.com/labels/5297",
+   "thumbnail_url": "https://i.discogs.com/qcxoc1IYaTPpvUEWC3ydPSzsbfadaGPvedfj8Pq-UFk/rs:fit/g:sm/q:90/h:351/w:233/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTUyOTct/MDAxLmdpZg.jpeg"
+  }
+ ],
+ "notes": "Track durations not given.\n",
+ "released": "2015-03-10",
+ "styles": [
+  "Acid",
+  "Acid House",
+  "Techno",
+  "House"
+ ],
+ "title": "Gnosis Of Wolfers EP",
+ "tracklist": [
+  {
+   "duration": "4:41",
+   "position": "A1",
+   "title": " Gnosis Of Wolfers",
+   "type_": "track"
+  },
+  {
+   "duration": "6:43",
+   "position": "A2",
+   "title": "Ceremonial Acid",
+   "type_": "track"
+  },
+  {
+   "duration": "7:45",
+   "position": "B1",
+   "title": "Sad Mania",
+   "type_": "track"
+  },
+  {
+   "duration": "5:28",
+   "position": "B2",
+   "title": "Filterhatz",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6756485-Photonz-Gnosis-Of-Wolfers-EP",
+ "videos": [
+  {
+   "duration": 282,
+   "title": "Photonz - Gnosis Of Wolfers",
+   "uri": "https://www.youtube.com/watch?v=5uf5mW_84wc"
+  },
+  {
+   "duration": 404,
+   "title": "Ceremonial Acid",
+   "uri": "https://www.youtube.com/watch?v=fE6PXF7nupM"
+  },
+  {
+   "duration": 465,
+   "title": "Sad Mania",
+   "uri": "https://www.youtube.com/watch?v=gyZ4yxzIjcg"
+  },
+  {
+   "duration": 330,
+   "title": "Filterhatz",
+   "uri": "https://www.youtube.com/watch?v=9_3Z1I2pjLw"
+  },
+  {
+   "duration": 357,
+   "title": "Photonz - Basik (Digi Only Bonus Track From Gnosis Of Wolfers Ep)",
+   "uri": "https://www.youtube.com/watch?v=Gcc0hnH20-E"
+  }
+ ],
+ "year": 2015
+}

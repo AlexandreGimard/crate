@@ -1,0 +1,209 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 113750,
+   "join": "",
+   "name": "Shirley Murdock",
+   "resource_url": "https://api.discogs.com/artists/113750",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/YdXFJtjP0EpYtq8jAiwIxPdFButBLiUITIBK7oCKHt4/rs:fit/g:sm/q:90/h:198/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMzc1/MC0xMjc5NjU2MDM0/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Promo",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1784066,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/M7gTptrkErlnWJ5YQUdD_oSSHqc0UonZHJSHd4aiVOU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODQw/NjYtMTcyOTUzMTMy/OC0yMTM5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/M7gTptrkErlnWJ5YQUdD_oSSHqc0UonZHJSHd4aiVOU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODQw/NjYtMTcyOTUzMTMy/OC0yMTM5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/eoClJBC0OxEgwY0XByBY73HDajTBcOKb9i02_Ko3Mfo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODQw/NjYtMTcyOTUzMTMy/OC0yMTM5LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "60443-1",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 651,
+   "name": "Elektra",
+   "resource_url": "https://api.discogs.com/labels/651",
+   "thumbnail_url": "https://i.discogs.com/7IF4_7mC2pKLD1z0VwHX7dQwilfeiq4zBww61ijrzXw/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1MS0x/NjYwMjQ3ODcwLTUw/MDQuanBlZw.jpeg"
+  }
+ ],
+ "notes": "This Album Is Dedicated To Toni M. Byrd-Easterly (1956-1975)",
+ "released": "1985",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Shirley Murdock!",
+ "tracklist": [
+  {
+   "duration": "5:00",
+   "position": "A1",
+   "title": "Be Free",
+   "type_": "track"
+  },
+  {
+   "duration": "5:25",
+   "position": "A2",
+   "title": "No More",
+   "type_": "track"
+  },
+  {
+   "duration": "4:51",
+   "position": "A3",
+   "title": "Go On Without You",
+   "type_": "track"
+  },
+  {
+   "duration": "3:55",
+   "position": "A4",
+   "title": "Truth Or Dare",
+   "type_": "track"
+  },
+  {
+   "duration": "5:53",
+   "position": "B1",
+   "title": "Danger Zone",
+   "type_": "track"
+  },
+  {
+   "duration": "4:41",
+   "position": "B2",
+   "title": "Teaser",
+   "type_": "track"
+  },
+  {
+   "duration": "5:56",
+   "position": "B3",
+   "title": "As We Lay",
+   "type_": "track"
+  },
+  {
+   "duration": "4:43",
+   "position": "B4",
+   "title": "The One I Need",
+   "type_": "track"
+  },
+  {
+   "duration": "1:23",
+   "position": "B5",
+   "title": "Tribute",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1784066-Shirley-Murdock-Shirley-Murdock",
+ "videos": [
+  {
+   "duration": 298,
+   "title": "Be Free",
+   "uri": "https://www.youtube.com/watch?v=6noU5BwGXoE"
+  },
+  {
+   "duration": 320,
+   "title": "No More",
+   "uri": "https://www.youtube.com/watch?v=wC9XjSVsR8c"
+  },
+  {
+   "duration": 302,
+   "title": "Shirley Murdock - Be Free",
+   "uri": "https://www.youtube.com/watch?v=egf_EBgdC-M"
+  },
+  {
+   "duration": 292,
+   "title": "Go on Without You",
+   "uri": "https://www.youtube.com/watch?v=LqbMzyGkZQA"
+  },
+  {
+   "duration": 237,
+   "title": "Truth or Dare",
+   "uri": "https://www.youtube.com/watch?v=_ZZGRwBSGS0"
+  },
+  {
+   "duration": 354,
+   "title": "Danger Zone",
+   "uri": "https://www.youtube.com/watch?v=GwweGfoDF2E"
+  },
+  {
+   "duration": 281,
+   "title": "Teaser",
+   "uri": "https://www.youtube.com/watch?v=x700_NSmv50"
+  },
+  {
+   "duration": 284,
+   "title": "The One I Need",
+   "uri": "https://www.youtube.com/watch?v=l89E5Jzo2jA"
+  },
+  {
+   "duration": 335,
+   "title": "As We Lay (Midnight Mix Version)",
+   "uri": "https://www.youtube.com/watch?v=uL6by1jn2Ys"
+  },
+  {
+   "duration": 184,
+   "title": "Tribute (Extended Mix Version)",
+   "uri": "https://www.youtube.com/watch?v=ebOfu9XccZw"
+  },
+  {
+   "duration": 408,
+   "title": "Shirley Murdock - As We Lay (1986)",
+   "uri": "https://www.youtube.com/watch?v=htVUHrDJqeI"
+  },
+  {
+   "duration": 324,
+   "title": "No More (Extended Mix Version)",
+   "uri": "https://www.youtube.com/watch?v=s-geoiNlYMw"
+  },
+  {
+   "duration": 292,
+   "title": "Go On Without You By Shirley Murdock",
+   "uri": "https://www.youtube.com/watch?v=7myBRPkaQjw"
+  },
+  {
+   "duration": 359,
+   "title": "As We Lay",
+   "uri": "https://www.youtube.com/watch?v=FpKq5xBO9PQ"
+  },
+  {
+   "duration": 355,
+   "title": "Shirley Murdock - Danger Zone (1985)",
+   "uri": "https://www.youtube.com/watch?v=w0h57OWJy1U"
+  },
+  {
+   "duration": 283,
+   "title": "SHIRLEY MURDOCK Teaser 1985",
+   "uri": "https://www.youtube.com/watch?v=V_4jsXWTTA0"
+  },
+  {
+   "duration": 283,
+   "title": "#nowplaying Shirley Murdock - The One I Need",
+   "uri": "https://www.youtube.com/watch?v=jU4ST2P5-Ec"
+  },
+  {
+   "duration": 85,
+   "title": "Tribute",
+   "uri": "https://www.youtube.com/watch?v=p4NcgsgypDY"
+  }
+ ],
+ "year": 1985
+}

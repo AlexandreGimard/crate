@@ -1,0 +1,163 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM",
+    "Unofficial Release"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 163349,
+ "images": [
+  {
+   "height": 494,
+   "resource_url": "https://i.discogs.com/UZDf8zeKLYWJiCSSqpiAhE4lGtkOkxItAtBYdjy_G5I/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzM0/OS0xMTU2Mzk4OTcw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/UZDf8zeKLYWJiCSSqpiAhE4lGtkOkxItAtBYdjy_G5I/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzM0/OS0xMTU2Mzk4OTcw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/BGF00WRvJd89qCzYqZX2NSstWdbK8acsQm9zs3wzOLY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzM0/OS0xMTU2Mzk4OTcw/LmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "LC 2001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 22804,
+   "name": "Loft Classics",
+   "resource_url": "https://api.discogs.com/labels/22804",
+   "thumbnail_url": "https://i.discogs.com/FbtX8oQClKu9KnBXLGzlCph-8B8VBPFapzke-jdp2Ck/rs:fit/g:sm/q:90/h:284/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyODA0/LTE0Njg4Nzc5MjMt/NTcxNS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Main artists are not mentioned on this release.\r\n\r\nA Side 45 RPM, B Side 33 ⅓ RPM\r\n",
+ "released": "1995",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Loft Classics (Volume II)",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 60450,
+     "join": "",
+     "name": "The Crusaders",
+     "resource_url": "https://api.discogs.com/artists/60450",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 56799,
+     "join": "",
+     "name": "Randy Crawford",
+     "resource_url": "https://api.discogs.com/artists/56799",
+     "role": "Vocals [Uncredited]",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Street Life (Special Full Length Disco Mix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 11648,
+     "join": "",
+     "name": "Johnny Hammond",
+     "resource_url": "https://api.discogs.com/artists/11648",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "J. Hammond",
+     "id": 11648,
+     "join": "",
+     "name": "Johnny Hammond",
+     "resource_url": "https://api.discogs.com/artists/11648",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Los Conquistadores Chocolatés",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 20559,
+     "join": "",
+     "name": "Dexter Wansel",
+     "resource_url": "https://api.discogs.com/artists/20559",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "D. Wansel",
+     "id": 20559,
+     "join": "",
+     "name": "Dexter Wansel",
+     "resource_url": "https://api.discogs.com/artists/20559",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Life On Mars",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/163349-Various-Loft-Classics-Volume-II",
+ "videos": [
+  {
+   "duration": 463,
+   "title": "THE CRUSADERS - Street Life (Full Length U.S. Disco Mix) [HQ]",
+   "uri": "https://www.youtube.com/watch?v=Jk9TW5U1_So"
+  },
+  {
+   "duration": 371,
+   "title": "Johnny Hammond-los conquistadores chocolate",
+   "uri": "https://www.youtube.com/watch?v=r_oPDKFmJ_Y"
+  },
+  {
+   "duration": 356,
+   "title": "Dexter Wansel - Life On Mars",
+   "uri": "https://www.youtube.com/watch?v=VHpk9krUJBI"
+  }
+ ],
+ "year": 1995
+}

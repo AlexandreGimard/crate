@@ -1,0 +1,152 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 731678,
+   "join": "",
+   "name": "Sorcerer (2)",
+   "resource_url": "https://api.discogs.com/artists/731678",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/QDUeNxUemxQQzXQXmurUGvtXD7eWkjJa_xip5x7FuH4/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTczMTY3/OC0xMjkwNzcyMTgy/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 20168647,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/TINVsftsS-WCFZHmiWUo53FnUt4NscgxPA1sVJzEUQI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTY4/NjQ3LTE2NTI5NDk1/MjQtMjE3Mi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/TINVsftsS-WCFZHmiWUo53FnUt4NscgxPA1sVJzEUQI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTY4/NjQ3LTE2NTI5NDk1/MjQtMjE3Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/JQYzbOqUGSdG_I93ze59myiAQGIHb949lWHXR8Eq-rE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTY4/NjQ3LTE2NTI5NDk1/MjQtMjE3Mi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "GBR035",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 607507,
+   "name": "Growing Bin Records",
+   "resource_url": "https://api.discogs.com/labels/607507",
+   "thumbnail_url": "https://i.discogs.com/v79KMkZS9ntpIbyhPuJ4K6AnUtSFdgRkkx-zQsYYlWY/rs:fit/g:sm/q:90/h:600/w:506/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTYwNzUw/Ny0xNjY0MTg3NzE2/LTg2MzIuanBlZw.jpeg"
+  }
+ ],
+ "notes": "finished copy (not TP)",
+ "released": "2021-09-00",
+ "styles": [
+  "Disco",
+  "Downtempo"
+ ],
+ "title": "Kids World",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "2000 Studio",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Disco Drums",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Bahia Brothers",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Spray Paint",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Feel Free",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Crunchy",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "First Wave",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Escape Route",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/20168647-Sorcerer-2-Kids-World",
+ "videos": [
+  {
+   "duration": 293,
+   "title": "2000 Studio",
+   "uri": "https://www.youtube.com/watch?v=XLPbdau5KOs"
+  },
+  {
+   "duration": 310,
+   "title": "Disco Drums",
+   "uri": "https://www.youtube.com/watch?v=qt8sTJPAHeY"
+  },
+  {
+   "duration": 245,
+   "title": "Bahia Brothers",
+   "uri": "https://www.youtube.com/watch?v=JEU8E2ygTmc"
+  },
+  {
+   "duration": 259,
+   "title": "Spray Paint",
+   "uri": "https://www.youtube.com/watch?v=1vG1QgX7BS0"
+  },
+  {
+   "duration": 240,
+   "title": "First Wave",
+   "uri": "https://www.youtube.com/watch?v=B8dkO5wv6VA"
+  },
+  {
+   "duration": 264,
+   "title": "Crunchy",
+   "uri": "https://www.youtube.com/watch?v=px4OCVddCoQ"
+  },
+  {
+   "duration": 198,
+   "title": "Fire Feel",
+   "uri": "https://www.youtube.com/watch?v=FsdaV8dBcGI"
+  },
+  {
+   "duration": 287,
+   "title": "Escape Route",
+   "uri": "https://www.youtube.com/watch?v=xxc-h9BFW00"
+  }
+ ],
+ "year": 2021
+}

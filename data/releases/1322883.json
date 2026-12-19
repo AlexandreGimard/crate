@@ -1,0 +1,111 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 247075,
+   "join": "Featuring",
+   "name": "The Wisemen",
+   "resource_url": "https://api.discogs.com/artists/247075",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/1ATsi7eFtW21RPFFGt9-RRStRxsszt4XGTkXf1Gqd8A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI0NzA3/NS0xMzU5MjYxNjQ0/LTc0MTkuanBlZw.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 711576,
+   "join": "",
+   "name": "Lester Mclean",
+   "resource_url": "https://api.discogs.com/artists/711576",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/82dTTGZGVwbIBrFzkRYONBdC1Xit8h9bgUhZsqZIiEw/rs:fit/g:sm/q:90/h:300/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcxMTU3/Ni0xNjgyNTc1NDc5/LTQ1NzguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1322883,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Sz0xluCrglfqtNN5t_5auAJtQRh2HkLINffdsl00SlE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjI4/ODMtMTI2MDcwMjQx/MC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Sz0xluCrglfqtNN5t_5auAJtQRh2HkLINffdsl00SlE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjI4/ODMtMTI2MDcwMjQx/MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/oGoaJMJPtYG1AX3EkJKkxsN2zS29LPBV-kvYRRrlEv0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjI4/ODMtMTI2MDcwMjQx/MC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCR-002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 32483,
+   "name": "Mi Casa Records Inc. (Canada)",
+   "resource_url": "https://api.discogs.com/labels/32483",
+   "thumbnail_url": "https://i.discogs.com/Pua99_WaGdkyC5VVmNrF4GV6MLdLXqcG-3OqGnoIGtM/rs:fit/g:sm/q:90/h:411/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMyNDgz/LTEzNTkyNjIwNTYt/ODU5Ni5qcGVn.jpeg"
+  }
+ ],
+ "notes": "All songs written and produced for Wiseman Productions.\r\n\r\nProduced, Mixed and recorded at Lyrics & Beats Productions, Toronto, Canada.\r\n\r\nMastered at Lacquer Channel Studios, Toronto, Canada.\r\n\r\n©2003 The Wisemen (SOCAN), 2003 Wisemen YYY'zmen publishing.\r\n",
+ "released": "2003",
+ "styles": [
+  "House"
+ ],
+ "title": "Sax Man",
+ "tracklist": [
+  {
+   "duration": "9:44",
+   "position": "A",
+   "title": "Sax Man (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:54",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1113989,
+     "join": "",
+     "name": "Darkman (10)",
+     "resource_url": "https://api.discogs.com/artists/1113989",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Sax Man (Darkman Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:32",
+   "extraartists": [
+    {
+     "anv": "R.E.",
+     "id": 812255,
+     "join": "",
+     "name": "Robin Eccleston",
+     "resource_url": "https://api.discogs.com/artists/812255",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Sax Man (Groove R.E. Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1322883-The-Wisemen-Featuring-Lester-Mclean-Sax-Man",
+ "videos": [],
+ "year": 2003
+}

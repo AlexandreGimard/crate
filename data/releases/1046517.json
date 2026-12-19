@@ -1,0 +1,99 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 881452,
+   "join": "",
+   "name": "Africali",
+   "resource_url": "https://api.discogs.com/artists/881452",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Ynqh55l_XJkS_PocRBjnhGrBDJro98RI3CBBxGODzog/rs:fit/g:sm/q:90/h:424/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg4MTQ1/Mi0xMjA3OTM5MzI1/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1046517,
+ "images": [
+  {
+   "height": 484,
+   "resource_url": "https://i.discogs.com/BDW-vzt4RWZ1fxwMh-Z7-QjD_63-jaW6QI8up1jEv4Y/rs:fit/g:sm/q:90/h:484/w:484/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDY1/MTctMTE4Nzc5MTU3/Ni5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/BDW-vzt4RWZ1fxwMh-Z7-QjD_63-jaW6QI8up1jEv4Y/rs:fit/g:sm/q:90/h:484/w:484/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDY1/MTctMTE4Nzc5MTU3/Ni5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/3e-UN8m0NVB9mHKIbWKLIuEdvY8pnF8plNY0Df2cAXw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDY1/MTctMTE4Nzc5MTU3/Ni5qcGVn.jpeg",
+   "width": 484
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EZS-7504",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2118,
+   "name": "Easy Street Records",
+   "resource_url": "https://api.discogs.com/labels/2118",
+   "thumbnail_url": "https://i.discogs.com/rXPJ0eCV8QBftnBFTf8BLuKLCSMVk9hgbdqxM5ef7SQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxMTgt/MTU3ODg0NTEwNi00/NzA1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Produced & arranged for East Coast Prod., Inc.\n\"An M & M Mix\"\nEngineered at Blank Tapes, Inc. Recording Studios.\nPublished by Yellow Dog Music Inc. ASCAP.\n(P) 1983 Aero Records, Inc.\n",
+ "released": "1983",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Ayiko Bia",
+ "tracklist": [
+  {
+   "duration": "5:30",
+   "position": "A",
+   "title": "Ayiko Bia (Vocal)",
+   "type_": "track"
+  },
+  {
+   "duration": "8:15",
+   "position": "B",
+   "title": "Ayiko Bia (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1046517-Africali-Ayiko-Bia",
+ "videos": [
+  {
+   "duration": 349,
+   "title": "Africali - Ayiko Bia (Vocal Mix) 1983",
+   "uri": "https://www.youtube.com/watch?v=cNSSEWfFWGU"
+  },
+  {
+   "duration": 505,
+   "title": "Africali - Ayiko Bia  (12\" Instrumental Mix)",
+   "uri": "https://www.youtube.com/watch?v=Ll-15jpoC-s"
+  },
+  {
+   "duration": 331,
+   "title": "Ayiko Bia - Vocal Mix",
+   "uri": "https://www.youtube.com/watch?v=c25gHIKehf0"
+  },
+  {
+   "duration": 502,
+   "title": "Ayiko Bia - Instrumental",
+   "uri": "https://www.youtube.com/watch?v=snJmc_E1h_I"
+  },
+  {
+   "duration": 503,
+   "title": "Ayiko Bia (Club Instrumental 12\" Mix)",
+   "uri": "https://www.youtube.com/watch?v=oEXCeIy77Xc"
+  }
+ ],
+ "year": 1983
+}

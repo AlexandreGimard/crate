@@ -1,0 +1,156 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 47742,
+   "join": "",
+   "name": "Diana Ross",
+   "resource_url": "https://api.discogs.com/artists/47742",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/2IVOEwnDKF5Frptyjz8yAHsvsqviRUpXJs485W2lEpw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3NzQy/LTE2NDkxOTc3MDMt/NjA0MC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 2153846,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/OGCn1O6mXESYg4weMVlINACheEd8mGzC8GcCsoNYXwA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTM4/NDYtMTI2NjkyNjgy/MC5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/OGCn1O6mXESYg4weMVlINACheEd8mGzC8GcCsoNYXwA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTM4/NDYtMTI2NjkyNjgy/MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/pxbLnf3NUQJbZ8NqONaYpiTjJDE3I9nFnQhch_X4BNM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTM4/NDYtMTI2NjkyNjgy/MC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2C 010-97629",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 33859,
+   "name": "Tamla Motown",
+   "resource_url": "https://api.discogs.com/labels/33859",
+   "thumbnail_url": "https://i.discogs.com/4b6nLoKZulCQqVXLDgcAOyO2MAsySO6S1OM6F8XS8_A/rs:fit/g:sm/q:90/h:336/w:337/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzODU5/LTE2NjkyOTQ5OTAt/MzQyMC5qcGVn.jpeg"
+  },
+  {
+   "catno": "2C 010 - 97.629",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 33859,
+   "name": "Tamla Motown",
+   "resource_url": "https://api.discogs.com/labels/33859",
+   "thumbnail_url": "https://i.discogs.com/4b6nLoKZulCQqVXLDgcAOyO2MAsySO6S1OM6F8XS8_A/rs:fit/g:sm/q:90/h:336/w:337/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzODU5/LTE2NjkyOTQ5OTAt/MzQyMC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "B side misspelled \"Kiss Me Know\"\r\nMade in France by Pathé Marconi EMI\r\nPrinted in France\r\n",
+ "released": "1976",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "Love Hangover",
+ "tracklist": [
+  {
+   "duration": "3:40",
+   "extraartists": [
+    {
+     "anv": "McLeod",
+     "id": 391753,
+     "join": "",
+     "name": "Marilyn McLeod",
+     "resource_url": "https://api.discogs.com/artists/391753",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Sawyer",
+     "id": 360451,
+     "join": "",
+     "name": "Pam Sawyer",
+     "resource_url": "https://api.discogs.com/artists/360451",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Love Hangover",
+   "type_": "track"
+  },
+  {
+   "duration": "2:42",
+   "extraartists": [
+    {
+     "anv": "G. C. Fuqua",
+     "id": 380085,
+     "join": "",
+     "name": "Gwen Gordy Fuqua",
+     "resource_url": "https://api.discogs.com/artists/380085",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "K. Lupper",
+     "id": 387039,
+     "join": "",
+     "name": "Kenneth Lupper",
+     "resource_url": "https://api.discogs.com/artists/387039",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Kiss Me Now",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2153846-Diana-Ross-Love-Hangover",
+ "videos": [
+  {
+   "duration": 165,
+   "title": "Kiss Me Now",
+   "uri": "https://www.youtube.com/watch?v=cTyCxNQN7GY"
+  },
+  {
+   "duration": 497,
+   "title": "Diana Ross - Love Hangover (2020 Eric Kupper Remix) (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=TzUSTOvXLtI"
+  },
+  {
+   "duration": 366,
+   "title": "Diana Ross - I'm Coming Out [Joey Negro Extended 12\" mix] (1993)",
+   "uri": "https://www.youtube.com/watch?v=hdYVknbP31A"
+  },
+  {
+   "duration": 511,
+   "title": "DIANA ROSS love hangover (FRANKIE KNUCKLES mix)",
+   "uri": "https://www.youtube.com/watch?v=lnwkt7cgwvo"
+  },
+  {
+   "duration": 469,
+   "title": "Love Hangover",
+   "uri": "https://www.youtube.com/watch?v=Y9-7rcKxIc8"
+  },
+  {
+   "duration": 228,
+   "title": "1976 HITS ARCHIVE: Love Hangover - Diana Ross (a #1 record--stereo 45 single version)",
+   "uri": "https://www.youtube.com/watch?v=9RJCifDGaUE"
+  }
+ ],
+ "year": 1976
+}

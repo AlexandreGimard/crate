@@ -1,0 +1,367 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 86549,
+   "join": "",
+   "name": "The Floaters",
+   "resource_url": "https://api.discogs.com/artists/86549",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/p_uNJzX0JkrYMYIRJmvQBU4xNPKcXzHRUy6-tt4Hu9k/rs:fit/g:sm/q:90/h:428/w:534/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg2NTQ5/LTEzMTI5Njk2MzMu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Pitman Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 576350,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/PLhDrCg4zpLp1GTzbG_hQqIlCGHNsLdgq0PXcPPRUjc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NjM1/MC0xMTczNDk0MDQw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/PLhDrCg4zpLp1GTzbG_hQqIlCGHNsLdgq0PXcPPRUjc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NjM1/MC0xMTczNDk0MDQw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/lrIYve03kOgyM9qibg-OfETIWKtZtECUFwHCWBaytdw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NjM1/MC0xMTczNDk0MDQw/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AB-1030",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12220,
+   "name": "ABC Records",
+   "resource_url": "https://api.discogs.com/labels/12220",
+   "thumbnail_url": "https://i.discogs.com/udS_QH1qWMk-d_ifklYNWBf1pTBet6PaHR9RcSI2Yco/rs:fit/g:sm/q:90/h:334/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMjIw/LTEyOTk5MDY0MzIu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "- Dennis Coffey appears courtesy of Westbound Records\n\nPublisher: Woodsong's Music Inc. (BMI) except A2, Miller Music Corp. (ASCAP) and B1, Bridgeport Music, Inc. (BMI)\n\nRecording Studios:\nPAC 3 - Detroit, Michigan, A1 to B2, B4\nSound Studio - Detroit, Michigan, B3, B5\nMastering: ABC Recording Studio, Inc., Los Angeles, California\n\n℗ 1977 ABC Records, Inc. © 1977 ABC Records, Inc.",
+ "released": "1977",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "The Floaters",
+ "tracklist": [
+  {
+   "duration": "11:49",
+   "extraartists": [
+    {
+     "anv": "A. Ingram",
+     "id": 451190,
+     "join": "",
+     "name": "Arnold Ingram",
+     "resource_url": "https://api.discogs.com/artists/451190",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Mitchell",
+     "id": 555926,
+     "join": "",
+     "name": "James Mitchell (2)",
+     "resource_url": "https://api.discogs.com/artists/555926",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Willis",
+     "id": 385738,
+     "join": "",
+     "name": "Marvin Willis",
+     "resource_url": "https://api.discogs.com/artists/385738",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Float On",
+   "type_": "track"
+  },
+  {
+   "duration": "4:53",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 124577,
+     "join": "",
+     "name": "Simon Napier-Bell",
+     "resource_url": "https://api.discogs.com/artists/124577",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 338056,
+     "join": "",
+     "name": "Vicki Wickham",
+     "resource_url": "https://api.discogs.com/artists/338056",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "You Don't Have To Say You Love Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:47",
+   "extraartists": [
+    {
+     "anv": "A. Ingram",
+     "id": 451190,
+     "join": "",
+     "name": "Arnold Ingram",
+     "resource_url": "https://api.discogs.com/artists/451190",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Mitchell",
+     "id": 555926,
+     "join": "",
+     "name": "James Mitchell (2)",
+     "resource_url": "https://api.discogs.com/artists/555926",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Willis",
+     "id": 385738,
+     "join": "",
+     "name": "Marvin Willis",
+     "resource_url": "https://api.discogs.com/artists/385738",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Got To Find A Way",
+   "type_": "track"
+  },
+  {
+   "duration": "3:04",
+   "extraartists": [
+    {
+     "anv": "A. Tilmon",
+     "id": 486033,
+     "join": "",
+     "name": "Abrim Tilmon",
+     "resource_url": "https://api.discogs.com/artists/486033",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Mitchell",
+     "id": 555926,
+     "join": "",
+     "name": "James Mitchell (2)",
+     "resource_url": "https://api.discogs.com/artists/555926",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "I Bet You Get The One You Love",
+   "type_": "track"
+  },
+  {
+   "duration": "3:58",
+   "extraartists": [
+    {
+     "anv": "A. Ingram",
+     "id": 451190,
+     "join": "",
+     "name": "Arnold Ingram",
+     "resource_url": "https://api.discogs.com/artists/451190",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Mitchell",
+     "id": 555926,
+     "join": "",
+     "name": "James Mitchell (2)",
+     "resource_url": "https://api.discogs.com/artists/555926",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Everything Happens For A Reason",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "extraartists": [
+    {
+     "anv": "A. Ingram",
+     "id": 451190,
+     "join": "",
+     "name": "Arnold Ingram",
+     "resource_url": "https://api.discogs.com/artists/451190",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Mitchell",
+     "id": 555926,
+     "join": "",
+     "name": "James Mitchell (2)",
+     "resource_url": "https://api.discogs.com/artists/555926",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Willis",
+     "id": 385738,
+     "join": "",
+     "name": "Marvin Willis",
+     "resource_url": "https://api.discogs.com/artists/385738",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Take One Step At A Time",
+   "type_": "track"
+  },
+  {
+   "duration": "5:09",
+   "extraartists": [
+    {
+     "anv": "A. Ingram",
+     "id": 451190,
+     "join": "",
+     "name": "Arnold Ingram",
+     "resource_url": "https://api.discogs.com/artists/451190",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Mitchell",
+     "id": 555926,
+     "join": "",
+     "name": "James Mitchell (2)",
+     "resource_url": "https://api.discogs.com/artists/555926",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Willis",
+     "id": 385738,
+     "join": "",
+     "name": "Marvin Willis",
+     "resource_url": "https://api.discogs.com/artists/385738",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "No Stronger Love",
+   "type_": "track"
+  },
+  {
+   "duration": "5:20",
+   "extraartists": [
+    {
+     "anv": "A. Ingram",
+     "id": 451190,
+     "join": "",
+     "name": "Arnold Ingram",
+     "resource_url": "https://api.discogs.com/artists/451190",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Mitchell",
+     "id": 555926,
+     "join": "",
+     "name": "James Mitchell (2)",
+     "resource_url": "https://api.discogs.com/artists/555926",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Willis",
+     "id": 385738,
+     "join": "",
+     "name": "Marvin Willis",
+     "resource_url": "https://api.discogs.com/artists/385738",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "I Am So Glad I Took My Time",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/576350-The-Floaters-The-Floaters",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "The Floaters - Float On   vinyl LP album (LP record)",
+   "uri": "https://www.youtube.com/watch?v=VxFDWWsDNc4"
+  },
+  {
+   "duration": 246,
+   "title": "Floaters - Float On • TopPop",
+   "uri": "https://www.youtube.com/watch?v=UnhfUbuvAaY"
+  },
+  {
+   "duration": 0,
+   "title": "Float On",
+   "uri": "https://www.youtube.com/watch?v=oTKFYUvTxD0"
+  },
+  {
+   "duration": 228,
+   "title": "Got To Find A Way",
+   "uri": "https://www.youtube.com/watch?v=NyiKoj7L2H4"
+  },
+  {
+   "duration": 323,
+   "title": "I Am So Glad I Took My Time",
+   "uri": "https://www.youtube.com/watch?v=kuMr_CWdEPk"
+  },
+  {
+   "duration": 240,
+   "title": "Everything Happens For A Reason",
+   "uri": "https://www.youtube.com/watch?v=Tgz3TbEDbhI"
+  },
+  {
+   "duration": 187,
+   "title": "I Bet You Get The One You Love",
+   "uri": "https://www.youtube.com/watch?v=TIC8292tzq8"
+  },
+  {
+   "duration": 306,
+   "title": "No Stronger Love",
+   "uri": "https://www.youtube.com/watch?v=xRRxsKfHZ20"
+  },
+  {
+   "duration": 247,
+   "title": "Take One Step At A Time",
+   "uri": "https://www.youtube.com/watch?v=Pn3gS4685kY"
+  },
+  {
+   "duration": 290,
+   "title": "You Don't Have To Say You Love Me",
+   "uri": "https://www.youtube.com/watch?v=Qx19v0Hye6M"
+  }
+ ],
+ "year": 1977
+}

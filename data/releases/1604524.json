@@ -1,0 +1,110 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 61270,
+   "join": "",
+   "name": "Gary's Gang",
+   "resource_url": "https://api.discogs.com/artists/61270",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/tDmmfvsFlFmJWURgjF9vOXsiVbSoGzCvRrID3jH0GIA/rs:fit/g:sm/q:90/h:444/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTYxMjcw/LTE3NDQ4MTk5MjAt/OTczNS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1604524,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/JJEUiZbPARDw7oatEaz1CK85AG3Xrj6cSTz502Er2OI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDQ1/MjQtMTQwMDUzOTcz/OS0xMTg4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/JJEUiZbPARDw7oatEaz1CK85AG3Xrj6cSTz502Er2OI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDQ1/MjQtMTQwMDUzOTcz/OS0xMTg4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/MGicN6JqYDBHfr49WraIuQ3WtKA9ZzcdjG6FvFdF_Q0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDQ1/MjQtMTQwMDUzOTcz/OS0xMTg4LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "23-10885",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "℗ 1978 CBS Inc.\n\nIn \"Disco Single\" company die-cut sleeve.",
+ "released": "1978",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Keep On Dancin'",
+ "tracklist": [
+  {
+   "duration": "7:15",
+   "position": "A",
+   "title": "Keep On Dancin'",
+   "type_": "track"
+  },
+  {
+   "duration": "5:45",
+   "position": "B",
+   "title": "Do It At The Disco",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1604524-Garys-Gang-Keep-On-Dancin",
+ "videos": [
+  {
+   "duration": 436,
+   "title": "Gary's Gang - Keep On Dancin' (1978)",
+   "uri": "https://www.youtube.com/watch?v=HZaUaicG8LI"
+  },
+  {
+   "duration": 459,
+   "title": "Gary's Gang - Keep On Dancin'",
+   "uri": "https://www.youtube.com/watch?v=VXYIDtEN8B4"
+  },
+  {
+   "duration": 383,
+   "title": "Gary's Gang - Do It At The Disco",
+   "uri": "https://www.youtube.com/watch?v=jja0KfHwjnk"
+  },
+  {
+   "duration": 424,
+   "title": "Keep On Dancin' - Gary's Gang",
+   "uri": "https://www.youtube.com/watch?v=2YUEkdYxzNA"
+  },
+  {
+   "duration": 436,
+   "title": "Garys Gang-keep on dancin",
+   "uri": "https://www.youtube.com/watch?v=MkoS962Fd8A"
+  },
+  {
+   "duration": 227,
+   "title": "Gary's Gang - Keep On Dancin' (1978 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=e7nFL7GFFcI"
+  },
+  {
+   "duration": 212,
+   "title": "Gary's Gang - Do It At The Disco (1978 Vinyl)",
+   "uri": "https://www.youtube.com/watch?v=h0-zc3Py-po"
+  }
+ ],
+ "year": 1978
+}

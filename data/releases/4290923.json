@@ -1,0 +1,651 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 64748,
+   "join": "",
+   "name": "Traffic",
+   "resource_url": "https://api.discogs.com/artists/64748",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/YtpCYTbdsW0TpR2PIjv5soJuD6HA8krq8fyr354kxfE/rs:fit/g:sm/q:90/h:489/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY0NzQ4/LTE3MzcwMzQ5MDEt/Nzc2My5wbmc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 4290923,
+ "images": [
+  {
+   "height": 594,
+   "resource_url": "https://i.discogs.com/7Z79sHIktpT6w83KclVeE3orHCfIrbHxXtVXT8BDL1w/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTA5/MjMtMTM2MTE5MzUz/NS03NTY1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/7Z79sHIktpT6w83KclVeE3orHCfIrbHxXtVXT8BDL1w/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTA5/MjMtMTM2MTE5MzUz/NS03NTY1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/rDPJt8GlrlIu5hoy7WpajbEK1t_5gGAg-vEAS7zLkC8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTA5/MjMtMTM2MTE5MzUz/NS03NTY1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "UAS 6676",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 4898,
+   "name": "United Artists Records",
+   "resource_url": "https://api.discogs.com/labels/4898",
+   "thumbnail_url": "https://i.discogs.com/dHyVAaNn4b_Gbv05fR1JFDZYAmyzXHpIy7G-AQmCdto/rs:fit/g:sm/q:90/h:600/w:561/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4OTgt/MTQxNDA0NDQ3MC0x/NjY3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Printed and made in the U.S.A.\r\n8-page lyric and picture booklet attached to inside of gatefold sleeve.",
+ "released": "1977",
+ "styles": [
+  "Psychedelic Rock",
+  "Prog Rock",
+  "Folk Rock",
+  "Blues Rock"
+ ],
+ "title": "Traffic",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Jim",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Steve",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Lead Guitar, Bass Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Dave",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Lead Vocals, Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Chris",
+     "id": 260852,
+     "join": "",
+     "name": "Chris Wood (2)",
+     "resource_url": "https://api.discogs.com/artists/260852",
+     "role": "Tenor Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "You Can All Join In",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Jim",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Chris",
+     "id": 260852,
+     "join": "",
+     "name": "Chris Wood (2)",
+     "resource_url": "https://api.discogs.com/artists/260852",
+     "role": "Flute",
+     "tracks": ""
+    },
+    {
+     "anv": "Dave",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Harmonica",
+     "tracks": ""
+    },
+    {
+     "anv": "Steve",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Lead Vocals, Organ, Guitar, Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Pearly Queen",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Jim",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Dave",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Lead Vocals, Guitar, Harmonica",
+     "tracks": ""
+    },
+    {
+     "anv": "Steve",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Rhythm Guitar, Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "Chris",
+     "id": 260852,
+     "join": "",
+     "name": "Chris Wood (2)",
+     "resource_url": "https://api.discogs.com/artists/260852",
+     "role": "Soprano Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Don't Be Sad",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Jim",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Drums, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "Steve",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Lead Vocals, Instruments [All Instruments Except]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Who Knows What Tomorrow May Bring",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Jim",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Dave",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Lead Vocals, Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Steve",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Piano, Bass Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Chris",
+     "id": 260852,
+     "join": "",
+     "name": "Chris Wood (2)",
+     "resource_url": "https://api.discogs.com/artists/260852",
+     "role": "Tenor Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Feelin' Alright?",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Chris",
+     "id": 260852,
+     "join": "",
+     "name": "Chris Wood (2)",
+     "resource_url": "https://api.discogs.com/artists/260852",
+     "role": "Flute",
+     "tracks": ""
+    },
+    {
+     "anv": "Dave",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Lead Vocals, Acoustic Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Jim",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Lead Vocals, Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Steve",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Piano, Bass Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Vagabond Virgin",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Jim",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Chris",
+     "id": 260852,
+     "join": "",
+     "name": "Chris Wood (2)",
+     "resource_url": "https://api.discogs.com/artists/260852",
+     "role": "Flute, Percussion [Coke Tin], Bells [Sleigh Bells]",
+     "tracks": ""
+    },
+    {
+     "anv": "Steve",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Lead Vocals, Guitar, Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Forty Thousand Headmen",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Dave",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Bass Guitar, Lead Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Jim",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Steve",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Organ, Harpsichord",
+     "tracks": ""
+    },
+    {
+     "anv": "Chris",
+     "id": 260852,
+     "join": "",
+     "name": "Chris Wood (2)",
+     "resource_url": "https://api.discogs.com/artists/260852",
+     "role": "Soprano Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Cryin' To Be Heard",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Jim",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "Steve",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Lead Vocals, Piano, Bass Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "Dave",
+     "id": 267654,
+     "join": "",
+     "name": "Dave Mason",
+     "resource_url": "https://api.discogs.com/artists/267654",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "Chris",
+     "id": 260852,
+     "join": "",
+     "name": "Chris Wood (2)",
+     "resource_url": "https://api.discogs.com/artists/260852",
+     "role": "Soprano Saxophone",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "No Time To Live",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Chris",
+     "id": 260852,
+     "join": "",
+     "name": "Chris Wood (2)",
+     "resource_url": "https://api.discogs.com/artists/260852",
+     "role": "Drums, Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "Steve",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Lead Vocals, Instruments [All Except]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 151369,
+     "join": "",
+     "name": "Jim Capaldi",
+     "resource_url": "https://api.discogs.com/artists/151369",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Means To An End",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4290923-Traffic-Traffic",
+ "videos": [
+  {
+   "duration": 217,
+   "title": "You Can All Join In",
+   "uri": "https://www.youtube.com/watch?v=jwQ42ah9v9I"
+  },
+  {
+   "duration": 260,
+   "title": "Pearly Queen",
+   "uri": "https://www.youtube.com/watch?v=lvMZ-0RTgeg"
+  },
+  {
+   "duration": 202,
+   "title": "Don't Be Sad",
+   "uri": "https://www.youtube.com/watch?v=AXGFbsFWAfg"
+  },
+  {
+   "duration": 194,
+   "title": "Who Knows What Tomorrow May Bring",
+   "uri": "https://www.youtube.com/watch?v=HuOaewwSOS0"
+  },
+  {
+   "duration": 322,
+   "title": "Vagabond Virgin",
+   "uri": "https://www.youtube.com/watch?v=p56faKZFfws"
+  },
+  {
+   "duration": 197,
+   "title": "Forty Thousand Headmen",
+   "uri": "https://www.youtube.com/watch?v=xeW-vxQaPVE"
+  },
+  {
+   "duration": 333,
+   "title": "Cryin' To Be Heard",
+   "uri": "https://www.youtube.com/watch?v=4rZZudSiJAs"
+  },
+  {
+   "duration": 303,
+   "title": "No Time To Live",
+   "uri": "https://www.youtube.com/watch?v=ZYRa85XP6r4"
+  },
+  {
+   "duration": 157,
+   "title": "Means To An End",
+   "uri": "https://www.youtube.com/watch?v=WiVUEA7Mgbo"
+  },
+  {
+   "duration": 0,
+   "title": "T̤r̤a̤f̤f̤i̤c̤--T̤r̤a̤f̤f̤i̤c̤-  1968 --Full Album  HQ",
+   "uri": "https://www.youtube.com/watch?v=jpMVnqHEZ7Q"
+  },
+  {
+   "duration": 257,
+   "title": "Traffic - \"Feelin' Alright?\" - Original LP - HQ",
+   "uri": "https://www.youtube.com/watch?v=jvAByzXT1U8"
+  }
+ ],
+ "year": 1977
+}

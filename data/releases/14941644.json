@@ -1,0 +1,173 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 4939303,
+   "join": ",",
+   "name": "Vidock",
+   "resource_url": "https://api.discogs.com/artists/4939303",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Mltt4e0JSFwYHLeDGBkUVcXPm4BU4bh2COm6Om9geGA/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ5Mzkz/MDMtMTQ3MTQ1MjQ3/Ni04MTA4LmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 7733989,
+   "join": ",",
+   "name": "Fanch (4)",
+   "resource_url": "https://api.discogs.com/artists/7733989",
+   "role": "",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 7568133,
+   "join": "",
+   "name": "Edits De Nantes",
+   "resource_url": "https://api.discogs.com/artists/7568133",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul",
+  "Folk, World, & Country"
+ ],
+ "id": 14941644,
+ "images": [
+  {
+   "height": 577,
+   "resource_url": "https://i.discogs.com/Oi6pLWpVvHCNyPzzAhMkk8pf0afXsVa-xPlMrAvozV4/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTQx/NjQ0LTE1ODQ0NjQy/OTQtNTc2Ny5wbmc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/Oi6pLWpVvHCNyPzzAhMkk8pf0afXsVa-xPlMrAvozV4/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTQx/NjQ0LTE1ODQ0NjQy/OTQtNTc2Ny5wbmc.jpeg",
+   "uri150": "https://i.discogs.com/4yFWW3Jso_7WHjAaCAoKgfdw9RNQVmQ5g0ZgwO_YZ00/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTQx/NjQ0LTE1ODQ0NjQy/OTQtNTc2Ny5wbmc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ABS-ED001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1525747,
+   "name": "Abstrack Records",
+   "resource_url": "https://api.discogs.com/labels/1525747",
+   "thumbnail_url": "https://i.discogs.com/-uWpMi-rTXyeK27DgIsYjsm781VO6tCK-NJu_NfTzAA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1MjU3/NDctMTU2MDI0NTcy/NC00NzMwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Alexis Raverdy credited as Modish. Appearing as a logo on the center label.",
+ "released": "2020-04-30",
+ "styles": [
+  "Tribal",
+  "Latin",
+  "Zouk"
+ ],
+ "title": "Abstrack Edits 001",
+ "tracklist": [
+  {
+   "duration": "6:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 7568133,
+     "join": "",
+     "name": "Edits De Nantes",
+     "resource_url": "https://api.discogs.com/artists/7568133",
+     "role": "Edited By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Sahel",
+   "type_": "track"
+  },
+  {
+   "duration": "7:43",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4939303,
+     "join": "",
+     "name": "Vidock",
+     "resource_url": "https://api.discogs.com/artists/4939303",
+     "role": "Edited By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Touba",
+   "type_": "track"
+  },
+  {
+   "duration": "5:33",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4939303,
+     "join": "",
+     "name": "Vidock",
+     "resource_url": "https://api.discogs.com/artists/4939303",
+     "role": "Edited By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Assez",
+   "type_": "track"
+  },
+  {
+   "duration": "6:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 7733989,
+     "join": "",
+     "name": "Fanch (4)",
+     "resource_url": "https://api.discogs.com/artists/7733989",
+     "role": "Edited By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Noz Tal G",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/14941644-Vidock-Fanch-4-Edits-De-Nantes-Abstrack-Edits-001",
+ "videos": [
+  {
+   "duration": 374,
+   "title": "Edits de Nantes - Sahel",
+   "uri": "https://www.youtube.com/watch?v=NsT3a7Mxi4s"
+  },
+  {
+   "duration": 466,
+   "title": "TOUBA - Vidock Edit [Abstrack Records] 2020",
+   "uri": "https://www.youtube.com/watch?v=pa8V7u8IryQ"
+  },
+  {
+   "duration": 334,
+   "title": "ASSEZ - VIDOCK EDIT (ABS-ED001)",
+   "uri": "https://www.youtube.com/watch?v=d6YNcMZWeZ4"
+  },
+  {
+   "duration": 384,
+   "title": "Fanch - NOZ TAL G (Abstrack Records)",
+   "uri": "https://www.youtube.com/watch?v=uXqunZJetj0"
+  }
+ ],
+ "year": 2020
+}

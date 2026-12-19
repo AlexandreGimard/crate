@@ -1,0 +1,149 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 8249578,
+ "images": [
+  {
+   "height": 578,
+   "resource_url": "https://i.discogs.com/PTCXEtYd1HZET89MI4eksslFT0vuKFxrvENhfX8AVhU/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNDk1/NzgtMTQ1Nzk0OTQy/Mi01MTY3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/PTCXEtYd1HZET89MI4eksslFT0vuKFxrvENhfX8AVhU/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNDk1/NzgtMTQ1Nzk0OTQy/Mi01MTY3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/t1pNheSg4VrWaFcKf7nl1f72TmKIaLPdfUEbytGnEfc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNDk1/NzgtMTQ1Nzk0OTQy/Mi01MTY3LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "LARWW01",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12,
+   "name": "Large Records",
+   "resource_url": "https://api.discogs.com/labels/12",
+   "thumbnail_url": "https://i.discogs.com/qpeuCJHCmk8Mqt7wjoVbiAsU6PB9gcU8iBNSbBCBVg4/rs:fit/g:sm/q:90/h:337/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyLTE1/MDU0MDU5MzUtOTQx/OC5wbmc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2016-03-00",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Wax Weapons 1",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4603440,
+     "join": "",
+     "name": "Studioheist",
+     "resource_url": "https://api.discogs.com/artists/4603440",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Chicago Thing",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3577707,
+     "join": "",
+     "name": "Jordan O'Regan",
+     "resource_url": "https://api.discogs.com/artists/3577707",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A2",
+   "title": "Park Row",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 1504692,
+     "join": "",
+     "name": "Sek (2)",
+     "resource_url": "https://api.discogs.com/artists/1504692",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "Homeboy Gang",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4341338,
+     "join": "",
+     "name": "Sebb Junior",
+     "resource_url": "https://api.discogs.com/artists/4341338",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "Good Time",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8249578-Various-Wax-Weapons-1",
+ "videos": [
+  {
+   "duration": 411,
+   "title": "Jordan O'Regan | Park Row",
+   "uri": "https://www.youtube.com/watch?v=HpI0BZFIDLs"
+  },
+  {
+   "duration": 395,
+   "title": "Studioheist | Chicago Thing",
+   "uri": "https://www.youtube.com/watch?v=lXS_WFdklec"
+  },
+  {
+   "duration": 389,
+   "title": "Sek | Homeboy Gang",
+   "uri": "https://www.youtube.com/watch?v=FUD2n_HWxP0"
+  },
+  {
+   "duration": 382,
+   "title": "Sebb Junior | Good Time",
+   "uri": "https://www.youtube.com/watch?v=nOC0GL26nqk"
+  }
+ ],
+ "year": 2016
+}

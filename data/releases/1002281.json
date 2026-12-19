@@ -1,0 +1,170 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 112154,
+   "join": "",
+   "name": "Electric Light Orchestra",
+   "resource_url": "https://api.discogs.com/artists/112154",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/zix4mDdhVw9pLgzjTT71kXhXXQ2skAC6azEedpkSAXE/rs:fit/g:sm/q:90/h:337/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMjE1/NC0xNjYzMjUxMDc3/LTMzOTkuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Club Edition"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 1002281,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/v88ddPHHEPpMRD4ZOE4re2BPCn_tIYnkOVB7XVUxSws/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDIy/ODEtMTE4Mjc4NzM2/OC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/v88ddPHHEPpMRD4ZOE4re2BPCn_tIYnkOVB7XVUxSws/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDIy/ODEtMTE4Mjc4NzM2/OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/ACilAuu9Byuws4oPwX3YeqKgI38P4ZSruho9O4Y_nTA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDIy/ODEtMTE4Mjc4NzM2/OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "318865",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2055,
+   "name": "Jet Records",
+   "resource_url": "https://api.discogs.com/labels/2055",
+   "thumbnail_url": "https://i.discogs.com/pUxpy782dqxi6EENuWnMFP_5lrDWPQNR9Ej983WFRvw/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIwNTUt/MTY1NzQwMTc4MC04/NjczLnBuZw.jpeg"
+  }
+ ],
+ "notes": "Gatefold CB 271 57 Club-Edition\nReleased with printed inner sleeve\n\n",
+ "released": "1979",
+ "styles": [
+  "Pop Rock",
+  "Prog Rock",
+  "Symphonic Rock"
+ ],
+ "title": "Discovery",
+ "tracklist": [
+  {
+   "duration": "4:42",
+   "position": "A1",
+   "title": "Shine A Little Love",
+   "type_": "track"
+  },
+  {
+   "duration": "3:42",
+   "position": "A2",
+   "title": "Confusion",
+   "type_": "track"
+  },
+  {
+   "duration": "5:09",
+   "position": "A3",
+   "title": "Need Her Love",
+   "type_": "track"
+  },
+  {
+   "duration": "4:17",
+   "position": "A4",
+   "title": "The Diary Of Horace Wimp",
+   "type_": "track"
+  },
+  {
+   "duration": "4:31",
+   "position": "B1",
+   "title": "Last Train To London",
+   "type_": "track"
+  },
+  {
+   "duration": "4:20",
+   "position": "B2",
+   "title": "Midnight Blue",
+   "type_": "track"
+  },
+  {
+   "duration": "3:56",
+   "position": "B3",
+   "title": "On The Run",
+   "type_": "track"
+  },
+  {
+   "duration": "4:14",
+   "position": "B4",
+   "title": "Wishing",
+   "type_": "track"
+  },
+  {
+   "duration": "4:08",
+   "position": "B5",
+   "title": "Don't Bring Me Down",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1002281-Electric-Light-Orchestra-Discovery",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Electric Light Orchestra_._Discovery (1979)(Full Album)",
+   "uri": "https://www.youtube.com/watch?v=eKkieWVvvNE"
+  },
+  {
+   "duration": 282,
+   "title": "Shine a Little Love",
+   "uri": "https://www.youtube.com/watch?v=pU9qoM5S2xY"
+  },
+  {
+   "duration": 222,
+   "title": "Confusion",
+   "uri": "https://www.youtube.com/watch?v=EuhsVL1KrgM"
+  },
+  {
+   "duration": 312,
+   "title": "Need Her Love",
+   "uri": "https://www.youtube.com/watch?v=sW4NypkFWAY"
+  },
+  {
+   "duration": 257,
+   "title": "The Diary of Horace Wimp",
+   "uri": "https://www.youtube.com/watch?v=CIZlyfY0URA"
+  },
+  {
+   "duration": 271,
+   "title": "Last Train to London",
+   "uri": "https://www.youtube.com/watch?v=u8axoBf5QWo"
+  },
+  {
+   "duration": 258,
+   "title": "Midnight Blue",
+   "uri": "https://www.youtube.com/watch?v=qAsscag1hs0"
+  },
+  {
+   "duration": 236,
+   "title": "On the Run",
+   "uri": "https://www.youtube.com/watch?v=rUT3evGCIpU"
+  },
+  {
+   "duration": 254,
+   "title": "Wishing",
+   "uri": "https://www.youtube.com/watch?v=o33pTgyDmPI"
+  },
+  {
+   "duration": 244,
+   "title": "Don't Bring Me Down",
+   "uri": "https://www.youtube.com/watch?v=kW0HZy8J0v0"
+  }
+ ],
+ "year": 1979
+}

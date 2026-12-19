@@ -1,0 +1,211 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 255672,
+   "join": "",
+   "name": "The Jimi Hendrix Experience",
+   "resource_url": "https://api.discogs.com/artists/255672",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/cUqu3D8zu0Gd4P71y6q9jxRCskheqkuK-J3NdD5Dv4M/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1NTY3/Mi0xNzc3NjU0NTc1/LTExNDIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 2705661,
+ "images": [
+  {
+   "height": 500,
+   "resource_url": "https://i.discogs.com/wAw2sQiJCinGuF3JbIFsnIgY6VJ04HgpQyXRZ7H7Y-E/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDU2/NjEtMTM1MzA3NjA4/Mi0xMzcxLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/wAw2sQiJCinGuF3JbIFsnIgY6VJ04HgpQyXRZ7H7Y-E/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDU2/NjEtMTM1MzA3NjA4/Mi0xMzcxLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/ijAazWSrbAS2GhgBLfneHsSjBPGjBUN5wOJYKsWyOlE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDU2/NjEtMTM1MzA3NjA4/Mi0xMzcxLmpwZWc.jpeg",
+   "width": 500
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2482 119",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  },
+  {
+   "catno": "2482119",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "On back cover:\nPolydor Special 2482119\n\nDistribuzione Phonogram s.p.a. - Printed and made in Italy.\n\nGrafica Centonze / Como\n\n℗1967\nCover by Mario Convertino \n\non labels:\nMade In Italy ℗1973\n\nReleased with different covers.\n\nThis release has NO black frame line on front cover.\n- For a similar release but with a black frame line, also printed by [url=https://www.discogs.com/label/278983-Grafica-Centonze]Grafica Centonze[/url], see [url=https://www.discogs.com/release/14315670-The-Jimi-Hendrix-Experience-The-Jimi-Hendrix-Experience]The Jimi Hendrix Experience[/url].\n- For another similar release with a black frame line, but not printed by [url=https://www.discogs.com/label/278983-Grafica-Centonze]Grafica Centonze[/url] and with \"D.R.\" on labels, see [url=https://www.discogs.com/release/26910206-The-Jimi-Hendrix-Experience-The-Jimi-Hendrix-Experience]The Jimi Hendrix Experience[/url].",
+ "released": null,
+ "styles": [
+  "Psychedelic Rock",
+  "Classic Rock",
+  "Blues Rock"
+ ],
+ "title": "The Jimi Hendrix Experience",
+ "tracklist": [
+  {
+   "duration": "4:45",
+   "position": "A1",
+   "title": "Exp/Up From The Skies",
+   "type_": "track"
+  },
+  {
+   "duration": "2:50",
+   "position": "A2",
+   "title": "Spanish Castle Magic",
+   "type_": "track"
+  },
+  {
+   "duration": "1:40",
+   "position": "A3",
+   "title": "Wait Until Tomorrow",
+   "type_": "track"
+  },
+  {
+   "duration": "2:15",
+   "position": "A4",
+   "title": "Ain't No Telling",
+   "type_": "track"
+  },
+  {
+   "duration": "1:25",
+   "position": "A5",
+   "title": "Little Wing",
+   "type_": "track"
+  },
+  {
+   "duration": "3:53",
+   "position": "A6",
+   "title": "If Six Was Nine 1 - 2",
+   "type_": "track"
+  },
+  {
+   "duration": "3:35",
+   "position": "B1",
+   "title": "You've Got Me Floating",
+   "type_": "track"
+  },
+  {
+   "duration": "2:35",
+   "position": "B2",
+   "title": "Castles Made Of Sand",
+   "type_": "track"
+  },
+  {
+   "duration": "2:31",
+   "position": "B3",
+   "title": "She's So Fine",
+   "type_": "track"
+  },
+  {
+   "duration": "3:30",
+   "position": "B4",
+   "title": "One Rainy Wish",
+   "type_": "track"
+  },
+  {
+   "duration": "2:10",
+   "position": "B5",
+   "title": "Little Miss Lover",
+   "type_": "track"
+  },
+  {
+   "duration": "3:55",
+   "position": "B6",
+   "title": "Bold As Love",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2705661-The-Jimi-Hendrix-Experience-The-Jimi-Hendrix-Experience",
+ "videos": [
+  {
+   "duration": 116,
+   "title": "Exp",
+   "uri": "https://www.youtube.com/watch?v=7rOeELO4v20"
+  },
+  {
+   "duration": 145,
+   "title": "Jimi Hendrix - Little Wing (Mono) UHQR 45RPM",
+   "uri": "https://www.youtube.com/watch?v=5vuXu9QSxNM"
+  },
+  {
+   "duration": 178,
+   "title": "Up From The Skies",
+   "uri": "https://www.youtube.com/watch?v=wagVqW_cD5c"
+  },
+  {
+   "duration": 184,
+   "title": "Spanish Castle Magic",
+   "uri": "https://www.youtube.com/watch?v=P6lDmcrRths"
+  },
+  {
+   "duration": 183,
+   "title": "Wait Until Tomorrow",
+   "uri": "https://www.youtube.com/watch?v=D73GE04-l5s"
+  },
+  {
+   "duration": 109,
+   "title": "Ain't No Telling",
+   "uri": "https://www.youtube.com/watch?v=JBRO7W50PUo"
+  },
+  {
+   "duration": 146,
+   "title": "Little Wing",
+   "uri": "https://www.youtube.com/watch?v=j1gfAStPNlU"
+  },
+  {
+   "duration": 335,
+   "title": "If 6 Was 9",
+   "uri": "https://www.youtube.com/watch?v=cQCM2vHIZ3o"
+  },
+  {
+   "duration": 169,
+   "title": "You Got Me Floatin'",
+   "uri": "https://www.youtube.com/watch?v=lOfv4k63vtQ"
+  },
+  {
+   "duration": 169,
+   "title": "Castles Made of Sand",
+   "uri": "https://www.youtube.com/watch?v=MpbBc30DbQw"
+  },
+  {
+   "duration": 222,
+   "title": "One Rainy Wish",
+   "uri": "https://www.youtube.com/watch?v=2ytmDeSJC2Y"
+  },
+  {
+   "duration": 252,
+   "title": "Bold as Love",
+   "uri": "https://www.youtube.com/watch?v=ZYxfOxjswxc"
+  },
+  {
+   "duration": 142,
+   "title": "Little Miss Lover",
+   "uri": "https://www.youtube.com/watch?v=faty99ema9w"
+  }
+ ],
+ "year": 0
+}

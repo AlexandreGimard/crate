@@ -1,0 +1,144 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 257876,
+   "join": "",
+   "name": "France Gall",
+   "resource_url": "https://api.discogs.com/artists/257876",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wwUR4rYAMTrxDxqSNlfMPA63p-c2_Jf8Eh6pGgquIMA/rs:fit/g:sm/q:90/h:600/w:545/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1Nzg3/Ni0xNzM0MTQxMzgy/LTM3MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 16341555,
+ "images": [
+  {
+   "height": 593,
+   "resource_url": "https://i.discogs.com/_7s7nNpwta44phqPhlWPeUwliDH1OXq-6rnscGK9bt0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzQx/NTU1LTE2MDcxNzM0/NTYtNzE5NC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/_7s7nNpwta44phqPhlWPeUwliDH1OXq-6rnscGK9bt0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzQx/NTU1LTE2MDcxNzM0/NTYtNzE5NC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/P5gMoF4B4YT1cUWb8WTJkyqVq4pUOanAuoy_uYueUfg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzQx/NTU1LTE2MDcxNzM0/NTYtNzE5NC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ATL 50 857",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  },
+  {
+   "catno": "50 857",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  },
+  {
+   "catno": "50857",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": "Similar to [r14459861] with Label variation\ndifferent position of label code on labels \nlabel code on back cover bottom right\nRim text on 2 lines in both german & english\n",
+ "released": "1981",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Tout Pour La Musique",
+ "tracklist": [
+  {
+   "duration": "4:40",
+   "position": "A1",
+   "title": "Tout Pour La Musique",
+   "type_": "track"
+  },
+  {
+   "duration": "4:45",
+   "position": "A2",
+   "title": "Les Accidents D'amour",
+   "type_": "track"
+  },
+  {
+   "duration": "3:46",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 370134,
+     "join": "",
+     "name": "Michel Bernholc",
+     "resource_url": "https://api.discogs.com/artists/370134",
+     "role": "Arranged By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "La Fille De Shannon",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "position": "A4",
+   "title": "La Prière Des Petits Humains",
+   "type_": "track"
+  },
+  {
+   "duration": "4:40",
+   "position": "B1",
+   "title": "Résiste",
+   "type_": "track"
+  },
+  {
+   "duration": "2:40",
+   "position": "B2",
+   "title": "Amor También (Tout Le Monde Chante)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:30",
+   "position": "B3",
+   "title": "Vahine",
+   "type_": "track"
+  },
+  {
+   "duration": "2:55",
+   "position": "B4",
+   "title": "Diego Libre Dans Sa Tête",
+   "type_": "track"
+  },
+  {
+   "duration": "2:20",
+   "position": "B5",
+   "title": "Ceux Qui Aiment",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/16341555-France-Gall-Tout-Pour-La-Musique",
+ "videos": [],
+ "year": 1981
+}

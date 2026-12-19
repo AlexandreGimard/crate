@@ -1,0 +1,150 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 8405,
+   "join": "",
+   "name": "Skyy",
+   "resource_url": "https://api.discogs.com/artists/8405",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/jiG5TDIxBemLonYPzwDzHrGKwxMdqgvQc74KZcOvRIQ/rs:fit/g:sm/q:90/h:452/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg0MDUt/MTI0OTczMDIxNS5q/cGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 402154,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Taudww3iyWX2wuVOfe-xiW7vSE8bez4SNHEFfY-H-TM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMjE1/NC0xNDI2MjcwMTI4/LTIzMjQuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Taudww3iyWX2wuVOfe-xiW7vSE8bez4SNHEFfY-H-TM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMjE1/NC0xNDI2MjcwMTI4/LTIzMjQuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/I3mVe8krnySOY8uOXf2gORWf5NOUcYz2bXmxb_WmJyU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMjE1/NC0xNDI2MjcwMTI4/LTIzMjQuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "V-15226",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 654,
+   "name": "Capitol Records",
+   "resource_url": "https://api.discogs.com/labels/654",
+   "thumbnail_url": "https://i.discogs.com/jOm50Ncnop3VOhKg0rYbdvq7epxn5mnXdOWfVQNjOBg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1NC0x/NzgxODU0Mzk3LTU2/MzcuanBlZw.jpeg"
+  }
+ ],
+ "notes": "One To One Music\nProduced for Alligator Bit Him Production\nFrom the LP \"From The Left Side\" ST-12448\n℗ © 1986 Capitol Records, Inc.\nMfd. by Capitol Records, Inc., a subsidiary of Capitol Industries-EMI, Inc., U.S.A.\nPrinted in U.S.A.\n\nTrack listing as on labels, sleeve sticker on cover lists mix versions as:\nA : Givin' It (To You) (Long Version)\nB1: Givin' It (To You) (Dub Version)\nB2: Givin' It (To You) (Single Version)\n\nEarly copies were imported to the UK and an additional sticker placed over the US Hype sticker with the UK Cat. No. shown.",
+ "released": "1986",
+ "styles": [
+  "Electro",
+  "Disco",
+  "Funk",
+  "Boogie"
+ ],
+ "title": "Givin' It (To You)",
+ "tracklist": [
+  {
+   "duration": "6:03",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 39294,
+     "join": "",
+     "name": "The Latin Rascals",
+     "resource_url": "https://api.discogs.com/artists/39294",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 65673,
+     "join": "",
+     "name": "Jay Burnett",
+     "resource_url": "https://api.discogs.com/artists/65673",
+     "role": "Engineer",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Givin' It (To You) (Special Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:43",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 39294,
+     "join": "",
+     "name": "The Latin Rascals",
+     "resource_url": "https://api.discogs.com/artists/39294",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 65673,
+     "join": "",
+     "name": "Jay Burnett",
+     "resource_url": "https://api.discogs.com/artists/65673",
+     "role": "Engineer",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Givin' It (To You) (Dub Vs.)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:58",
+   "position": "B2",
+   "title": "Givin' It (To You)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/402154-Skyy-Givin-It-To-You",
+ "videos": [
+  {
+   "duration": 365,
+   "title": "Skyy - Givin' It (To You) (Special Mix)",
+   "uri": "https://www.youtube.com/watch?v=pEKpF4N1VqI"
+  },
+  {
+   "duration": 345,
+   "title": "Givin' It (To You)",
+   "uri": "https://www.youtube.com/watch?v=sFWANxkG-3w"
+  },
+  {
+   "duration": 248,
+   "title": "Skyy - Givin' It To You (1986)",
+   "uri": "https://www.youtube.com/watch?v=xX2R9PXLhXY"
+  },
+  {
+   "duration": 242,
+   "title": "Jealousitis",
+   "uri": "https://www.youtube.com/watch?v=8hXiigZyJrg"
+  },
+  {
+   "duration": 463,
+   "title": "New York Skyy - Givin' it (To You)  \" 12\" Dub 1986 \"",
+   "uri": "https://www.youtube.com/watch?v=WD5YhCnWq7U"
+  }
+ ],
+ "year": 1986
+}

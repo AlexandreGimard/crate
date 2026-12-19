@@ -1,0 +1,234 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 17957,
+   "join": "",
+   "name": "T-Connection",
+   "resource_url": "https://api.discogs.com/artists/17957",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/vISTIbFvgNQvsigt35EAlGwFegekItsrhTWG1B6EVPE/rs:fit/g:sm/q:90/h:482/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3OTU3/LTE2MzIwNzUyMjkt/ODMwMC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Reissue",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 4347352,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/fxGYksU-1gT0P_ZTYA9r5VKrQSFpuXJlNPcoPb7l6BQ/rs:fit/g:sm/q:90/h:600/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDcz/NTItMTczNzc3NTcy/MS03NjAzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/fxGYksU-1gT0P_ZTYA9r5VKrQSFpuXJlNPcoPb7l6BQ/rs:fit/g:sm/q:90/h:600/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDcz/NTItMTczNzc3NTcy/MS03NjAzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/r-Fw9QnvPWzxmgwfcNMNj7K8aGyRmsUy8C-ENXHnOgQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDcz/NTItMTczNzc3NTcy/MS03NjAzLmpwZWc.jpeg",
+   "width": 581
+  }
+ ],
+ "labels": [
+  {
+   "catno": "HCL-2217",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 11713,
+   "name": "T.K. Records",
+   "resource_url": "https://api.discogs.com/labels/11713",
+   "thumbnail_url": "https://i.discogs.com/185SFET57FpLV_vM1tiXnUP3RFqrPnnwJb8V23eLGKs/rs:fit/g:sm/q:90/h:378/w:378/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExNzEz/LTE1NDAwNjA5ODAt/NTM4MC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Produced for TransAmerica Prods., Inc.\n\nA side\nDrum Break Intro. 3:08\nSecond Drum Break 1:30\n(Spirals indicate drum breaks)\nFrom the LP \"T-Connection\" (Dash 30009)\nPublished by Sherlyn Publ. Co., Inc. (BMI)/Decibel Publ. Co., (BMI)/T-Conn (BMI)\n\nB side\nFrom the LP \"On Fire\" (Dash 30008)\nPublished by Sherlyn Publ. Co., Inc. (BMI)/Decibel Publ. Co., (BMI)\n\n℗ 1990 T.K. Productions Inc.",
+ "released": "1990",
+ "styles": [
+  "Disco"
+ ],
+ "title": "At Midnight / Playin' Games",
+ "tracklist": [
+  {
+   "duration": "9:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 141179,
+     "join": "",
+     "name": "Cory Wade",
+     "resource_url": "https://api.discogs.com/artists/141179",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 17957,
+     "join": "",
+     "name": "T-Connection",
+     "resource_url": "https://api.discogs.com/artists/17957",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Coakley",
+     "id": 252543,
+     "join": "",
+     "name": "Theophilus Coakley",
+     "resource_url": "https://api.discogs.com/artists/252543",
+     "role": "Arranged By [Horns], Arranged By [Strings]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 418889,
+     "join": "",
+     "name": "Bert Dovo",
+     "resource_url": "https://api.discogs.com/artists/418889",
+     "role": "Arranged By [Horns], Arranged By [Strings], Conductor [Horns & Strings]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 408432,
+     "join": "",
+     "name": "Gary Vandy",
+     "resource_url": "https://api.discogs.com/artists/408432",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 141179,
+     "join": "",
+     "name": "Cory Wade",
+     "resource_url": "https://api.discogs.com/artists/141179",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 418885,
+     "join": "",
+     "name": "David Mackey",
+     "resource_url": "https://api.discogs.com/artists/418885",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 252543,
+     "join": "",
+     "name": "Theophilus Coakley",
+     "resource_url": "https://api.discogs.com/artists/252543",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "At Midnight",
+   "type_": "track"
+  },
+  {
+   "duration": "3:55",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 30415,
+     "join": "",
+     "name": "Alex Sadkin",
+     "resource_url": "https://api.discogs.com/artists/30415",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 17957,
+     "join": "",
+     "name": "T-Connection",
+     "resource_url": "https://api.discogs.com/artists/17957",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Coakley",
+     "id": 252543,
+     "join": "",
+     "name": "Theophilus Coakley",
+     "resource_url": "https://api.discogs.com/artists/252543",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Playin' Games",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4347352-T-Connection-At-Midnight-Playin-Games",
+ "videos": [
+  {
+   "duration": 585,
+   "title": "At Midnight (12\" Disco Version)",
+   "uri": "https://www.youtube.com/watch?v=_ZGe5JbiTig"
+  },
+  {
+   "duration": 216,
+   "title": "1979 T--Connection - At Midnight (45 single version)",
+   "uri": "https://www.youtube.com/watch?v=gFByJUEZ2B4"
+  },
+  {
+   "duration": 230,
+   "title": "T-CONNECTION  Playin' Games",
+   "uri": "https://www.youtube.com/watch?v=Hm2-dw6uBG0"
+  },
+  {
+   "duration": 377,
+   "title": "T-Connection - At Midnight (Re-edit)",
+   "uri": "https://www.youtube.com/watch?v=9XqOU9Y4jEc"
+  },
+  {
+   "duration": 421,
+   "title": "At Midnight (Faithful Mix)",
+   "uri": "https://www.youtube.com/watch?v=GMUPekXPgfc"
+  },
+  {
+   "duration": 485,
+   "title": "At Midnight (Raw Mix)",
+   "uri": "https://www.youtube.com/watch?v=aeeJWhHEq2o"
+  },
+  {
+   "duration": 300,
+   "title": "At Midnight (feat. T-Connection) [Percussion Mix]",
+   "uri": "https://www.youtube.com/watch?v=gJsF6cwvFB0"
+  },
+  {
+   "duration": 348,
+   "title": "At Midnight (feat. T-Connection) [Classic Club Mix]",
+   "uri": "https://www.youtube.com/watch?v=j2K71Yv_CXw"
+  },
+  {
+   "duration": 321,
+   "title": "At Midnight (feat. T-Connection) [Dubby Mix]",
+   "uri": "https://www.youtube.com/watch?v=06TBFmfx7JA"
+  },
+  {
+   "duration": 205,
+   "title": "At Midnight (Dr Packer Remix)",
+   "uri": "https://www.youtube.com/watch?v=8acmsppwRfE"
+  },
+  {
+   "duration": 424,
+   "title": "At Midnight (Dr Packer Dubstrumental Mix)",
+   "uri": "https://www.youtube.com/watch?v=qSQUneNBUb0"
+  }
+ ],
+ "year": 1990
+}

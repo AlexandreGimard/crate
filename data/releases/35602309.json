@@ -1,0 +1,200 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "EP",
+    "Promo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 35602309,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/PRN4UC8yHTnH1F-QJcvs9T2OJtp_3kbuzQ4UTkuVBUU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjAy/MzA5LTE3NjI1OTU1/NTYtNTkxNC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/PRN4UC8yHTnH1F-QJcvs9T2OJtp_3kbuzQ4UTkuVBUU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjAy/MzA5LTE3NjI1OTU1/NTYtNTkxNC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/73jevAgwBQdVpJCrJUuqELoztaU79pJExF4-16FV96I/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjAy/MzA5LTE3NjI1OTU1/NTYtNTkxNC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "LGF 019",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1367790,
+   "name": "Legofunk Records",
+   "resource_url": "https://api.discogs.com/labels/1367790",
+   "thumbnail_url": "https://i.discogs.com/KjCDim6qQeY37sIKN5sB0awkVKEw2CL2Ci4AG14qRJk/rs:fit/g:sm/q:90/h:408/w:358/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNjc3/OTAtMTU4NDMyNTkz/Ny03MDMwLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2025-10-27",
+ "styles": [
+  "Balearic",
+  "Disco",
+  "Funk",
+  "House",
+  "Jazzdance"
+ ],
+ "title": "Super Disco Edits",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 6111932,
+     "join": "",
+     "name": "Lego Edit",
+     "resource_url": "https://api.discogs.com/artists/6111932",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Dance Girl",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2939011,
+     "join": "",
+     "name": "Chewy Rubs",
+     "resource_url": "https://api.discogs.com/artists/2939011",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A2",
+   "title": "Tokin'",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 4782556,
+     "join": "",
+     "name": "Scruscru",
+     "resource_url": "https://api.discogs.com/artists/4782556",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A3",
+   "title": "Brass & Jazz",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 5008129,
+     "join": "",
+     "name": "Frank Virgilio",
+     "resource_url": "https://api.discogs.com/artists/5008129",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "Where Is The Light",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 12099775,
+     "join": "",
+     "name": "Sparkling Attitude",
+     "resource_url": "https://api.discogs.com/artists/12099775",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "The Valley Of Temples",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 8824438,
+     "join": "",
+     "name": "The Magic Track",
+     "resource_url": "https://api.discogs.com/artists/8824438",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B3",
+   "title": "Ghetto Grandma",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/35602309-Various-Super-Disco-Edits",
+ "videos": [
+  {
+   "duration": 278,
+   "title": "Sparkling Attitude - The Valley Of Temples",
+   "uri": "https://www.youtube.com/watch?v=vPw4lykwhWM"
+  },
+  {
+   "duration": 373,
+   "title": "Lego Edit - Dance Girl (Legofunk Italy)",
+   "uri": "https://www.youtube.com/watch?v=Ak5m-p1LRC8"
+  },
+  {
+   "duration": 371,
+   "title": "Chewy Rubs - Tokin'",
+   "uri": "https://www.youtube.com/watch?v=uU3Dhmm7tgI"
+  },
+  {
+   "duration": 302,
+   "title": "Brass & Jazz",
+   "uri": "https://www.youtube.com/watch?v=73DcnkJ8rP0"
+  },
+  {
+   "duration": 319,
+   "title": "Frank Virgilio - Where Is The Light",
+   "uri": "https://www.youtube.com/watch?v=TKaY9dueNNM"
+  },
+  {
+   "duration": 327,
+   "title": "The Magic Track - Ghetto Grandma (Legofunk Italy)",
+   "uri": "https://www.youtube.com/watch?v=5NMlTHTlcCQ"
+  }
+ ],
+ "year": 2025
+}

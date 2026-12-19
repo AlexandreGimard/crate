@@ -1,0 +1,122 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 51302,
+   "join": "",
+   "name": "AJ",
+   "resource_url": "https://api.discogs.com/artists/51302",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Test Pressing"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Orange"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1143336,
+ "images": [
+  {
+   "height": 473,
+   "resource_url": "https://i.discogs.com/EFBkiO1LpUYonNmlFtwLImRfjpXVANcXQwyyM1i3K3c/rs:fit/g:sm/q:90/h:473/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDMz/MzYtMTE5Nzk4Mzkx/My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/EFBkiO1LpUYonNmlFtwLImRfjpXVANcXQwyyM1i3K3c/rs:fit/g:sm/q:90/h:473/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDMz/MzYtMTE5Nzk4Mzkx/My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/7uSkyz2ZnzfMSzdtp-4CjqANoHgU5UeJVB9RUOHJUPQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDMz/MzYtMTE5Nzk4Mzkx/My5qcGVn.jpeg",
+   "width": 466
+  }
+ ],
+ "labels": [
+  {
+   "catno": "YO-1003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 721,
+   "name": "Yellorange",
+   "resource_url": "https://api.discogs.com/labels/721",
+   "thumbnail_url": "https://i.discogs.com/Zuea8cu1SV0PczKao7GsJXl6JvNsT6QNLEH-8PPdXyI/rs:fit/g:sm/q:90/h:168/w:470/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTcyMS0x/MjkzNDU3NDk5Lmpw/ZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1998",
+ "styles": [
+  "House",
+  "Garage House"
+ ],
+ "title": "Can't Get Enough",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Can't Get Enough (Tabu Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 18466,
+     "join": "",
+     "name": "Frank 'O Moiraghi",
+     "resource_url": "https://api.discogs.com/artists/18466",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Can't Get Enough (Frank-O Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Can't Get Enough (Tabu Beats)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1143336-AJ-Cant-Get-Enough",
+ "videos": [
+  {
+   "duration": 411,
+   "title": "AJ - Can't Get Enough (Tabu Mix)",
+   "uri": "https://www.youtube.com/watch?v=IazFf1VDHTU"
+  },
+  {
+   "duration": 243,
+   "title": "AJ – Can't Get Enough (Tabu Beats) - ZYX Music – ZYX 8933-12 (1998)",
+   "uri": "https://www.youtube.com/watch?v=IzP5ttsZZGU"
+  },
+  {
+   "duration": 587,
+   "title": "AJ - Can't Get Enough (Frank-O-Mix) (1998)",
+   "uri": "https://www.youtube.com/watch?v=O4GziFkw5Bc"
+  },
+  {
+   "duration": 390,
+   "title": "AJ - Can't Get Enough (Kerri Chandler Vox Remix)",
+   "uri": "https://www.youtube.com/watch?v=i5-dsIRmcwA"
+  },
+  {
+   "duration": 395,
+   "title": "AJ | Can't Get Enough (Kerri Chandler Vox Remix)",
+   "uri": "https://www.youtube.com/watch?v=zMi7IoG9ZsI"
+  },
+  {
+   "duration": 390,
+   "title": "AJ -  Can't Get Enough (Kerri Chandler Vox Remix)",
+   "uri": "https://www.youtube.com/watch?v=9Boci9Y2Oqc"
+  }
+ ],
+ "year": 1998
+}

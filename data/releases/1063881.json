@@ -1,0 +1,80 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 47512,
+   "join": "",
+   "name": "The Isley Brothers",
+   "resource_url": "https://api.discogs.com/artists/47512",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/duUKKLGhu7CbYygYq7Fr3bkp6EcbyvE0pu6Hpp53wkU/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3NTEy/LTE1MDAxOTMxNDAt/NDIxNy5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Maxi-Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1063881,
+ "images": [
+  {
+   "height": 402,
+   "resource_url": "https://i.discogs.com/osFeCuCc_gEkG1p5tXGRpuoVyECEdTc_uWGqlStzB0c/rs:fit/g:sm/q:90/h:402/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjM4/ODEtMTIzOTY0MzIw/MC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/osFeCuCc_gEkG1p5tXGRpuoVyECEdTc_uWGqlStzB0c/rs:fit/g:sm/q:90/h:402/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjM4/ODEtMTIzOTY0MzIw/MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/kcSMAoZ9iTkfzNqr3lYPUCD_grR3wPQw_WrnceSzXVA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjM4/ODEtMTIzOTY0MzIw/MC5qcGVn.jpeg",
+   "width": 400
+  }
+ ],
+ "labels": [
+  {
+   "catno": "0-20675",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1000,
+   "name": "Warner Bros. Records",
+   "resource_url": "https://api.discogs.com/labels/1000",
+   "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Produced for A. Winbush Productions, Inc. \nProduction Company: Exotic Productions, Inc.\n\nOriginal version available on the Isley Brothers album\n[m=122756]' on Warner Bros. Records (1-25586)\n\nAngel Notes Music/USA Exotic Music ASCAP\n\n℗1987 Warner Bros. Records, Inc. for the U.S.\n\nDistributed in a generic / Warner Bros. company sleeve",
+ "released": "1987",
+ "styles": [
+  "Soul"
+ ],
+ "title": "Smooth Sailin' Tonight",
+ "tracklist": [
+  {
+   "duration": "6:10",
+   "position": "A",
+   "title": "Smooth Sailin' Tonight (Extended Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:10",
+   "position": "B",
+   "title": "Smooth Sailin' Tonight (Dub Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1063881-The-Isley-Brothers-Smooth-Sailin-Tonight",
+ "videos": [
+  {
+   "duration": 301,
+   "title": "The Isley Brothers - Smooth Sailin' Tonight",
+   "uri": "https://www.youtube.com/watch?v=1yyk01tBcbI"
+  }
+ ],
+ "year": 1987
+}

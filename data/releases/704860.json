@@ -1,0 +1,179 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 147894,
+   "join": "",
+   "name": "Roland Brival",
+   "resource_url": "https://api.discogs.com/artists/147894",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/d06xp_c9BQk3EzmJTjNkQt3lT3QDo6k4dYy9eoB_Q_o/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0Nzg5/NC0xMzIwODM4MjM1/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue",
+    "Remastered"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Blues"
+ ],
+ "id": 704860,
+ "images": [
+  {
+   "height": 300,
+   "resource_url": "https://i.discogs.com/f8doexo3qRam6r-cxjS915f9ex_VNPQKCNHy1xLkbZw/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDg2/MC0xMjU5ODQ2NzAx/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/f8doexo3qRam6r-cxjS915f9ex_VNPQKCNHy1xLkbZw/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDg2/MC0xMjU5ODQ2NzAx/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/qgVxnYnK_VqyVevWNNuuH15GBbtQsIhZFU_-UtKTWsg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDg2/MC0xMjU5ODQ2NzAx/LmpwZWc.jpeg",
+   "width": 300
+  }
+ ],
+ "labels": [
+  {
+   "catno": "YEB 2005",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 6505,
+   "name": "Isma'a",
+   "resource_url": "https://api.discogs.com/labels/6505"
+  }
+ ],
+ "notes": "Recorded 1980, Re-mastered 2001 @ Translab, France",
+ "released": "2001",
+ "styles": [
+  "Fusion",
+  "Modal"
+ ],
+ "title": "Créole Gypsy",
+ "tracklist": [
+  {
+   "duration": "7:35",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 531687,
+     "join": "",
+     "name": "Philip Luc",
+     "resource_url": "https://api.discogs.com/artists/531687",
+     "role": "Bassoon",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Créole Gypsy",
+   "type_": "track"
+  },
+  {
+   "duration": "4:25",
+   "position": "A2",
+   "title": "Abcd",
+   "type_": "track"
+  },
+  {
+   "duration": "6:40",
+   "position": "A3",
+   "title": "Tan Joue Mab",
+   "type_": "track"
+  },
+  {
+   "duration": "7:05",
+   "position": "B1",
+   "title": "Tunji",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 531687,
+     "join": "",
+     "name": "Philip Luc",
+     "resource_url": "https://api.discogs.com/artists/531687",
+     "role": "Bassoon",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Chaj Milé-a",
+   "type_": "track"
+  },
+  {
+   "duration": "6:50",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 531685,
+     "join": "",
+     "name": "Jean-Claude Montredon",
+     "resource_url": "https://api.discogs.com/artists/531685",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Just For You (Eden)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/704860-Roland-Brival-Créole-Gypsy",
+ "videos": [
+  {
+   "duration": 456,
+   "title": "Créole Gypsy",
+   "uri": "https://www.youtube.com/watch?v=Eow98FTqSNI"
+  },
+  {
+   "duration": 267,
+   "title": "ABCD",
+   "uri": "https://www.youtube.com/watch?v=yhmsCsplAbM"
+  },
+  {
+   "duration": 401,
+   "title": "Tan Jou Mab",
+   "uri": "https://www.youtube.com/watch?v=0cOC8WnOpc4"
+  },
+  {
+   "duration": 428,
+   "title": "Tunji",
+   "uri": "https://www.youtube.com/watch?v=bzOJIst6DNc"
+  },
+  {
+   "duration": 306,
+   "title": "Chaj Mile-a",
+   "uri": "https://www.youtube.com/watch?v=HKsmMkcHT-M"
+  },
+  {
+   "duration": 411,
+   "title": "Just for You (Eden)",
+   "uri": "https://www.youtube.com/watch?v=Fjh5teGpJeQ"
+  },
+  {
+   "duration": 0,
+   "title": "Roland Brival - Créole Gypsy",
+   "uri": "https://www.youtube.com/watch?v=NKDF1YpbkrI"
+  },
+  {
+   "duration": 48,
+   "title": "Martinican artist and poet Roland Brival reflects on his album ‘Créole Gypsy’ #jazz #martinique #fy",
+   "uri": "https://www.youtube.com/watch?v=8T6z6tu7FnI"
+  },
+  {
+   "duration": 53,
+   "title": "Roland Brival tells us more about his 1980 album ‘Créole Gypsy’ 🎷#jazzmusic #80s #martinique",
+   "uri": "https://www.youtube.com/watch?v=6cRwahhdEmo"
+  }
+ ],
+ "year": 2001
+}

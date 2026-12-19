@@ -1,0 +1,251 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 194,
+   "join": "",
+   "name": "Various",
+   "resource_url": "https://api.discogs.com/artists/194",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Compilation"
+   ],
+   "name": "Vinyl",
+   "qty": "3"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 6551940,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/B_6xbLfisr_Is-2zH0FC74JUTN3mrIgsNQe5O-lTlDI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTE5/NDAtMTQ5NzU3MjEw/Ni01MzA4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/B_6xbLfisr_Is-2zH0FC74JUTN3mrIgsNQe5O-lTlDI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTE5/NDAtMTQ5NzU3MjEw/Ni01MzA4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/iCJg52wpa0sYqk0ucQnP97-suMP--u_lqEet0DIXOMw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTE5/NDAtMTQ5NzU3MjEw/Ni01MzA4LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SAL 2014-2",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 751,
+   "name": "Salsoul Records",
+   "resource_url": "https://api.discogs.com/labels/751",
+   "thumbnail_url": "https://i.discogs.com/LXIbRCtMsT-z69KTlwBUzmGrJnR_ps9vbXglZTVC_sc/rs:fit/g:sm/q:90/h:210/w:346/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1MS0x/NjQ2MjM1MTc2LTcz/NTIuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2015-01-19",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Larry Levan's Paradise Garage (The Legend Of Dance Music Vol. 2)",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 8600,
+     "join": "",
+     "name": "First Choice",
+     "resource_url": "https://api.discogs.com/artists/8600",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A1",
+   "title": "Let No Man Put Asunder",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 8405,
+     "join": "",
+     "name": "Skyy",
+     "resource_url": "https://api.discogs.com/artists/8405",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "A2",
+   "title": "First Time Around",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3470,
+     "join": "",
+     "name": "The Salsoul Orchestra",
+     "resource_url": "https://api.discogs.com/artists/3470",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B1",
+   "title": "The Salsoul Hustle",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 8600,
+     "join": "",
+     "name": "First Choice",
+     "resource_url": "https://api.discogs.com/artists/8600",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "B2",
+   "title": "Love Thang",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 10589,
+     "join": "",
+     "name": "Candido",
+     "resource_url": "https://api.discogs.com/artists/10589",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "C",
+   "title": "Thousand Finger Man",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 17413,
+     "join": "",
+     "name": "Loleatta Holloway",
+     "resource_url": "https://api.discogs.com/artists/17413",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "D1",
+   "title": "Catch Me On The Rebound",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 52318,
+     "join": "",
+     "name": "Kebekelektrik",
+     "resource_url": "https://api.discogs.com/artists/52318",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "D2",
+   "title": "War Dance",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 9461,
+     "join": "",
+     "name": "Instant Funk",
+     "resource_url": "https://api.discogs.com/artists/9461",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "E",
+   "title": "I Got My Mind Made Up (You Can Get It Girl)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 17959,
+     "join": "",
+     "name": "Bunny Sigler",
+     "resource_url": "https://api.discogs.com/artists/17959",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "F1",
+   "title": "By The Way You Dance (12 inch remix II)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 3470,
+     "join": "",
+     "name": "The Salsoul Orchestra",
+     "resource_url": "https://api.discogs.com/artists/3470",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "position": "F2",
+   "title": "You're Just The Right Size",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6551940-Various-Larry-Levans-Paradise-Garage-The-Legend-Of-Dance-Music-Vol-2",
+ "videos": [
+  {
+   "duration": 453,
+   "title": "Candido - Thousand Finger Man (HQ) 1979",
+   "uri": "https://www.youtube.com/watch?v=8HJE5uBMyYA"
+  },
+  {
+   "duration": 394,
+   "title": "[New York] Skyy – First Time Around (Special Remix) A (HQ)",
+   "uri": "https://www.youtube.com/watch?v=8f3ZHBqOgqw"
+  },
+  {
+   "duration": 404,
+   "title": "Skyy  -  First Time Around",
+   "uri": "https://www.youtube.com/watch?v=L4m4XFOHViQ"
+  },
+  {
+   "duration": 612,
+   "title": "Bunny Sigler - By The Way You Dance (Larry Levan Mix)",
+   "uri": "https://www.youtube.com/watch?v=4QgKf9c4-5Y"
+  }
+ ],
+ "year": 2015
+}

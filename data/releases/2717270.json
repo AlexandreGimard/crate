@@ -1,0 +1,157 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 394617,
+   "join": "",
+   "name": "Véronique Sanson",
+   "resource_url": "https://api.discogs.com/artists/394617",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/y43UxWJbxfIgstW02ftHXqw0uKKXVKCgkmBf8vfJQm0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM5NDYx/Ny0xMzk0Mzg2MjA0/LTYwNDIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 2717270,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/cEo7qzMCO0UDEVS5XEHwomi80tqlBkQBFs35IITMqkU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTcy/NzAtMTM4Mjk2ODg4/Ni01MTI2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/cEo7qzMCO0UDEVS5XEHwomi80tqlBkQBFs35IITMqkU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTcy/NzAtMTM4Mjk2ODg4/Ni01MTI2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/7rKHPl7StQeKrsxOE-o0HG37eO4YhC0y3S9r03IFfkc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTcy/NzAtMTM4Mjk2ODg4/Ni01MTI2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "52.180",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 651,
+   "name": "Elektra",
+   "resource_url": "https://api.discogs.com/labels/651",
+   "thumbnail_url": "https://i.discogs.com/7IF4_7mC2pKLD1z0VwHX7dQwilfeiq4zBww61ijrzXw/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1MS0x/NjYwMjQ3ODcwLTUw/MDQuanBlZw.jpeg"
+  },
+  {
+   "catno": "ELK 52 180",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 651,
+   "name": "Elektra",
+   "resource_url": "https://api.discogs.com/labels/651",
+   "thumbnail_url": "https://i.discogs.com/7IF4_7mC2pKLD1z0VwHX7dQwilfeiq4zBww61ijrzXw/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY1MS0x/NjYwMjQ3ODcwLTUw/MDQuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Gatefold Sleeve;\n(P)&(C) 1979 WEA Filipacchi Music, Made in France (on sleeve)\nEd. Piano Blanc\n\nMade in Germany by WEA Musik GmbH.  (on labels)\n\nA similar issue [url=https://www.discogs.com/release/11049819]without the I.D.N. logo on down left corner also exists.[/url]",
+ "released": "1979",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "7ème",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Toute Une Vie Sans Te Voir",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Je Suis La Seule",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Ma Révérence",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Si Je Danse Pour Toi",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Lérida (Dans La Ville De)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Celui Qui N'essaie Pas (Ne Se Trompe Qu'une Seule Fois)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Mi-Maitre, Mi-Esclave",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Maso",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Salsa",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Pour Celle Que J'aime",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2717270-Véronique-Sanson-7ème",
+ "videos": [
+  {
+   "duration": 258,
+   "title": "Toute une vie sans te voir (Remasterisé en 2008)",
+   "uri": "https://www.youtube.com/watch?v=mcGTsMni6Ss"
+  },
+  {
+   "duration": 360,
+   "title": "Lerida (Dans la ville de) (Remasterisé en 2008)",
+   "uri": "https://www.youtube.com/watch?v=6UpfvB-qP_4"
+  },
+  {
+   "duration": 272,
+   "title": "Maso (Remasterisé en 2008)",
+   "uri": "https://www.youtube.com/watch?v=HcLcxLHmb0A"
+  },
+  {
+   "duration": 275,
+   "title": "Salsa (Remasterisé en 2008)",
+   "uri": "https://www.youtube.com/watch?v=ByLBA_df6GM"
+  },
+  {
+   "duration": 200,
+   "title": "Pour celle que j'aime (Remasterisé en 2008)",
+   "uri": "https://www.youtube.com/watch?v=Zlsda4ZgOXk"
+  }
+ ],
+ "year": 1979
+}

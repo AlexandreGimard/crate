@@ -1,0 +1,156 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 16794,
+   "join": "",
+   "name": "Sylvester",
+   "resource_url": "https://api.discogs.com/artists/16794",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/tuOBESVuw1XAO5P-rD4wz8WmDqs55jzWbQBdUco6guw/rs:fit/g:sm/q:90/h:486/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2Nzk0/LTE1OTgyMTUxODct/ODc3Mi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 3515744,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/n1ukqFGcq6PYVSdyluTAFcs17xIyGv0wJymntUpZfFM/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTU3/NDQtMTM0NjkyNzU5/NC00NTc1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/n1ukqFGcq6PYVSdyluTAFcs17xIyGv0wJymntUpZfFM/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTU3/NDQtMTM0NjkyNzU5/NC00NTc1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/sZsEhblYE5Om6KoDH9z3IaBDo4WkmKZ7PBh1a3zoV2E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTU3/NDQtMTM0NjkyNzU5/NC00NTc1LmpwZWc.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "INT 10500",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 23175,
+   "name": "CGD",
+   "resource_url": "https://api.discogs.com/labels/23175",
+   "thumbnail_url": "https://i.discogs.com/coYKFwYZsd_D3sGidVMtmEuZVxJFxW-T6_CcwjMB4PM/rs:fit/g:sm/q:90/h:317/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMTc1/LTE0MjYzNjAxMjQt/NzI0MS5wbmc.jpeg"
+  }
+ ],
+ "notes": "℗ 1983 Megatone Records",
+ "released": "1983",
+ "styles": [
+  "Hi NRG",
+  "Disco"
+ ],
+ "title": "Band Of Gold",
+ "tracklist": [
+  {
+   "duration": "3:52",
+   "position": "A",
+   "title": "Band Of Gold (Radio Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:53",
+   "position": "B",
+   "title": "Band Of Gold (Dub Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3515744-Sylvester-Band-Of-Gold",
+ "videos": [
+  {
+   "duration": 227,
+   "title": "Sylvester - Band of Gold",
+   "uri": "https://www.youtube.com/watch?v=cHH4ShdqyTw"
+  },
+  {
+   "duration": 315,
+   "title": "Sylvester – Band Of Gold (Dub Mix)",
+   "uri": "https://www.youtube.com/watch?v=rASWtY0nyyU"
+  },
+  {
+   "duration": 443,
+   "title": "Sylvester - Band of Gold",
+   "uri": "https://www.youtube.com/watch?v=3_5GEZ1QhXY"
+  },
+  {
+   "duration": 442,
+   "title": "Sylvester-Band Of Gold",
+   "uri": "https://www.youtube.com/watch?v=1d0d8TR1_kE"
+  },
+  {
+   "duration": 449,
+   "title": "Sylvester - Band Of Gold (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=HnXgtHT8Y4o"
+  },
+  {
+   "duration": 469,
+   "title": "Sylvester  - Band of Gold (Clubhouse Mix)",
+   "uri": "https://www.youtube.com/watch?v=9-MgDvwSAZU"
+  },
+  {
+   "duration": 0,
+   "title": "new bar sylvester \"band of gold don't stop\" 1st anniversary 1985",
+   "uri": "https://www.youtube.com/watch?v=5gPXueICAdI"
+  },
+  {
+   "duration": 372,
+   "title": "Band of gold- Sylvester.wmv",
+   "uri": "https://www.youtube.com/watch?v=SXkAnnorKLw"
+  },
+  {
+   "duration": 119,
+   "title": "Sylvester - Band Of Gold (Radio Edit)",
+   "uri": "https://www.youtube.com/watch?v=-hs4cGKTMug"
+  },
+  {
+   "duration": 443,
+   "title": "Sylvester   Band of Gold Remix",
+   "uri": "https://www.youtube.com/watch?v=vP_D8JhDl4I"
+  },
+  {
+   "duration": 237,
+   "title": "Sylvester - Band Of Gold [Clubhouse Edit]",
+   "uri": "https://www.youtube.com/watch?v=Ps9kogfKSH0"
+  },
+  {
+   "duration": 454,
+   "title": "Sylvester ‎– Band Of Gold, COLECCION DE VINILOS, VINYL COLLECTION",
+   "uri": "https://www.youtube.com/watch?v=iem83_ovN7A"
+  },
+  {
+   "duration": 434,
+   "title": "Sylvester - Band Of Gold (Orion Edit)",
+   "uri": "https://www.youtube.com/watch?v=V-Yrx8Ns1lU"
+  },
+  {
+   "duration": 443,
+   "title": "Sylvester - Band of gold 1983",
+   "uri": "https://www.youtube.com/watch?v=gO98VakZjUI"
+  },
+  {
+   "duration": 458,
+   "title": "Sylvester - Band Of Gold",
+   "uri": "https://www.youtube.com/watch?v=cjCaHkxTBhA"
+  },
+  {
+   "duration": 448,
+   "title": "180 - Sylvester - Band Of Gold (U.S.A. 1983) High Energy Music",
+   "uri": "https://www.youtube.com/watch?v=Hsst1kZTw0E"
+  }
+ ],
+ "year": 1983
+}

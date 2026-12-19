@@ -1,0 +1,131 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 26912,
+   "join": "",
+   "name": "Falco",
+   "resource_url": "https://api.discogs.com/artists/26912",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/JPYARZ-KOiEOwl1LT9120J8OfLF97g03Xf8LCMYObaw/rs:fit/g:sm/q:90/h:600/w:491/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2OTEy/LTEzMjAwNjM1Mjku/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 327913,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/xKIkfXiayfGTL6xSWuxS4r_ssONCcQpQtZ-OiSVo4MI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzkx/My0xMTcxNzU5NzU0/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/xKIkfXiayfGTL6xSWuxS4r_ssONCcQpQtZ-OiSVo4MI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzkx/My0xMTcxNzU5NzU0/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/FqRQznLT3FtDOMKzC6vZy3STsgzPqVv7T2i-sQdWKPU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzkx/My0xMTcxNzU5NzU0/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SP-12170",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": "B1 mix name not listed.\nB2 listed just as The \"Vienna Girls\" Sax Mix Max.\n\n℗ 1985 A&M Records, Inc.\n\nThis was packaged in a plain die-cut sleeve.\nR on bottom of labels refer to RCA Records Pressing Plant, Indianapolis\n",
+ "released": "1985",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Rock Me Amadeus / Vienna Calling",
+ "tracklist": [
+  {
+   "duration": "6:10",
+   "extraartists": [
+    {
+     "anv": "Boris Granaich",
+     "id": 72084,
+     "join": "",
+     "name": "Boris Granich",
+     "resource_url": "https://api.discogs.com/artists/72084",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 117015,
+     "join": "",
+     "name": "Christer Modig",
+     "resource_url": "https://api.discogs.com/artists/117015",
+     "role": "Edited By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Rock Me Amadeus (The American Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:38",
+   "position": "B1",
+   "title": "Vienna Calling (The Metternich Arrival-Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:59",
+   "position": "B2",
+   "title": "Vienna Calling (The \"Vienna Girls\" Sax Mix Max)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/327913-Falco-Rock-Me-Amadeus-Vienna-Calling",
+ "videos": [
+  {
+   "duration": 459,
+   "title": "Vienna Calling (Metternich Arrival Mix)",
+   "uri": "https://www.youtube.com/watch?v=16bz_VP2w5k"
+  },
+  {
+   "duration": 225,
+   "title": "Falco - Rock Me Amadeus (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=cVikZ8Oe_XA"
+  },
+  {
+   "duration": 358,
+   "title": "Rock Me Amadeus (The American Edit) - Falco [12\" single]",
+   "uri": "https://www.youtube.com/watch?v=qSaPQj_9C-I"
+  },
+  {
+   "duration": 258,
+   "title": "Falco - Vienna Calling (The ''Vienna Girls'' Sax Mix Max) HQ AUDIO",
+   "uri": "https://www.youtube.com/watch?v=MLSDn4jVYgU"
+  },
+  {
+   "duration": 502,
+   "title": "Rock Me Amadeus (Salieri Version)",
+   "uri": "https://www.youtube.com/watch?v=P9qqyXZACVI"
+  },
+  {
+   "duration": 374,
+   "title": "Falco - Rock Me Amadeus (the american edit)",
+   "uri": "https://www.youtube.com/watch?v=njvDJEa3YUg"
+  }
+ ],
+ "year": 1985
+}

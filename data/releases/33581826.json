@@ -1,0 +1,160 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 16175218,
+   "join": "",
+   "name": "Pambelé",
+   "resource_url": "https://api.discogs.com/artists/16175218",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/KIsXJaPcvoHysxcqbivH-uAyHI-4dz3kmH6mQoLN0Rs/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE2MTc1/MjE4LTE3NzA4OTM3/MjMtMzI0Mi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Latin"
+ ],
+ "id": 33581826,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/dQwRYPYDk3KhUbfiNwyMHrxsdyBkt7fMM4j34RlEGBc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTgx/ODI2LTE3NDM1ODIw/NDAtMzI4OS5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/dQwRYPYDk3KhUbfiNwyMHrxsdyBkt7fMM4j34RlEGBc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTgx/ODI2LTE3NDM1ODIw/NDAtMzI4OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/jyZFKO7y-G-TmXhCrSd3ulvZxvvV1zkT-q5NdgqlCAQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTgx/ODI2LTE3NDM1ODIw/NDAtMzI4OS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "VN0436PAMDA",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1373084,
+   "name": "La Ruche • Le Label",
+   "resource_url": "https://api.discogs.com/labels/1373084",
+   "thumbnail_url": "https://i.discogs.com/5r2RqWtuRqL8mbRVYifrC6fR5xUDEt9ogZ2b59bM1XU/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNzMw/ODQtMTUxMDg3NzM1/Ni04MTA1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Riche de plusieurs siècles de créolisation, la musique du bassin caribéen compte parmi les plus diverses au monde et avec la Sono Mondiale, les répertoires traversent les océans et ne cessent de s’enrichir dans une mise en abîme sonore et narrative.\nDans son premier album, Pambelé marie influences Afro colombiennes et sonorités acides et perçantes du mouvement psyché des sixties. Par ce métissage, le groupe s’inscrit avec force dans une universalité culturelle transatlantique et définitivement caribéenne.\nAu sein de cet ensemble, percussions traditionnelles de la côte nord de La Colombie s’entrelacent et se mêlent à la cadence joyeuse des voix où Le verbe ciselant des guitares, accompagnées d’une volupté d’orgues sauvages nous entraîne dans une atmosphère torride et exubérante.\nPambelé, avec son premier opus, propose une transe envoûtante, un condensé de matière composite et brute. Un terrain de jeu sans limite où la culture de la transe, de l’improvisation et de la danse, constitue l’essence même de sa force.",
+ "released": "2025-03-28",
+ "styles": [
+  "Cumbia"
+ ],
+ "title": "Damelo",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Te Entundo",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Agua",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Riphita",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Mujer Perfecta\t",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Damelo",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Brújula",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Frutera",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Pájaros Nocturnos (Night Owls)\t",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/33581826-Pambelé-Damelo",
+ "videos": [
+  {
+   "duration": 285,
+   "title": "PAMBELÉ - Dámelo",
+   "uri": "https://www.youtube.com/watch?v=KLjED3ohytA"
+  },
+  {
+   "duration": 0,
+   "title": "PAMBELÉ - Album Dámelo (Visualizer)",
+   "uri": "https://www.youtube.com/watch?v=rBBwH14zXaQ"
+  },
+  {
+   "duration": 0,
+   "title": "PAMBELÉ - Dámelo (Full Album) 2025",
+   "uri": "https://www.youtube.com/watch?v=D7zK29P-mPQ"
+  },
+  {
+   "duration": 205,
+   "title": "Te Entundo",
+   "uri": "https://www.youtube.com/watch?v=6nkxvTiZYo4"
+  },
+  {
+   "duration": 378,
+   "title": "Riphita",
+   "uri": "https://www.youtube.com/watch?v=a2O8AsBSaAc"
+  },
+  {
+   "duration": 246,
+   "title": "PAMBELÉ - La Frutera",
+   "uri": "https://www.youtube.com/watch?v=PQX7bUppn2E"
+  },
+  {
+   "duration": 347,
+   "title": "Pájaros Nocturnos (Nights Owls)",
+   "uri": "https://www.youtube.com/watch?v=AVoQGcKXQgM"
+  },
+  {
+   "duration": 227,
+   "title": "Frutera",
+   "uri": "https://www.youtube.com/watch?v=EMizX2qrNS0"
+  },
+  {
+   "duration": 230,
+   "title": "Pambelé",
+   "uri": "https://www.youtube.com/watch?v=lgXvF4idpt8"
+  },
+  {
+   "duration": 242,
+   "title": "Brújula",
+   "uri": "https://www.youtube.com/watch?v=MAtOGAFaTWw"
+  }
+ ],
+ "year": 2025
+}

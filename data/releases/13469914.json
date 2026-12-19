@@ -1,0 +1,89 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2452368,
+   "join": "",
+   "name": "Cyr (2)",
+   "resource_url": "https://api.discogs.com/artists/2452368",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Maxi-Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 13469914,
+ "images": [
+  {
+   "height": 472,
+   "resource_url": "https://i.discogs.com/6hBrryhUvBuoSkn0udMPmFfCw_jkgbbQn21n26DBrXo/rs:fit/g:sm/q:90/h:472/w:472/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDY5/OTE0LTE1NTQ4MTUy/MjMtNzAxOC5wbmc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/6hBrryhUvBuoSkn0udMPmFfCw_jkgbbQn21n26DBrXo/rs:fit/g:sm/q:90/h:472/w:472/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDY5/OTE0LTE1NTQ4MTUy/MjMtNzAxOC5wbmc.jpeg",
+   "uri150": "https://i.discogs.com/oYmnLll4o72Xfaah9Lt7qDm9A-wHVRDDCUksDaHf7Qo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDY5/OTE0LTE1NTQ4MTUy/MjMtNzAxOC5wbmc.jpeg",
+   "width": 472
+  }
+ ],
+ "labels": [
+  {
+   "catno": "EPC A 125014",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1985",
+ "styles": [
+  "Synth-pop"
+ ],
+ "title": "Maria Teresa / Février 2004",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "Maria Teresa",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B",
+   "title": "Février 2004",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/13469914-Cyr-2-Maria-Teresa-Février-2004",
+ "videos": [
+  {
+   "duration": 340,
+   "title": "Cyr - Maria Teresa (Clip)",
+   "uri": "https://www.youtube.com/watch?v=-agZLhbb1zI"
+  },
+  {
+   "duration": 391,
+   "title": "Cyr Maria Teresa (version longue) 1985",
+   "uri": "https://www.youtube.com/watch?v=VbXiHsCHYJo"
+  },
+  {
+   "duration": 427,
+   "title": "CYR – Février 2004 (1985)",
+   "uri": "https://www.youtube.com/watch?v=bexPVAvqq50"
+  }
+ ],
+ "year": 1985
+}

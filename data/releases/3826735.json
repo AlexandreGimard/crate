@@ -1,0 +1,121 @@
+{
+ "artists": [
+  {
+   "anv": "Monte Carlo Opera House Orchestra",
+   "id": 736606,
+   "join": "",
+   "name": "Orchestre National De L'Opéra De Monte-Carlo",
+   "resource_url": "https://api.discogs.com/artists/736606",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/7wwukgrdpfpN7ywj6ZAPjJUG-_d-X30frStkE8gybHY/rs:fit/g:sm/q:90/h:157/w:358/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTczNjYw/Ni0xNDIyMDkzMDY5/LTE4NjIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Classical"
+ ],
+ "id": 3826735,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/DRGq4U_b08LzRN34AjoWAT2XeoljN57aVdY-oXq0N2g/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjY3/MzUtMTM0NTk1MDk3/OS05ODYyLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/DRGq4U_b08LzRN34AjoWAT2XeoljN57aVdY-oXq0N2g/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjY3/MzUtMTM0NTk1MDk3/OS05ODYyLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/HBOy8CrZDlp0JH3GMZ6Y1yiBlLd7Ks12FgdERNcQRCw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjY3/MzUtMTM0NTk1MDk3/OS05ODYyLmpwZWc.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MG 20149",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 39357,
+   "name": "Mercury",
+   "resource_url": "https://api.discogs.com/labels/39357",
+   "thumbnail_url": "https://i.discogs.com/Gk10JQfI8xTIB79ehV94mylhBMI0-KediNkDlP0wk3M/rs:fit/g:sm/q:90/h:269/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5MzU3/LTE3ODE4ODgzMDIt/MTAyMS5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Main Artist and conductor not listed on jacket, but mentioned in the audio on the recording.",
+ "released": "1956",
+ "styles": [
+  "Religious",
+  "Spoken Word"
+ ],
+ "title": "Wedding In Monaco",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "",
+   "title": "Actual Recording Made At The Wedding Of S.A.S. Prince Ranier III And Grace Kelly",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Civil Ceremony - Throne Room In The Palace",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Religious Ceremony Performed In St. Nichols Cathedral. Monaco April 18, 19, 1956 Monaco, France",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "title": "Actual Recording Made At The Monte Carlo Opera House",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 4798328,
+     "join": "",
+     "name": "Geoffrey Corbett",
+     "resource_url": "https://api.discogs.com/artists/4798328",
+     "role": "Conductor [Uncredited]",
+     "tracks": ""
+    },
+    {
+     "anv": "Monte Carlo Opera House Orchestra",
+     "id": 736606,
+     "join": "",
+     "name": "Orchestre National De L'Opéra De Monte-Carlo",
+     "resource_url": "https://api.discogs.com/artists/736606",
+     "role": "Orchestra [Uncredited]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 212786,
+     "join": "",
+     "name": "Stan Kenton",
+     "resource_url": "https://api.discogs.com/artists/212786",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "The Ballet \"Homage To The Princess\"",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3826735-Monte-Carlo-Opera-House-Orchestra-Wedding-In-Monaco",
+ "videos": [],
+ "year": 1956
+}

@@ -1,0 +1,448 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 30552,
+   "join": "",
+   "name": "Ray Charles",
+   "resource_url": "https://api.discogs.com/artists/30552",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/v5Dz298ki2qrnhl4EDHsIJsVrmpm3w-paLOL02_cLb8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwNTUy/LTE3NzcwMzA2NTgt/MTc4NC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Compilation"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1811213,
+ "images": [
+  {
+   "height": 599,
+   "resource_url": "https://i.discogs.com/d2z08YcyoMxkT8T2A2gKfqxKdMjfszopxtkfZNksnDM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTEy/MTMtMTI3NjAyMTU1/Mi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/d2z08YcyoMxkT8T2A2gKfqxKdMjfszopxtkfZNksnDM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTEy/MTMtMTI3NjAyMTU1/Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/8Wv6JTOSLTYJlh_PKPzgfa-0fE9iRrbl1BmTM-pS08g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTEy/MTMtMTI3NjAyMTU1/Mi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ADEH 801",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1614,
+   "name": "Arcade",
+   "resource_url": "https://api.discogs.com/labels/1614",
+   "thumbnail_url": "https://i.discogs.com/72bgutjIaH0KRU9Lx1CMAJDFaqPgO-hh6Or2ZBCUcYs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTQt/MTY2NjEwMjQ2Mi01/MzcxLmpwZWc.jpeg"
+  },
+  {
+   "catno": "ADEH 801",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1419984,
+   "name": "Arcade Trent",
+   "resource_url": "https://api.discogs.com/labels/1419984",
+   "thumbnail_url": "https://i.discogs.com/LrtwRlKd9TXmH-TngwCnpoDLZLw4sUlLr1bslt97j90/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0MTk5/ODQtMTczOTg5ODY5/MS04OTU1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1981",
+ "styles": [
+  "Rhythm & Blues"
+ ],
+ "title": "The Legend Lives...",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "B. Owens",
+     "id": 339132,
+     "join": "",
+     "name": "Buck Owens",
+     "resource_url": "https://api.discogs.com/artists/339132",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Together Again",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Lennon / McCartney",
+     "id": 779927,
+     "join": "",
+     "name": "Lennon-McCartney",
+     "resource_url": "https://api.discogs.com/artists/779927",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Yesterday",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "F. Brown",
+     "id": 710737,
+     "join": "",
+     "name": "Frankie Brown (2)",
+     "resource_url": "https://api.discogs.com/artists/710737",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Born To Lose",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Williams",
+     "id": 256313,
+     "join": "",
+     "name": "Hank Williams",
+     "resource_url": "https://api.discogs.com/artists/256313",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Your Cheatin' Heart",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Walker",
+     "id": 624819,
+     "join": "",
+     "name": "Cindy Walker",
+     "resource_url": "https://api.discogs.com/artists/624819",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Arnold",
+     "id": 520366,
+     "join": "",
+     "name": "Eddy Arnold",
+     "resource_url": "https://api.discogs.com/artists/520366",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "You Don't Know Me",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Lennon / McCartney",
+     "id": 779927,
+     "join": "",
+     "name": "Lennon-McCartney",
+     "resource_url": "https://api.discogs.com/artists/779927",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A6",
+   "title": "Eleanor Rigby",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "F. Rose",
+     "id": 368949,
+     "join": "",
+     "name": "Fred Rose",
+     "resource_url": "https://api.discogs.com/artists/368949",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "H. Heath",
+     "id": 723324,
+     "join": "",
+     "name": "Hy Heath",
+     "resource_url": "https://api.discogs.com/artists/723324",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A7",
+   "title": "Take These Chains From My Heart",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "D. Gibson",
+     "id": 361458,
+     "join": "",
+     "name": "Don Gibson",
+     "resource_url": "https://api.discogs.com/artists/361458",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A8",
+   "title": "I Can't Stop Loving You",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "H. Carmichael",
+     "id": 301368,
+     "join": "",
+     "name": "Hoagy Carmichael",
+     "resource_url": "https://api.discogs.com/artists/301368",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Gorrell",
+     "id": 638168,
+     "join": "",
+     "name": "Stuart Gorrell",
+     "resource_url": "https://api.discogs.com/artists/638168",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A9",
+   "title": "Georgia On My Mind",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "B. Owens",
+     "id": 339132,
+     "join": "",
+     "name": "Buck Owens",
+     "resource_url": "https://api.discogs.com/artists/339132",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Crying Time",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "P. Mayfield",
+     "id": 600555,
+     "join": "",
+     "name": "Percy Mayfield",
+     "resource_url": "https://api.discogs.com/artists/600555",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Hit The Road Jack",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "R. Charles",
+     "id": 30552,
+     "join": "",
+     "name": "Ray Charles",
+     "resource_url": "https://api.discogs.com/artists/30552",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "What I'd Say",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Roemheld",
+     "id": 925323,
+     "join": "",
+     "name": "Heinz Eric Roemheld",
+     "resource_url": "https://api.discogs.com/artists/925323",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Parish",
+     "id": 521962,
+     "join": "",
+     "name": "Mitchell Parish",
+     "resource_url": "https://api.discogs.com/artists/521962",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Ruby",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Loesser",
+     "id": 439662,
+     "join": "",
+     "name": "Frank Loesser",
+     "resource_url": "https://api.discogs.com/artists/439662",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Baby, It's Cold Outside",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Kahn",
+     "id": 505455,
+     "join": "",
+     "name": "Gus Kahn",
+     "resource_url": "https://api.discogs.com/artists/505455",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Donaldson",
+     "id": 612651,
+     "join": "",
+     "name": "Walter Donaldson",
+     "resource_url": "https://api.discogs.com/artists/612651",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B6",
+   "title": "Makin' Whoopee",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Howard",
+     "id": 673140,
+     "join": "",
+     "name": "Harlan Howard",
+     "resource_url": "https://api.discogs.com/artists/673140",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B7",
+   "title": "Busted",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "J. Armstead",
+     "id": 381635,
+     "join": "",
+     "name": "Jo Armstead",
+     "resource_url": "https://api.discogs.com/artists/381635",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "N. Ashford",
+     "id": 268165,
+     "join": "",
+     "name": "Nickolas Ashford",
+     "resource_url": "https://api.discogs.com/artists/268165",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "V. Simpson",
+     "id": 268169,
+     "join": "",
+     "name": "Valerie Simpson",
+     "resource_url": "https://api.discogs.com/artists/268169",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B8",
+   "title": "Let's Go Get Stoned",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "D. Lanier",
+     "id": 1842567,
+     "join": "",
+     "name": "Don Lanier",
+     "resource_url": "https://api.discogs.com/artists/1842567",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Steagall",
+     "id": 933663,
+     "join": "",
+     "name": "Red Steagall",
+     "resource_url": "https://api.discogs.com/artists/933663",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B9",
+   "title": "Here We Go Again",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1811213-Ray-Charles-The-Legend-Lives",
+ "videos": [],
+ "year": 1981
+}

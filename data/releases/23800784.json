@@ -1,0 +1,542 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 5493,
+   "join": "",
+   "name": "Shuggie Otis",
+   "resource_url": "https://api.discogs.com/artists/5493",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/YDaTtVw0SmXh991OMdzjAekYMxYJSgfAFhx4Xak4RZI/rs:fit/g:sm/q:90/h:595/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU0OTMt/MTE0MjIyMDg5Ny5q/cGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Limited Edition",
+    "Reissue",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Clear With Purple & Black Psychedelic Splatter"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 23800784,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/E72IvxI-Vh3E5rmYHIm2rO0xlQh55kwsVKAbgzP8HS8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODAw/Nzg0LTE2NTk4MDU0/MzMtMTgzNi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/E72IvxI-Vh3E5rmYHIm2rO0xlQh55kwsVKAbgzP8HS8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODAw/Nzg0LTE2NTk4MDU0/MzMtMTgzNi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/CTeDg8uvq_-0Ls3ZsT1Ioa62nekiw0VqPXhlO74tPCw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODAw/Nzg0LTE2NTk4MDU0/MzMtMTgzNi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "19439882051",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "GET 51457-LP",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "GET51457-LP",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1005,
+   "name": "Epic",
+   "resource_url": "https://api.discogs.com/labels/1005",
+   "thumbnail_url": "https://i.discogs.com/Ta8tXFbN3YA4PweFsSHGzpZN1tOertrxyLpgf7OaWCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDUt/MTc3OTQ5NjYzOC04/Njg3LmpwZWc.jpeg"
+  },
+  {
+   "catno": "GET 51457-LP",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 208012,
+   "name": "Get On Down",
+   "resource_url": "https://api.discogs.com/labels/208012",
+   "thumbnail_url": "https://i.discogs.com/IPurZPYRrh-Hh-Qj3P_a3Venpri3woDMulTKmU_LxEA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIwODAx/Mi0xNTE4NzI3NTAw/LTQwMjMucG5n.jpeg"
+  },
+  {
+   "catno": "GET51457-LP",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 208012,
+   "name": "Get On Down",
+   "resource_url": "https://api.discogs.com/labels/208012",
+   "thumbnail_url": "https://i.discogs.com/IPurZPYRrh-Hh-Qj3P_a3Venpri3woDMulTKmU_LxEA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIwODAx/Mi0xNTE4NzI3NTAw/LTQwMjMucG5n.jpeg"
+  },
+  {
+   "catno": "19439882051",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 276086,
+   "name": "Sony Music Commercial Music Group",
+   "resource_url": "https://api.discogs.com/labels/276086",
+   "thumbnail_url": "https://i.discogs.com/UP0BVTQNLoib3Bb0nY1UB5d3mmVL5VOFHI5D7quJY5E/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3NjA4/Ni0xNDM0MjEzNTg5/LTg0OTguanBlZw.jpeg"
+  }
+ ],
+ "notes": "Limited edition clear vinyl pressing with purple and black psychedelic splatter vinyl, available only from [l=Get On Down]. Limited to 500 copies.",
+ "released": "2022-07-15",
+ "styles": [],
+ "title": "Freedom Flight",
+ "tracklist": [
+  {
+   "duration": "2:27",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 285390,
+     "join": "",
+     "name": "Mike Kowalski",
+     "resource_url": "https://api.discogs.com/artists/285390",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 104676,
+     "join": "",
+     "name": "Johnny Otis",
+     "resource_url": "https://api.discogs.com/artists/104676",
+     "role": "Percussion",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Vocals, Guitar, Bass, Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Ice Cold Daydream",
+   "type_": "track"
+  },
+  {
+   "duration": "3:57",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Vocals, Guitar, Organ, Piano, Bass, Drums, Bells [Sleigh Bells], Bells [Orchestra Bells], Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Strawberry Letter 23",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1536809,
+     "join": "",
+     "name": "Jim \"Supe\" Bradshaw",
+     "resource_url": "https://api.discogs.com/artists/1536809",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 104676,
+     "join": "",
+     "name": "Johnny Otis",
+     "resource_url": "https://api.discogs.com/artists/104676",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60453,
+     "join": "",
+     "name": "Wilton Felder",
+     "resource_url": "https://api.discogs.com/artists/60453",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 256141,
+     "join": "",
+     "name": "Aynsley Dunbar",
+     "resource_url": "https://api.discogs.com/artists/256141",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 12803,
+     "join": "",
+     "name": "George Duke",
+     "resource_url": "https://api.discogs.com/artists/12803",
+     "role": "Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Slide Guitar [Bottleneck Guitar], Piano [Tack Piano]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 104676,
+     "join": "",
+     "name": "Johnny Otis",
+     "resource_url": "https://api.discogs.com/artists/104676",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Sweet Thang",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 285390,
+     "join": "",
+     "name": "Mike Kowalski",
+     "resource_url": "https://api.discogs.com/artists/285390",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Vocals, Guitar, Piano, Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 307025,
+     "join": "",
+     "name": "Gene Barge",
+     "resource_url": "https://api.discogs.com/artists/307025",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Me And My Woman",
+   "type_": "track"
+  },
+  {
+   "duration": "3:22",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 258111,
+     "join": "",
+     "name": "Clydie King",
+     "resource_url": "https://api.discogs.com/artists/258111",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Shirley Matthews",
+     "id": 258109,
+     "join": "",
+     "name": "Sherlie Matthews",
+     "resource_url": "https://api.discogs.com/artists/258109",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 258113,
+     "join": "",
+     "name": "Venetta Fields",
+     "resource_url": "https://api.discogs.com/artists/258113",
+     "role": "Backing Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 60453,
+     "join": "",
+     "name": "Wilton Felder",
+     "resource_url": "https://api.discogs.com/artists/60453",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 256141,
+     "join": "",
+     "name": "Aynsley Dunbar",
+     "resource_url": "https://api.discogs.com/artists/256141",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 12803,
+     "join": "",
+     "name": "George Duke",
+     "resource_url": "https://api.discogs.com/artists/12803",
+     "role": "Electric Piano",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 356437,
+     "join": "",
+     "name": "Richard Aplanalp",
+     "resource_url": "https://api.discogs.com/artists/356437",
+     "role": "Flute",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 668246,
+     "join": "",
+     "name": "Kenny Kahn",
+     "resource_url": "https://api.discogs.com/artists/668246",
+     "role": "Music By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Vocals, Guitar, Organ",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Words By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Someone's Always Singing",
+   "type_": "track"
+  },
+  {
+   "duration": "7:05",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 285390,
+     "join": "",
+     "name": "Mike Kowalski",
+     "resource_url": "https://api.discogs.com/artists/285390",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1536809,
+     "join": "",
+     "name": "Jim \"Supe\" Bradshaw",
+     "resource_url": "https://api.discogs.com/artists/1536809",
+     "role": "Harmonica",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Vocals, Guitar, Organ, Piano, Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Purple",
+   "type_": "track"
+  },
+  {
+   "duration": "12:48",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 60453,
+     "join": "",
+     "name": "Wilton Felder",
+     "resource_url": "https://api.discogs.com/artists/60453",
+     "role": "Bass",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 256141,
+     "join": "",
+     "name": "Aynsley Dunbar",
+     "resource_url": "https://api.discogs.com/artists/256141",
+     "role": "Drums",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 12803,
+     "join": "",
+     "name": "George Duke",
+     "resource_url": "https://api.discogs.com/artists/12803",
+     "role": "Electric Piano, Celesta",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Guitar",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 356437,
+     "join": "",
+     "name": "Richard Aplanalp",
+     "resource_url": "https://api.discogs.com/artists/356437",
+     "role": "Tenor Saxophone, Oboe",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5493,
+     "join": "",
+     "name": "Shuggie Otis",
+     "resource_url": "https://api.discogs.com/artists/5493",
+     "role": "Words By, Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Freedom Flight",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/23800784-Shuggie-Otis-Freedom-Flight",
+ "videos": [
+  {
+   "duration": 153,
+   "title": "Ice Cold Daydream",
+   "uri": "https://www.youtube.com/watch?v=1zd1os0yx5w"
+  },
+  {
+   "duration": 243,
+   "title": "Shuggie Otis - Strawberry Letter 23 (Audio)",
+   "uri": "https://www.youtube.com/watch?v=sbhIZe3smr0"
+  },
+  {
+   "duration": 253,
+   "title": "Sweet Thang",
+   "uri": "https://www.youtube.com/watch?v=xJwihdYfyN4"
+  },
+  {
+   "duration": 261,
+   "title": "Me And My Woman",
+   "uri": "https://www.youtube.com/watch?v=7dfYQQHEOLs"
+  },
+  {
+   "duration": 203,
+   "title": "Someone's Always Singing",
+   "uri": "https://www.youtube.com/watch?v=-eXSrLUTI_4"
+  },
+  {
+   "duration": 429,
+   "title": "Purple",
+   "uri": "https://www.youtube.com/watch?v=PolCoN0ooyM"
+  },
+  {
+   "duration": 0,
+   "title": "Freedom Flight",
+   "uri": "https://www.youtube.com/watch?v=xkpvklUQpOo"
+  }
+ ],
+ "year": 2022
+}

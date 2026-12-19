@@ -1,0 +1,217 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 77002,
+   "join": "",
+   "name": "Roundtree",
+   "resource_url": "https://api.discogs.com/artists/77002",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/PiPKU3xos7dJKUJkVEJWDt0yUn3K0PUfuMhUfPQYgsQ/rs:fit/g:sm/q:90/h:356/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc3MDAy/LTEzMTk1NTU3MzAu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1497382,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/9WJCeMVIIIRfdOE445in1WYcYjjEolhVFFo0qezHyg0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTcz/ODItMTIyNDE0MzEw/NS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/9WJCeMVIIIRfdOE445in1WYcYjjEolhVFFo0qezHyg0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTcz/ODItMTIyNDE0MzEw/NS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/yRv3lrlGyxp19VnJynAYcfvdNHe1YSQ4GKlYWSgq-O4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTcz/ODItMTIyNDE0MzEw/NS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "ISD 8654",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8377,
+   "name": "Island Records",
+   "resource_url": "https://api.discogs.com/labels/8377",
+   "thumbnail_url": "https://i.discogs.com/Fxrre24n1gnsNRrmjrwjMC79o2Sp-rGzcuYQ-yqUyUU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzNzct/MTYzNjU4Mjc0NC04/MDg5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "DISCO MIX\n\n\"Unauthorised public performance\": note UK spelling variation on US release. ",
+ "released": "1978",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Get On Up (Get On Down)",
+ "tracklist": [
+  {
+   "duration": "6:47",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1087830,
+     "join": "",
+     "name": "Kenny Baum",
+     "resource_url": "https://api.discogs.com/artists/1087830",
+     "role": "Executive Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 917125,
+     "join": "",
+     "name": "Rodger Bell",
+     "resource_url": "https://api.discogs.com/artists/917125",
+     "role": "Executive Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "Tom Jones",
+     "id": 917124,
+     "join": "",
+     "name": "Thomas Jones (3)",
+     "resource_url": "https://api.discogs.com/artists/917124",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 107785,
+     "join": "",
+     "name": "Tony Bongiovi",
+     "resource_url": "https://api.discogs.com/artists/107785",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Covington",
+     "id": 754306,
+     "join": "",
+     "name": "Gloria Covington",
+     "resource_url": "https://api.discogs.com/artists/754306",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "K. Lehman",
+     "id": 99515,
+     "join": "",
+     "name": "Kenny Lehman",
+     "resource_url": "https://api.discogs.com/artists/99515",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Boston",
+     "id": 28658,
+     "join": "",
+     "name": "Steve Boston",
+     "resource_url": "https://api.discogs.com/artists/28658",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Get On Up (Get On Down)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:17",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1249856,
+     "join": "",
+     "name": "D. Swenson",
+     "resource_url": "https://api.discogs.com/artists/1249856",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 749130,
+     "join": "",
+     "name": "R. Drake",
+     "resource_url": "https://api.discogs.com/artists/749130",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "Tom Jones",
+     "id": 917124,
+     "join": "",
+     "name": "Thomas Jones (3)",
+     "resource_url": "https://api.discogs.com/artists/917124",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "Rodgers/Hart",
+     "id": 604171,
+     "join": "",
+     "name": "Rodgers & Hart",
+     "resource_url": "https://api.discogs.com/artists/604171",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Manhattan",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1497382-Roundtree-Get-On-Up-Get-On-Down",
+ "videos": [
+  {
+   "duration": 400,
+   "title": "Roundtree ‎* Get On Up (Get On Down)",
+   "uri": "https://www.youtube.com/watch?v=GfKgQOEI4IU"
+  },
+  {
+   "duration": 295,
+   "title": "ROUNDTREE - MANHATTAN - 1978 - SOUL & FUNK CONNECTION",
+   "uri": "https://www.youtube.com/watch?v=kV6aC1eu7kE"
+  },
+  {
+   "duration": 376,
+   "title": "Roundtree - Manhattan Fever (Disco Tom Noble Edit)",
+   "uri": "https://www.youtube.com/watch?v=xlC-QFYdRjg"
+  },
+  {
+   "duration": 400,
+   "title": "ROUNDTREE - DISCOCIDE - 1978 - SOUL & FUNK CONNECTION",
+   "uri": "https://www.youtube.com/watch?v=tg3SQ8L_gy0"
+  },
+  {
+   "duration": 248,
+   "title": "Roundtree - Manhattan Fever - 1978",
+   "uri": "https://www.youtube.com/watch?v=sb6wE1ONT1g"
+  },
+  {
+   "duration": 245,
+   "title": "ROUNDTREE - LIGHTNING STRIKING TWICE - 1978 - SOUL & FUNK CONNECTION",
+   "uri": "https://www.youtube.com/watch?v=0PEsxonRWqw"
+  },
+  {
+   "duration": 404,
+   "title": "Roundtree - Get On Up (Get On Down) \" 12\" Soul-Disco 1978 \"",
+   "uri": "https://www.youtube.com/watch?v=uOHgFO8VYA0"
+  },
+  {
+   "duration": 256,
+   "title": "ROUNDTREE - Manhattan",
+   "uri": "https://www.youtube.com/watch?v=KlqId5nqFL8"
+  }
+ ],
+ "year": 1978
+}

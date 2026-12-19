@@ -1,0 +1,94 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 544981,
+   "join": "",
+   "name": "Trinita",
+   "resource_url": "https://api.discogs.com/artists/544981",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/KAg2nIsTCBs-QK43x50Jdu9_WL3lm0nv0i1cqZDB4yg/rs:fit/g:sm/q:90/h:432/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU0NDk4/MS0xNDcyNjI3MjE4/LTQzNDEuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Maxi-Single",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1005742,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/TWk4p7xgUnfYYo_J8x6-8AmCgKklxC5VTuc64-oD1Kc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDU3/NDItMTM0NDUxMjg2/NS0yNzE3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/TWk4p7xgUnfYYo_J8x6-8AmCgKklxC5VTuc64-oD1Kc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDU3/NDItMTM0NDUxMjg2/NS0yNzE3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/paDSrqcgzKolRigQp090xQfMXkwW2GaHHfCMRvCnORg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDU3/NDItMTM0NDUxMjg2/NS0yNzE3LmpwZWc.jpeg",
+   "width": 596
+  }
+ ],
+ "labels": [
+  {
+   "catno": "8038",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 28549,
+   "name": "Carrere",
+   "resource_url": "https://api.discogs.com/labels/28549",
+   "thumbnail_url": "https://i.discogs.com/qa_9UGaW-WCLI935KwVci6Bmdsmobb7-qqmHopG-jmc/rs:fit/g:sm/q:90/h:138/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTQ5/LTEyMzEwNzI5Mjcu/anBlZw.jpeg"
+  },
+  {
+   "catno": "8.038",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 28549,
+   "name": "Carrere",
+   "resource_url": "https://api.discogs.com/labels/28549",
+   "thumbnail_url": "https://i.discogs.com/qa_9UGaW-WCLI935KwVci6Bmdsmobb7-qqmHopG-jmc/rs:fit/g:sm/q:90/h:138/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTQ5/LTEyMzEwNzI5Mjcu/anBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1979",
+ "styles": [
+  "Disco"
+ ],
+ "title": "High Feeling",
+ "tracklist": [
+  {
+   "duration": "5:13",
+   "position": "A",
+   "title": "High Feeling",
+   "type_": "track"
+  },
+  {
+   "duration": "5:10",
+   "position": "B",
+   "title": "Miss Thing",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1005742-Trinita-High-Feeling",
+ "videos": [
+  {
+   "duration": 313,
+   "title": "Trinita – High Feeling",
+   "uri": "https://www.youtube.com/watch?v=PXRT34Ohi4g"
+  },
+  {
+   "duration": 271,
+   "title": "Trinita – Miss Thing",
+   "uri": "https://www.youtube.com/watch?v=WqTfMMmjFtk"
+  }
+ ],
+ "year": 1979
+}

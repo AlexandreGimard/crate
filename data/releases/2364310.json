@@ -1,0 +1,96 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 182998,
+   "join": "",
+   "name": "David Christie",
+   "resource_url": "https://api.discogs.com/artists/182998",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/wvI7Ej1KIQNfM3LY-aynCQ1vhPjIcWOng7lPqv-M_WI/rs:fit/g:sm/q:90/h:268/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4Mjk5/OC0xMTcyNjAxODU2/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 2364310,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/qOFtNxzM_HlFgJSZ1AWLwcACsHYvteLLxCwLM0ANBv8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjQz/MTAtMTU2MDkxMDA5/NS03NDU4LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/qOFtNxzM_HlFgJSZ1AWLwcACsHYvteLLxCwLM0ANBv8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjQz/MTAtMTU2MDkxMDA5/NS03NDU4LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/NXo7kJOHPIq6EBlbrD-CAj2zl4AWcge6i1pM4vgqGkk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjQz/MTAtMTU2MDkxMDA5/NS03NDU4LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "QUS 061",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 23316,
+   "name": "Quality",
+   "resource_url": "https://api.discogs.com/labels/23316",
+   "thumbnail_url": "https://i.discogs.com/7UjXSxjx5K4RO8vt-uRqdROKKWcbnKzBhjv18tlzNL8/rs:fit/g:sm/q:90/h:185/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMzE2/LTEzOTg3NzczMDQt/NTAxOC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Produced for Money- Talks Production.\r\n\r\nA Robin Song Papino-Savoir Productions\r\n",
+ "released": "1984",
+ "styles": [
+  "Hi NRG"
+ ],
+ "title": "Stress",
+ "tracklist": [
+  {
+   "duration": "6:29",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 138640,
+     "join": "",
+     "name": "Alain Bourque",
+     "resource_url": "https://api.discogs.com/artists/138640",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Stress",
+   "type_": "track"
+  },
+  {
+   "duration": "3:37",
+   "position": "B",
+   "title": "Look Ahead",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2364310-David-Christie-Stress",
+ "videos": [
+  {
+   "duration": 220,
+   "title": "David Christie ‎– Look Ahead (Soul-Jazz)",
+   "uri": "https://www.youtube.com/watch?v=FMWffWvfzNQ"
+  },
+  {
+   "duration": 307,
+   "title": "David Christie - Stress",
+   "uri": "https://www.youtube.com/watch?v=EsVZ8DHXam4"
+  }
+ ],
+ "year": 1984
+}

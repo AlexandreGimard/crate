@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 467754,
+   "join": "",
+   "name": "Pulse 3",
+   "resource_url": "https://api.discogs.com/artists/467754",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "Single",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 1596186,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/wOng6XeGZCHRgAgoJXpdHBGW1JxKNwebfAgkXUt3nOg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTYx/ODYtMTQxNzM0MjY4/OS03NDI1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/wOng6XeGZCHRgAgoJXpdHBGW1JxKNwebfAgkXUt3nOg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTYx/ODYtMTQxNzM0MjY4/OS03NDI1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/xj8iYVC1C-4D9VYqSeLCJtiDXipFHqeMJEibRhvxwws/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTYx/ODYtMTQxNzM0MjY4/OS03NDI1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "49.322",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 28549,
+   "name": "Carrere",
+   "resource_url": "https://api.discogs.com/labels/28549",
+   "thumbnail_url": "https://i.discogs.com/qa_9UGaW-WCLI935KwVci6Bmdsmobb7-qqmHopG-jmc/rs:fit/g:sm/q:90/h:138/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4NTQ5/LTEyMzEwNzI5Mjcu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "\"Rock Disco\"\n\n℗ 1977 Carrere\n\nTrack B spelled \"Love Trip\" on sleeve & \"Lovetrip\" on center label.\n\nMade in France",
+ "released": "1977",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Ring The Bell / Love Trip",
+ "tracklist": [
+  {
+   "duration": "4:15",
+   "position": "A",
+   "title": "Ring The Bell",
+   "type_": "track"
+  },
+  {
+   "duration": "6:53",
+   "position": "B",
+   "title": "Lovetrip",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1596186-Pulse-3-Ring-The-Bell-Love-Trip",
+ "videos": [
+  {
+   "duration": 231,
+   "title": "RING THE BELL      -   Pulse 3",
+   "uri": "https://www.youtube.com/watch?v=FuAkXcPmSGM"
+  },
+  {
+   "duration": 247,
+   "title": "Pulse 3 - lovetrip 1977",
+   "uri": "https://www.youtube.com/watch?v=YOQKqmUdxEo"
+  }
+ ],
+ "year": 1977
+}

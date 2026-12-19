@@ -1,0 +1,179 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 270795,
+   "join": "",
+   "name": "Claude François",
+   "resource_url": "https://api.discogs.com/artists/270795",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/IURwhW6KSxMiXH3mYhnXYnAWd9vMWtE4HgycApTn6sc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI3MDc5/NS0xNDYxMzQxNzgz/LTk4ODIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Pop"
+ ],
+ "id": 687130,
+ "images": [
+  {
+   "height": 572,
+   "resource_url": "https://i.discogs.com/V95lOK23VC32OEEWr7EqXTFjxZ8ZH8EtRZZZ3kanoDc/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NzEz/MC0xMjA0ODEwODAz/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/V95lOK23VC32OEEWr7EqXTFjxZ8ZH8EtRZZZ3kanoDc/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NzEz/MC0xMjA0ODEwODAz/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/9lHYhIVDHMKDfDGY04v2KozOGdGZiPSJzU_s5atzDqs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NzEz/MC0xMjA0ODEwODAz/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "49.329",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 54112,
+   "name": "Disques Flèche",
+   "resource_url": "https://api.discogs.com/labels/54112",
+   "thumbnail_url": "https://i.discogs.com/V6Mk2eoektfFlLYciv3QSrMaBM2GSMQfDPD_pbCj-3I/rs:fit/g:sm/q:90/h:600/w:454/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0MTEy/LTE3MjQyNjEyNzkt/MTA3OC5qcGVn.jpeg"
+  },
+  {
+   "catno": "49329",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 54112,
+   "name": "Disques Flèche",
+   "resource_url": "https://api.discogs.com/labels/54112",
+   "thumbnail_url": "https://i.discogs.com/V6Mk2eoektfFlLYciv3QSrMaBM2GSMQfDPD_pbCj-3I/rs:fit/g:sm/q:90/h:600/w:454/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0MTEy/LTE3MjQyNjEyNzkt/MTA3OC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Distribution Carrere \nRunouts etched.",
+ "released": "1977-11-00",
+ "styles": [
+  "Chanson"
+ ],
+ "title": "Magnolias For Ever",
+ "tracklist": [
+  {
+   "duration": "0:14",
+   "position": "A-a",
+   "title": "Introduction Musicale",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "C. François Et J.P. Bourtayre / E. Roda Gil",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "C. François",
+     "id": 270795,
+     "join": "",
+     "name": "Claude François",
+     "resource_url": "https://api.discogs.com/artists/270795",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J.P. Bourtayre",
+     "id": 475582,
+     "join": "",
+     "name": "Jean-Pierre Bourtayre",
+     "resource_url": "https://api.discogs.com/artists/475582",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "E. Roda Gil",
+     "id": 640267,
+     "join": "",
+     "name": "Étienne Roda-Gil",
+     "resource_url": "https://api.discogs.com/artists/640267",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A-b",
+   "title": "Magnolias For Ever",
+   "type_": "track"
+  },
+  {
+   "duration": "0:11",
+   "position": "B-a",
+   "title": "Introduction Musicale",
+   "type_": "track"
+  },
+  {
+   "duration": "3:49",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 0,
+     "join": "",
+     "name": "D. Mac Lean / C. François",
+     "resource_url": "",
+     "role": "Written By",
+     "tracks": ""
+    },
+    {
+     "anv": "C. François",
+     "id": 270795,
+     "join": "",
+     "name": "Claude François",
+     "resource_url": "https://api.discogs.com/artists/270795",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Mac Lean",
+     "id": 229866,
+     "join": "",
+     "name": "Don McLean",
+     "resource_url": "https://api.discogs.com/artists/229866",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B-b",
+   "title": "Et Je T'Aime Tellement",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/687130-Claude-François-Magnolias-For-Ever",
+ "videos": [
+  {
+   "duration": 255,
+   "title": "Claude François - Magnolias for Ever (1977)",
+   "uri": "https://www.youtube.com/watch?v=ZOFrDNoLWIc"
+  },
+  {
+   "duration": 226,
+   "title": "Claude François - Et je t'aime tellement",
+   "uri": "https://www.youtube.com/watch?v=VEg9S9Mnf3I"
+  },
+  {
+   "duration": 338,
+   "title": "Claude François - Magnolias For Ever (maxi)",
+   "uri": "https://www.youtube.com/watch?v=9A7esQJb7Co"
+  }
+ ],
+ "year": 1977
+}

@@ -1,0 +1,96 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 9962,
+   "join": "",
+   "name": "Force Of Nature",
+   "resource_url": "https://api.discogs.com/artists/9962",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Ckh1b6CMHUUDweYFq7qyQVRNUi-mIQZKMar2G44LAJ8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTk5NjIt/MTYzMjg4NDQxNC0y/MzYzLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Japan",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 709009,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/988rcy1cd3Ev7xDr8VSHaDFPOosIWkySTLhvEX8Hkxk/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTAw/OS0xMTkzODY3ODI4/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/988rcy1cd3Ev7xDr8VSHaDFPOosIWkySTLhvEX8Hkxk/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTAw/OS0xMTkzODY3ODI4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/KlEmVKholqLaK8Uf_Ibgs87Wxtk7GCesdcODsrC3JV4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTAw/OS0xMTkzODY3ODI4/LmpwZWc.jpeg",
+   "width": 587
+  }
+ ],
+ "labels": [
+  {
+   "catno": "LMLP-010",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 23348,
+   "name": "Libyus Music",
+   "resource_url": "https://api.discogs.com/labels/23348",
+   "thumbnail_url": "https://i.discogs.com/lum-qLiJs4qCXNT863Yt9Rkp91wMYAp4KjgddqXeC4A/rs:fit/g:sm/q:90/h:151/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzMzQ4/LTExNTIwOTY2MDcu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "\n",
+ "released": "2006-05-00",
+ "styles": [
+  "House",
+  "Tech House",
+  "Disco"
+ ],
+ "title": "Straight Ahead (Long Ver) / Traderoute (Long Ver)",
+ "tracklist": [
+  {
+   "duration": "6:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 164103,
+     "join": "",
+     "name": "Noriyoshi Sasanuma",
+     "resource_url": "https://api.discogs.com/artists/164103",
+     "role": "Bass",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Straight Ahead (Long Ver)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:54",
+   "position": "B",
+   "title": "Traderoute (Long Ver)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/709009-Force-Of-Nature-Straight-Ahead-Long-Ver-Traderoute-Long-Ver",
+ "videos": [
+  {
+   "duration": 321,
+   "title": "straight ahead by Force of Nature",
+   "uri": "https://www.youtube.com/watch?v=ObNCjIZrsYs"
+  },
+  {
+   "duration": 337,
+   "title": "Force Of Nature - Traderoute",
+   "uri": "https://www.youtube.com/watch?v=DUhi9TXczrM"
+  }
+ ],
+ "year": 2006
+}

@@ -1,0 +1,139 @@
+{
+ "artists": [
+  {
+   "anv": "Spagna",
+   "id": 573804,
+   "join": "",
+   "name": "Ivana Spagna",
+   "resource_url": "https://api.discogs.com/artists/573804",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/XAYQqAvsmCMyoKxe0FTFt-HGJ6JOXEI-LqxqpESi9NM/rs:fit/g:sm/q:90/h:600/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTU3Mzgw/NC0xNjU3MDI3MDc4/LTkyNzMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 572960,
+ "images": [
+  {
+   "height": 585,
+   "resource_url": "https://i.discogs.com/xu9lBTLTf-9cSqow-htAmK21W0sJdfW76_zRxLCdPfo/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Mjk2/MC0xNjgxNTM3OTA4/LTM4MzMuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/xu9lBTLTf-9cSqow-htAmK21W0sJdfW76_zRxLCdPfo/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Mjk2/MC0xNjgxNTM3OTA4/LTM4MzMuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/xcT0L0hjveCnljmfA7kT_71xY9PM0ClnQrOJve2yke0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Mjk2/MC0xNjgxNTM3OTA4/LTM4MzMuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SIM - M003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 44393,
+   "name": "Simple Records (2)",
+   "resource_url": "https://api.discogs.com/labels/44393",
+   "thumbnail_url": "https://i.discogs.com/NH30Ogpo5jnc66BvYrqzyPYME-mrBDRKqJJ3jOhjqAU/rs:fit/g:sm/q:90/h:299/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0Mzkz/LTEzMjA4NjkyMTMu/anBlZw.jpeg"
+  },
+  {
+   "catno": "SIM-M003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 44393,
+   "name": "Simple Records (2)",
+   "resource_url": "https://api.discogs.com/labels/44393",
+   "thumbnail_url": "https://i.discogs.com/NH30Ogpo5jnc66BvYrqzyPYME-mrBDRKqJJ3jOhjqAU/rs:fit/g:sm/q:90/h:299/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ0Mzkz/LTEzMjA4NjkyMTMu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "[Labels]\n45 Rpm\nProduced by Larry Pignagnoli and Theo for Simple Records\nRights Society is indicated by the SIAE stamp on the record label side A.\n\n[Cover, rear]\nProduced by: Larry Pignagnoli Æ Theo for Simple Records\nVocal Arrangements by: Spagna\nArranged by: Larry Pignagnoli æ Theo\nPhoto*artwork sleeve design: Toni Contiero\nRecorded and mixed at Simple Studio\nThanks to Paul Sears æ Tappo\nDistributed by Non Stop-Via Quintiliano-Milano Tel. 02 506.40.36/7/8/9 - Telex 316393\n\n[Simple Records - logo]\nSimple Records via sidoli, 17 tel 0522/886058 salvarono quattro castella (r.e.)\n\nCat.#: SIM - M003 , on both center labels.\nCat.#: SIM-M003 , on cover rear.\n\n1st pressing.\n\n\n",
+ "released": "1986",
+ "styles": [
+  "Italo-Disco"
+ ],
+ "title": "Easy Lady",
+ "tracklist": [
+  {
+   "duration": "7:00",
+   "position": "A",
+   "title": "Easy Lady",
+   "type_": "track"
+  },
+  {
+   "duration": "5:25",
+   "position": "B",
+   "title": "Jealousy",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/572960-Spagna-Easy-Lady",
+ "videos": [
+  {
+   "duration": 226,
+   "title": "Spagna - Easy Lady (1987) - HD",
+   "uri": "https://www.youtube.com/watch?v=ofaaz9uGPu4"
+  },
+  {
+   "duration": 422,
+   "title": "Spagna - Easy Lady [12'' maxi single]",
+   "uri": "https://www.youtube.com/watch?v=Gw8WkdnwE9w"
+  },
+  {
+   "duration": 417,
+   "title": "Spagna - Easy Lady (maxi)",
+   "uri": "https://www.youtube.com/watch?v=LSO9ZA4h6ro"
+  },
+  {
+   "duration": 403,
+   "title": "Spagna - Easy Lady (Move On Up Remix) HQ 1986",
+   "uri": "https://www.youtube.com/watch?v=-FVCKV8ThKE"
+  },
+  {
+   "duration": 406,
+   "title": "Spagna ‎– Easy Lady (Move On Up Remix) 1986",
+   "uri": "https://www.youtube.com/watch?v=kkf1X19UFfk"
+  },
+  {
+   "duration": 416,
+   "title": "Spagna - Easy Lady (Original Extended Version) 1986",
+   "uri": "https://www.youtube.com/watch?v=zQOua6bU6aE"
+  },
+  {
+   "duration": 330,
+   "title": "Spagna - Jealousy [12'' maxi single]",
+   "uri": "https://www.youtube.com/watch?v=RXKSvdXp-jg"
+  },
+  {
+   "duration": 248,
+   "title": "Spagna - Easy lady",
+   "uri": "https://www.youtube.com/watch?v=S7q28O5UT-o"
+  },
+  {
+   "duration": 418,
+   "title": "SPAGNA - Easy lady - Maxi 45T - 1986",
+   "uri": "https://www.youtube.com/watch?v=Xtufk3kbd6g"
+  },
+  {
+   "duration": 297,
+   "title": "SPAGNA - Easy Lady (Best audio)",
+   "uri": "https://www.youtube.com/watch?v=ARSwfPP5l3g"
+  },
+  {
+   "duration": 407,
+   "title": "Spagna - Easy lady (1986 Club remix)",
+   "uri": "https://www.youtube.com/watch?v=FAnHRyDHOwA"
+  }
+ ],
+ "year": 1986
+}

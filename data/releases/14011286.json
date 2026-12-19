@@ -1,0 +1,84 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 10142,
+   "join": "",
+   "name": "WUZ",
+   "resource_url": "https://api.discogs.com/artists/10142",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/8afGbr6M_mJfuRGhBkMWrnTVYg3pn-4c_Xsv-1Mk3h0/rs:fit/g:sm/q:90/h:312/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwMTQy/LTExMDg4NDY4MzUu/anBn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "FLAC",
+    "Reissue"
+   ],
+   "name": "File",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 14011286,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/UHcUq-WYxmuW3zo0PgWQ1HRH4ry6Aa8momL1pV7qs7c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDEx/Mjg2LTE1NjYwNDU1/NTUtNDk2OS5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/UHcUq-WYxmuW3zo0PgWQ1HRH4ry6Aa8momL1pV7qs7c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDEx/Mjg2LTE1NjYwNDU1/NTUtNDk2OS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/P18CXAekzVP7byYaTiWiUjoyTeneC6nx7J-VPih0Los/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDEx/Mjg2LTE1NjYwNDU1/NTUtNDk2OS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "3760153640900",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 81653,
+   "name": "Go 4 Music",
+   "resource_url": "https://api.discogs.com/labels/81653",
+   "thumbnail_url": "https://i.discogs.com/pijGYCgdMWT0vBjqkH8CcltwXeFpzgZl_CNkdSP5LPU/rs:fit/g:sm/q:90/h:339/w:352/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgxNjUz/LTE2MTAwNTc3NDct/NzUyMC5qcGVn.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": null,
+ "styles": [
+  "House"
+ ],
+ "title": "Poumtchak #8 - All Right",
+ "tracklist": [
+  {
+   "duration": "8:23",
+   "position": "1",
+   "title": "All Right",
+   "type_": "track"
+  },
+  {
+   "duration": "6:51",
+   "position": "2",
+   "title": "La Nageuse",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/14011286-WUZ-Poumtchak-8-All-Right",
+ "videos": [
+  {
+   "duration": 517,
+   "title": "Wuz - All Right",
+   "uri": "https://www.youtube.com/watch?v=UdmXLrdirrU"
+  },
+  {
+   "duration": 429,
+   "title": "Wuz - La nageuse",
+   "uri": "https://www.youtube.com/watch?v=5ehgPsTh4vI"
+  }
+ ],
+ "year": 0
+}

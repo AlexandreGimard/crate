@@ -1,0 +1,266 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 65784,
+   "join": "",
+   "name": "Anthony Phillips",
+   "resource_url": "https://api.discogs.com/artists/65784",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/0-ZgZvUOeUWMcL6lawSkvwZtJbtXiIeXETs5ulaZ7m0/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY1Nzg0/LTEyNDc2NTgyMDcu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 3547070,
+ "images": [
+  {
+   "height": 591,
+   "resource_url": "https://i.discogs.com/rlLPTWCt20OYOC7s8wFOu1pKjWboeimcCIizFNkuaHw/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDcw/NzAtMTUzNzY1MjU2/NC05NzkzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/rlLPTWCt20OYOC7s8wFOu1pKjWboeimcCIizFNkuaHw/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDcw/NzAtMTUzNzY1MjU2/NC05NzkzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/xas9vpFmYGLlFcZwZpOjusf4EdWxrVI-CLL75pSTAV0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDcw/NzAtMTUzNzY1MjU2/NC05NzkzLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "9286 940",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 2266,
+   "name": "Vertigo",
+   "resource_url": "https://api.discogs.com/labels/2266",
+   "thumbnail_url": "https://i.discogs.com/IXD4UNEl2ua_UhW-rwh3CbuGDQdNcF36aczeSH3P3f8/rs:fit/g:sm/q:90/h:600/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyNjYt/MTU4MjM3NjUxMy03/NDQzLnBuZw.jpeg"
+  },
+  {
+   "catno": "9286 940",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 23950,
+   "name": "Passport Records",
+   "resource_url": "https://api.discogs.com/labels/23950",
+   "thumbnail_url": "https://i.discogs.com/C1LlW33Rc02dxHb1b9bf24sGMro0q8dBDKVIsJmrOh4/rs:fit/g:sm/q:90/h:350/w:277/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzOTUw/LTEyNTE3MzYzMzQu/cG5n.jpeg"
+  }
+ ],
+ "notes": "Recorded at Send Barns Studios & Argonaut Galleries. Remixed and completed at Trident and Olympic Studios. Mastered at Sterling Sound.\n\nTracks are numbered consecutively on back sleeve \n\nInner sleeve with Lyrics and \"Henry : Portraits from outdoor times\".\n\nComes with different stickers on front.",
+ "released": "1977",
+ "styles": [
+  "Folk Rock",
+  "Art Rock"
+ ],
+ "title": "The Geese & The Ghost",
+ "tracklist": [
+  {
+   "duration": "1:02",
+   "position": "A1",
+   "title": "Wind - Tales",
+   "type_": "track"
+  },
+  {
+   "duration": "5:51",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Which Way The Wind Blows",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "0:56",
+     "position": "A3a",
+     "title": "Fanfare",
+     "type_": "track"
+    },
+    {
+     "duration": "2:00",
+     "position": "A3b",
+     "title": "Lutes' Chorus",
+     "type_": "track"
+    },
+    {
+     "duration": "1:15",
+     "position": "A3c",
+     "title": "Misty Battlements",
+     "type_": "track"
+    },
+    {
+     "duration": "3:36",
+     "position": "A3d",
+     "title": "Henry Goes To War",
+     "type_": "track"
+    },
+    {
+     "duration": "2:33",
+     "position": "A3e",
+     "title": "Death Of A Knight",
+     "type_": "track"
+    },
+    {
+     "duration": "1:46",
+     "position": "A3f",
+     "title": "Triumphant Return",
+     "type_": "track"
+    }
+   ],
+   "title": "Henry: Portraits From Tudor Times",
+   "type_": "index"
+  },
+  {
+   "duration": "4:09",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 101028,
+     "join": "",
+     "name": "Phil Collins",
+     "resource_url": "https://api.discogs.com/artists/101028",
+     "role": "Vocals",
+     "tracks": ""
+    },
+    {
+     "anv": "Viv McCauliffe",
+     "id": 1040062,
+     "join": "",
+     "name": "Vivienne McAuliffe",
+     "resource_url": "https://api.discogs.com/artists/1040062",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "God If I Saw Her Now",
+   "type_": "track"
+  },
+  {
+   "duration": "0:46",
+   "position": "B1",
+   "title": "Chinese Mushroom Cloud",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "8:01",
+     "position": "B2a",
+     "title": "Part 1",
+     "type_": "track"
+    },
+    {
+     "duration": "7:39",
+     "position": "B2b",
+     "title": "Part 2",
+     "type_": "track"
+    }
+   ],
+   "title": "The Geese & The Ghost",
+   "type_": "index"
+  },
+  {
+   "duration": "3:07",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 65784,
+     "join": "",
+     "name": "Anthony Phillips",
+     "resource_url": "https://api.discogs.com/artists/65784",
+     "role": "Vocals",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Collections",
+   "type_": "track"
+  },
+  {
+   "duration": "4:34",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 250047,
+     "join": "",
+     "name": "Jack Lancaster",
+     "resource_url": "https://api.discogs.com/artists/250047",
+     "role": "Flute, Lyricon",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Sleepfall: The Geese Fly West",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3547070-Anthony-Phillips-The-Geese-The-Ghost",
+ "videos": [
+  {
+   "duration": 64,
+   "title": "Wind: Tales",
+   "uri": "https://www.youtube.com/watch?v=N9-jn5gkcXM"
+  },
+  {
+   "duration": 353,
+   "title": "Which Way the Wind Blows",
+   "uri": "https://www.youtube.com/watch?v=DAm7WpjK6tk"
+  },
+  {
+   "duration": 0,
+   "title": "Henry: Portraits from Tudor Times: I. Fanfare / II. Lite's Chorus / III. Misty Battlements /...",
+   "uri": "https://www.youtube.com/watch?v=VH5Diea2ucQ"
+  },
+  {
+   "duration": 255,
+   "title": "God If I Saw Her Now",
+   "uri": "https://www.youtube.com/watch?v=XnccDQng8ow"
+  },
+  {
+   "duration": 47,
+   "title": "Chinese Mushroom Cloud",
+   "uri": "https://www.youtube.com/watch?v=qa4MP1Ul7Os"
+  },
+  {
+   "duration": 0,
+   "title": "The Geese and the Ghost, Pt. 1 & 2",
+   "uri": "https://www.youtube.com/watch?v=FEcF9RWutSQ"
+  },
+  {
+   "duration": 188,
+   "title": "Collections",
+   "uri": "https://www.youtube.com/watch?v=qi3yLRIEECE"
+  },
+  {
+   "duration": 276,
+   "title": "Sleepfall: The Geese Fly West",
+   "uri": "https://www.youtube.com/watch?v=pJyOp4Eq_7o"
+  }
+ ],
+ "year": 1977
+}

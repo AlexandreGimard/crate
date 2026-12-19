@@ -1,0 +1,182 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 12061459,
+   "join": "",
+   "name": "Another Taste",
+   "resource_url": "https://api.discogs.com/artists/12061459",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/TISGKYKPOh8VIj6RUVo_eh6tGwBhLa1m3kRQ9lCXS38/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyMDYx/NDU5LTE3MTEzODM1/OTYtMTU5Mi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Tip-on Jacket "
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 30169289,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/lNHMf8rkTEAVI6RfSyBMhnFgIEiZv6mW4k-NwDPe0T0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTY5/Mjg5LTE3MTEzOTcy/NTUtNjkwNS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/lNHMf8rkTEAVI6RfSyBMhnFgIEiZv6mW4k-NwDPe0T0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTY5/Mjg5LTE3MTEzOTcy/NTUtNjkwNS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/aUroCz6n6ptgOqzL8HEGPrtepuhgMIWUXCQmkSQMjM8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTY5/Mjg5LTE3MTEzOTcy/NTUtNjkwNS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SGP008",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1934211,
+   "name": "Space Grapes",
+   "resource_url": "https://api.discogs.com/labels/1934211",
+   "thumbnail_url": "https://i.discogs.com/euUBcUj0v1nqNG-1vYx1ziqqvnXmd4Jwr_brTPk5ss4/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MzQy/MTEtMTY4MzgzMjky/My04NTIyLnBuZw.jpeg"
+  }
+ ],
+ "notes": "Tip-on jacket (back cover is pasted on), not to be confused with the regular slim re-issue pressing.\n\nIncludes download code for the digital version.",
+ "released": "2024-03-29",
+ "styles": [
+  "Disco",
+  "Funk"
+ ],
+ "title": "Another Taste",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Turn Up",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 3152418,
+     "join": "",
+     "name": "Zahár Fanni",
+     "resource_url": "https://api.discogs.com/artists/3152418",
+     "role": "Flute",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "It Takes Time",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 1810817,
+     "join": "",
+     "name": "Sarina Voorn",
+     "resource_url": "https://api.discogs.com/artists/1810817",
+     "role": "Featuring, Lead Vocals, Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 12978768,
+     "join": "",
+     "name": "Milan Boone",
+     "resource_url": "https://api.discogs.com/artists/12978768",
+     "role": "Rhythm Guitar",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Anything You Want",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Mad Honey Theme",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 12978768,
+     "join": "",
+     "name": "Milan Boone",
+     "resource_url": "https://api.discogs.com/artists/12978768",
+     "role": "Rhythm Guitar",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Time Is On Our Side",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Perfect Night",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/30169289-Another-Taste-Another-Taste",
+ "videos": [
+  {
+   "duration": 356,
+   "title": "Turn Up",
+   "uri": "https://www.youtube.com/watch?v=N2Ww4VnWkt8"
+  },
+  {
+   "duration": 274,
+   "title": "It Takes Time",
+   "uri": "https://www.youtube.com/watch?v=_kXdrfeg6G0"
+  },
+  {
+   "duration": 366,
+   "title": "Anything You Want",
+   "uri": "https://www.youtube.com/watch?v=MnOkxluX8rQ"
+  },
+  {
+   "duration": 293,
+   "title": "Mad Honey Theme",
+   "uri": "https://www.youtube.com/watch?v=-hwEDehVbXw"
+  },
+  {
+   "duration": 376,
+   "title": "Time Is On Our Side (Edit)",
+   "uri": "https://www.youtube.com/watch?v=iRrGkMxKqO4"
+  },
+  {
+   "duration": 328,
+   "title": "Perfect Night",
+   "uri": "https://www.youtube.com/watch?v=JGbhZVHut_A"
+  },
+  {
+   "duration": 366,
+   "title": "Another Taste (feat. Sarina Voorn) - Anything You Want (New Disco-Funk)",
+   "uri": "https://www.youtube.com/watch?v=zQ94vw0UWs4"
+  },
+  {
+   "duration": 357,
+   "title": "Another Taste - Turn Up (Modern Disco-Funk)",
+   "uri": "https://www.youtube.com/watch?v=0zZHxkWnk64"
+  }
+ ],
+ "year": 2024
+}

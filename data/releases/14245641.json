@@ -1,0 +1,147 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 47333,
+   "join": "",
+   "name": "Fleetwood Mac",
+   "resource_url": "https://api.discogs.com/artists/47333",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/mFpLK1pH2AmmXuZiuoU81KfXGqyvlOosOTGUxPcnQRM/rs:fit/g:sm/q:90/h:600/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3MzMz/LTE1NjY1NjE1NDkt/MzM1NS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "No LC number"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 14245641,
+ "images": [
+  {
+   "height": 590,
+   "resource_url": "https://i.discogs.com/NsFIPQZPLid14yz1ubXRIWrDH6vA9Nzovq3rFV2V0uY/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjQ1/NjQxLTE1NzA2Mzgx/NzAtMjg5Mi5qcGVn.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/NsFIPQZPLid14yz1ubXRIWrDH6vA9Nzovq3rFV2V0uY/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjQ1/NjQxLTE1NzA2Mzgx/NzAtMjg5Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/9l1nZ977cUVpWZSroCnc72v2Ic48MnJCwC2FrhIcBks/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjQ1/NjQxLTE1NzA2Mzgx/NzAtMjg5Mi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "REP 54 026",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 157,
+   "name": "Reprise Records",
+   "resource_url": "https://api.discogs.com/labels/157",
+   "thumbnail_url": "https://i.discogs.com/iKBCqc_nPLAGiCS4_2RshoKpj-ZuUJo7Z1qzYmFuJrc/rs:fit/g:sm/q:90/h:600/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE1Ny0x/NTIxMTk1ODk5LTE1/NzgucG5n.jpeg"
+  }
+ ],
+ "notes": "Recorded July, 1974, at Angel City Sound, L.A.\nThis version has no LC number !! \nNeither on sleeve nor on labels\n\nRunouts are etched except parts \"Manufactured in Germany\" and \"KENDUN\" which are stamped.",
+ "released": null,
+ "styles": [
+  "Blues Rock",
+  "Pop Rock"
+ ],
+ "title": "Heroes Are Hard To Find",
+ "tracklist": [
+  {
+   "duration": "3:35",
+   "position": "A1",
+   "title": "Heroes Are Hard To Find",
+   "type_": "track"
+  },
+  {
+   "duration": "3:52",
+   "position": "A2",
+   "title": "Coming Home",
+   "type_": "track"
+  },
+  {
+   "duration": "3:55",
+   "position": "A3",
+   "title": "Angel",
+   "type_": "track"
+  },
+  {
+   "duration": "4:08",
+   "position": "A4",
+   "title": "Bermuda Triangle",
+   "type_": "track"
+  },
+  {
+   "duration": "4:45",
+   "extraartists": [
+    {
+     "anv": "Pete Kleinow",
+     "id": 322746,
+     "join": "",
+     "name": "Sneaky Pete Kleinow",
+     "resource_url": "https://api.discogs.com/artists/322746",
+     "role": "Pedal Steel Guitar [Pedal Steel]",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Come A Little Closer",
+   "type_": "track"
+  },
+  {
+   "duration": "2:58",
+   "position": "B1",
+   "title": "She's Changing Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:25",
+   "position": "B2",
+   "title": "Bad Loser",
+   "type_": "track"
+  },
+  {
+   "duration": "3:25",
+   "position": "B3",
+   "title": "Silver Heels",
+   "type_": "track"
+  },
+  {
+   "duration": "3:57",
+   "position": "B4",
+   "title": "Prove Your Love",
+   "type_": "track"
+  },
+  {
+   "duration": "2:54",
+   "position": "B5",
+   "title": "Born Enchanter",
+   "type_": "track"
+  },
+  {
+   "duration": "2:32",
+   "position": "B6",
+   "title": "Safe Harbour",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/14245641-Fleetwood-Mac-Heroes-Are-Hard-To-Find",
+ "videos": [
+  {
+   "duration": 249,
+   "title": "Bermuda Triangle",
+   "uri": "https://www.youtube.com/watch?v=f83nXE0TBvA"
+  }
+ ],
+ "year": 0
+}

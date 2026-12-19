@@ -1,0 +1,246 @@
+{
+ "artists": [
+  {
+   "anv": "Ian Dury & The Blockheads",
+   "id": 65421,
+   "join": "",
+   "name": "Ian Dury And The Blockheads",
+   "resource_url": "https://api.discogs.com/artists/65421",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/7Uy_BBlmxJ8BfPbzTy477eKEOIm4-sjNOiDvVQbD49U/rs:fit/g:sm/q:90/h:588/w:574/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY1NDIx/LTE2NDExMTQwNjEt/NjA0Ny5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Funk / Soul"
+ ],
+ "id": 154260,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/HMDbvAV0bj-Z97KJpCCp8lyr9Xhh879z5DfGvJ6Aq0c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDI2/MC0xMzQ1MjI2NTAz/LTg2MDYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/HMDbvAV0bj-Z97KJpCCp8lyr9Xhh879z5DfGvJ6Aq0c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDI2/MC0xMzQ1MjI2NTAz/LTg2MDYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/e1ZgSfnKXFHT4CnjyV7_vKFdJ4gLo-uJm-FxYdhUVfE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDI2/MC0xMzQ1MjI2NTAz/LTg2MDYuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "48-50779",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 145232,
+   "name": "Stiff-Epic",
+   "resource_url": "https://api.discogs.com/labels/145232",
+   "thumbnail_url": "https://i.discogs.com/SiDJTi1mF42SUSQjO9aEYpJn7xnHCE7skkRSOhqUqjY/rs:fit/g:sm/q:90/h:98/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0NTIz/Mi0xMjQzNjIwMjcz/LnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1979",
+ "styles": [
+  "Leftfield",
+  "Disco"
+ ],
+ "title": "Hit Me With Your Rhythm Stick",
+ "tracklist": [
+  {
+   "duration": "5:20",
+   "position": "A",
+   "title": "Hit Me With Your Rhythm Stick (Disco Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:53",
+   "position": "B",
+   "title": "Reasons To Be Cheerful, Pt. 3",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/154260-Ian-Dury-The-Blockheads-Hit-Me-With-Your-Rhythm-Stick",
+ "videos": [
+  {
+   "duration": 687,
+   "title": "Ian Dury & the Blockheads - Reasons To Be Cheerful, Pt. 3 (1979) full 12” Maxi-Single",
+   "uri": "https://www.youtube.com/watch?v=_9fBgDMdXYM"
+  },
+  {
+   "duration": 228,
+   "title": "Ian Dury and The Blockheads – Hit Me With Your Rhythm Stick (Official HD Video)",
+   "uri": "https://www.youtube.com/watch?v=0WGVgfjnLqc"
+  },
+  {
+   "duration": 302,
+   "title": "Ian Dury and The Blockheads – Reasons To Be Cheerful, Pt. 3 (Official HD Video)",
+   "uri": "https://www.youtube.com/watch?v=CIMNXogXnvE"
+  },
+  {
+   "duration": 297,
+   "title": "Ian Dury and The Blockheads – Reasons To Be Cheerful, Pt. 3 (Official Lyrics Video)",
+   "uri": "https://www.youtube.com/watch?v=1injh4-n1jY"
+  },
+  {
+   "duration": 325,
+   "title": "Ian Dury And The Blockheads - Hit Me With Your Rhythm Stick (Disco Version) 1978",
+   "uri": "https://www.youtube.com/watch?v=52ve8QO_TEo"
+  },
+  {
+   "duration": 224,
+   "title": "Hit Me with Your Rhythm Stick",
+   "uri": "https://www.youtube.com/watch?v=RUnQnIrJ3XE"
+  },
+  {
+   "duration": 305,
+   "title": "Ian Dury & The Blockheads - Reasons To Be Cheerful, Pt. 3 (Slayd5000)",
+   "uri": "https://www.youtube.com/watch?v=X_AQisBwrRU"
+  },
+  {
+   "duration": 287,
+   "title": "Ian Dury and The Blockheads - Reasons To Be Cheerful",
+   "uri": "https://www.youtube.com/watch?v=CxGPlDuiMZk"
+  },
+  {
+   "duration": 400,
+   "title": "Reasons to Be Cheerful, Pt. 3 (12\" Version)",
+   "uri": "https://www.youtube.com/watch?v=X2_dspyO2u4"
+  },
+  {
+   "duration": 400,
+   "title": "Ian Dury   Reasons To Be Cheerful Part 3",
+   "uri": "https://www.youtube.com/watch?v=sbVDC2BjgTA"
+  },
+  {
+   "duration": 290,
+   "title": "Ian Dury & The Blockheads  - Reasons to be Cheerful Part 3",
+   "uri": "https://www.youtube.com/watch?v=MoWV9g5gsdA"
+  },
+  {
+   "duration": 288,
+   "title": "Ian Dury & The Blockheads - Reasons To Be Cheerful (pt.3)",
+   "uri": "https://www.youtube.com/watch?v=Ynx5zHeh5tM"
+  },
+  {
+   "duration": 280,
+   "title": "Ian Dury And The Blockheads -  Reasons To Be Cheerful Part 3 (Re-Make) (1979) (Full HD)(With Lyrics)",
+   "uri": "https://www.youtube.com/watch?v=jZqzSgmKRJg"
+  },
+  {
+   "duration": 302,
+   "title": "Ian Dury & The Blockheads - Reasons to be Cheerful part 3 (HQ audio)",
+   "uri": "https://www.youtube.com/watch?v=_6wLTIac_a8"
+  },
+  {
+   "duration": 288,
+   "title": "Ian Dury & The Blockheads - Reasons To Be Cheerful (Sly & Robbie Late Night Tales)",
+   "uri": "https://www.youtube.com/watch?v=8BpMCORJBWo"
+  },
+  {
+   "duration": 284,
+   "title": "Ian Dury & The Blockheads - Reasons To Be Cheerful Part 3",
+   "uri": "https://www.youtube.com/watch?v=Q8utBk7MX0Y"
+  },
+  {
+   "duration": 472,
+   "title": "Reasons To Be Cheerful Pt 3 - The Blockheads (feat. Andy Serkis) - Electric Ballroom 17/12/09",
+   "uri": "https://www.youtube.com/watch?v=21W3Pjsq4WE"
+  },
+  {
+   "duration": 400,
+   "title": "Ian Dury And The Blockheads ‎– Reasons To Be Cheerful (Part Thre)",
+   "uri": "https://www.youtube.com/watch?v=X6szpQUAbeI"
+  },
+  {
+   "duration": 300,
+   "title": "Ian Dury and The Blockheads  Reasons To Be Cheerful Part 3 Lyrics",
+   "uri": "https://www.youtube.com/watch?v=LTXEl5GsviY"
+  },
+  {
+   "duration": 400,
+   "title": "Reasons To Be Cheerful (Part 3) - 12\" version",
+   "uri": "https://www.youtube.com/watch?v=yRnDS_QF-K0"
+  },
+  {
+   "duration": 302,
+   "title": "Ian Dury & The Blockheads - Reasons To Be Cheerful (Part 3 1978)",
+   "uri": "https://www.youtube.com/watch?v=E9WAQFsU95k"
+  },
+  {
+   "duration": 403,
+   "title": "Ian Dury & The Blockheads ‎– Reasons To Be Cheerful, Part 3 (1979 Long Version)HQ 96kHz 24bit CAudio",
+   "uri": "https://www.youtube.com/watch?v=RZCy4jA9Ay8"
+  },
+  {
+   "duration": 483,
+   "title": "Reasons to Be Cheerful, Pt. 3 (Live)",
+   "uri": "https://www.youtube.com/watch?v=5YFtnJAM0a8"
+  },
+  {
+   "duration": 447,
+   "title": "IAN DURY AND THE BLOCKHEADS: HIT ME WITH YOUR RHYTHM STICK live",
+   "uri": "https://www.youtube.com/watch?v=CBIRj3JW3h0"
+  },
+  {
+   "duration": 224,
+   "title": "Ian Dury - Hit Me With Your Rythmstick • TopPop",
+   "uri": "https://www.youtube.com/watch?v=ZWHtz8D3vrw"
+  },
+  {
+   "duration": 228,
+   "title": "Ian Dury & The Blockheads - Hit Me With Your Rhythm Stick - Official Video - 1978",
+   "uri": "https://www.youtube.com/watch?v=FgNLKdTdI4g"
+  },
+  {
+   "duration": 270,
+   "title": "Hit Me With Your Rhythm Stick - Ian Dury and the Blockheads - Live at OGWT 1980",
+   "uri": "https://www.youtube.com/watch?v=j8nEIiLgETw"
+  },
+  {
+   "duration": 257,
+   "title": "Ian Dury And The Blockheads - Hit Me With Your Rhythm Stick.",
+   "uri": "https://www.youtube.com/watch?v=WvWHQMH-G4A"
+  },
+  {
+   "duration": 227,
+   "title": "Ian Dury - hit me with your rhythm stick lyrics",
+   "uri": "https://www.youtube.com/watch?v=54hszkiCKi0"
+  },
+  {
+   "duration": 226,
+   "title": "Ian Dury And The Blockheads - Hit Me With Your Rhythm Stick (TopPop) (1978) (HD)",
+   "uri": "https://www.youtube.com/watch?v=FdSg_HNxCpc"
+  },
+  {
+   "duration": 222,
+   "title": "Ian Dury & The Blockheads - Hit Me with Your Rhythm Stick (Remastered Audio) UHD 4K",
+   "uri": "https://www.youtube.com/watch?v=pjqCYBiCn9k"
+  },
+  {
+   "duration": 221,
+   "title": "Ian Dury - Hit Me With Your Rhythm Stick",
+   "uri": "https://www.youtube.com/watch?v=C5xU_oGXLHs"
+  },
+  {
+   "duration": 267,
+   "title": "Ian Dury - Hit me with your rhythm Stick (with Wilko Johnson)  - Live",
+   "uri": "https://www.youtube.com/watch?v=1vWq0UI3L00"
+  },
+  {
+   "duration": 232,
+   "title": "Hit Me With Your Rhythm Stick - Ian Dury (Gaby Roslin Show)",
+   "uri": "https://www.youtube.com/watch?v=HM12BpaUvM8"
+  }
+ ],
+ "year": 1979
+}

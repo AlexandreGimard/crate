@@ -1,0 +1,92 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 355,
+   "join": "",
+   "name": "Unknown Artist",
+   "resource_url": "https://api.discogs.com/artists/355",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 13816602,
+ "images": [
+  {
+   "height": 574,
+   "resource_url": "https://i.discogs.com/bNkUnBdwCoXf9FHXvnrKDrgcLL3Tk2Hg5dHKKVej8UY/rs:fit/g:sm/q:90/h:574/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODE2/NjAyLTE1Nzc1NjUx/ODQtOTEwMS5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/bNkUnBdwCoXf9FHXvnrKDrgcLL3Tk2Hg5dHKKVej8UY/rs:fit/g:sm/q:90/h:574/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODE2/NjAyLTE1Nzc1NjUx/ODQtOTEwMS5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/zyOtkHOONvlostvtk4afQB-EKKNnF5mQ-GMriY5nucg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODE2/NjAyLTE1Nzc1NjUx/ODQtOTEwMS5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "TREASURE002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1019134,
+   "name": "Treasure Records (8)",
+   "resource_url": "https://api.discogs.com/labels/1019134",
+   "thumbnail_url": "https://i.discogs.com/WK3Ma1I53Q1aT4H2L4sKg3_sInvW0YcO0AVHIHt5DZs/rs:fit/g:sm/q:90/h:538/w:537/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMTkx/MzQtMTY5MTAyNDYw/My0yMDIyLmpwZWc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2019-06-25",
+ "styles": [
+  "Nu-Disco",
+  "Disco",
+  "Deep House",
+  "House"
+ ],
+ "title": "Treasure 002",
+ "tracklist": [
+  {
+   "duration": "9:39",
+   "position": "A1",
+   "title": "Conscious (FR Edit) ",
+   "type_": "track"
+  },
+  {
+   "duration": "4:28",
+   "position": "B1",
+   "title": "Look Straight (FR Edit) ",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "position": "B2",
+   "title": "Super People (FR Edit) ",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/13816602-Unknown-Artist-Treasure-002",
+ "videos": [
+  {
+   "duration": 582,
+   "title": "TREASURE002 (A1) Conscious (FR edit)",
+   "uri": "https://www.youtube.com/watch?v=sYD9bOkhhrE"
+  },
+  {
+   "duration": 246,
+   "title": "TREASURE002 (B2) Super People (FR edit)",
+   "uri": "https://www.youtube.com/watch?v=p3REokmm0ZE"
+  }
+ ],
+ "year": 2019
+}

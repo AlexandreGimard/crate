@@ -1,0 +1,966 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2660943,
+   "join": "",
+   "name": "Fakear",
+   "resource_url": "https://api.discogs.com/artists/2660943",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/LCgUA8Q3xB_NrERZ__abEuoVmcMTJ_sVl8LBpbJNySE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI2NjA5/NDMtMTc2OTc4NDc5/MC03MDQxLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "2"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 11856070,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/hXI4dt7mSXf_HZFU2I7T1bK3y7BZhBgR-RfA4pGGss8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODU2/MDcwLTE1MjM1NTQw/ODktMjQ1My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/hXI4dt7mSXf_HZFU2I7T1bK3y7BZhBgR-RfA4pGGss8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODU2/MDcwLTE1MjM1NTQw/ODktMjQ1My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/691nClrUPZ_yPBNjDVDDMZmEBkM9Cm5u64M6SoYR0E4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODU2/MDcwLTE1MjM1NTQw/ODktMjQ1My5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6744773",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 952772,
+   "name": "Pantheon Musique",
+   "resource_url": "https://api.discogs.com/labels/952772",
+   "thumbnail_url": "https://i.discogs.com/WJesk1XpJquYZr85u-gZmawErAUhJsMzKtXWNc_6wDM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTk1Mjc3/Mi0xNTIyMzk0MDc2/LTU3NDMuanBlZw.jpeg"
+  },
+  {
+   "catno": "6744773",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 222811,
+   "name": "Mercury Music Group",
+   "resource_url": "https://api.discogs.com/labels/222811",
+   "thumbnail_url": "https://i.discogs.com/eHSQX6WjGdQV1NYUK0M_4Z_XeBpUxZ2CA1exPYiFJVo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyMjgx/MS0xNTQ4MzkxMjU0/LTI2NzkucG5n.jpeg"
+  }
+ ],
+ "notes": "Standard cover, including a \"Back to Black\" downloading voucher\n\nEach 180 grams vinyl is housed in a printed inner sleeve\n\nOn labels and back cover:\n(P) & (C) 2018 Théo Le Vigoureux, under exclusive license to Pantheon Musique, Mercury Music Group, a division of Universal Music France.\nMade in the E.U.\n\nMastered @ Sterling Sound",
+ "released": "2018-04-13",
+ "styles": [
+  "Dance-pop",
+  "Experimental",
+  "Downtempo"
+ ],
+ "title": "All Glows",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "1:42",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Prelude",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "Feat.",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2353395,
+     "join": "",
+     "name": "Ana Zimmer",
+     "resource_url": "https://api.discogs.com/artists/2353395",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:38",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 8101374,
+     "join": "",
+     "name": "Junior Bula Monga",
+     "resource_url": "https://api.discogs.com/artists/8101374",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 500967,
+     "join": "",
+     "name": "Neil Comber",
+     "resource_url": "https://api.discogs.com/artists/500967",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2353395,
+     "join": "",
+     "name": "Ana Zimmer",
+     "resource_url": "https://api.discogs.com/artists/2353395",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 2353395,
+     "join": "",
+     "name": "Ana Zimmer",
+     "resource_url": "https://api.discogs.com/artists/2353395",
+     "role": "Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 4370877,
+     "join": "",
+     "name": "Olivier Lesniki",
+     "resource_url": "https://api.discogs.com/artists/4370877",
+     "role": "Lyrics By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Something Wonderful",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "Feat.",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5589708,
+     "join": "",
+     "name": "Noraa (2)",
+     "resource_url": "https://api.discogs.com/artists/5589708",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:54",
+   "extraartists": [
+    {
+     "anv": "Clément Bazin",
+     "id": 2749720,
+     "join": "",
+     "name": "Clement Bazin",
+     "resource_url": "https://api.discogs.com/artists/2749720",
+     "role": "Arranged By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5589708,
+     "join": "",
+     "name": "Noraa (2)",
+     "resource_url": "https://api.discogs.com/artists/5589708",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 4714557,
+     "join": "",
+     "name": "Alexandre Grynszpan",
+     "resource_url": "https://api.discogs.com/artists/4714557",
+     "role": "Lyrics By, Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 500967,
+     "join": "",
+     "name": "Neil Comber",
+     "resource_url": "https://api.discogs.com/artists/500967",
+     "role": "Lyrics By, Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "Noraa Abakar",
+     "id": 11436416,
+     "join": "",
+     "name": "Nora Abakar",
+     "resource_url": "https://api.discogs.com/artists/11436416",
+     "role": "Lyrics By, Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 4714561,
+     "join": "",
+     "name": "Paul Armand-Delille",
+     "resource_url": "https://api.discogs.com/artists/4714561",
+     "role": "Lyrics By, Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Lyrics By, Composed By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Lost in Time",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Lost Colours",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:08",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Chakra",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "Feat.",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 6287030,
+     "join": "",
+     "name": "Eves Karydas",
+     "resource_url": "https://api.discogs.com/artists/6287030",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:28",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 6254574,
+     "join": "",
+     "name": "Anastassia Zimmerman",
+     "resource_url": "https://api.discogs.com/artists/6254574",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 500967,
+     "join": "",
+     "name": "Neil Comber",
+     "resource_url": "https://api.discogs.com/artists/500967",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 6287030,
+     "join": "",
+     "name": "Eves Karydas",
+     "resource_url": "https://api.discogs.com/artists/6287030",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 4857210,
+     "join": "",
+     "name": "Allyson Ezell",
+     "resource_url": "https://api.discogs.com/artists/4857210",
+     "role": "Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 6254574,
+     "join": "",
+     "name": "Anastassia Zimmerman",
+     "resource_url": "https://api.discogs.com/artists/6254574",
+     "role": "Lyrics By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "One Chance",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "5:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5334800,
+     "join": "",
+     "name": "Loïc Fleury",
+     "resource_url": "https://api.discogs.com/artists/5334800",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 500967,
+     "join": "",
+     "name": "Neil Comber",
+     "resource_url": "https://api.discogs.com/artists/500967",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Consciousness",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:53",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "Next Life",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:26",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    }
+   ],
+   "position": "C1",
+   "title": "Tokara",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "Feat.",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 6348668,
+     "join": "",
+     "name": "Ebenezer (9)",
+     "resource_url": "https://api.discogs.com/artists/6348668",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:48",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 500967,
+     "join": "",
+     "name": "Neil Comber",
+     "resource_url": "https://api.discogs.com/artists/500967",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 6348668,
+     "join": "",
+     "name": "Ebenezer (9)",
+     "resource_url": "https://api.discogs.com/artists/6348668",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 6366820,
+     "join": "",
+     "name": "Ebenezer Fabiyi",
+     "resource_url": "https://api.discogs.com/artists/6366820",
+     "role": "Lyrics By",
+     "tracks": ""
+    }
+   ],
+   "position": "C2",
+   "title": "Tonight",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "Feat.",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 685403,
+     "join": "",
+     "name": "Ibrahim Maalouf",
+     "resource_url": "https://api.discogs.com/artists/685403",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:32",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 685403,
+     "join": "",
+     "name": "Ibrahim Maalouf",
+     "resource_url": "https://api.discogs.com/artists/685403",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 500967,
+     "join": "",
+     "name": "Neil Comber",
+     "resource_url": "https://api.discogs.com/artists/500967",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 685403,
+     "join": "",
+     "name": "Ibrahim Maalouf",
+     "resource_url": "https://api.discogs.com/artists/685403",
+     "role": "Featuring",
+     "tracks": ""
+    }
+   ],
+   "position": "C3",
+   "title": "Sacred Feminine",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "2:39",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    }
+   ],
+   "position": "C4",
+   "title": "Sea Song",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "Feat.",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 6419679,
+     "join": "",
+     "name": "Claire Laffut",
+     "resource_url": "https://api.discogs.com/artists/6419679",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "4:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 13590637,
+     "join": "",
+     "name": "Lewis Delhomme",
+     "resource_url": "https://api.discogs.com/artists/13590637",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 500967,
+     "join": "",
+     "name": "Neil Comber",
+     "resource_url": "https://api.discogs.com/artists/500967",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 6419679,
+     "join": "",
+     "name": "Claire Laffut",
+     "resource_url": "https://api.discogs.com/artists/6419679",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 6419679,
+     "join": "",
+     "name": "Claire Laffut",
+     "resource_url": "https://api.discogs.com/artists/6419679",
+     "role": "Lyrics By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5290796,
+     "join": "",
+     "name": "Mika Barroux",
+     "resource_url": "https://api.discogs.com/artists/5290796",
+     "role": "Lyrics By",
+     "tracks": ""
+    }
+   ],
+   "position": "D1",
+   "title": "Vision",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:31",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    }
+   ],
+   "position": "D2",
+   "title": "Lou",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "Feat.",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5880479,
+     "join": "",
+     "name": "Anna Majidson",
+     "resource_url": "https://api.discogs.com/artists/5880479",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:56",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 500967,
+     "join": "",
+     "name": "Neil Comber",
+     "resource_url": "https://api.discogs.com/artists/500967",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 3669284,
+     "join": "",
+     "name": "Yndi Ferreira",
+     "resource_url": "https://api.discogs.com/artists/3669284",
+     "role": "Composed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 5880479,
+     "join": "",
+     "name": "Anna Majidson",
+     "resource_url": "https://api.discogs.com/artists/5880479",
+     "role": "Featuring",
+     "tracks": ""
+    },
+    {
+     "anv": "Anna Magidson",
+     "id": 5880479,
+     "join": "",
+     "name": "Anna Majidson",
+     "resource_url": "https://api.discogs.com/artists/5880479",
+     "role": "Lyrics By",
+     "tracks": ""
+    }
+   ],
+   "position": "D3",
+   "title": "Give You",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 2660943,
+     "join": "",
+     "name": "Fakear",
+     "resource_url": "https://api.discogs.com/artists/2660943",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "3:25",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 5105976,
+     "join": "",
+     "name": "Théo Le Vigoureux",
+     "resource_url": "https://api.discogs.com/artists/5105976",
+     "role": "Composed By",
+     "tracks": ""
+    }
+   ],
+   "position": "D4",
+   "title": "Under The Last Tree",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/11856070-Fakear-All-Glows",
+ "videos": [
+  {
+   "duration": 3570,
+   "title": "Fakear - ‘All Glows’ Full Album Mix  | PitterPatter",
+   "uri": "https://www.youtube.com/watch?v=JkDJ4PPyelk"
+  },
+  {
+   "duration": 241,
+   "title": "Fakear - Give You (feat. Anna Majidson)",
+   "uri": "https://www.youtube.com/watch?v=q71JVuelFj8"
+  },
+  {
+   "duration": 215,
+   "title": "Fakear - Lost In Time ft. Noraa",
+   "uri": "https://www.youtube.com/watch?v=zlGvhOkN2Z4"
+  },
+  {
+   "duration": 277,
+   "title": "Fakear - Sacred Feminine (feat. Ibrahim Maalouf)",
+   "uri": "https://www.youtube.com/watch?v=RiIMB0ksBbs"
+  },
+  {
+   "duration": 175,
+   "title": "Lost In Time - Fakear (feat. Polo & Pan, Noraa, Clement Bazin)",
+   "uri": "https://www.youtube.com/watch?v=45JPswhw-E8"
+  },
+  {
+   "duration": 215,
+   "title": "Fakear - Tokara",
+   "uri": "https://www.youtube.com/watch?v=IFn6SM7tWZM"
+  },
+  {
+   "duration": 254,
+   "title": "Fakear - Chakra",
+   "uri": "https://www.youtube.com/watch?v=0xiNDQ-VkzM"
+  },
+  {
+   "duration": 205,
+   "title": "Under The Last Tree",
+   "uri": "https://www.youtube.com/watch?v=kFeM9x_5dZo"
+  },
+  {
+   "duration": 256,
+   "title": "Vision",
+   "uri": "https://www.youtube.com/watch?v=yGShsg-CwV0"
+  },
+  {
+   "duration": 211,
+   "title": "Lou",
+   "uri": "https://www.youtube.com/watch?v=c74TzjyYoYw"
+  },
+  {
+   "duration": 103,
+   "title": "Prelude",
+   "uri": "https://www.youtube.com/watch?v=415ljhQ6quY"
+  },
+  {
+   "duration": 160,
+   "title": "Sea Song",
+   "uri": "https://www.youtube.com/watch?v=gqbK99b3rWQ"
+  },
+  {
+   "duration": 316,
+   "title": "Consciousness",
+   "uri": "https://www.youtube.com/watch?v=isF_iaDqRRQ"
+  },
+  {
+   "duration": 236,
+   "title": "Give You",
+   "uri": "https://www.youtube.com/watch?v=WiU00CEihXw"
+  },
+  {
+   "duration": 234,
+   "title": "Next Life",
+   "uri": "https://www.youtube.com/watch?v=lSF43wV9oNc"
+  },
+  {
+   "duration": 220,
+   "title": "Lost Colours",
+   "uri": "https://www.youtube.com/watch?v=9x28xEVuwkc"
+  },
+  {
+   "duration": 273,
+   "title": "Sacred Feminine",
+   "uri": "https://www.youtube.com/watch?v=EzS4EyYf6Os"
+  }
+ ],
+ "year": 2018
+}

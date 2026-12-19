@@ -1,0 +1,252 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 105120,
+   "join": "",
+   "name": "Zette",
+   "resource_url": "https://api.discogs.com/artists/105120",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/8ifDeqNeOmuukvQ1sONbA4PoD01EpoL8jzaWezrajZs/rs:fit/g:sm/q:90/h:552/w:426/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNTEy/MC0xNDczNzAxNjU2/LTgxNzMuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 136595,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/05s8cfcmdlkT2NP-KUbypvLEYQWZQqrO9mpBG3vJV8I/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjU5/NS0xNjMzMzg3ODk0/LTU0OTYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/05s8cfcmdlkT2NP-KUbypvLEYQWZQqrO9mpBG3vJV8I/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjU5/NS0xNjMzMzg3ODk0/LTU0OTYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/laq5is1H8QVemdiI0ozF1tPgPxZbxfstzVtknI6q8HE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjU5/NS0xNjMzMzg3ODk0/LTU0OTYuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "MCA-23781",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 125840,
+   "name": "QMI Music",
+   "resource_url": "https://api.discogs.com/labels/125840",
+   "thumbnail_url": "https://i.discogs.com/XeGwNWycVH0sWTsIL0N_VIBZT0Q43Mtew14_tx3IYCE/rs:fit/g:sm/q:90/h:170/w:155/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyNTg0/MC0xNDU2OTI1NDQ4/LTg3NzMuanBlZw.jpeg"
+  },
+  {
+   "catno": "MCA 23781",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 125840,
+   "name": "QMI Music",
+   "resource_url": "https://api.discogs.com/labels/125840",
+   "thumbnail_url": "https://i.discogs.com/XeGwNWycVH0sWTsIL0N_VIBZT0Q43Mtew14_tx3IYCE/rs:fit/g:sm/q:90/h:170/w:155/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyNTg0/MC0xNDU2OTI1NDQ4/LTg3NzMuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Catalog number on inner label: MCA 23781\nCatalog number on front of jacket & spine: MCA-23781\n\nA, B1. Chic Music, Inc. (BMI)\nB2. World of Wonder Songs (ASCAP)\n\n\"Le Dub\" appears on sleeve; \"Le Freak (\"Le Dub\" Mix)\" on label.\n\nPromotional copies issued with \"For Promotion Only\" gold-stamped on sleeve.\n\n℗ © 1987",
+ "released": "1987",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Le Freak",
+ "tracklist": [
+  {
+   "duration": "4:42",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 226278,
+     "join": "",
+     "name": "Frank Buonadonna",
+     "resource_url": "https://api.discogs.com/artists/226278",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 226278,
+     "join": "",
+     "name": "Frank Buonadonna",
+     "resource_url": "https://api.discogs.com/artists/226278",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Kyger Rushing",
+     "id": 1514627,
+     "join": "",
+     "name": "Rob Rushing",
+     "resource_url": "https://api.discogs.com/artists/1514627",
+     "role": "Mixed By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 3288,
+     "join": "",
+     "name": "Man Parrish",
+     "resource_url": "https://api.discogs.com/artists/3288",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "Nile Rodgers, Bernard Edwards",
+     "id": 142073,
+     "join": "",
+     "name": "Bernard Edwards & Nile Rodgers",
+     "resource_url": "https://api.discogs.com/artists/142073",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Le Freak (Extended Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:33",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 72225,
+     "join": "",
+     "name": "Tuta Aquino",
+     "resource_url": "https://api.discogs.com/artists/72225",
+     "role": "Edited By",
+     "tracks": ""
+    },
+    {
+     "anv": "Nile Rodgers, Bernard Edwards",
+     "id": 142073,
+     "join": "",
+     "name": "Bernard Edwards & Nile Rodgers",
+     "resource_url": "https://api.discogs.com/artists/142073",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Le Freak (\"Le Dub\" Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:18",
+   "extraartists": [
+    {
+     "anv": "Christopher D. Monk",
+     "id": 4127131,
+     "join": "",
+     "name": "Chris D. Monk",
+     "resource_url": "https://api.discogs.com/artists/4127131",
+     "role": "Engineer",
+     "tracks": ""
+    },
+    {
+     "anv": "Christopher D. Monk",
+     "id": 4127131,
+     "join": "",
+     "name": "Chris D. Monk",
+     "resource_url": "https://api.discogs.com/artists/4127131",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 1562641,
+     "join": "",
+     "name": "How'rd Pope",
+     "resource_url": "https://api.discogs.com/artists/1562641",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 105120,
+     "join": "",
+     "name": "Zette",
+     "resource_url": "https://api.discogs.com/artists/105120",
+     "role": "Producer",
+     "tracks": ""
+    },
+    {
+     "anv": "Pope",
+     "id": 1562641,
+     "join": "",
+     "name": "How'rd Pope",
+     "resource_url": "https://api.discogs.com/artists/1562641",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 105120,
+     "join": "",
+     "name": "Zette",
+     "resource_url": "https://api.discogs.com/artists/105120",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Try",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/136595-Zette-Le-Freak",
+ "videos": [
+  {
+   "duration": 292,
+   "title": "[New Wave] Zette – Le Freak [1987]",
+   "uri": "https://www.youtube.com/watch?v=TNJovPYsYtc"
+  },
+  {
+   "duration": 226,
+   "title": "ZETTE - Le Freak - Music Video",
+   "uri": "https://www.youtube.com/watch?v=uar_eBplHKs"
+  },
+  {
+   "duration": 205,
+   "title": "Zette - Try",
+   "uri": "https://www.youtube.com/watch?v=UB3Z8OInGG4"
+  },
+  {
+   "duration": 230,
+   "title": "Zette ‎– Le Freak",
+   "uri": "https://www.youtube.com/watch?v=z2rGdR1fnS0"
+  },
+  {
+   "duration": 227,
+   "title": "ZETTE  \"Le Freak\"",
+   "uri": "https://www.youtube.com/watch?v=MLXvlzMPNlg"
+  },
+  {
+   "duration": 287,
+   "title": "Zette - Le Freak (extended version)",
+   "uri": "https://www.youtube.com/watch?v=_YrbW1KnbMQ"
+  },
+  {
+   "duration": 394,
+   "title": "Zette - Le Freak (le dub)",
+   "uri": "https://www.youtube.com/watch?v=2j-AOPHaoAQ"
+  },
+  {
+   "duration": 397,
+   "title": "Zette - Le Freak (\"Le Dub\" Mix) (1997)",
+   "uri": "https://www.youtube.com/watch?v=Rcano-jq-JU"
+  }
+ ],
+ "year": 1987
+}

@@ -1,0 +1,116 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 270795,
+   "join": "",
+   "name": "Claude François",
+   "resource_url": "https://api.discogs.com/artists/270795",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/IURwhW6KSxMiXH3mYhnXYnAWd9vMWtE4HgycApTn6sc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI3MDc5/NS0xNDYxMzQxNzgz/LTk4ODIuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "7\"",
+    "45 RPM",
+    "Single"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Paper Labels"
+  }
+ ],
+ "genres": [
+  "Funk / Soul",
+  "Pop"
+ ],
+ "id": 809235,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/qsYyTDt0hDKEu3owXO4hrMvWwQfQ6DnjKXKiEf5SUY8/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwOTIz/NS0xNDI1ODQyOTU0/LTc3NTYuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/qsYyTDt0hDKEu3owXO4hrMvWwQfQ6DnjKXKiEf5SUY8/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwOTIz/NS0xNDI1ODQyOTU0/LTc3NTYuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/OaNeMRKKwCuN3xuZpjUxSsIhserQAYbZhMOdbMAGDtU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwOTIz/NS0xNDI1ODQyOTU0/LTc3NTYuanBlZw.jpeg",
+   "width": 594
+  }
+ ],
+ "labels": [
+  {
+   "catno": "49.352",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 54112,
+   "name": "Disques Flèche",
+   "resource_url": "https://api.discogs.com/labels/54112",
+   "thumbnail_url": "https://i.discogs.com/V6Mk2eoektfFlLYciv3QSrMaBM2GSMQfDPD_pbCj-3I/rs:fit/g:sm/q:90/h:600/w:454/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU0MTEy/LTE3MjQyNjEyNzkt/MTA3OC5qcGVn.jpeg"
+  }
+ ],
+ "notes": "This version of the French release has coloured paper centre labels. [url=/release/500702]Another version[/url] exists with the same catalogue number but plastic mould centre labels.\n\nOn back cover:\nEC in a circle\nProduction : Créations Artistiques, 122, bd Exelmans 75016 Paris Tél. : 651.46.41\nMade in France Imp. A.R.E.A.C.E.M. - D-1\n\nOn centre labels:\nEd. Jeune Musique\nSide A: Introduction mus. : 22\"\nSide B: Introduction mus. : 10\"\n\nRunouts are etched except [Areacem logo], which is stamped",
+ "released": "1978-03-15",
+ "styles": [
+  "Chanson",
+  "Europop",
+  "Disco"
+ ],
+ "title": "Alexandrie Alexandra",
+ "tracklist": [
+  {
+   "duration": "4:33",
+   "extraartists": [
+    {
+     "anv": "E. Roda Gil",
+     "id": 640267,
+     "join": "",
+     "name": "Étienne Roda-Gil",
+     "resource_url": "https://api.discogs.com/artists/640267",
+     "role": "Lyrics By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Alexandrie Alexandra",
+   "type_": "track"
+  },
+  {
+   "duration": "4:48",
+   "extraartists": [
+    {
+     "anv": "P. Delanoé",
+     "id": 587115,
+     "join": "",
+     "name": "Pierre Delanoë",
+     "resource_url": "https://api.discogs.com/artists/587115",
+     "role": "Lyrics By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Eve",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/809235-Claude-François-Alexandrie-Alexandra",
+ "videos": [
+  {
+   "duration": 311,
+   "title": "Claude François - Alexandrie Alexandra (maxi)",
+   "uri": "https://www.youtube.com/watch?v=6dmMLHjIOFI"
+  },
+  {
+   "duration": 489,
+   "title": "Claude François - Alexandrie Alexandra (maxi)",
+   "uri": "https://www.youtube.com/watch?v=K4sqiOfnK0I"
+  },
+  {
+   "duration": 289,
+   "title": "Eve",
+   "uri": "https://www.youtube.com/watch?v=0s1J0HiKaXg"
+  }
+ ],
+ "year": 1978
+}

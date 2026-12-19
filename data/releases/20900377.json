@@ -1,0 +1,214 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3869640,
+   "join": "",
+   "name": "Men I Trust",
+   "resource_url": "https://api.discogs.com/artists/3869640",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/pIvyeGVnG1zrOqWznSYRGss-kvrZlbtwvLxwbau-Yes/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM4Njk2/NDAtMTcxMDUyNjU1/Ni05Mjg4LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Canada",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Pop"
+ ],
+ "id": 20900377,
+ "images": [
+  {
+   "height": 598,
+   "resource_url": "https://i.discogs.com/yD98cyW4w3wi3ltuaEH23FBdZS8ewwvdcqB5vPDl1FQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTAw/Mzc3LTE2NDgxOTk2/NjYtNzU2Mi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/yD98cyW4w3wi3ltuaEH23FBdZS8ewwvdcqB5vPDl1FQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTAw/Mzc3LTE2NDgxOTk2/NjYtNzU2Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/cjewOGo2J6N7-PcMZ6ks-I-JPKHQ76cC1rqxLv3oBaE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTAw/Mzc3LTE2NDgxOTk2/NjYtNzU2Mi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "RTA-120",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 827914,
+   "name": "Return To Analog",
+   "resource_url": "https://api.discogs.com/labels/827914",
+   "thumbnail_url": "https://i.discogs.com/TszSb_tuVIrVCcQLoqGkhmlXR9brlV4yWUses6bM8XI/rs:fit/g:sm/q:90/h:182/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgyNzkx/NC0xNjI5NzU1MzI1/LTM1ODYuanBlZw.jpeg"
+  }
+ ],
+ "notes": "Identically repressed in 2022\n© & ℗ 2021 Return To Analog Records\nComes with a printed b/w insert and a \"Return To Analog\" sticker",
+ "released": "2021-11-00",
+ "styles": [
+  "Indie Pop",
+  "Indie Rock",
+  "Downtempo"
+ ],
+ "title": "Untourable Album",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Organon",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Oh Dove",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Sugar",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Sorbitol",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "Tree Among Shrubs",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A6",
+   "title": "Before Dawn",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Serenade Of Water",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "5AM Waltz",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Always Lone",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Ante Meridiem",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Lifelong Song",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B6",
+   "title": "Shoulders",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B7",
+   "title": "Beluga",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/20900377-Men-I-Trust-Untourable-Album",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Men I Trust -  Untourable Album (HQ)",
+   "uri": "https://www.youtube.com/watch?v=bBRoT5JlBP4"
+  },
+  {
+   "duration": 151,
+   "title": "Men I Trust - Organon",
+   "uri": "https://www.youtube.com/watch?v=RItrzOEkGbc"
+  },
+  {
+   "duration": 0,
+   "title": "Men I Trust - Untourable (Full Album)",
+   "uri": "https://www.youtube.com/watch?v=JDG3jSX_huI"
+  },
+  {
+   "duration": 173,
+   "title": "Men I Trust - Sugar",
+   "uri": "https://www.youtube.com/watch?v=93rM4qnUyGA"
+  },
+  {
+   "duration": 176,
+   "title": "men i trust - sugar (lyrics)",
+   "uri": "https://www.youtube.com/watch?v=2iaG9k7CNIA"
+  },
+  {
+   "duration": 188,
+   "title": "Men I Trust - Tree Among Shrubs",
+   "uri": "https://www.youtube.com/watch?v=0LMwgWFzDjU"
+  },
+  {
+   "duration": 185,
+   "title": "Men I Trust - Serenade Of Water",
+   "uri": "https://www.youtube.com/watch?v=VgErI4qnYY0"
+  },
+  {
+   "duration": 107,
+   "title": "Men I Trust -  5AM Waltz",
+   "uri": "https://www.youtube.com/watch?v=YvUsIq7mvjo"
+  },
+  {
+   "duration": 208,
+   "title": "Men I Trust - \"Always Lone\" (Lyrics)",
+   "uri": "https://www.youtube.com/watch?v=RtheGRIRU4o"
+  },
+  {
+   "duration": 194,
+   "title": "Men I Trust - Always Lone",
+   "uri": "https://www.youtube.com/watch?v=3CPKMLpRc9o"
+  },
+  {
+   "duration": 147,
+   "title": "men i trust - ante meridiem",
+   "uri": "https://www.youtube.com/watch?v=7a9qpgMsp0k"
+  },
+  {
+   "duration": 182,
+   "title": "Men I Trust - Lifelong Song",
+   "uri": "https://www.youtube.com/watch?v=o3SWjF8wxCs"
+  },
+  {
+   "duration": 205,
+   "title": "Men I Trust -Shoulders",
+   "uri": "https://www.youtube.com/watch?v=R17PlTKQeCg"
+  },
+  {
+   "duration": 72,
+   "title": "Men I Trust - Beluga",
+   "uri": "https://www.youtube.com/watch?v=fTYCfhEuz5Y"
+  }
+ ],
+ "year": 2021
+}

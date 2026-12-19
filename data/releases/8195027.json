@@ -1,0 +1,116 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 451915,
+   "join": "",
+   "name": "Jamey Aebersold",
+   "resource_url": "https://api.discogs.com/artists/451915",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/VsUpvx8qZSXFBNHvxYWpmhFgOZPKQesvELTAraAJfzU/rs:fit/g:sm/q:90/h:308/w:308/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1MTkx/NS0xMzAyMTAyNzkz/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz"
+ ],
+ "id": 8195027,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/svTu6LNFOMr-1VcWqboKICz3TsUIdUH-ey3sxf1L6uY/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxOTUw/MjctMTQ1NjkyMjMw/OC04NzI0LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/svTu6LNFOMr-1VcWqboKICz3TsUIdUH-ey3sxf1L6uY/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxOTUw/MjctMTQ1NjkyMjMw/OC04NzI0LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/0ODaW8p7VRXZinzCVFeyeZ7KJR5eBjpfQGezFm2tkwY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxOTUw/MjctMTQ1NjkyMjMw/OC04NzI0LmpwZWc.jpeg",
+   "width": 590
+  }
+ ],
+ "labels": [
+  {
+   "catno": "JA 1221",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 57379,
+   "name": "JA Records",
+   "resource_url": "https://api.discogs.com/labels/57379",
+   "thumbnail_url": "https://i.discogs.com/LUOoI8GmM7pOLs0TSgqedsC25GBfsOjtatznv2vFg6Y/rs:fit/g:sm/q:90/h:282/w:419/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU3Mzc5/LTEyNzQ2NDMzMjQu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Includes sheet music booklet",
+ "released": "1978",
+ "styles": [
+  "Swing",
+  "Modal",
+  "Cool Jazz"
+ ],
+ "title": "For You To Play... Duke Ellington Nine Greatest Hits",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Satin Doll",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Solitude",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "I Let A Song Go Out Of My Heart",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Mood Indigo",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Perdido",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "In A Sentimental Mood",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Sophisticated Lady",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Take The \"A\" Train",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "Prelude To A Kiss",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8195027-Jamey-Aebersold-For-You-To-Play-Duke-Ellington-Nine-Greatest-Hits",
+ "videos": [],
+ "year": 1978
+}

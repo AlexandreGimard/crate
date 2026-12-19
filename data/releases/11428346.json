@@ -1,0 +1,113 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3586497,
+   "join": "",
+   "name": "Koji Ono",
+   "resource_url": "https://api.discogs.com/artists/3586497",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/WItamU_XB9BJ7l4DRGmmha6nULiJY1pSS9qEqsDg5HI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM1ODY0/OTctMTUxNjE0ODQ4/Ni0yODcxLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Jazz",
+  "Funk / Soul"
+ ],
+ "id": 11428346,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/N8ayygFdSXacwUgaILs1IMf_48zUMdolyDxD9WL9Jkw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDI4/MzQ2LTE1MTgzODAx/MTItOTM5OC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/N8ayygFdSXacwUgaILs1IMf_48zUMdolyDxD9WL9Jkw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDI4/MzQ2LTE1MTgzODAx/MTItOTM5OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/pwcyet4mo8AlfAXZpWhJPnZlXpLhe144ogwaDZ4_THM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDI4/MzQ2LTE1MTgzODAx/MTItOTM5OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CHUWANAGA002",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1345573,
+   "name": "Chuwanaga",
+   "resource_url": "https://api.discogs.com/labels/1345573",
+   "thumbnail_url": "https://i.discogs.com/9ZxTPAgUa3UQIAuuVFUudCZARLJqvlme2Hd3SDsjHrs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEzNDU1/NzMtMTUwNzE0NjM3/MC01NjkxLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Comes with an original sticker on the generic black sleeve.",
+ "released": "2018-02-04",
+ "styles": [
+  "Funk",
+  "Jazz-Funk",
+  "House",
+  "Disco",
+  "Boogie"
+ ],
+ "title": "Incognito EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "So High",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Inner Rhythms",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Odoru",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Momoshima",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/11428346-Koji-Ono-Incognito-EP",
+ "videos": [
+  {
+   "duration": 300,
+   "title": "Koji Ono - So High (Official/HQ)",
+   "uri": "https://www.youtube.com/watch?v=CtU3_3m8zgc"
+  },
+  {
+   "duration": 409,
+   "title": "Koji Ono - Inner Rhythms (Official/HQ)",
+   "uri": "https://www.youtube.com/watch?v=7TfYsEqLblw"
+  },
+  {
+   "duration": 346,
+   "title": "Koji Ono - Odoru (Official/HQ)",
+   "uri": "https://www.youtube.com/watch?v=Ohun4-2BKVc"
+  },
+  {
+   "duration": 372,
+   "title": "Koji Ono - Momoshima | Incognito EP (Official/HQ)",
+   "uri": "https://www.youtube.com/watch?v=YOkMBHw1364"
+  }
+ ],
+ "year": 2018
+}

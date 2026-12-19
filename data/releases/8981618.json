@@ -1,0 +1,98 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 124506,
+   "join": "",
+   "name": "Genesis",
+   "resource_url": "https://api.discogs.com/artists/124506",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/z0zMUi4CK4C8YPEUOKKzzU0pEOcA0zmZ_9ZHQ-p3Vz4/rs:fit/g:sm/q:90/h:200/w:273/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNDUw/Ni0xNDk4NjYwNjM0/LTg4MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Gatefold Sleeve"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 8981618,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/p0HGhKgxztuCYwjMxAxUDuNqNj2BsKomKojroi6bMuI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5ODE2/MTgtMTQ3MjcwODY2/NS01NTk1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/p0HGhKgxztuCYwjMxAxUDuNqNj2BsKomKojroi6bMuI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5ODE2/MTgtMTQ3MjcwODY2/NS01NTk1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/e1aOQ7XcJMD7bNrwpsuB7yLzax76CiuiaV_iZp5RQvQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5ODE2/MTgtMTQ3MjcwODY2/NS01NTk1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6459 007",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 7704,
+   "name": "Philips",
+   "resource_url": "https://api.discogs.com/labels/7704",
+   "thumbnail_url": "https://i.discogs.com/BY7mNngwEuD3bNOAGPUYtjO9qCpDys2iwpP8hwhnWLk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc3MDQt/MTU5Njc0Mjg3Mi0y/MzQ1LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Gatefold Cover. \nMade  in France on Label. \n",
+ "released": "1970",
+ "styles": [
+  "Prog Rock"
+ ],
+ "title": "Trespass",
+ "tracklist": [
+  {
+   "duration": "7:00",
+   "position": "A1",
+   "title": "Looking For Someone",
+   "type_": "track"
+  },
+  {
+   "duration": "7:00",
+   "position": "A2",
+   "title": "White Mountain",
+   "type_": "track"
+  },
+  {
+   "duration": "7:00",
+   "position": "A3",
+   "title": "Visions Of Angels",
+   "type_": "track"
+  },
+  {
+   "duration": "8:45",
+   "position": "B1",
+   "title": "Stagnation",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "position": "B2",
+   "title": "Dusk",
+   "type_": "track"
+  },
+  {
+   "duration": "8:55",
+   "position": "B3",
+   "title": "The Knife",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8981618-Genesis-Trespass",
+ "videos": [],
+ "year": 1970
+}

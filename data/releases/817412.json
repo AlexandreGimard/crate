@@ -1,0 +1,182 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 43623,
+   "join": "/",
+   "name": "Brennan Green",
+   "resource_url": "https://api.discogs.com/artists/43623",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/LaQxUCpI3aAIfEVNhKWhOLCIw2qp-hKgEE8EtCo3y00/rs:fit/g:sm/q:90/h:406/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQzNjIz/LTEzNTAzOTcwODMt/Njk0Ny5qcGVn.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 651617,
+   "join": "",
+   "name": "Piston Fiston",
+   "resource_url": "https://api.discogs.com/artists/651617",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 817412,
+ "images": [
+  {
+   "height": 300,
+   "resource_url": "https://i.discogs.com/lZu7CNbrJLEbU2AqIeGxGpkNzdxdgPwW6HqOxSvgYlk/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNzQx/Mi0xMjAzNjAzMjQw/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/lZu7CNbrJLEbU2AqIeGxGpkNzdxdgPwW6HqOxSvgYlk/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNzQx/Mi0xMjAzNjAzMjQw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/kaMNBSPVLcLxfW0YMfvlnn5zH_iBVzZKD761-xC98XA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNzQx/Mi0xMjAzNjAzMjQw/LmpwZWc.jpeg",
+   "width": 300
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BFK021",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 14923,
+   "name": "Bear Funk",
+   "resource_url": "https://api.discogs.com/labels/14923",
+   "thumbnail_url": "https://i.discogs.com/0Mxekwt593TymqWcV_7niVpWpCTJOz-t0_Nv1wjWYRE/rs:fit/g:sm/q:90/h:356/w:292/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE0OTIz/LTE2OTY2MTAyNzIt/MjUyMC5wbmc.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2006-10-00",
+ "styles": [
+  "Deep House",
+  "Disco"
+ ],
+ "title": "Pluto's Retreat / Piston Fiston",
+ "tracklist": [
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 43623,
+     "join": "",
+     "name": "Brennan Green",
+     "resource_url": "https://api.discogs.com/artists/43623",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 672773,
+     "join": "",
+     "name": "Mat Anthony",
+     "resource_url": "https://api.discogs.com/artists/672773",
+     "role": "Producer [Additional], Remix [Credited To]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 76155,
+     "join": "",
+     "name": "Pete Herbert",
+     "resource_url": "https://api.discogs.com/artists/76155",
+     "role": "Producer [Additional], Remix [Credited To]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 235377,
+     "join": "",
+     "name": "Optimus (2)",
+     "resource_url": "https://api.discogs.com/artists/235377",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 43623,
+     "join": "",
+     "name": "Brennan Green",
+     "resource_url": "https://api.discogs.com/artists/43623",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Pluto's Retreat (Optimus Remix)",
+   "type_": "track"
+  },
+  {
+   "artists": [
+    {
+     "anv": "",
+     "id": 651617,
+     "join": "",
+     "name": "Piston Fiston",
+     "resource_url": "https://api.discogs.com/artists/651617",
+     "role": "",
+     "tracks": ""
+    }
+   ],
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 204395,
+     "join": "",
+     "name": "Fabrizio Mammarella",
+     "resource_url": "https://api.discogs.com/artists/204395",
+     "role": "Remix, Producer [Additional]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 241165,
+     "join": "",
+     "name": "Stevie Kotey",
+     "resource_url": "https://api.discogs.com/artists/241165",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 108894,
+     "join": "",
+     "name": "The Emperor Machine",
+     "resource_url": "https://api.discogs.com/artists/108894",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "Piston Fiston (Fabrizio Mammarella Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/817412-Brennan-Green-Piston-Fiston-Plutos-Retreat-Piston-Fiston",
+ "videos": [
+  {
+   "duration": 430,
+   "title": "Pluto's Retreat (Optimus)",
+   "uri": "https://www.youtube.com/watch?v=L7kgWZw2B0Y"
+  },
+  {
+   "duration": 409,
+   "title": "Pluto's Retreat",
+   "uri": "https://www.youtube.com/watch?v=jWG6WyqogPg"
+  }
+ ],
+ "year": 2006
+}

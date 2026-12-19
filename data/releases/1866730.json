@@ -1,0 +1,328 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 70828,
+   "join": "",
+   "name": "King Crimson",
+   "resource_url": "https://api.discogs.com/artists/70828",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/v3MaD3V7IrdpdHpqUU2bqQV_y8Ow9sPOPzxfCGmhOBI/rs:fit/g:sm/q:90/h:600/w:438/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcwODI4/LTE0NTE2MTA2Mjct/NzI2OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 1866730,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/7CkP1DLs-2YFqF3EgQekIXaZKNL6CJ2k7zd41g37Cl4/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjY3/MzAtMTQ2MDAyNzY0/Ny0zMDEwLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/7CkP1DLs-2YFqF3EgQekIXaZKNL6CJ2k7zd41g37Cl4/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjY3/MzAtMTQ2MDAyNzY0/Ny0zMDEwLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/lBTu9GAZVzfOuVxx75Y-47mMyLZ3fCkOGYD_DYc3sTU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjY3/MzAtMTQ2MDAyNzY0/Ny0zMDEwLmpwZWc.jpeg",
+   "width": 592
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6396 043",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 8377,
+   "name": "Island Records",
+   "resource_url": "https://api.discogs.com/labels/8377",
+   "thumbnail_url": "https://i.discogs.com/Fxrre24n1gnsNRrmjrwjMC79o2Sp-rGzcuYQ-yqUyUU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgzNzct/MTYzNjU4Mjc0NC04/MDg5LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Laminated cover\n\nBack cover:\nRecorded live by the Record Plant N.Y.C. June 1974.\nMixed at Olympic Studios, London.\n\nSpecial thanks to [a566086]\nA Crimson Production for E. G. Records\n\nMade and printed in France\n\nLabels : \nProduced by A. Crimson Production for E.G. Records Ltd.\nTracks A1, A3, B2: ℗ 1973\nTrack A2: ℗ 1974\nTrack B1: ℗ 1975\nTrack B3: ℗ 1969\nMade in France\n\nSpine :\n℗ 1975 Island Records Ltd\n\nRunouts:\nAll is stamped.\n\n[All tracks recorded at The Casino Arena, Asbury Park, NJ on June 28, 1974 except:\nTrack B3 recorded at Palace Theatre, Providence, RI on June 30, 1974]",
+ "released": "1975",
+ "styles": [
+  "Psychedelic Rock",
+  "Prog Rock"
+ ],
+ "title": "USA",
+ "tracklist": [
+  {
+   "duration": "6:45",
+   "extraartists": [
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Larks' Tongues In Aspic Part II",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "extraartists": [
+    {
+     "anv": "Wetton",
+     "id": 252061,
+     "join": "",
+     "name": "John Wetton",
+     "resource_url": "https://api.discogs.com/artists/252061",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Palmer-James",
+     "id": 403072,
+     "join": "",
+     "name": "Richard Palmer-James",
+     "resource_url": "https://api.discogs.com/artists/403072",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Lament",
+   "type_": "track"
+  },
+  {
+   "duration": "7:04",
+   "extraartists": [
+    {
+     "anv": "Cross",
+     "id": 215685,
+     "join": "",
+     "name": "David Cross",
+     "resource_url": "https://api.discogs.com/artists/215685",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Palmer-James",
+     "id": 403072,
+     "join": "",
+     "name": "Richard Palmer-James",
+     "resource_url": "https://api.discogs.com/artists/403072",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Exiles",
+   "type_": "track"
+  },
+  {
+   "duration": "6:50",
+   "extraartists": [
+    {
+     "anv": "Bruford",
+     "id": 129858,
+     "join": "",
+     "name": "Bill Bruford",
+     "resource_url": "https://api.discogs.com/artists/129858",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Cross",
+     "id": 215685,
+     "join": "",
+     "name": "David Cross",
+     "resource_url": "https://api.discogs.com/artists/215685",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Wetton",
+     "id": 252061,
+     "join": "",
+     "name": "John Wetton",
+     "resource_url": "https://api.discogs.com/artists/252061",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Asbury Park",
+   "type_": "track"
+  },
+  {
+   "duration": "6:32",
+   "extraartists": [
+    {
+     "anv": "Wetton",
+     "id": 252061,
+     "join": "",
+     "name": "John Wetton",
+     "resource_url": "https://api.discogs.com/artists/252061",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Palmer-James",
+     "id": 403072,
+     "join": "",
+     "name": "Richard Palmer-James",
+     "resource_url": "https://api.discogs.com/artists/403072",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Easy Money",
+   "type_": "track"
+  },
+  {
+   "duration": "7:32",
+   "extraartists": [
+    {
+     "anv": "Lake",
+     "id": 259120,
+     "join": "",
+     "name": "Greg Lake",
+     "resource_url": "https://api.discogs.com/artists/259120",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "McDonald",
+     "id": 259119,
+     "join": "",
+     "name": "Ian McDonald",
+     "resource_url": "https://api.discogs.com/artists/259119",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Giles",
+     "id": 259121,
+     "join": "",
+     "name": "Michael Giles",
+     "resource_url": "https://api.discogs.com/artists/259121",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Sinfield",
+     "id": 253144,
+     "join": "",
+     "name": "Peter Sinfield",
+     "resource_url": "https://api.discogs.com/artists/253144",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Fripp",
+     "id": 10355,
+     "join": "",
+     "name": "Robert Fripp",
+     "resource_url": "https://api.discogs.com/artists/10355",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "21st Century Schizoid Man",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1866730-King-Crimson-USA",
+ "videos": [
+  {
+   "duration": 35,
+   "title": "Walk On - No Pussyfooting - Live",
+   "uri": "https://www.youtube.com/watch?v=xM2t5Z-XgXw"
+  },
+  {
+   "duration": 385,
+   "title": "Larks' Tongues In Aspic Part II - Live",
+   "uri": "https://www.youtube.com/watch?v=Ql_kW_zXiuY"
+  },
+  {
+   "duration": 262,
+   "title": "Lament - Live",
+   "uri": "https://www.youtube.com/watch?v=Ar9Y6H6MjFQ"
+  },
+  {
+   "duration": 444,
+   "title": "Exiles - Live",
+   "uri": "https://www.youtube.com/watch?v=qsP49QAxsHE"
+  },
+  {
+   "duration": 414,
+   "title": "Asbury Park - Live",
+   "uri": "https://www.youtube.com/watch?v=aOg5NSJFKqM"
+  },
+  {
+   "duration": 432,
+   "title": "Easy Money - Live",
+   "uri": "https://www.youtube.com/watch?v=6G9YOvX76D4"
+  },
+  {
+   "duration": 0,
+   "title": "Fracture - Live",
+   "uri": "https://www.youtube.com/watch?v=rJHCl6NjCcE"
+  },
+  {
+   "duration": 491,
+   "title": "21st Century Schizoid Man - Live",
+   "uri": "https://www.youtube.com/watch?v=4kO44O4-BgU"
+  },
+  {
+   "duration": 0,
+   "title": "Starless - Live",
+   "uri": "https://www.youtube.com/watch?v=JHkEIN6HdFI"
+  }
+ ],
+ "year": 1975
+}

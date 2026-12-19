@@ -1,0 +1,96 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 5252,
+   "join": "",
+   "name": "Grupo Batuque",
+   "resource_url": "https://api.discogs.com/artists/5252",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/cBPYJf6gPgoKCdC7ejEgGoDt_Dz0XcDNdJVy8SSi6Y8/rs:fit/g:sm/q:90/h:183/w:275/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTUyNTIt/MTYyOTYzODM1OC0x/OTY1LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\""
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 267498,
+ "images": [
+  {
+   "height": 591,
+   "resource_url": "https://i.discogs.com/ugUHrKTLGsLv0CT35DcZdqfKlIW4BtQqjcjyepQA6mA/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzQ5/OC0xNTY2ODEwOTQ5/LTUxMjUuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ugUHrKTLGsLv0CT35DcZdqfKlIW4BtQqjcjyepQA6mA/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzQ5/OC0xNTY2ODEwOTQ5/LTUxMjUuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/N8YVToEQeg3kkG6Q2XZXe8RgDZ60mDuutpJBmXvhG_k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzQ5/OC0xNTY2ODEwOTQ5/LTUxMjUuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "FARO 024",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 806,
+   "name": "Far Out Recordings",
+   "resource_url": "https://api.discogs.com/labels/806",
+   "thumbnail_url": "https://i.discogs.com/dRsJCWeapVFadR0VsDI-4XXNc-TF_PlX2HdKogl3uiY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTgwNi0x/NTY2NDczMTg3LTk5/MzguanBlZw.jpeg"
+  }
+ ],
+ "notes": "Produced and mixed by Roc Hunter @ Rocit Studios",
+ "released": "1998",
+ "styles": [
+  "Tribal",
+  "Latin"
+ ],
+ "title": "Brasileiros e Ingleses",
+ "tracklist": [
+  {
+   "duration": "5:19",
+   "position": "A1",
+   "title": "Brasileiros e Ingleses (Super Fat Re-Rub)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "position": "A2",
+   "title": "Battle Of The Giants (No Comment Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:00",
+   "position": "B1",
+   "title": "Battle Of The Giants (Batalha Dos Gigantes)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:55",
+   "position": "B2",
+   "title": "Brasileiros e Ingleses (No Comment Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/267498-Grupo-Batuque-Brasileiros-e-Ingleses",
+ "videos": [
+  {
+   "duration": 395,
+   "title": "Grupo Batuque - Brasileiros E Ingleses",
+   "uri": "https://www.youtube.com/watch?v=uGlLx8pkhBo"
+  },
+  {
+   "duration": 309,
+   "title": "Battle of the Giants (Roc Hunter's No Comment Mix)",
+   "uri": "https://www.youtube.com/watch?v=ldkplU5l7D8"
+  }
+ ],
+ "year": 1998
+}

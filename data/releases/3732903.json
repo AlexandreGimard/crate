@@ -1,0 +1,214 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 112584,
+   "join": "",
+   "name": "Hazel O'Connor",
+   "resource_url": "https://api.discogs.com/artists/112584",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/RKiX2MRivIHVU1YbvnbLUi786aFZTYvNcP-oMzc6gm4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTExMjU4/NC0xNDQ3NTg3NDc4/LTExMTAuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Europe",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock",
+  "Stage & Screen"
+ ],
+ "id": 3732903,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/JfMaRgSZ7UJ_Tvxr7t1EthYnvcHGDaO07FA9Yboexcc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzI5/MDMtMTQ0NzYwMjMy/OS02NjQ2LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/JfMaRgSZ7UJ_Tvxr7t1EthYnvcHGDaO07FA9Yboexcc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzI5/MDMtMTQ0NzYwMjMy/OS02NjQ2LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/zbwF4SZROwMvsoRulIaLlfM0A5wHcXeaYuLnInodYPM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzI5/MDMtMTQ0NzYwMjMy/OS02NjQ2LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "AMLH 64820",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 904,
+   "name": "A&M Records",
+   "resource_url": "https://api.discogs.com/labels/904",
+   "thumbnail_url": "https://i.discogs.com/Q9MDIgi0APJGemq-xddyJB41sI-g172DIZ_xl628StE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNC0x/Mzc5NTAyOTM2LTI1/MDcucG5n.jpeg"
+  }
+ ],
+ "notes": "Songs from the soundtrack of the film 'Breaking Glass'.\n\nSome come with sticker on front: Contient \"Will You\"\n\nMade in Holland (on labels)\nPrinted in Holland (on sleeve)",
+ "released": "1980",
+ "styles": [
+  "Soundtrack",
+  "New Wave",
+  "Synth-pop"
+ ],
+ "title": "Breaking Glass",
+ "tracklist": [
+  {
+   "duration": "3:20",
+   "position": "A1",
+   "title": "Writing On The Wall",
+   "type_": "track"
+  },
+  {
+   "duration": "3:22",
+   "position": "A2",
+   "title": "Monsters In Disguise",
+   "type_": "track"
+  },
+  {
+   "duration": "3:42",
+   "position": "A3",
+   "title": "Come Into The Air",
+   "type_": "track"
+  },
+  {
+   "duration": "3:04",
+   "position": "A4",
+   "title": "Big Brother",
+   "type_": "track"
+  },
+  {
+   "duration": "3:09",
+   "position": "A5",
+   "title": "Who Needs It",
+   "type_": "track"
+  },
+  {
+   "duration": "4:49",
+   "position": "A6",
+   "title": "Will You",
+   "type_": "track"
+  },
+  {
+   "duration": "3:11",
+   "position": "B1",
+   "title": "Eighth Day",
+   "type_": "track"
+  },
+  {
+   "duration": "3:15",
+   "position": "B2",
+   "title": "Top Of The Wheel",
+   "type_": "track"
+  },
+  {
+   "duration": "3:00",
+   "position": "B3",
+   "title": "Calls The Tune",
+   "type_": "track"
+  },
+  {
+   "duration": "3:44",
+   "position": "B4",
+   "title": "Blackman",
+   "type_": "track"
+  },
+  {
+   "duration": "3:08",
+   "position": "B5",
+   "title": "Give Me An Inch",
+   "type_": "track"
+  },
+  {
+   "duration": "4:15",
+   "position": "B6",
+   "title": "If Only",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/3732903-Hazel-OConnor-Breaking-Glass",
+ "videos": [
+  {
+   "duration": 288,
+   "title": "Hazel O'Connor - Will You?",
+   "uri": "https://www.youtube.com/watch?v=Ou96vLl--e4"
+  },
+  {
+   "duration": 295,
+   "title": "Hazel O'Connor - Will You ?",
+   "uri": "https://www.youtube.com/watch?v=GV8eM71WuQU"
+  },
+  {
+   "duration": 596,
+   "title": "Hazel O' Connor-Songs from Breaking Glass",
+   "uri": "https://www.youtube.com/watch?v=Ma0ou0wZunk"
+  },
+  {
+   "duration": 189,
+   "title": "Hazel O'Connor - Give Me An Inch",
+   "uri": "https://www.youtube.com/watch?v=wE6wMmXL6sA"
+  },
+  {
+   "duration": 197,
+   "title": "Hazel O`Connor  RARE Writing on the wall",
+   "uri": "https://www.youtube.com/watch?v=vdkcpJtR3G0"
+  },
+  {
+   "duration": 206,
+   "title": "02  Hazel O'Connor   Monsters In Disguise",
+   "uri": "https://www.youtube.com/watch?v=3YRPfQciqcA"
+  },
+  {
+   "duration": 224,
+   "title": "Hazel O'Connor - Come Into The Air",
+   "uri": "https://www.youtube.com/watch?v=wSwfl9Vq1Vo"
+  },
+  {
+   "duration": 185,
+   "title": "Hazel O'Connor - Big Brother",
+   "uri": "https://www.youtube.com/watch?v=b3x1JFHxzZo"
+  },
+  {
+   "duration": 190,
+   "title": "Hazel O'Connor - Who Needs It",
+   "uri": "https://www.youtube.com/watch?v=yokoFKUZ6qs"
+  },
+  {
+   "duration": 193,
+   "title": "Hazel O'Connor - Eighth Day HQ",
+   "uri": "https://www.youtube.com/watch?v=O-c99rkQlV0"
+  },
+  {
+   "duration": 196,
+   "title": "Top Of The Wheel",
+   "uri": "https://www.youtube.com/watch?v=4eRJ1wLtOag"
+  },
+  {
+   "duration": 183,
+   "title": "Calls The Tune",
+   "uri": "https://www.youtube.com/watch?v=Iv54oUN0Zag"
+  },
+  {
+   "duration": 225,
+   "title": "Hazel O'Connor - Blackman",
+   "uri": "https://www.youtube.com/watch?v=tvpa5zS3Wgk"
+  },
+  {
+   "duration": 255,
+   "title": "Hazel O'Connor - If Only",
+   "uri": "https://www.youtube.com/watch?v=5t4-xzGNwX0"
+  },
+  {
+   "duration": 2534,
+   "title": "Hazel O'Connor - Breaking Glass Soundtrack 1980 (audio)",
+   "uri": "https://www.youtube.com/watch?v=ye6R-abFdtg"
+  }
+ ],
+ "year": 1980
+}

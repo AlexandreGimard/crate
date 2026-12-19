@@ -1,0 +1,97 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 703543,
+   "join": "&",
+   "name": "Varoslav",
+   "resource_url": "https://api.discogs.com/artists/703543",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/695oOxQeyStcwbsbP8n7v0CxYNB7zqT54OmGqoygK8U/rs:fit/g:sm/q:90/h:226/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcwMzU0/My0xMjExOTA1NDAx/LmpwZWc.jpeg",
+   "tracks": ""
+  },
+  {
+   "anv": "",
+   "id": 792383,
+   "join": "",
+   "name": "Okain",
+   "resource_url": "https://api.discogs.com/artists/792383",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qHuv0NqmsQe3Pcber8YWKJCLmx8Nx723fdABNfuK64M/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTc5MjM4/My0xMzY3Mzk2NDI4/LTQ4NDkuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "EP"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 1379158,
+ "images": [
+  {
+   "height": 597,
+   "resource_url": "https://i.discogs.com/JnYC8SyTDs-LRR1I2wX5JUEGZBsdseRuHj5Lsz0aZBk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzkx/NTgtMTI1MzE0MzE1/OC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/JnYC8SyTDs-LRR1I2wX5JUEGZBsdseRuHj5Lsz0aZBk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzkx/NTgtMTI1MzE0MzE1/OC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/hfEf6L1SusijC17X7fJ37GnXczsefaJXyqkYaQ0Z0QI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzkx/NTgtMTI1MzE0MzE1/OC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "JTM003",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 178572,
+   "name": "Jetaime Records",
+   "resource_url": "https://api.discogs.com/labels/178572",
+   "thumbnail_url": "https://i.discogs.com/vomkDsAlCVMeO2CvXGIcc8xNinza-oYg3eGNqYI-XPE/rs:fit/g:sm/q:90/h:214/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE3ODU3/Mi0xMjc5NjI0Nzky/LnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2008-06-00",
+ "styles": [
+  "Techno",
+  "Minimal",
+  "Tech House"
+ ],
+ "title": "Meeting Point EP",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Meeting Point",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Season",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "February Blues",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1379158-Varoslav-Okain-Meeting-Point-EP",
+ "videos": [
+  {
+   "duration": 435,
+   "title": "Varoslav & Okain - Season (2008)",
+   "uri": "https://www.youtube.com/watch?v=LeGRvpatEPE"
+  }
+ ],
+ "year": 2008
+}

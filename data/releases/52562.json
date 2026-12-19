@@ -1,0 +1,157 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 41979,
+   "join": "",
+   "name": "Ron & Chez D",
+   "resource_url": "https://api.discogs.com/artists/41979",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Reissue"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 52562,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/ZvAecKeUjo_RVl_owwIed1YbSg-330fiAMwS-jZfleM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNTYy/LTEyMzQ5NjIyNDMu/anBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ZvAecKeUjo_RVl_owwIed1YbSg-330fiAMwS-jZfleM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNTYy/LTEyMzQ5NjIyNDMu/anBlZw.jpeg",
+   "uri150": "https://i.discogs.com/JkvZfpQOgAscma3zqU71_oudj9L52VMCb4xVe4RWGGQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNTYy/LTEyMzQ5NjIyNDMu/anBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "KMS 054",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 290,
+   "name": "KMS",
+   "resource_url": "https://api.discogs.com/labels/290",
+   "thumbnail_url": "https://i.discogs.com/K-3AWvvj1npIdKVbwZKhhNURtAsVAGhWSm_XRw6LVuY/rs:fit/g:sm/q:90/h:162/w:521/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5MC0x/MjAwNjAwMTQ1Lmdp/Zg.jpeg"
+  }
+ ],
+ "notes": "A1 & A2 as well as B1 & B2 are different mixes of the same track.\r\n\r\nA1 and A2 were subsequently titled \"Don't Try It\", as shown on [url=http://www.discogs.com/release/2952455]PCR09[/url] and the Myspace page of Angelique Nicole.",
+ "released": "1994",
+ "styles": [
+  "House",
+  "Deep House"
+ ],
+ "title": "Untitled",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Untitled",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Untitled",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Untitled",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Untitled",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/52562-Ron-Chez-D-Untitled",
+ "videos": [
+  {
+   "duration": 360,
+   "title": "Ron & Chez D - Untitled A1",
+   "uri": "https://www.youtube.com/watch?v=Tf8egLGSiYg"
+  },
+  {
+   "duration": 298,
+   "title": "Ron & Chez D - Untitled (Side A2)",
+   "uri": "https://www.youtube.com/watch?v=14lqupPGJ2Q"
+  },
+  {
+   "duration": 354,
+   "title": "Ron & Chez D - Untitled (Side B1)",
+   "uri": "https://www.youtube.com/watch?v=pF0o_Eqerno"
+  },
+  {
+   "duration": 359,
+   "title": "Ron & Chez D - Untitled (Side B2)",
+   "uri": "https://www.youtube.com/watch?v=2WOhqVIMb5M"
+  },
+  {
+   "duration": 331,
+   "title": "Ron & Chez D - B1) Untitled",
+   "uri": "https://www.youtube.com/watch?v=8qLU0iY3mk0"
+  },
+  {
+   "duration": 353,
+   "title": "Ron & Chez D - Untitled B2",
+   "uri": "https://www.youtube.com/watch?v=f4tmoIxlRMY"
+  },
+  {
+   "duration": 354,
+   "title": "Ron & Chez D - Untitled (A1)",
+   "uri": "https://www.youtube.com/watch?v=4EbZURNuE2U"
+  },
+  {
+   "duration": 357,
+   "title": "Untitled A",
+   "uri": "https://www.youtube.com/watch?v=0TTRXT9ECs0"
+  },
+  {
+   "duration": 238,
+   "title": "Untitled A",
+   "uri": "https://www.youtube.com/watch?v=NIWmQJNqNTA"
+  },
+  {
+   "duration": 300,
+   "title": "RON & CHEZ D \"UNTITLED\"",
+   "uri": "https://www.youtube.com/watch?v=tfFz5vbE-Qw"
+  },
+  {
+   "duration": 358,
+   "title": "Untitled D",
+   "uri": "https://www.youtube.com/watch?v=N3oHxWdOOcY"
+  },
+  {
+   "duration": 353,
+   "title": "Untitled C",
+   "uri": "https://www.youtube.com/watch?v=B7c4eGISZVU"
+  },
+  {
+   "duration": 298,
+   "title": "Untitled B",
+   "uri": "https://www.youtube.com/watch?v=KReI2A8q_bY"
+  },
+  {
+   "duration": 366,
+   "title": "Ron & Chez D - Don't Try It (1994)",
+   "uri": "https://www.youtube.com/watch?v=4HBsJu_ygac"
+  }
+ ],
+ "year": 1994
+}

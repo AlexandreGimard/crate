@@ -1,0 +1,364 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 142217,
+   "join": "",
+   "name": "Three Dog Night",
+   "resource_url": "https://api.discogs.com/artists/142217",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/H0mFqXxY8efD5h5O63QrZnOWFyTSvapA_6UlveJEKSQ/rs:fit/g:sm/q:90/h:600/w:476/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0MjIx/Ny0xNjYwNjQ0MTMy/LTk3NzYuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Pitman Pressing"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Funk / Soul"
+ ],
+ "id": 1499298,
+ "images": [
+  {
+   "height": 584,
+   "resource_url": "https://i.discogs.com/TWWj8oyIRcuA_rjgk-UvbmtdxeOucW8hVLVBcB0N4Iw/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTky/OTgtMTQxNjk5NjUz/OC05MjMzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/TWWj8oyIRcuA_rjgk-UvbmtdxeOucW8hVLVBcB0N4Iw/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTky/OTgtMTQxNjk5NjUz/OC05MjMzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/RJ3_x5Wcq7PMcCmvwktPaDCuJsJLR0WigBkBg17HN_Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTky/OTgtMTQxNjk5NjUz/OC05MjMzLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "DSX 50088",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 40958,
+   "name": "Dunhill",
+   "resource_url": "https://api.discogs.com/labels/40958",
+   "thumbnail_url": "https://i.discogs.com/rCqEe6BfWGcKzwr7xhWe9KdKOtEiMDc4ymcJBsOrWos/rs:fit/g:sm/q:90/h:284/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwOTU4/LTE2NDQ3ODQ3Mjgt/NDU3MS5qcGVn.jpeg"
+  },
+  {
+   "catno": "DSX 50088",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 12220,
+   "name": "ABC Records",
+   "resource_url": "https://api.discogs.com/labels/12220",
+   "thumbnail_url": "https://i.discogs.com/udS_QH1qWMk-d_ifklYNWBf1pTBet6PaHR9RcSI2Yco/rs:fit/g:sm/q:90/h:334/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEyMjIw/LTEyOTk5MDY0MzIu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Track A1 – Trousdale Music Publishers, Inc.\nTrack A2 – Screen Gems-Columbia Music, Inc.\nTracks A3, A5 & B4 – Irving Music, Inc.\nTrack A4 – Linda-Renee Music\nTrack B1 – Pigfoot Music\nTrack B2 – Viva Music, Inc. / Wren Music Co. Inc.\nTrack B3 – Mainstay Music Inc.\nTrack B5 – Lady Jane Music ",
+ "released": "1970",
+ "styles": [
+  "Pop Rock",
+  "Psychedelic Rock"
+ ],
+ "title": "Naturally",
+ "tracklist": [
+  {
+   "duration": "2:56",
+   "extraartists": [
+    {
+     "anv": "D. Troiano",
+     "id": 285629,
+     "join": "",
+     "name": "Domenic Troiano",
+     "resource_url": "https://api.discogs.com/artists/285629",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "H. Sullivan",
+     "id": 1078813,
+     "join": "",
+     "name": "Hugh Sullivan",
+     "resource_url": "https://api.discogs.com/artists/1078813",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Glan",
+     "id": 345005,
+     "join": "",
+     "name": "Pentti Glan",
+     "resource_url": "https://api.discogs.com/artists/345005",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Kenner",
+     "id": 505430,
+     "join": "",
+     "name": "Roy Kenner",
+     "resource_url": "https://api.discogs.com/artists/505430",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "I Can Hear You Calling",
+   "type_": "track"
+  },
+  {
+   "duration": "2:49",
+   "extraartists": [
+    {
+     "anv": "B. Fox",
+     "id": 1476367,
+     "join": "",
+     "name": "Billy Fox (2)",
+     "resource_url": "https://api.discogs.com/artists/1476367",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Tyme",
+     "id": 5756395,
+     "join": "",
+     "name": "January Tyme (2)",
+     "resource_url": "https://api.discogs.com/artists/5756395",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "T. Kay",
+     "id": 271268,
+     "join": "",
+     "name": "Thomas Kaye",
+     "resource_url": "https://api.discogs.com/artists/271268",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "One Man Band",
+   "type_": "track"
+  },
+  {
+   "duration": "3:35",
+   "extraartists": [
+    {
+     "anv": "A. Frazer",
+     "id": 272908,
+     "join": "",
+     "name": "Andy Fraser",
+     "resource_url": "https://api.discogs.com/artists/272908",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "P. Rodgers",
+     "id": 86720,
+     "join": "",
+     "name": "Paul Rodgers",
+     "resource_url": "https://api.discogs.com/artists/86720",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "I'll Be Creeping",
+   "type_": "track"
+  },
+  {
+   "duration": "4:11",
+   "extraartists": [
+    {
+     "anv": "F.  Sneed",
+     "id": 489344,
+     "join": "",
+     "name": "Floyd Sneed",
+     "resource_url": "https://api.discogs.com/artists/489344",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Greenspoon",
+     "id": 489342,
+     "join": "",
+     "name": "Jimmy Greenspoon",
+     "resource_url": "https://api.discogs.com/artists/489342",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Scherme",
+     "id": 489339,
+     "join": "",
+     "name": "Joe Schermie",
+     "resource_url": "https://api.discogs.com/artists/489339",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "M. Alsup",
+     "id": 489346,
+     "join": "",
+     "name": "Mike Allsup",
+     "resource_url": "https://api.discogs.com/artists/489346",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Fire Eater",
+   "type_": "track"
+  },
+  {
+   "duration": "2:55",
+   "extraartists": [
+    {
+     "anv": "Miller",
+     "id": 17207,
+     "join": "",
+     "name": "Jimmy Miller",
+     "resource_url": "https://api.discogs.com/artists/17207",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Winwood",
+     "id": 201571,
+     "join": "",
+     "name": "Steve Winwood",
+     "resource_url": "https://api.discogs.com/artists/201571",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Can't Get Enough Of It",
+   "type_": "track"
+  },
+  {
+   "duration": "3:56",
+   "extraartists": [
+    {
+     "anv": "J. C. Young",
+     "id": 425009,
+     "join": "",
+     "name": "Jesse Colin Young",
+     "resource_url": "https://api.discogs.com/artists/425009",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Sunlight",
+   "type_": "track"
+  },
+  {
+   "duration": "3:15",
+   "extraartists": [
+    {
+     "anv": "A. O'Day",
+     "id": 398438,
+     "join": "",
+     "name": "Alan O'Day",
+     "resource_url": "https://api.discogs.com/artists/398438",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Heavy Church",
+   "type_": "track"
+  },
+  {
+   "duration": "4:36",
+   "extraartists": [
+    {
+     "anv": "R. Ballard",
+     "id": 140041,
+     "join": "",
+     "name": "Russ Ballard",
+     "resource_url": "https://api.discogs.com/artists/140041",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Liar",
+   "type_": "track"
+  },
+  {
+   "duration": "4:05",
+   "extraartists": [
+    {
+     "anv": "Wright",
+     "id": 131320,
+     "join": "",
+     "name": "Gary Wright",
+     "resource_url": "https://api.discogs.com/artists/131320",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Kellie",
+     "id": 542667,
+     "join": "",
+     "name": "Mike Kellie",
+     "resource_url": "https://api.discogs.com/artists/542667",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B4",
+   "title": "I've Got Enough Heartache",
+   "type_": "track"
+  },
+  {
+   "duration": "3:50",
+   "extraartists": [
+    {
+     "anv": "H. Axton",
+     "id": 288390,
+     "join": "",
+     "name": "Hoyt Axton",
+     "resource_url": "https://api.discogs.com/artists/288390",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B5",
+   "title": "Joy To The World",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1499298-Three-Dog-Night-Naturally",
+ "videos": [
+  {
+   "duration": 180,
+   "title": "I Can Hear You Calling",
+   "uri": "https://www.youtube.com/watch?v=OXWzt3lenUc"
+  },
+  {
+   "duration": 236,
+   "title": "Liar",
+   "uri": "https://www.youtube.com/watch?v=sMShyXl2eks"
+  },
+  {
+   "duration": 221,
+   "title": "Joy To The World",
+   "uri": "https://www.youtube.com/watch?v=EVcpKjXYa5c"
+  },
+  {
+   "duration": 233,
+   "title": "Sunlight",
+   "uri": "https://www.youtube.com/watch?v=Vp0PT1uTyZ0"
+  }
+ ],
+ "year": 1970
+}

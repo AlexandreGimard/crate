@@ -1,0 +1,172 @@
+{
+ "artists": [
+  {
+   "anv": "Telephone",
+   "id": 457235,
+   "join": "",
+   "name": "Téléphone",
+   "resource_url": "https://api.discogs.com/artists/457235",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/2LkJtcSs_GTi9clPGOfOquRT8qxN-2Vp985Jdig-FRE/rs:fit/g:sm/q:90/h:600/w:432/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1NzIz/NS0xMjg4OTc2OTUw/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 6886281,
+ "images": [
+  {
+   "height": 450,
+   "resource_url": "https://i.discogs.com/FaxOeFvPYB4ZEOsC7eACljCFLjedw9hZwSKsjIih9e4/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4ODYy/ODEtMTQyODc2ODMz/My01OTEzLmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/FaxOeFvPYB4ZEOsC7eACljCFLjedw9hZwSKsjIih9e4/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4ODYy/ODEtMTQyODc2ODMz/My01OTEzLmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/y2BDt_EFpzoEwHChr7rb3jqyMd7yz56lvGC1fCN5grA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4ODYy/ODEtMTQyODc2ODMz/My01OTEzLmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "201915",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 750,
+   "name": "Virgin",
+   "resource_url": "https://api.discogs.com/labels/750",
+   "thumbnail_url": "https://i.discogs.com/l7MqdVik3dZV0Vxh1EPMGDz95ydeYSmjPKQjdwDc7uA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1MC0x/NjE1MDQyNjg5LTc3/NDMucG5n.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "1982",
+ "styles": [
+  "Classic Rock"
+ ],
+ "title": "Dure Limite",
+ "tracklist": [
+  {
+   "duration": "4:38",
+   "position": "A1",
+   "title": "Dure Limite",
+   "type_": "track"
+  },
+  {
+   "duration": "4:28",
+   "position": "A2",
+   "title": "Ça (C'est Vraiment Toi)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:37",
+   "position": "A3",
+   "title": "Jour Contre Jour",
+   "type_": "track"
+  },
+  {
+   "duration": "3:26",
+   "position": "A4",
+   "title": "Ex-Robin Des Bois",
+   "type_": "track"
+  },
+  {
+   "duration": "4:55",
+   "position": "A5",
+   "title": "Le Chat",
+   "type_": "track"
+  },
+  {
+   "duration": "3:59",
+   "position": "B1",
+   "title": "Serrez",
+   "type_": "track"
+  },
+  {
+   "duration": "4:18",
+   "position": "B2",
+   "title": "Le Temps",
+   "type_": "track"
+  },
+  {
+   "duration": "3:58",
+   "position": "B3",
+   "title": "Cendrillon",
+   "type_": "track"
+  },
+  {
+   "duration": "3:44",
+   "position": "B4",
+   "title": "Juste Un Autre Genre",
+   "type_": "track"
+  },
+  {
+   "duration": "6:23",
+   "position": "B5",
+   "title": "Ce Soir Est Ce Soir",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6886281-Telephone-Dure-Limite",
+ "videos": [
+  {
+   "duration": 280,
+   "title": "TELEPHONE - Dure limite (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=44_EV8zd8Vc"
+  },
+  {
+   "duration": 251,
+   "title": "TELEPHONE - Ça c'est vraiment toi (Clip officiel)",
+   "uri": "https://www.youtube.com/watch?v=YP-P6tBexhk"
+  },
+  {
+   "duration": 218,
+   "title": "TELEPHONE - Jour contre jour (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=UVPw39VoaZU"
+  },
+  {
+   "duration": 207,
+   "title": "TELEPHONE - Ex-Robin des Bois  (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=m7pi0wwQr9s"
+  },
+  {
+   "duration": 295,
+   "title": "TELEPHONE - Le chat (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=R2VJgQfOfx8"
+  },
+  {
+   "duration": 240,
+   "title": "TELEPHONE - Serrez (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=3p7eRiR9k4A"
+  },
+  {
+   "duration": 259,
+   "title": "TELEPHONE - Le temps (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=26ZqVruxtv0"
+  },
+  {
+   "duration": 239,
+   "title": "TELEPHONE - Cendrillon (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=_tHbSMQeCdk"
+  },
+  {
+   "duration": 222,
+   "title": "TELEPHONE - Juste un autre genre (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=MvGYEBBGaaM"
+  },
+  {
+   "duration": 386,
+   "title": "TELEPHONE - Ce soir est ce soir (Audio officiel)",
+   "uri": "https://www.youtube.com/watch?v=3fhk8uaKziY"
+  }
+ ],
+ "year": 1982
+}

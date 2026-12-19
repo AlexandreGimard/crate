@@ -1,0 +1,119 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 12169987,
+   "join": "",
+   "name": "Jéroboam",
+   "resource_url": "https://api.discogs.com/artists/12169987",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/mwvfpjdrHgPnLMEqJHHAcl2GhB-1mWbsXy9C565Gadc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyMTY5/OTg3LTE3NzY0NDU1/NjAtNTk2OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Netherlands",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 34504672,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/NL5B9iKAZxQFGfmU4kjnd3GEqz4vtP_dUmyCwTPSnR8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTA0/NjcyLTE3NTI2NzUy/NTMtODI3MC5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/NL5B9iKAZxQFGfmU4kjnd3GEqz4vtP_dUmyCwTPSnR8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTA0/NjcyLTE3NTI2NzUy/NTMtODI3MC5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Qcbc14BbY5RU7sk9BOhDe75SNV0iCtqV69SZVukkB_4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTA0/NjcyLTE3NTI2NzUy/NTMtODI3MC5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SGP012",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1934211,
+   "name": "Space Grapes",
+   "resource_url": "https://api.discogs.com/labels/1934211",
+   "thumbnail_url": "https://i.discogs.com/euUBcUj0v1nqNG-1vYx1ziqqvnXmd4Jwr_brTPk5ss4/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5MzQy/MTEtMTY4MzgzMjky/My04NTIyLnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2025-07-09",
+ "styles": [
+  "P.Funk",
+  "Disco",
+  "Funk"
+ ],
+ "title": "See The Light",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "See The Light ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "In The Spirit ",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 16405363,
+     "join": "",
+     "name": "Space Grapes",
+     "resource_url": "https://api.discogs.com/artists/16405363",
+     "role": "Remix [Dub]",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "See The Light (Space Grapes Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/34504672-Jéroboam-See-The-Light",
+ "videos": [
+  {
+   "duration": 559,
+   "title": "Jéroboam \"See the light\" (Space Grapes dub) 2025 Space Grapes",
+   "uri": "https://www.youtube.com/watch?v=_3jg7vxo3oo"
+  },
+  {
+   "duration": 396,
+   "title": "Jéroboam \"In the spirit\" 2025 Space Grapes",
+   "uri": "https://www.youtube.com/watch?v=cBzj2ISqQN0"
+  },
+  {
+   "duration": 565,
+   "title": "Jéroboam - See The Light (Space Grapes Dub)",
+   "uri": "https://www.youtube.com/watch?v=9Lpn7D5Hj4U"
+  },
+  {
+   "duration": 350,
+   "title": "Jéroboam - See The Light",
+   "uri": "https://www.youtube.com/watch?v=AX6XMUSl8B4"
+  },
+  {
+   "duration": 400,
+   "title": "Jéroboam - In The Spirit",
+   "uri": "https://www.youtube.com/watch?v=SDZOYidieEE"
+  }
+ ],
+ "year": 2025
+}

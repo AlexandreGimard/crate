@@ -1,0 +1,251 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 30721,
+   "join": "",
+   "name": "Herbie Mann",
+   "resource_url": "https://api.discogs.com/artists/30721",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/qXngxg5j7DB-6e44VE4B0KNlONd9wf9hnMLMewVTwnw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwNzIx/LTE2MDc1MjA4MzEt/ODk1Mi5wbmc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "SP"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Funk / Soul"
+ ],
+ "id": 1504527,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/pZoXirqEG1K3cogXra5dvc-83dllh_ZwcPyxBTunSgE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDQ1/MjctMTIyNDY0MjQ1/Mi5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/pZoXirqEG1K3cogXra5dvc-83dllh_ZwcPyxBTunSgE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDQ1/MjctMTIyNDY0MjQ1/Mi5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/NbO0196S2tziWm-hlxk2R8t4akDBliJoHRgfuT-pJug/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDQ1/MjctMTIyNDY0MjQ1/Mi5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SD 19252",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": "Credits and lyrics on inner sleeve.\n\nSides are given as \"SIDE A\" and \"SIDE ONE\" on the labels.\n\nRunouts Side A and 1: \"STERLING\" is stamped.\n\n\"SP\" in label matrix denotes a [l27576] pressing.",
+ "released": "1979",
+ "styles": [
+  "Jazz-Funk",
+  "Disco"
+ ],
+ "title": "Yellow Fever",
+ "tracklist": [
+  {
+   "duration": "7:48",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 30721,
+     "join": "",
+     "name": "Herbie Mann",
+     "resource_url": "https://api.discogs.com/artists/30721",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Yellow Fever",
+   "type_": "track"
+  },
+  {
+   "duration": "7:47",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 265389,
+     "join": "",
+     "name": "Ben Tucker",
+     "resource_url": "https://api.discogs.com/artists/265389",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 57626,
+     "join": "",
+     "name": "Bob Dorough",
+     "resource_url": "https://api.discogs.com/artists/57626",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Comin' Home Baby",
+   "type_": "track"
+  },
+  {
+   "duration": "5:09",
+   "extraartists": [
+    {
+     "anv": "Arthur Neville",
+     "id": 294571,
+     "join": "",
+     "name": "Art Neville",
+     "resource_url": "https://api.discogs.com/artists/294571",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 267203,
+     "join": "",
+     "name": "George Porter, Jr.",
+     "resource_url": "https://api.discogs.com/artists/267203",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 211665,
+     "join": "",
+     "name": "Joseph Modeliste",
+     "resource_url": "https://api.discogs.com/artists/211665",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 211663,
+     "join": "",
+     "name": "Leo Nocentelli",
+     "resource_url": "https://api.discogs.com/artists/211663",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Hey Pocky A-Way",
+   "type_": "track"
+  },
+  {
+   "duration": "7:49",
+   "extraartists": [
+    {
+     "anv": "Dario Baldan",
+     "id": 380870,
+     "join": "",
+     "name": "Dario Baldan Bembo",
+     "resource_url": "https://api.discogs.com/artists/380870",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 409975,
+     "join": "",
+     "name": "Phil Anastasi",
+     "resource_url": "https://api.discogs.com/artists/409975",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "City Of Dreams",
+   "type_": "track"
+  },
+  {
+   "duration": "7:58",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 409975,
+     "join": "",
+     "name": "Phil Anastasi",
+     "resource_url": "https://api.discogs.com/artists/409975",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 183594,
+     "join": "",
+     "name": "Silvio Tancredi",
+     "resource_url": "https://api.discogs.com/artists/183594",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Kidnappin' Lover",
+   "type_": "track"
+  },
+  {
+   "duration": "7:11",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 11879,
+     "join": "",
+     "name": "Lou Reed",
+     "resource_url": "https://api.discogs.com/artists/11879",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B3",
+   "title": "Walk On The Wild Side",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1504527-Herbie-Mann-Yellow-Fever",
+ "videos": [
+  {
+   "duration": 156,
+   "title": "Herbie Mann - Comin' Home Baby",
+   "uri": "https://www.youtube.com/watch?v=UM7COlxNkuU"
+  },
+  {
+   "duration": 469,
+   "title": "Herbie Mann - Yellow Fever",
+   "uri": "https://www.youtube.com/watch?v=kk7RJQkgdWM"
+  },
+  {
+   "duration": 352,
+   "title": "Herbie Mann - walk on the wild side  (1979)",
+   "uri": "https://www.youtube.com/watch?v=Hj93jXj8XMM"
+  },
+  {
+   "duration": 303,
+   "title": "Herbie Mann - Hey Pocky A Way",
+   "uri": "https://www.youtube.com/watch?v=xd-JwdXrh4M"
+  },
+  {
+   "duration": 469,
+   "title": "City of Dreams",
+   "uri": "https://www.youtube.com/watch?v=jANNYXe36cY"
+  },
+  {
+   "duration": 461,
+   "title": "Kidnappin' Lover",
+   "uri": "https://www.youtube.com/watch?v=LtDQWXDl3Yk"
+  }
+ ],
+ "year": 1979
+}

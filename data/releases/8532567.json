@@ -1,0 +1,211 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 70590,
+   "join": "",
+   "name": "Michel Polnareff",
+   "resource_url": "https://api.discogs.com/artists/70590",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/-vzlPfBSdJ9E4ZjMZ9H9qqq8Opnd_Xadl0m2R3K1gwQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTcwNTkw/LTE2NjMwOTE2NjYt/MTY0My5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Reissue",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Rock",
+  "Pop"
+ ],
+ "id": 8532567,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/1YKBHui_XLn8drGHIzquOuWewDG5IPFKumSet1QbtmY/rs:fit/g:sm/q:90/h:600/w:546/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MzI1/NjctMTUwMzIzNTMw/NS05NjY3LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/1YKBHui_XLn8drGHIzquOuWewDG5IPFKumSet1QbtmY/rs:fit/g:sm/q:90/h:600/w:546/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MzI1/NjctMTUwMzIzNTMw/NS05NjY3LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/7dtDnA5cwhmWA_phezJ2Y_WP1BByqJA0XAeBziS7FrU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MzI1/NjctMTUwMzIzNTMw/NS05NjY3LmpwZWc.jpeg",
+   "width": 546
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6886 604",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 19855,
+   "name": "Disc'Az",
+   "resource_url": "https://api.discogs.com/labels/19855",
+   "thumbnail_url": "https://i.discogs.com/IRbVIp7suiKWSyG7Y7mo50kJfuzCcaxkuw3ab2MAIA4/rs:fit/g:sm/q:90/h:259/w:502/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5ODU1/LTExODk3NjEwNDcu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "Red Label.\nSimilar to \"[r10923841]\" with a different printer & a different adress for \"Distribution Impact\".\n\n\"Distribution Impact 74 boulevard Vincent AURIOL, 75013 PARIS. Tel: 585.16.65\".\nIssued ca. 1977-79 due to this address.",
+ "released": null,
+ "styles": [
+  "Chanson",
+  "Pop Rock"
+ ],
+ "title": "Michel Polnareff",
+ "tracklist": [
+  {
+   "duration": "4:13",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 209571,
+     "join": "",
+     "name": "Charles Blackwell",
+     "resource_url": "https://api.discogs.com/artists/209571",
+     "role": "Arranged By [Co-arranged By]",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Love Me, Please Love Me",
+   "type_": "track"
+  },
+  {
+   "duration": "3:40",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 209571,
+     "join": "",
+     "name": "Charles Blackwell",
+     "resource_url": "https://api.discogs.com/artists/209571",
+     "role": "Arranged By [Co-arranged By]",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Sous Quelle Etoile Suis-Je Né",
+   "type_": "track"
+  },
+  {
+   "duration": "2:16",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 209571,
+     "join": "",
+     "name": "Charles Blackwell",
+     "resource_url": "https://api.discogs.com/artists/209571",
+     "role": "Arranged By [Co-arranged By]",
+     "tracks": ""
+    }
+   ],
+   "position": "A3",
+   "title": "Time Will Tell",
+   "type_": "track"
+  },
+  {
+   "duration": "2:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 209571,
+     "join": "",
+     "name": "Charles Blackwell",
+     "resource_url": "https://api.discogs.com/artists/209571",
+     "role": "Arranged By [Co-arranged By]",
+     "tracks": ""
+    }
+   ],
+   "position": "A4",
+   "title": "Ballade Pour Toi",
+   "type_": "track"
+  },
+  {
+   "duration": "2:42",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 209571,
+     "join": "",
+     "name": "Charles Blackwell",
+     "resource_url": "https://api.discogs.com/artists/209571",
+     "role": "Arranged By [Co-arranged By]",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "L'Oiseau De Nuit",
+   "type_": "track"
+  },
+  {
+   "duration": "2:43",
+   "position": "B1",
+   "title": "Histoire De Coeur",
+   "type_": "track"
+  },
+  {
+   "duration": "2:10",
+   "position": "B2",
+   "title": "Ballade Pour Un Puceau",
+   "type_": "track"
+  },
+  {
+   "duration": "2:25",
+   "position": "B3",
+   "title": "You'll Be On My Mind",
+   "type_": "track"
+  },
+  {
+   "duration": "2:58",
+   "position": "B4",
+   "title": "L'Amour Avec Toi",
+   "type_": "track"
+  },
+  {
+   "duration": "3:05",
+   "position": "B5",
+   "title": "La Poupée Qui Fait Non",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/8532567-Michel-Polnareff-Michel-Polnareff",
+ "videos": [
+  {
+   "duration": 188,
+   "title": "L'amour avec toi",
+   "uri": "https://www.youtube.com/watch?v=MqwVpFb1HUk"
+  },
+  {
+   "duration": 231,
+   "title": "Michel Polnareff  : love me please love me",
+   "uri": "https://www.youtube.com/watch?v=OVVJ3ZiQNps"
+  },
+  {
+   "duration": 228,
+   "title": "Michel Polnareff : sous quelle étoile suis je né ?",
+   "uri": "https://www.youtube.com/watch?v=srm1T5IXk-Q"
+  },
+  {
+   "duration": 141,
+   "title": "Michel Polnareff - Time Will Tell (1966)",
+   "uri": "https://www.youtube.com/watch?v=WGQ3XlpRrkE"
+  },
+  {
+   "duration": 192,
+   "title": "Michel Polnareff - La poupée qui fait non (1969)",
+   "uri": "https://www.youtube.com/watch?v=JDkVjrYNyLo"
+  },
+  {
+   "duration": 208,
+   "title": "Michel Polnareff - La Poupée Qui Fait Non (Michel Polnareff), 1966, Vinyl video 4K, 24bit/96kHz",
+   "uri": "https://www.youtube.com/watch?v=ZRxBcAqrpzA"
+  }
+ ],
+ "year": 0
+}

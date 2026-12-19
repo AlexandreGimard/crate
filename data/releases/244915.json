@@ -1,0 +1,170 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 107157,
+   "join": "",
+   "name": "Midnight Rhythm",
+   "resource_url": "https://api.discogs.com/artists/107157",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Presswell Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 244915,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/jho1N0HgmCNQGI-mdL1B3708mXEJDCHSF2aowEzbnAE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDkx/NS0xMjk2OTI1NDgw/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/jho1N0HgmCNQGI-mdL1B3708mXEJDCHSF2aowEzbnAE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDkx/NS0xMjk2OTI1NDgw/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/x-L1zWPGIC5BqBiZ4P6J2I8RDzocLgzpAxi-6vZG248/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDkx/NS0xMjk2OTI1NDgw/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SD 19214",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 681,
+   "name": "Atlantic",
+   "resource_url": "https://api.discogs.com/labels/681",
+   "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+  }
+ ],
+ "notes": "PR Pressing Plant ID found in matrix # suffix on labels and etched in runouts.\n\nRunouts are etched with STERLING stamped.\n\nA Rolling Coaster Production\n\nTracking at Golden Age Recording in Los Angeles\nAdditional recording & mix at Sigma Sound Studios in New York\nMastered at Sterling Sound Studios, New York\n\n℗ © 1978 Atlantic Recording Corporation\n\nA1, A2: Long/Adcock Music, BMI\nB1.1: Heavy Music Inc. & Long/Adcock Music, BMI\nB1.2: Felsted Music Corp. & Long/Adcock Music, BMI\n\nPromotional copies issued with \"Promotional Copy Not For Sale\" gold-stamped on jacket.\n\nDavid White is pictured on the left side of the cover.",
+ "released": "1978",
+ "styles": [
+  "Disco"
+ ],
+ "title": "Midnight Rhythm",
+ "tracklist": [
+  {
+   "duration": "8:58",
+   "extraartists": [
+    {
+     "anv": "G. Levine",
+     "id": 1001659,
+     "join": "",
+     "name": "Gary Levine (2)",
+     "resource_url": "https://api.discogs.com/artists/1001659",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Workin' & Slavin' (I Need Love)",
+   "type_": "track"
+  },
+  {
+   "duration": "9:19",
+   "extraartists": [
+    {
+     "anv": "S. Hines",
+     "id": 1881379,
+     "join": "",
+     "name": "Steven Hines",
+     "resource_url": "https://api.discogs.com/artists/1881379",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Midnight Rhythm",
+   "type_": "track"
+  },
+  {
+   "duration": "15:03",
+   "position": "",
+   "title": "Climb / Rushin' To Meet You",
+   "type_": "heading"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "G. Levine",
+     "id": 1001659,
+     "join": "",
+     "name": "Gary Levine (2)",
+     "resource_url": "https://api.discogs.com/artists/1001659",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1.1",
+   "title": "Climb",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "Wilmore",
+     "id": 3200872,
+     "join": "",
+     "name": "Catherine Wilmore",
+     "resource_url": "https://api.discogs.com/artists/3200872",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Ziskin",
+     "id": 2186031,
+     "join": "",
+     "name": "Michael Ziskin",
+     "resource_url": "https://api.discogs.com/artists/2186031",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "Hines",
+     "id": 1881379,
+     "join": "",
+     "name": "Steven Hines",
+     "resource_url": "https://api.discogs.com/artists/1881379",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1.2",
+   "title": "Rushin' To Meet You",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/244915-Midnight-Rhythm-Midnight-Rhythm",
+ "videos": [
+  {
+   "duration": 908,
+   "title": "Midnight Rhythm - Climb, Rushin' To Meet You ℗ 1978",
+   "uri": "https://www.youtube.com/watch?v=wS-g0LXZkNo"
+  },
+  {
+   "duration": 566,
+   "title": "Midnight Rhythm -Midnight Rhythm -1978 Disco",
+   "uri": "https://www.youtube.com/watch?v=LasrckjgDTo"
+  },
+  {
+   "duration": 546,
+   "title": "Workin' & Slavin' (I Need Love)",
+   "uri": "https://www.youtube.com/watch?v=EeuM1iXdnwU"
+  }
+ ],
+ "year": 1978
+}

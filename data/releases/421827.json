@@ -1,0 +1,143 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 33200,
+   "join": "",
+   "name": "Cheryl Lynn",
+   "resource_url": "https://api.discogs.com/artists/33200",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/eOBbxO08U-ACbz1ddBDmmxPJwBMYTB-FTgRMI_9C2K4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzMjAw/LTEzMTg2NzQ1OTMu/anBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Pitman Pressing"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 421827,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/q5AbVk7Hrh9QOe8VApnxO6okI9y-jtCccQOREiQW0xA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTgy/Ny0xNjIzODc0NzA1/LTEyNzEuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/q5AbVk7Hrh9QOe8VApnxO6okI9y-jtCccQOREiQW0xA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTgy/Ny0xNjIzODc0NzA1/LTEyNzEuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/rDuF3STS7m-1v4nHndleZaFoIRJYowm-JTtVr6qL78g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTgy/Ny0xNjIzODc0NzA1/LTEyNzEuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "43-11261",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Special Versions From The Columbia Lp \"In Love\" JC 36145\n℗ 1979 CBS Inc.\n\nThis version has 'Remixed by Bert deCoteaux' printed on 1 line.",
+ "released": "1979",
+ "styles": [
+  "Soul",
+  "Disco"
+ ],
+ "title": "Keep It Hot",
+ "tracklist": [
+  {
+   "duration": "5:25",
+   "extraartists": [
+    {
+     "anv": "C. Lynn",
+     "id": 33200,
+     "join": "",
+     "name": "Cheryl Lynn",
+     "resource_url": "https://api.discogs.com/artists/33200",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "G. Bryant",
+     "id": 1363976,
+     "join": "",
+     "name": "George Bryant (2)",
+     "resource_url": "https://api.discogs.com/artists/1363976",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Keep It Hot",
+   "type_": "track"
+  },
+  {
+   "duration": "3:48",
+   "extraartists": [
+    {
+     "anv": "D. Cohen",
+     "id": 3109182,
+     "join": "",
+     "name": "David Richard Cohen",
+     "resource_url": "https://api.discogs.com/artists/3109182",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "L. Ruchala",
+     "id": 1363977,
+     "join": "",
+     "name": "Leslie Ruchala",
+     "resource_url": "https://api.discogs.com/artists/1363977",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B",
+   "title": "In Love",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/421827-Cheryl-Lynn-Keep-It-Hot",
+ "videos": [
+  {
+   "duration": 331,
+   "title": "Cheryl Lynn – Keep It Hot ( Columbia 1979 )",
+   "uri": "https://www.youtube.com/watch?v=jUJ24pgvDTI"
+  },
+  {
+   "duration": 327,
+   "title": "Cheryl Lynn - Keep It Hot (1979)",
+   "uri": "https://www.youtube.com/watch?v=QsXTCKKv4AI"
+  },
+  {
+   "duration": 327,
+   "title": "Cheryl Lynn - Keep It Hot (1979)",
+   "uri": "https://www.youtube.com/watch?v=Slst3az4DvY"
+  },
+  {
+   "duration": 328,
+   "title": "Keep It Hot (Special Version)",
+   "uri": "https://www.youtube.com/watch?v=ZuNgvFsLlgQ"
+  },
+  {
+   "duration": 358,
+   "title": "In Love (Extended Version)",
+   "uri": "https://www.youtube.com/watch?v=yVbKqu-3KZo"
+  }
+ ],
+ "year": 1979
+}

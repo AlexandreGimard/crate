@@ -1,0 +1,183 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 1074173,
+   "join": "",
+   "name": "Bruford",
+   "resource_url": "https://api.discogs.com/artists/1074173",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/lc_SYhGWrEVZ1z4W9-uxj0030pOIYLyDmjtuzgR7kkk/rs:fit/g:sm/q:90/h:600/w:452/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwNzQx/NzMtMTc1MTA4NzY3/OS00MzIxLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Rock"
+ ],
+ "id": 4015391,
+ "images": [
+  {
+   "height": 596,
+   "resource_url": "https://i.discogs.com/JVUPrWVB1XYy0evuP7aGamqf3n8mzepPQ1JO4J59ubA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMTUz/OTEtMTU1NjAyNTQ2/MC0xMDM1LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/JVUPrWVB1XYy0evuP7aGamqf3n8mzepPQ1JO4J59ubA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMTUz/OTEtMTU1NjAyNTQ2/MC0xMDM1LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/x6VlGJs9h65LoC8VKYsAUl_knCCTttXL4_aJG8JzlaE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMTUz/OTEtMTU1NjAyNTQ2/MC0xMDM1LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "2310 660",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1610,
+   "name": "Polydor",
+   "resource_url": "https://api.discogs.com/labels/1610",
+   "thumbnail_url": "https://i.discogs.com/aNZfcLSVMW8xdCMyTxY3PspGfkoD4lsz8_uyffeyRcw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2MTAt/MTU4ODY3Mzk0Ny0x/NjI2LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "Recorded at Trident Studios, Soho, London; between January and February 1979\nThe Words to Fainting In Coils are from Lewis Carroll's 'Alice's Adventures in Wonderland'",
+ "released": "1979",
+ "styles": [
+  "Jazz-Rock",
+  "Prog Rock"
+ ],
+ "title": "One Of A Kind",
+ "tracklist": [
+  {
+   "duration": "3:32",
+   "position": "A1",
+   "title": "Hell's Bells",
+   "type_": "track"
+  },
+  {
+   "duration": "2:20",
+   "position": "A2",
+   "title": "One Of A Kind - Part One",
+   "type_": "track"
+  },
+  {
+   "duration": "4:00",
+   "position": "A3",
+   "title": "One Of A Kind - Part Two",
+   "type_": "track"
+  },
+  {
+   "duration": "6:12",
+   "position": "A4",
+   "title": "Travels With Myself - And Someone Else",
+   "type_": "track"
+  },
+  {
+   "duration": "6:33",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 967135,
+     "join": "",
+     "name": "Sam Alder",
+     "resource_url": "https://api.discogs.com/artists/967135",
+     "role": "Narrator",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 967136,
+     "join": "",
+     "name": "Anthea Norman-Taylor",
+     "resource_url": "https://api.discogs.com/artists/967136",
+     "role": "Voice [Alice]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 129858,
+     "join": "",
+     "name": "Bill Bruford",
+     "resource_url": "https://api.discogs.com/artists/129858",
+     "role": "Voice [The Mock Turtle]",
+     "tracks": ""
+    }
+   ],
+   "position": "A5",
+   "title": "Fainting In Coils",
+   "type_": "track"
+  },
+  {
+   "duration": "4:41",
+   "position": "B1",
+   "title": "Five G",
+   "type_": "track"
+  },
+  {
+   "duration": "4:50",
+   "position": "B2",
+   "title": "The Abingdon Chasp",
+   "type_": "track"
+  },
+  {
+   "duration": "5:46",
+   "position": "B3",
+   "title": "Forever Until Sunday",
+   "type_": "track"
+  },
+  {
+   "duration": "5:18",
+   "position": "B4",
+   "title": "The Sahara Of Snow - Part One",
+   "type_": "track"
+  },
+  {
+   "duration": "3:23",
+   "position": "B5",
+   "title": "The Sahara Of Snow - Part Two",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4015391-Bruford-One-Of-A-Kind",
+ "videos": [
+  {
+   "duration": 287,
+   "title": "Five G | Bruford | One Of A Knd | 1979 EG LP",
+   "uri": "https://www.youtube.com/watch?v=FF8BZnuV9lE"
+  },
+  {
+   "duration": 211,
+   "title": "Hell's Bells (2017 Remix)",
+   "uri": "https://www.youtube.com/watch?v=LVNMCouRwwk"
+  },
+  {
+   "duration": 383,
+   "title": "Hell's Bells - One Of A Kind (pt. 1) - Bill Bruford",
+   "uri": "https://www.youtube.com/watch?v=Puuj8kx1AaY"
+  },
+  {
+   "duration": 526,
+   "title": "The Sahara of Snow - Bill Bruford, 1979",
+   "uri": "https://www.youtube.com/watch?v=RdaqTVL1_WU"
+  },
+  {
+   "duration": 352,
+   "title": "Bruford - Forever Until Sunday",
+   "uri": "https://www.youtube.com/watch?v=1WeGkMmrg2w"
+  },
+  {
+   "duration": 374,
+   "title": "Travels With Myself - Bruford",
+   "uri": "https://www.youtube.com/watch?v=lncs2pjrau4"
+  }
+ ],
+ "year": 1979
+}

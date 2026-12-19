@@ -1,0 +1,133 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 48329,
+   "join": "",
+   "name": "Hi-Liner",
+   "resource_url": "https://api.discogs.com/artists/48329",
+   "role": "",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "White centre labels"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 260870,
+ "images": [
+  {
+   "height": 468,
+   "resource_url": "https://i.discogs.com/DftUcnA5JDdMBF6a1B5UrRIxe5HdO9aknJDsCmJ5nR4/rs:fit/g:sm/q:90/h:468/w:508/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDg3/MC0xMzQ0MTc2MTg3/LTk4MDUuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/DftUcnA5JDdMBF6a1B5UrRIxe5HdO9aknJDsCmJ5nR4/rs:fit/g:sm/q:90/h:468/w:508/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDg3/MC0xMzQ0MTc2MTg3/LTk4MDUuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/6jJoAFCeGM2On9WEjiRh9mocKUKx8-p5J0i7BhqeNCU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDg3/MC0xMzQ0MTc2MTg3/LTk4MDUuanBlZw.jpeg",
+   "width": 508
+  }
+ ],
+ "labels": [
+  {
+   "catno": "OUT 3301",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1828805,
+   "name": "Who's Dance Label ?",
+   "resource_url": "https://api.discogs.com/labels/1828805",
+   "thumbnail_url": "https://i.discogs.com/-OyUb7LMjduBRZIL6rdwSCDY-dZqFNJ926nHsTdrAt0/rs:fit/g:sm/q:90/h:28/w:237/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4Mjg4/MDUtMTU4OTQ4NDI5/OS00NjcxLmpwZWc.jpeg"
+  },
+  {
+   "catno": "OUT 3301",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 10292,
+   "name": "Discomagic Records",
+   "resource_url": "https://api.discogs.com/labels/10292",
+   "thumbnail_url": "https://i.discogs.com/IvrNZ0oBOIvvtjjOt53CYOi0dXn450lNwMil55kYsvA/rs:fit/g:sm/q:90/h:300/w:244/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMjky/LTExMTA3OTkzMjYu/Z2lm.jpeg"
+  },
+  {
+   "catno": "OUT 3301",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 10921,
+   "name": "Out",
+   "resource_url": "https://api.discogs.com/labels/10921",
+   "thumbnail_url": "https://i.discogs.com/Fx_tkdCWo797w1kWMrcRSzp-GU1gdd6l6bPOw5x2i9k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwOTIx/LTE3Nzc1MTE4MjQt/ODE5OC5wbmc.jpeg"
+  }
+ ],
+ "notes": "Similar to [r5607885], but with white centre labels.\n\nCentre labels:\n© ® Pub. Lombardoni\nOriginal Sound Recording Made by Disco Magic\n\nIncidental information:\nVocal sample from [r425308].",
+ "released": "1990",
+ "styles": [
+  "Italo House"
+ ],
+ "title": "Loving You",
+ "tracklist": [
+  {
+   "duration": "5:55",
+   "position": "A",
+   "title": "Loving You",
+   "type_": "track"
+  },
+  {
+   "duration": "5:44",
+   "position": "B",
+   "title": "Loving You",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/260870-Hi-Liner-Loving-You",
+ "videos": [
+  {
+   "duration": 341,
+   "title": "Hi-Liner - Loving You (A1 Mix)",
+   "uri": "https://www.youtube.com/watch?v=KVdLvFF-k6E"
+  },
+  {
+   "duration": 281,
+   "title": "Hi-Liner - Loving You ('91 Remix Version)",
+   "uri": "https://www.youtube.com/watch?v=m9b3R4REmDI"
+  },
+  {
+   "duration": 279,
+   "title": "Hi Liner - Loving You - (RMX '93 Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=Gi5bXIVD05s"
+  },
+  {
+   "duration": 340,
+   "title": "HI-LINER - LOVING YOU (VOCAL)",
+   "uri": "https://www.youtube.com/watch?v=tpqcXX598V0"
+  },
+  {
+   "duration": 279,
+   "title": "Hi-Liner - Loving You (RMX '93) (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=0hTWcZl00Pk"
+  },
+  {
+   "duration": 344,
+   "title": "Hi Liner - Lovin You",
+   "uri": "https://www.youtube.com/watch?v=hr2EX0LeGe4"
+  },
+  {
+   "duration": 354,
+   "title": "1993 Classic Italo House 90s Hi Liner – Loving You (Original Mix) By Reybanana",
+   "uri": "https://www.youtube.com/watch?v=J7iLq2YsH9c"
+  },
+  {
+   "duration": 330,
+   "title": "HI-LINER - LOVING YOU (DUB)",
+   "uri": "https://www.youtube.com/watch?v=jjIsuYppX18"
+  }
+ ],
+ "year": 1990
+}

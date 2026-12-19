@@ -1,0 +1,126 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 149910,
+   "join": "",
+   "name": "Henrik Schwarz",
+   "resource_url": "https://api.discogs.com/artists/149910",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/SiagLqSKUqbZ9UMrKC7QVLf9D3EpNuDnxXl-BdL9QIQ/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0OTkx/MC0xNTExNTQ3MTc5/LTY4MjcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Germany",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 195088,
+ "images": [
+  {
+   "height": 592,
+   "resource_url": "https://i.discogs.com/zY9ExEtuuQwMVTWEsAgYjNDWPd8giNrbsh6n42mOy1Y/rs:fit/g:sm/q:90/h:592/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTA4/OC0xMTY5NTQwNzg2/LmpwZWc.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/zY9ExEtuuQwMVTWEsAgYjNDWPd8giNrbsh6n42mOy1Y/rs:fit/g:sm/q:90/h:592/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTA4/OC0xMTY5NTQwNzg2/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/r7DZnzTLRQCm01KLdsARmfOt_fhAg0GyLOKmuwaZTf8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTA4/OC0xMTY5NTQwNzg2/LmpwZWc.jpeg",
+   "width": 595
+  }
+ ],
+ "labels": [
+  {
+   "catno": "SMR001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 16741,
+   "name": "Sunday Music",
+   "resource_url": "https://api.discogs.com/labels/16741",
+   "thumbnail_url": "https://i.discogs.com/xsghuSUmN8eXj38DoqzhxqgEQ-UYiEDY0pp7v2fxMes/rs:fit/g:sm/q:90/h:205/w:522/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2NzQx/LTExNjI2ODE5NzYu/anBlZw.jpeg"
+  }
+ ],
+ "notes": "A1 - B: 125 BPM\nRunouts are etched.\n",
+ "released": "2003-10-13",
+ "styles": [
+  "Deep House"
+ ],
+ "title": "Welcome To Sunday Music",
+ "tracklist": [
+  {
+   "duration": "5:30",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 149910,
+     "join": "",
+     "name": "Henrik Schwarz",
+     "resource_url": "https://api.discogs.com/artists/149910",
+     "role": "Music By",
+     "tracks": ""
+    }
+   ],
+   "position": "A1",
+   "title": "Jon  (Original Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:02",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 149910,
+     "join": "",
+     "name": "Henrik Schwarz",
+     "resource_url": "https://api.discogs.com/artists/149910",
+     "role": "Performer",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 293421,
+     "join": "",
+     "name": "Rikputin",
+     "resource_url": "https://api.discogs.com/artists/293421",
+     "role": "Performer",
+     "tracks": ""
+    }
+   ],
+   "position": "A2",
+   "title": "Jon  (Live Dub)",
+   "type_": "track"
+  },
+  {
+   "duration": "11:35",
+   "position": "B",
+   "title": "Jon  (I'm Fading Away Mix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/195088-Henrik-Schwarz-Welcome-To-Sunday-Music",
+ "videos": [
+  {
+   "duration": 332,
+   "title": "Henrik Schwarz - Jon (Original Mix) [Sunday Music, 2003]",
+   "uri": "https://www.youtube.com/watch?v=4f-MBCVsx1o"
+  },
+  {
+   "duration": 303,
+   "title": "Jon (Live Dub)",
+   "uri": "https://www.youtube.com/watch?v=8qOVAtIHnY0"
+  },
+  {
+   "duration": 696,
+   "title": "Henrik Schwarz - Jon (I'm Fading Away Mix) [Sunday Music, 2003]",
+   "uri": "https://www.youtube.com/watch?v=0aS0xLTDeZo"
+  }
+ ],
+ "year": 2003
+}

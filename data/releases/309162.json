@@ -1,0 +1,96 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 39908,
+   "join": "",
+   "name": "Talib Kweli",
+   "resource_url": "https://api.discogs.com/artists/39908",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/JrqzmzCN5huuQc-e7nBWz2vXUHaYMplYi9VvoKEVP9U/rs:fit/g:sm/q:90/h:600/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM5OTA4/LTE1MTU3MDIwODIt/ODYwOC5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": null,
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Unofficial Release"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Hip Hop"
+ ],
+ "id": 309162,
+ "images": [
+  {
+   "height": 295,
+   "resource_url": "https://i.discogs.com/DbYVf1_vNAaY2sr34PwIQDe9EPq7y5U7ian4QV34gpQ/rs:fit/g:sm/q:90/h:295/w:295/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTE2/Mi0xMDk2ODk1Mjg2/LmpwZw.jpeg",
+   "type": "secondary",
+   "uri": "https://i.discogs.com/DbYVf1_vNAaY2sr34PwIQDe9EPq7y5U7ian4QV34gpQ/rs:fit/g:sm/q:90/h:295/w:295/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTE2/Mi0xMDk2ODk1Mjg2/LmpwZw.jpeg",
+   "uri150": "https://i.discogs.com/GI5G_9zJuqu6B_I6fkyL0H-6Eo97QwTuwh3yCC86Rno/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTE2/Mi0xMDk2ODk1Mjg2/LmpwZw.jpeg",
+   "width": 295
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BEARD 4",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 27404,
+   "name": "Blackbeard",
+   "resource_url": "https://api.discogs.com/labels/27404"
+  }
+ ],
+ "notes": null,
+ "released": "2004-05-21",
+ "styles": [],
+ "title": "Get By (Blackbeard Remixes)",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Get By (Remix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Get By (Remix Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/309162-Talib-Kweli-Get-By-Blackbeard-Remixes",
+ "videos": [
+  {
+   "duration": 227,
+   "title": "Talib Kweli - Get By Instrumental",
+   "uri": "https://www.youtube.com/watch?v=d-3fWyGu2cQ"
+  },
+  {
+   "duration": 229,
+   "title": "DTDR - Talib Kweli | Get By | 2002",
+   "uri": "https://www.youtube.com/watch?v=SdED6EX0quY"
+  },
+  {
+   "duration": 345,
+   "title": "Talib Kweli   Get By Remix Ft  Mos Def, Jay Z, Kanye West, & Busta Rhymes",
+   "uri": "https://www.youtube.com/watch?v=W3mtcIyBmRY"
+  },
+  {
+   "duration": 463,
+   "title": "Talib Kweli / Get Back (Blackbeards Rework)",
+   "uri": "https://www.youtube.com/watch?v=Y5Q9J467m24"
+  },
+  {
+   "duration": 230,
+   "title": "Talib Kweli - Get By",
+   "uri": "https://www.youtube.com/watch?v=UVtpXvzzXiA"
+  }
+ ],
+ "year": 2004
+}

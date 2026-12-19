@@ -1,0 +1,69 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 458173,
+   "join": "",
+   "name": "Mark Barrott",
+   "resource_url": "https://api.discogs.com/artists/458173",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/1Ds6CM-1YbjMJyQOYbmasDDYoHu56MJBPcpeNl9O-Tw/rs:fit/g:sm/q:90/h:600/w:543/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1ODE3/My0xMzk3NzM4NDky/LTIwMjguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Uruguay",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "Single Sided"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Rock"
+ ],
+ "id": 2541358,
+ "images": [
+  {
+   "height": 152,
+   "resource_url": "https://i.discogs.com/A_UWfDyQ4NX-BE6pJ_L8pNdoUS_INeCc8fRadCYoFQQ/rs:fit/g:sm/q:90/h:152/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDEz/NTgtMTI4OTU3ODgw/Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/A_UWfDyQ4NX-BE6pJ_L8pNdoUS_INeCc8fRadCYoFQQ/rs:fit/g:sm/q:90/h:152/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDEz/NTgtMTI4OTU3ODgw/Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/Kz1g3O_bdlpy08tNghzJdrcoJvOY_BFnYj_0dBnUK78/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDEz/NTgtMTI4OTU3ODgw/Ny5qcGVn.jpeg",
+   "width": 150
+  }
+ ],
+ "labels": [
+  {
+   "catno": "IFEELSTUDIO 001",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 167008,
+   "name": "International Feel Recordings",
+   "resource_url": "https://api.discogs.com/labels/167008",
+   "thumbnail_url": "https://i.discogs.com/-dg8toMnLXPqxYcxWHZgTSQYHChXS9ISyb4gb8v5H0M/rs:fit/g:sm/q:90/h:522/w:522/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2NzAw/OC0xNTUzMjk5ODkw/LTM2MDUuanBlZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2010-11-00",
+ "styles": [
+  "Soft Rock",
+  "Downtempo"
+ ],
+ "title": "The Coptic Sun",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A",
+   "title": "The Coptic Sun",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/2541358-Mark-Barrott-The-Coptic-Sun",
+ "videos": [],
+ "year": 2010
+}

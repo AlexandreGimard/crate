@@ -1,0 +1,112 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 151964,
+   "join": "",
+   "name": "Gregory Abbott",
+   "resource_url": "https://api.discogs.com/artists/151964",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/XRxTpgtnyaoNJ62NCgMVIeSpBpAmudHj02dorx51Ptk/rs:fit/g:sm/q:90/h:600/w:496/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1MTk2/NC0xNjgwMTQ2NzYw/LTg3NzguanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Funk / Soul"
+ ],
+ "id": 304320,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/Eu1RXOJj_Twmu2Sr5oaabcoAPRapx_B43haSBBnrM64/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDMy/MC0xMzAwNDA2OTU4/LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/Eu1RXOJj_Twmu2Sr5oaabcoAPRapx_B43haSBBnrM64/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDMy/MC0xMzAwNDA2OTU4/LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/fZvTu0zAEtrE486is4ks9JVDtjriUrVTBQ7UUMHj2_Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDMy/MC0xMzAwNDA2OTU4/LmpwZWc.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "44-05959",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1866,
+   "name": "Columbia",
+   "resource_url": "https://api.discogs.com/labels/1866",
+   "thumbnail_url": "https://i.discogs.com/JuO51-lZvasOtw8-yLUjsen-4O17uPH1A9SILCO-lG4/rs:fit/g:sm/q:90/h:300/w:299/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE4NjYt/MTIzMzE5MzU1Ny5q/cGVn.jpeg"
+  }
+ ],
+ "notes": "Custom sticker on generic black 12\" die-cut sleeve.",
+ "released": "1986",
+ "styles": [
+  "Soul"
+ ],
+ "title": "Shake You Down",
+ "tracklist": [
+  {
+   "duration": "6:02",
+   "position": "A",
+   "title": "Shake You Down (Extended Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:04",
+   "position": "B1",
+   "title": "Shake You Down (Radio Edit)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:06",
+   "position": "B2",
+   "title": "Shake You Down (Instrumental)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/304320-Gregory-Abbott-Shake-You-Down",
+ "videos": [
+  {
+   "duration": 244,
+   "title": "Gregory Abbott - Shake You Down (Official Video)",
+   "uri": "https://www.youtube.com/watch?v=Uc8wmLul3uw"
+  },
+  {
+   "duration": 245,
+   "title": "Shake You Down",
+   "uri": "https://www.youtube.com/watch?v=20lL8p26LAw"
+  },
+  {
+   "duration": 306,
+   "title": "Gregory Abbott - Shake you down (1986 Instrumental)",
+   "uri": "https://www.youtube.com/watch?v=-FWyxosPaNE"
+  },
+  {
+   "duration": 358,
+   "title": "Shake You Down (Extended Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=hcKn4rMoz5k"
+  },
+  {
+   "duration": 283,
+   "title": "Shake You Down - Gregory Abbott",
+   "uri": "https://www.youtube.com/watch?v=ZZnDJ26taPY"
+  },
+  {
+   "duration": 233,
+   "title": "Wait Until Tomorrow",
+   "uri": "https://www.youtube.com/watch?v=C8sCU0GCATs"
+  }
+ ],
+ "year": 1986
+}

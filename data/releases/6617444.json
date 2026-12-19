@@ -1,0 +1,228 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 124506,
+   "join": "",
+   "name": "Genesis",
+   "resource_url": "https://api.discogs.com/artists/124506",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/z0zMUi4CK4C8YPEUOKKzzU0pEOcA0zmZ_9ZHQ-p3Vz4/rs:fit/g:sm/q:90/h:200/w:273/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEyNDUw/Ni0xNDk4NjYwNjM0/LTg4MzcuanBlZw.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "2",
+   "text": "Gatefold, Louviers Pressing"
+  }
+ ],
+ "genres": [
+  "Rock"
+ ],
+ "id": 6617444,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/WrH92AKx_t8OrWqfr-nlvFoCs33q2PE1DDrB-BB_EFw/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MTc0/NDQtMTY4Njc2MjMw/OS0xODE5LmpwZWc.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/WrH92AKx_t8OrWqfr-nlvFoCs33q2PE1DDrB-BB_EFw/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MTc0/NDQtMTY4Njc2MjMw/OS0xODE5LmpwZWc.jpeg",
+   "uri150": "https://i.discogs.com/0tGrQR0pLT7nJu5a-592OKTIQ66azboTdjR0EP6nM8o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MTc0/NDQtMTY4Njc2MjMw/OS0xODE5LmpwZWc.jpeg",
+   "width": 599
+  }
+ ],
+ "labels": [
+  {
+   "catno": "6641 226",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3109,
+   "name": "Charisma",
+   "resource_url": "https://api.discogs.com/labels/3109",
+   "thumbnail_url": "https://i.discogs.com/xdXicj-QfyH-4lFVjrsR2vmkUdyh03Zm8Z33V9ui65E/rs:fit/g:sm/q:90/h:477/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMDkt/MTM1NDY1MzA1My0z/NTk3LmpwZWc.jpeg"
+  }
+ ],
+ "notes": "First French pressing with \"Pink Mad Hatter\" label. Pressing by [l=C.I.D.I.S. Louviers] as identified by the characteristic pressing rings on center labels.\n\nInner sleeve (with lyrics) printed by C.I.D.I.S. Louviers, cover sleeve printed by Imprimerie JAT, Chatillon.\n\nBack cover:\n℗ 1974\nMade and printed in France\n\nSpine:\nAlbum title given as \"Lamb Lies At Broadway\"\n\nGatefold:\nEno courtesy of Island Records\nRecorded in Wales with the Island Mobile Studio and mixed at Island Studios.\nPrinted and made by Bruin B.V. Zaandam / Holland\n\nLabels:\nMade in France\n\nInnersleeve:\nTrack B4 is titled as \"The Carpet Crawlers\"\n\nRunouts:\nEverything is stamped",
+ "released": "1974-11-29",
+ "styles": [
+  "Prog Rock",
+  "Art Rock"
+ ],
+ "title": "The Lamb Lies Down On Broadway",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "The Lamb Lies Down On Broadway",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Fly On A Windshield",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A3",
+   "title": "Broadway Melody Of 1974",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A4",
+   "title": "Cuckoo Cocoon",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A5",
+   "title": "In The Cage",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A6",
+   "title": "The Grand Parade Of Lifeless Packaging",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Back In N.Y.C.",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Hairless Heart",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B3",
+   "title": "Counting Out Time",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B4",
+   "title": "Carpet Crawl",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B5",
+   "title": "The Chamber Of 32 Doors",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C1",
+   "title": "Lilywhite Lilith",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C2",
+   "title": "The Waiting Room",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C3",
+   "title": "Anyway",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C4",
+   "title": "Here Comes The Supernatural Anaesthetist",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C5",
+   "title": "The Lamia",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "C6",
+   "title": "Silent Sorrow In Empty Boats",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "",
+   "sub_tracks": [
+    {
+     "duration": "",
+     "position": "D1a",
+     "title": "Arrival",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "D1b",
+     "title": "A Visit To The Doktor",
+     "type_": "track"
+    },
+    {
+     "duration": "",
+     "position": "D1c",
+     "title": "Raven",
+     "type_": "track"
+    }
+   ],
+   "title": "The Colony Of Slippermen",
+   "type_": "index"
+  },
+  {
+   "duration": "",
+   "position": "D2",
+   "title": "Ravine",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D3",
+   "title": "The Light Dies Down On Broadway",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D4",
+   "title": "Riding The Scree",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D5",
+   "title": "In The Rapids",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "D6",
+   "title": "It",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/6617444-Genesis-The-Lamb-Lies-Down-On-Broadway",
+ "videos": [
+  {
+   "duration": 0,
+   "title": "Genesis - The Lamb Lies Down on Broadway, 1974 - Full Album",
+   "uri": "https://www.youtube.com/watch?v=RltHlOTsP8E"
+  }
+ ],
+ "year": 1974
+}

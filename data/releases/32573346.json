@@ -1,0 +1,102 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 3903651,
+   "join": "",
+   "name": "Whodamanny",
+   "resource_url": "https://api.discogs.com/artists/3903651",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/87-hpJqAye1frh4f9zehCd0TiAZvIc-8nkPzpogH6AU/rs:fit/g:sm/q:90/h:424/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM5MDM2/NTEtMTQ2Njc3Mjgy/My01NjQwLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "Italy",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 32573346,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/ISmUF4l2LlwX8_cqaho-PqnHi6yRtMblSJaV3Ncbw5s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTcz/MzQ2LTE3NDE3OTc0/MjEtMjI5My5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/ISmUF4l2LlwX8_cqaho-PqnHi6yRtMblSJaV3Ncbw5s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTcz/MzQ2LTE3NDE3OTc0/MjEtMjI5My5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/TY_ZbldSL39DOfNbgG5EZBLGX5Y9uAgHHj930xoHCmQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTcz/MzQ2LTE3NDE3OTc0/MjEtMjI5My5qcGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "BLB 103",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 3293142,
+   "name": "Biloba",
+   "resource_url": "https://api.discogs.com/labels/3293142",
+   "thumbnail_url": "https://i.discogs.com/LQu0Cyof012Nf3TO3R-ARnYOtvWWGwc1W4mmP5fTU4g/rs:fit/g:sm/q:90/h:209/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMyOTMx/NDItMTY4NjQ4NTg0/OC0zMTAwLnBuZw.jpeg"
+  }
+ ],
+ "notes": null,
+ "released": "2024-12-13",
+ "styles": [
+  "Italo-Disco"
+ ],
+ "title": "Volveran",
+ "tracklist": [
+  {
+   "duration": "",
+   "position": "A1",
+   "title": "Volveran (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "A2",
+   "title": "Volveran (Sax Only)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B1",
+   "title": "Volveran (Radio Version)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "position": "B2",
+   "title": "Volveran (Dub)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/32573346-Whodamanny-Volveran",
+ "videos": [
+  {
+   "duration": 342,
+   "title": "Whodamanny – Volveran (Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=1sUldK8EK4k"
+  },
+  {
+   "duration": 205,
+   "title": "Volverán",
+   "uri": "https://www.youtube.com/watch?v=Mph73v03KlM"
+  },
+  {
+   "duration": 310,
+   "title": "Whodamanny - Volveran (Dub)",
+   "uri": "https://www.youtube.com/watch?v=dJPf49ufJrM"
+  }
+ ],
+ "year": 2024
+}

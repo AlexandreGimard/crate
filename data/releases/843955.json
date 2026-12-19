@@ -1,0 +1,151 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 179749,
+   "join": "",
+   "name": "Magma (6)",
+   "resource_url": "https://api.discogs.com/artists/179749",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/sN8bVZ3KUeMo-ZMvKHVFoVBonY0W4ZMrzTiZsw_SPZs/rs:fit/g:sm/q:90/h:330/w:440/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE3OTc0/OS0xMTMxMTQwOTIz/LmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "LP",
+    "Album"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Jazz",
+  "Rock"
+ ],
+ "id": 843955,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/CduLuRTVR3T6TfsW3gislJUdN879mI7WnmjVCUj9PXQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0Mzk1/NS0xNDg1NzI3NjUy/LTQ2NzEuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/CduLuRTVR3T6TfsW3gislJUdN879mI7WnmjVCUj9PXQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0Mzk1/NS0xNDg1NzI3NjUy/LTQ2NzEuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/ueu1-bNUPeddy2pcrbLoJ1bA6vqhtOv4k89KuBpZrwc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0Mzk1/NS0xNDg1NzI3NjUy/LTQ2NzEuanBlZw.jpeg",
+   "width": 598
+  }
+ ],
+ "labels": [
+  {
+   "catno": "913 213",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 19837,
+   "name": "Eurodisc",
+   "resource_url": "https://api.discogs.com/labels/19837",
+   "thumbnail_url": "https://i.discogs.com/k7Fi_-ybVWcj7bwGC-hoAtr6mjJyhbh0Vu9HbiaQnX0/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5ODM3/LTE2MjQ0NDcyNzMt/MTc2My5qcGVn.jpeg"
+  },
+  {
+   "catno": "25376",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 19837,
+   "name": "Eurodisc",
+   "resource_url": "https://api.discogs.com/labels/19837",
+   "thumbnail_url": "https://i.discogs.com/k7Fi_-ybVWcj7bwGC-hoAtr6mjJyhbh0Vu9HbiaQnX0/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5ODM3/LTE2MjQ0NDcyNzMt/MTc2My5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Recorded and mixed at Le Château Hérouville, France\nMastered at Translab Studios, Paris.\nA Tomato production in association with Le Château.\n\nCatalog numbers:\nEurodisc cat. n° 913 213 on front cover, back cover and spine.\nArabella cat. n° mentioned between brackets (25 376) on back cover as 2nd cat. n° + 25376 on labels.\n\nLogo and labels :\nEurodisc on cover, back cover, spine and labels\nProductions Arabella on labels.\nEditions Musicales Arabella logo on back cover only.\n\n℗ 1978\nEd. PECF\nLicence: Tomato Music Company (USA)\nGravé et pressé en France\nPrinted in France\nMade in France\n\nShorter and/or slightly different track titles on labels.\nInfinite loop at the end of B-side.\n\nRunouts details:\nFirst string is hand etched, then, starting with \"agi\", runouts are stamped. On side A, \"agi 787\" is stamped half on the center label.\n\nThe uncredited pressing company is derived from the marks of the group [l=AGI] / Audio Graphic Industries, found on the run-out grooves. Disco France was the pressing plant of this group.",
+ "released": "1978",
+ "styles": [
+  "Jazz-Rock",
+  "Avantgarde",
+  "Prog Rock"
+ ],
+ "title": "Attahk",
+ "tracklist": [
+  {
+   "duration": "7:00",
+   "position": "A1",
+   "title": "The Last Seven Minutes (1970-77, Phase I)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:17",
+   "position": "A2",
+   "title": "Spiritual (Negro Song)",
+   "type_": "track"
+  },
+  {
+   "duration": "3:07",
+   "position": "A3",
+   "title": "Rind^ë (Eastern Song)",
+   "type_": "track"
+  },
+  {
+   "duration": "4:59",
+   "position": "A4",
+   "title": "Liriïk Necronomicus Kanht (In Which Our Heroes Ürgon And Gorgo Meet)",
+   "type_": "track"
+  },
+  {
+   "duration": "5:29",
+   "position": "B1",
+   "title": "Maahnt (The Wizard's Fight Versus The Devil)",
+   "type_": "track"
+  },
+  {
+   "duration": "7:59",
+   "position": "B2",
+   "title": "Dondaï (To An Eternal Love)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:17",
+   "position": "B3",
+   "title": "Nono (1978, Phase II)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/843955-Magma-6-Attahk",
+ "videos": [
+  {
+   "duration": 453,
+   "title": "The Last Seven Minutes (1970-1971, Phase II) - Original",
+   "uri": "https://www.youtube.com/watch?v=ZJ0_JQ7FMA8"
+  },
+  {
+   "duration": 194,
+   "title": "Spiritual (Negro Song) - Original",
+   "uri": "https://www.youtube.com/watch?v=Df0jibozAq4"
+  },
+  {
+   "duration": 186,
+   "title": "Rinde (Eastern Song) - Original",
+   "uri": "https://www.youtube.com/watch?v=x3xot47WVZk"
+  },
+  {
+   "duration": 305,
+   "title": "Lirik Necronomicus Kant (In Which Our Heroes Ourgon and Gorgo Meet) - Original",
+   "uri": "https://www.youtube.com/watch?v=DCh_xMAj86E"
+  },
+  {
+   "duration": 330,
+   "title": "Maahnt (The Wizards Fight Vs The Devil) - Original",
+   "uri": "https://www.youtube.com/watch?v=1a6Mn05wtw4"
+  },
+  {
+   "duration": 478,
+   "title": "Dondai (To An Eternal Love) - Original",
+   "uri": "https://www.youtube.com/watch?v=HLNJlL9i-Gs"
+  },
+  {
+   "duration": 381,
+   "title": "Nono (1978, Phase II) - Original",
+   "uri": "https://www.youtube.com/watch?v=HAAQPsioKqI"
+  }
+ ],
+ "year": 1978
+}

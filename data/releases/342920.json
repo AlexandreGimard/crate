@@ -1,0 +1,236 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 21940,
+   "join": "",
+   "name": "Sybil",
+   "resource_url": "https://api.discogs.com/artists/21940",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/tyiRuX84wGSQR0_KG8IqRqxElLNM7uE0pOOcGQA1JyE/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIxOTQw/LTE2ODYzOTU2NTMt/NjIwMi5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "UK",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM"
+   ],
+   "name": "Vinyl",
+   "qty": "1",
+   "text": "Picture Sleeve"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 342920,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/9H-i76QaKj0GfdmKFANWHBWA1xZmRyM7OvsQmSvj5e0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mjky/MC0xMzY3NjYxNDQ4/LTkzNjAuanBlZw.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/9H-i76QaKj0GfdmKFANWHBWA1xZmRyM7OvsQmSvj5e0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mjky/MC0xMzY3NjYxNDQ4/LTkzNjAuanBlZw.jpeg",
+   "uri150": "https://i.discogs.com/2RCtc2jJX4a0GO7fylT1OV9LrZb7Qimacoq_xLioMEY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mjky/MC0xMzY3NjYxNDQ4/LTkzNjAuanBlZw.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "CHAMP 12 42",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1951,
+   "name": "Champion",
+   "resource_url": "https://api.discogs.com/labels/1951",
+   "thumbnail_url": "https://i.discogs.com/AuOcQFdgmIKdPgy960dGeiAXTZy4pShz77JwMs428wM/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5NTEt/MTY0NzQzMzMzMy01/NzQyLmpwZWc.jpeg"
+  },
+  {
+   "catno": "CHAMP 12-42",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 1951,
+   "name": "Champion",
+   "resource_url": "https://api.discogs.com/labels/1951",
+   "thumbnail_url": "https://i.discogs.com/AuOcQFdgmIKdPgy960dGeiAXTZy4pShz77JwMs428wM/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE5NTEt/MTY0NzQzMzMzMy01/NzQyLmpwZWc.jpeg"
+  }
+ ],
+ "notes": "This was also issued in a lime green CHAMPION company sleeve. See [r=10140620].\n\nThe picture sleeve states track B1 to be \"Alternative Mix\", whereas the labels state it to be \"Paradise Mix\".\n\n'An Original Next Plateau Recording'\n℗ & © 1987 Champion Records Ltd.\n\nMade in England\n\nCat# variations: \nPic Sleeve: 12 42\nLabels: 12-42",
+ "released": "1987",
+ "styles": [
+  "House",
+  "Garage House",
+  "Soul"
+ ],
+ "title": "Let Yourself Go",
+ "tracklist": [
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "D. Drewry",
+     "id": 676345,
+     "join": "",
+     "name": "Delores Drewry",
+     "resource_url": "https://api.discogs.com/artists/676345",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Bratton",
+     "id": 14900,
+     "join": "",
+     "name": "James Bratton",
+     "resource_url": "https://api.discogs.com/artists/14900",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Wilmore",
+     "id": 236918,
+     "join": "",
+     "name": "Ron Wilmore",
+     "resource_url": "https://api.discogs.com/artists/236918",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Lynch",
+     "id": 5067304,
+     "join": "",
+     "name": "Sybil Lynch",
+     "resource_url": "https://api.discogs.com/artists/5067304",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "Let Yourself Go (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "D. Drewry",
+     "id": 676345,
+     "join": "",
+     "name": "Delores Drewry",
+     "resource_url": "https://api.discogs.com/artists/676345",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Bratton",
+     "id": 14900,
+     "join": "",
+     "name": "James Bratton",
+     "resource_url": "https://api.discogs.com/artists/14900",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "R. Wilmore",
+     "id": 236918,
+     "join": "",
+     "name": "Ron Wilmore",
+     "resource_url": "https://api.discogs.com/artists/236918",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "S. Lynch",
+     "id": 5067304,
+     "join": "",
+     "name": "Sybil Lynch",
+     "resource_url": "https://api.discogs.com/artists/5067304",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B1",
+   "title": "Let Yourself Go (Paradise Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 676345,
+     "join": "",
+     "name": "Delores Drewry",
+     "resource_url": "https://api.discogs.com/artists/676345",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 14900,
+     "join": "",
+     "name": "James Bratton",
+     "resource_url": "https://api.discogs.com/artists/14900",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 236918,
+     "join": "",
+     "name": "Ron Wilmore",
+     "resource_url": "https://api.discogs.com/artists/236918",
+     "role": "Remix",
+     "tracks": ""
+    },
+    {
+     "anv": "D. Drewry",
+     "id": 676345,
+     "join": "",
+     "name": "Delores Drewry",
+     "resource_url": "https://api.discogs.com/artists/676345",
+     "role": "Written-By",
+     "tracks": ""
+    },
+    {
+     "anv": "J. Bratton",
+     "id": 14900,
+     "join": "",
+     "name": "James Bratton",
+     "resource_url": "https://api.discogs.com/artists/14900",
+     "role": "Written-By",
+     "tracks": ""
+    }
+   ],
+   "position": "B2",
+   "title": "Falling In Love (Remix)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/342920-Sybil-Let-Yourself-Go",
+ "videos": [
+  {
+   "duration": 411,
+   "title": "Sybil - Let Yourself Go (Acapella + Dub Mix)",
+   "uri": "https://www.youtube.com/watch?v=BAlyhIy05DE"
+  },
+  {
+   "duration": 349,
+   "title": "Sybil - Let Yourself Go - Paradise Mix '87",
+   "uri": "https://www.youtube.com/watch?v=MbOTsdSJo3A"
+  },
+  {
+   "duration": 475,
+   "title": "Sybil - Let Yourself Go - Club Mix '87",
+   "uri": "https://www.youtube.com/watch?v=MVxuh1fKOiQ"
+  },
+  {
+   "duration": 352,
+   "title": "Sybil – Falling In Love (Remix) [1987]",
+   "uri": "https://www.youtube.com/watch?v=Y6ZoczxjFnY"
+  }
+ ],
+ "year": 1987
+}

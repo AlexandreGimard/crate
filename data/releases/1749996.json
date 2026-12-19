@@ -1,0 +1,113 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 18980,
+   "join": "",
+   "name": "Leon Haywood",
+   "resource_url": "https://api.discogs.com/artists/18980",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/PQgNHIlxSCYWrqV91r-1CT0-Ahxn_yCG3xlA4wP5jgs/rs:fit/g:sm/q:90/h:600/w:482/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE4OTgw/LTE0NjQwMjg3MzMt/NDY5OS5qcGVn.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "US",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "45 RPM",
+    "Promo",
+    "Stereo"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic",
+  "Funk / Soul"
+ ],
+ "id": 1749996,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/fn5-RL-f7fMesnFsT5qTO5stIe0iESpn_L7FJtPjr-U/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDk5/OTYtMTI3NjQ4Mzk3/Ny5qcGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/fn5-RL-f7fMesnFsT5qTO5stIe0iESpn_L7FJtPjr-U/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDk5/OTYtMTI3NjQ4Mzk3/Ny5qcGVn.jpeg",
+   "uri150": "https://i.discogs.com/iFyD7hgsjf8jVrtqpEFfMBhe5lu7nxzIDbcOoXbv2Uw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDk5/OTYtMTI3NjQ4Mzk3/Ny5qcGVn.jpeg",
+   "width": 592
+  }
+ ],
+ "labels": [
+  {
+   "catno": "812 164-1 DJ",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 26938,
+   "name": "Casablanca",
+   "resource_url": "https://api.discogs.com/labels/26938",
+   "thumbnail_url": "https://i.discogs.com/Q6TuLO4267XTkAhhhwT96dQ1RGwJdl3AAnBPj4qOw0Y/rs:fit/g:sm/q:90/h:107/w:197/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2OTM4/LTE0NjI2MDI5NTgt/NTEyMi5qcGVn.jpeg"
+  }
+ ],
+ "notes": "Produced by Leon Haywood for Evejim Productions\n\nPromotional Copy - Not For Sale",
+ "released": "1983",
+ "styles": [
+  "Disco",
+  "Boogie"
+ ],
+ "title": "I'm Out To Catch",
+ "tracklist": [
+  {
+   "duration": "6:12",
+   "extraartists": [
+    {
+     "anv": "",
+     "id": 41643,
+     "join": "",
+     "name": "Michael Barbiero",
+     "resource_url": "https://api.discogs.com/artists/41643",
+     "role": "Engineer [Mix]",
+     "tracks": ""
+    },
+    {
+     "anv": "",
+     "id": 41642,
+     "join": "",
+     "name": "Steve Thompson",
+     "resource_url": "https://api.discogs.com/artists/41642",
+     "role": "Remix",
+     "tracks": ""
+    }
+   ],
+   "position": "A",
+   "title": "I'm Out To Catch (Club Mix)",
+   "type_": "track"
+  },
+  {
+   "duration": "6:20",
+   "position": "B",
+   "title": "I'm Out To Catch (LP Version)",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/1749996-Leon-Haywood-Im-Out-To-Catch",
+ "videos": [
+  {
+   "duration": 369,
+   "title": "Leon Haywood – I'm Out To Catch",
+   "uri": "https://www.youtube.com/watch?v=jbok6278ums"
+  },
+  {
+   "duration": 253,
+   "title": "Leon Haywood - I'm Out To Catch (Radio Mix)",
+   "uri": "https://www.youtube.com/watch?v=SUs17K2y0oI"
+  },
+  {
+   "duration": 176,
+   "title": "Leon Haywood   Keep it in the Family",
+   "uri": "https://www.youtube.com/watch?v=LUmoaGFkMC0"
+  }
+ ],
+ "year": 1983
+}
