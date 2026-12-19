@@ -1,0 +1,263 @@
+{
+ "artists": [
+  {
+   "anv": "",
+   "id": 2569,
+   "join": "",
+   "name": "Stardust",
+   "resource_url": "https://api.discogs.com/artists/2569",
+   "role": "",
+   "thumbnail_url": "https://i.discogs.com/Sp2OnwXl6dhLY5LnMHrjCnI13GfDEb2L10TpWu3xolc/rs:fit/g:sm/q:90/h:600/w:564/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI1Njkt/MTUxNzQ3MTg1NC0x/MzAxLmpwZWc.jpeg",
+   "tracks": ""
+  }
+ ],
+ "country": "France",
+ "formats": [
+  {
+   "descriptions": [
+    "12\"",
+    "33 ⅓ RPM",
+    "Single Sided",
+    "Single",
+    "Etched",
+    "Repress"
+   ],
+   "name": "Vinyl",
+   "qty": "1"
+  }
+ ],
+ "genres": [
+  "Electronic"
+ ],
+ "id": 4087,
+ "images": [
+  {
+   "height": 600,
+   "resource_url": "https://i.discogs.com/O5klxSKsUSHBuPhdqE9_GVoHm3T7eCc3lIfjPY8kB28/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODct/MTIzMDA1NzQ4NC5q/cGVn.jpeg",
+   "type": "primary",
+   "uri": "https://i.discogs.com/O5klxSKsUSHBuPhdqE9_GVoHm3T7eCc3lIfjPY8kB28/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODct/MTIzMDA1NzQ4NC5q/cGVn.jpeg",
+   "uri150": "https://i.discogs.com/lqVoOMWuLoJjK3ygnQ_XqFWjqAxJ_5k79LgP2Q9vu4M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODct/MTIzMDA1NzQ4NC5q/cGVn.jpeg",
+   "width": 600
+  }
+ ],
+ "labels": [
+  {
+   "catno": "Roulé 305",
+   "entity_type": "1",
+   "entity_type_name": "Label",
+   "id": 783,
+   "name": "Roulé",
+   "resource_url": "https://api.discogs.com/labels/783",
+   "thumbnail_url": "https://i.discogs.com/7eG9W2ee7b-zlYHNZ9frmuEmq0rww6S-A-V6ubDnWrI/rs:fit/g:sm/q:90/h:143/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc4My0x/MDg0NDU3OTc2Lmpw/Zw.jpeg"
+  }
+ ],
+ "notes": "[Info label:]\nRecorded @ Daft House in Paris\n\nFeaturing samples from [a=Chaka Khan] recording “[url=http://www.discogs.com/release/297531]Fate[/url]” (Musker / King) EMI Publishing.\nProduced under license from Warner Bros Records Inc.\nBy arrangement with Warner Special Products. Used by permission. \n\n℗ & © 1998 Roulé Music\nDistribution: 33 (0) 1 46 06 16 65 (fax)\nMade in France\n_______________\n\nRepress of [r=6559465] with slightly different text on label, which is the one used in the next remixes or reissues.\nAlso there are reissues with different runout, fax number and \"Made in the E.U.\"\n\nTrack duration is timed and does not appear on this release. Includes an insert with the label's other releases.\n\nRunout on side A is stamped except  'THE EXCHANGE - NiLZ.' that is etched.\nSide B has a text etched.",
+ "released": "1998-07-20",
+ "styles": [
+  "House",
+  "French House"
+ ],
+ "title": "Music Sounds Better With You",
+ "tracklist": [
+  {
+   "duration": "6:50",
+   "position": "A",
+   "title": "Music Sounds Better With You",
+   "type_": "track"
+  }
+ ],
+ "uri": "https://www.discogs.com/release/4087-Stardust-Music-Sounds-Better-With-You",
+ "videos": [
+  {
+   "duration": 263,
+   "title": "Stardust - Music Sounds Better With You (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=FQlAEiCb8m0"
+  },
+  {
+   "duration": 263,
+   "title": "Stardust - Music Sounds Better With You (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=FQlAEiCb8m0"
+  },
+  {
+   "duration": 412,
+   "title": "Stardust - Music Sounds Better With You (12'' Club Mix)",
+   "uri": "https://www.youtube.com/watch?v=1oj35Gf7O_A"
+  },
+  {
+   "duration": 404,
+   "title": "Music Sounds Better With You",
+   "uri": "https://www.youtube.com/watch?v=Hf244LCkkLc"
+  },
+  {
+   "duration": 0,
+   "title": "Stardust - Music Sounds Better With You (Bibi & Dim's Anthem From Paris Mix) - Vinyl Rip",
+   "uri": "https://www.youtube.com/watch?v=-jDtesRIFpI"
+  },
+  {
+   "duration": 0,
+   "title": "Stardust - Music Sounds Better With You [2019 Remaster]",
+   "uri": "https://www.youtube.com/watch?v=TuTpa0fJzWA"
+  },
+  {
+   "duration": 397,
+   "title": "Stardust Music Sounds Better With You Remix",
+   "uri": "https://www.youtube.com/watch?v=D4VTiAwKiXY"
+  },
+  {
+   "duration": 301,
+   "title": "Stardust - Music Sounds Better With You [Bibi & Dim's Anthem From Paris Mix] Carl Cox @ Space Ibiza",
+   "uri": "https://www.youtube.com/watch?v=-C6ClKhiM9M"
+  },
+  {
+   "duration": 0,
+   "title": "Stardust - Music Sounds Better With You (Bibi & Dim's Anthem From Paris Mix) (1999)",
+   "uri": "https://www.youtube.com/watch?v=serWgU3ZSUo"
+  },
+  {
+   "duration": 442,
+   "title": "Stardust - Music Sounds Better with You (Bibi & Dim's 'Anthem from Paris' Remix Edit)",
+   "uri": "https://www.youtube.com/watch?v=Ti7LLcwqzQw"
+  },
+  {
+   "duration": 0,
+   "title": "Stardust - Music Sounds Better With You (Bibi & Dim's Anthem From Paris Mix)",
+   "uri": "https://www.youtube.com/watch?v=EewravVXW4A"
+  },
+  {
+   "duration": 0,
+   "title": "Stardust - Music Sounds Better With You (Bibi & Dim's Anthem From Paris Mix)",
+   "uri": "https://www.youtube.com/watch?v=yjiwiQBQBH8"
+  },
+  {
+   "duration": 405,
+   "title": "Stardust, Benjamin Diamond, Alan Braxe, Thomas Bangalter - Music Sounds Better With You",
+   "uri": "https://www.youtube.com/watch?v=psU6Jihgbh0"
+  },
+  {
+   "duration": 498,
+   "title": "Stardust - Music Sounds Better With You (DJ Sneaks 32 On Red Mix)",
+   "uri": "https://www.youtube.com/watch?v=evTY0pSaJTM"
+  },
+  {
+   "duration": 498,
+   "title": "Stardust - Music Sounds Better With You (DJ Sneak's 32 On Red Mix)",
+   "uri": "https://www.youtube.com/watch?v=T8aJsqCbKas"
+  },
+  {
+   "duration": 341,
+   "title": "Stardust - Music Sounds Better With You (DJ Sneak 32 On Red Dub Mix)",
+   "uri": "https://www.youtube.com/watch?v=f33jQqo1RBQ"
+  },
+  {
+   "duration": 344,
+   "title": "Stardust - Music Sounds Better With You (DJ Sneak 32 On Red Dub Mix)",
+   "uri": "https://www.youtube.com/watch?v=72lvBZVi8Pk"
+  },
+  {
+   "duration": 406,
+   "title": "Stardust - Music Sounds Better With You [Roulé 305] 1998",
+   "uri": "https://www.youtube.com/watch?v=JaONeLlZpDk"
+  },
+  {
+   "duration": 423,
+   "title": "Stardust - Music Sounds Better With You (Chateau Flight Remix)",
+   "uri": "https://www.youtube.com/watch?v=bYSBZ2swyOw"
+  },
+  {
+   "duration": 424,
+   "title": "Stardust - Music Sounds Better With You (Château Flight Remix)",
+   "uri": "https://www.youtube.com/watch?v=gnjh0LZnGxw"
+  },
+  {
+   "duration": 436,
+   "title": "Stardust - Music Sounds Better With You (Chateau Flight Remix)",
+   "uri": "https://www.youtube.com/watch?v=4ZkS3AeWrRA"
+  },
+  {
+   "duration": 406,
+   "title": "Stardust - Music Sounds Better With You (Bob Sinclar Remix)",
+   "uri": "https://www.youtube.com/watch?v=DCQNDym9nl4"
+  },
+  {
+   "duration": 407,
+   "title": "Stardust - Music Sounds Better With You (Bob Sinclar Remix) (1998)",
+   "uri": "https://www.youtube.com/watch?v=L6PtIaUT-TY"
+  },
+  {
+   "duration": 263,
+   "title": "Stardust - Music Sounds Better With You (Official Video) [HQ 1998]",
+   "uri": "https://www.youtube.com/watch?v=lEDHqhHrcuo"
+  },
+  {
+   "duration": 263,
+   "title": "Stardust - Music Sounds Better With You (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=FQlAEiCb8m0"
+  },
+  {
+   "duration": 261,
+   "title": "Stardust - Music sounds better with you (Official Clip)",
+   "uri": "https://www.youtube.com/watch?v=xCKUZfAOJ4U"
+  },
+  {
+   "duration": 449,
+   "title": "Stardust ‘Music Sounds Better With You’ | The Making of a Dance Classic",
+   "uri": "https://www.youtube.com/watch?v=3b_LAoR1qFg"
+  },
+  {
+   "duration": 32,
+   "title": "Sample Breakdown: Stardust - Music Sounds Better With You",
+   "uri": "https://www.youtube.com/watch?v=NqtY8kaHRsk"
+  },
+  {
+   "duration": 20,
+   "title": "Showing You How A Sample Was Transformed: Stardust “Music Sounds Better With You” #shorts #sample",
+   "uri": "https://www.youtube.com/watch?v=v6ODydlrR1E"
+  },
+  {
+   "duration": 60,
+   "title": "The SURPRISING Story Behind MUSIC Sounds Better With You",
+   "uri": "https://www.youtube.com/watch?v=9G5Yb2ka9VU"
+  },
+  {
+   "duration": 216,
+   "title": "La folle histoire de \"Music Sounds Better With You\" - Stardust l Konbini",
+   "uri": "https://www.youtube.com/watch?v=GphVsA4UcD4"
+  },
+  {
+   "duration": 263,
+   "title": "Stardust - Music Sounds Better With You (Official Music Video)",
+   "uri": "https://www.youtube.com/watch?v=FQlAEiCb8m0"
+  },
+  {
+   "duration": 403,
+   "title": "Stardust - Music Sounds Better With You [Roulé 305]",
+   "uri": "https://www.youtube.com/watch?v=9SCTjDC-ZzE"
+  },
+  {
+   "duration": 0,
+   "title": "Stardust - Music Sounds Better With You (Bibi & Dim's Anthem From Paris Mix)",
+   "uri": "https://www.youtube.com/watch?v=EewravVXW4A"
+  },
+  {
+   "duration": 344,
+   "title": "Stardust - Music Sounds Better With You (DJ Sneak 32 On Red Dub Mix)",
+   "uri": "https://www.youtube.com/watch?v=72lvBZVi8Pk"
+  },
+  {
+   "duration": 428,
+   "title": "Stardust - Music Sounds Better With You (Chateau Flight Remix)",
+   "uri": "https://www.youtube.com/watch?v=Qogk8K73q14"
+  },
+  {
+   "duration": 498,
+   "title": "Stardust - Music Sounds Better With You (DJ Sneak's 32 On Red Mix)",
+   "uri": "https://www.youtube.com/watch?v=T8aJsqCbKas"
+  },
+  {
+   "duration": 407,
+   "title": "Stardust - Music Sounds Better With You (Bob Sinclar Remix) (1998)",
+   "uri": "https://www.youtube.com/watch?v=L6PtIaUT-TY"
+  }
+ ],
+ "year": 1998
+}
