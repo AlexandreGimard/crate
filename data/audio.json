@@ -89,6 +89,19 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "1001080:A": {
+  "beat_confidence": 1.06,
+  "bpm": 184.6,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 906584,
+  "key": "Bb",
+  "key_strength": 0.81,
+  "match": 0.7,
+  "note": "Bb",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
  "1001080:B": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
@@ -123,6 +136,17 @@
   "key_strength": 0.824512422085,
   "mbid": "07ca4cdc-7fd6-44fd-9fff-131a83e3be31",
   "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "10048393:A4": {
+  "bpm": 105.6,
+  "camelot": "12B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "E",
+  "key_strength": 0.885127663612,
+  "mbid": "0214ba22-7edb-409d-8d4f-e93402f698ee",
+  "note": "E",
   "scale": "major",
   "source": "acousticbrainz"
  },
@@ -167,6 +191,17 @@
   "key_strength": 0.660901367664,
   "mbid": "5afa9fe2-c1a9-4f3c-85cf-00c8e11b99fb",
   "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "10048393:B3": {
+  "bpm": 125.7,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "D",
+  "key_strength": 0.732166528702,
+  "mbid": "433943ad-07b1-482d-a15f-56c91c3bea12",
+  "note": "D",
   "scale": "major",
   "source": "acousticbrainz"
  },
@@ -230,6 +265,39 @@
   "note": "C",
   "scale": "major",
   "source": "deezer-preview"
+ },
+ "10077586:A2": {
+  "bpm": 120.0,
+  "camelot": "12B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "E",
+  "key_strength": 0.58173841238,
+  "mbid": "935c6ef2-ab6a-48e5-b34c-5855f8ac19fa",
+  "note": "E",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "10077586:B1": {
+  "bpm": 120.0,
+  "camelot": "2A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Ebm",
+  "key_strength": 0.573668718338,
+  "mbid": "1d1765a4-a621-4535-a026-b39cfd78f9d1",
+  "note": "D#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "10077586:B2": {
+  "bpm": 120.0,
+  "camelot": "12A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C#m",
+  "key_strength": 0.373423814774,
+  "mbid": "ec4bcf1c-e2e4-44e6-8d73-d77096b8b5ad",
+  "note": "C#",
+  "scale": "minor",
+  "source": "acousticbrainz"
  },
  "1008170:A": {
   "bpm": 117.0,
@@ -406,6 +474,19 @@
   "note": "F#",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "1022162:A": {
+  "beat_confidence": 2.61,
+  "bpm": 102.1,
+  "camelot": "6A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 112439094,
+  "key": "Gm",
+  "key_strength": 0.86,
+  "match": 0.86,
+  "note": "G",
+  "scale": "minor",
+  "source": "deezer-preview"
  },
  "1022162:B": {
   "beat_confidence": 3.84,
@@ -1015,6 +1096,14 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "1046517:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "1046517:B": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "1047060:A": {
   "beat_confidence": 3.5,
   "bpm": 116.5,
@@ -1027,6 +1116,17 @@
   "note": "C",
   "scale": "minor",
   "source": "deezer-preview"
+ },
+ "1047060:B": {
+  "bpm": 94.6,
+  "camelot": "3B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Db",
+  "key_strength": 0.822534918785,
+  "mbid": "886468b5-2c0c-4525-aef9-7f713e811f8c",
+  "note": "C#",
+  "scale": "major",
+  "source": "acousticbrainz"
  },
  "1056718:A1": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
@@ -1332,6 +1432,17 @@
   "scale": "major",
   "source": "deezer-preview"
  },
+ "10735691:A1": {
+  "bpm": 121.3,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.796674132347,
+  "mbid": "dd6e94e9-023f-4a6b-8aab-709d979d29de",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "10735691:A2": {
   "bpm": 97.0,
   "camelot": "9B",
@@ -1376,6 +1487,17 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "10735691:B1": {
+  "bpm": 116.0,
+  "camelot": "12B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "E",
+  "key_strength": 0.437041759491,
+  "mbid": "e9b4ce00-cdd4-4c42-b42f-5c7bd3b20dd5",
+  "note": "E",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "10735691:B2": {
   "bpm": 96.0,
   "camelot": "9B",
@@ -1407,6 +1529,17 @@
   "mbid": "a27c63a9-1c9d-4344-a8cf-cae3ea4368de",
   "note": "C#",
   "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "10735691:B5": {
+  "bpm": 110.1,
+  "camelot": "12A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C#m",
+  "key_strength": 0.749531388283,
+  "mbid": "7be85cfe-f37e-4c94-b500-549a25dcf5d8",
+  "note": "C#",
+  "scale": "minor",
   "source": "acousticbrainz"
  },
  "10737:A": {
@@ -2190,6 +2323,29 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "1109580:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "1109580:A2": {
+  "bpm": 120.0,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.565387189388,
+  "mbid": "9766536f-5c1a-4c43-99ae-8a6e2e221be1",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1109580:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "1109580:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "11116635:A": {
   "checked": "2026-11-26T12:58:21.827450+00:00",
   "source": "none"
@@ -2468,6 +2624,14 @@
   "note": "A#",
   "scale": "minor",
   "source": "acousticbrainz"
+ },
+ "113098:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "113098:B": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "11316873:A1": {
   "bpm": 98.1,
@@ -3155,6 +3319,17 @@
   "mbid": "4c837e8e-8140-436b-b132-d6ec68f80347",
   "note": "D",
   "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "11428346:B1": {
+  "bpm": 120.0,
+  "camelot": "2A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Ebm",
+  "key_strength": 0.570241868496,
+  "mbid": "21cd146a-7ae9-4a63-8da6-0ed89bbf1ae8",
+  "note": "D#",
+  "scale": "minor",
   "source": "acousticbrainz"
  },
  "11428346:B2": {
@@ -5673,6 +5848,27 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "1208108:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "1208108:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "1208108:B2": {
+  "beat_confidence": 0.53,
+  "bpm": 118.4,
+  "camelot": "9A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 997327692,
+  "key": "Em",
+  "key_strength": 0.65,
+  "match": 0.7,
+  "note": "E",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
  "12095969:A1": {
   "bpm": 140.1,
   "camelot": "12B",
@@ -5866,6 +6062,157 @@
   "note": "C",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "1209772:A1": {
+  "bpm": 117.6,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.885000407696,
+  "mbid": "4e3747e9-7ef6-4b2a-9c76-22e601577fe3",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1209772:A2": {
+  "bpm": 121.8,
+  "camelot": "4A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Fm",
+  "key_strength": 0.581500768661,
+  "mbid": "19de32a3-5c01-48c2-940b-4bc59b157f6f",
+  "note": "F",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "1209772:A3": {
+  "bpm": 102.0,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.616309404373,
+  "mbid": "b586950e-245b-489a-9031-feb5c8d6626f",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1209772:A4": {
+  "bpm": 156.1,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "D",
+  "key_strength": 0.753480613232,
+  "mbid": "c2977cba-9b93-4913-89b7-e95dad1b93a2",
+  "note": "D",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1209772:A5": {
+  "bpm": 149.1,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.642836809158,
+  "mbid": "a2512f35-09d7-4848-a681-547b37f8bbb7",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1209772:A6": {
+  "bpm": 112.3,
+  "camelot": "1A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "G#m",
+  "key_strength": 0.642700731754,
+  "mbid": "f97ece7e-68b8-4d9b-a618-238978929b5b",
+  "note": "G#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "1209772:B1": {
+  "beat_confidence": 0.54,
+  "bpm": 178.2,
+  "camelot": "5B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3358824,
+  "key": "Eb",
+  "key_strength": 0.93,
+  "match": 1.0,
+  "note": "Eb",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "1209772:B2": {
+  "bpm": 122.7,
+  "camelot": "12A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C#m",
+  "key_strength": 0.730781972408,
+  "mbid": "a5668908-f7d8-44dd-9953-32da90073f64",
+  "note": "C#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "1209772:B3": {
+  "bpm": 89.2,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.818384647369,
+  "mbid": "aca6f9df-586b-4b90-ac67-ce4e70084359",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1209772:B4": {
+  "bpm": 136.1,
+  "camelot": "3A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bbm",
+  "key_strength": 0.703551769257,
+  "mbid": "e5df625f-3ba2-42cf-b8d3-2bbe1d484f96",
+  "note": "A#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "1209772:B5": {
+  "beat_confidence": 2.02,
+  "bpm": 130,
+  "camelot": "9A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3358828,
+  "key": "Em",
+  "key_strength": 0.9,
+  "match": 0.96,
+  "note": "E",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "1209772:B6": {
+  "beat_confidence": 2.05,
+  "bpm": 99.1,
+  "camelot": "4B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3358829,
+  "key": "Ab",
+  "key_strength": 0.91,
+  "match": 1.0,
+  "note": "Ab",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "1209772:B7": {
+  "beat_confidence": 1.22,
+  "bpm": 63.5,
+  "camelot": "9A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3358830,
+  "key": "Em",
+  "key_strength": 0.87,
+  "match": 1.0,
+  "note": "E",
+  "scale": "minor",
+  "source": "deezer-preview"
  },
  "12101626:A": {
   "bpm": 110.0,
@@ -6136,6 +6483,25 @@
   "note": "C",
   "scale": "minor",
   "source": "acousticbrainz"
+ },
+ "1211241:A": {
+  "bpm": 97.2,
+  "camelot": "1B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "B",
+  "key_strength": 0.463003635406,
+  "mbid": "b544c277-3cd5-411f-abc9-1e63111f660c",
+  "note": "B",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1211241:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "1211241:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "12125064:A1": {
   "bpm": 163.5,
@@ -7127,6 +7493,124 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "1224625:A1": {
+  "bpm": 114.6,
+  "camelot": "4B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Ab",
+  "key_strength": 0.747022151947,
+  "mbid": "4253f894-b41c-4c81-be43-36dfde4fa807",
+  "note": "G#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1224625:A2": {
+  "bpm": 126.6,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.833910822868,
+  "mbid": "7ceaeec7-11de-457b-987a-4de032af42ab",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1224625:A3": {
+  "bpm": 172.3,
+  "camelot": "12A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C#m",
+  "key_strength": 0.775926470757,
+  "mbid": "c8f49e1f-03ee-4704-9ac3-e26d8685ffb2",
+  "note": "C#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "1224625:A4": {
+  "beat_confidence": 1.09,
+  "bpm": 140.5,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2841153782,
+  "key": "A",
+  "key_strength": 0.84,
+  "match": 1.0,
+  "note": "A",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "1224625:A5": {
+  "bpm": 140.6,
+  "camelot": "3B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Db",
+  "key_strength": 0.500319600105,
+  "mbid": "c5e2f1e8-53c9-495d-a1f4-476a0cae04e9",
+  "note": "C#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1224625:B1": {
+  "bpm": 92.9,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.829264581203,
+  "mbid": "b4e46639-a31b-46cb-bda8-a67a3fb7f268",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1224625:B2": {
+  "beat_confidence": 3.94,
+  "bpm": 89.3,
+  "camelot": "5A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2841153812,
+  "key": "Cm",
+  "key_strength": 0.85,
+  "match": 1.0,
+  "note": "C",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "1224625:B3": {
+  "beat_confidence": 3.57,
+  "bpm": 97.2,
+  "camelot": "4B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2841153822,
+  "key": "Ab",
+  "key_strength": 0.82,
+  "match": 1.0,
+  "note": "Ab",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "1224625:B4": {
+  "beat_confidence": 2.84,
+  "bpm": 120.7,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2841153832,
+  "key": "Bb",
+  "key_strength": 0.8,
+  "match": 1.0,
+  "note": "Bb",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "1224625:B5": {
+  "bpm": 140.0,
+  "camelot": "2B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F#",
+  "key_strength": 0.552340507507,
+  "mbid": "4d767bac-768e-4c7e-8322-9f7fc1319b79",
+  "note": "F#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "12253262:A1": {
   "beat_confidence": 0.47,
   "bpm": 122.7,
@@ -7743,6 +8227,17 @@
   "key_strength": 0.612394571304,
   "mbid": "70bef54e-23a1-4cf2-9ab3-521d82856405",
   "note": "D#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "12281438:B3": {
+  "bpm": 111.7,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "D",
+  "key_strength": 0.67285490036,
+  "mbid": "437595d7-2a3c-4433-b602-7f0e77b0339a",
+  "note": "D",
   "scale": "major",
   "source": "acousticbrainz"
  },
@@ -10584,6 +11079,14 @@
   "checked": "2026-11-26T12:58:21.827450+00:00",
   "source": "none"
  },
+ "131319:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "131319:B": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "13135986:A.1": {
   "beat_confidence": 2.36,
   "bpm": 132.9,
@@ -12309,6 +12812,30 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "1350012:A": {
+  "bpm": 130.3,
+  "camelot": "4B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Ab",
+  "key_strength": 0.694025814533,
+  "mbid": "fb666f8e-272d-4cc8-9f38-e93f2915fb18",
+  "note": "G#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1350012:AA": {
+  "beat_confidence": 3.89,
+  "bpm": 128.0,
+  "camelot": "2A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3155409001,
+  "key": "Ebm",
+  "key_strength": 0.83,
+  "match": 1.0,
+  "note": "Eb",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
  "13502140:A": {
   "checked": "2026-11-26T12:58:21.827450+00:00",
   "source": "none"
@@ -12639,6 +13166,72 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "13671037:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "13671037:A2": {
+  "beat_confidence": 3.24,
+  "bpm": 119.9,
+  "camelot": "1B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1571083692,
+  "key": "B",
+  "key_strength": 0.83,
+  "match": 1.0,
+  "note": "B",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "13671037:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "13671037:B2": {
+  "beat_confidence": 1.84,
+  "bpm": 123.8,
+  "camelot": "1A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1205954092,
+  "key": "G#m",
+  "key_strength": 0.72,
+  "match": 1.0,
+  "note": "Ab",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "13671037:C1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "13671037:C2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "13671037:D1": {
+  "beat_confidence": 2.72,
+  "bpm": 120.4,
+  "camelot": "9A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2165128547,
+  "key": "Em",
+  "key_strength": 0.54,
+  "match": 1.0,
+  "note": "E",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "13671037:D2": {
+  "bpm": 117.3,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.690234363079,
+  "mbid": "85d5f589-df8b-4154-8caa-c8e87f5e37ec",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "13700483:A1": {
   "beat_confidence": 2.53,
   "bpm": 123.0,
@@ -12886,6 +13479,14 @@
   "note": "A#",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "1379158:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "1379158:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "13792951:A": {
   "beat_confidence": 3.82,
@@ -13409,6 +14010,14 @@
  },
  "13967403:B9": {
   "checked": "2026-11-26T12:58:21.827450+00:00",
+  "source": "none"
+ },
+ "14011286:1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "14011286:2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
   "source": "none"
  },
  "14022881:a1": {
@@ -14607,6 +15216,102 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "1446671:A1": {
+  "bpm": 93.2,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.776477515697,
+  "mbid": "7b8b1f28-4b45-4014-ba08-b680ce4dc836",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1446671:A2": {
+  "bpm": 172.3,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.661824285984,
+  "mbid": "36e75e70-5c2c-4ff4-9f29-431ae211df28",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1446671:A3": {
+  "bpm": 145.2,
+  "camelot": "4B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Ab",
+  "key_strength": 0.516907453537,
+  "mbid": "9a1f1ff6-dc98-4f57-a808-e3f244db53c7",
+  "note": "G#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1446671:A4": {
+  "bpm": 103.0,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.839327037334,
+  "mbid": "ef986087-bb03-40ea-8bbc-dfbd89e57ca0",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1446671:B1": {
+  "bpm": 117.3,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.714102089405,
+  "mbid": "1f4864d7-0332-4b09-a8d1-50f43d002a67",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "1446671:B2": {
+  "bpm": 85.0,
+  "camelot": "12B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "E",
+  "key_strength": 0.66450381279,
+  "mbid": "b050132b-618a-4d5e-9f5e-3588c50d0ee8",
+  "note": "E",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1446671:B3": {
+  "bpm": 90.2,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.710539162159,
+  "mbid": "4b09ab4a-5ef5-4b6e-b9a5-46ac61ecfeab",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1446671:B4": {
+  "bpm": 111.9,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.639747142792,
+  "mbid": "6604be80-e7a7-4830-8056-26febe393808",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "14469007:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "14469007:B": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "14513103:A1": {
   "bpm": 132.8,
   "camelot": "6B",
@@ -15178,6 +15883,29 @@
   "key_strength": 0.862633466721,
   "mbid": "fe52f441-447a-4c2e-bcb8-5c43ab3b4d63",
   "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "146707:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "146707:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "146707:B": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "1471753:A1": {
+  "bpm": 162.3,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "D",
+  "key_strength": 0.882436096668,
+  "mbid": "0d15dd20-527c-4b99-85bc-e5af133c3a20",
+  "note": "D",
   "scale": "major",
   "source": "acousticbrainz"
  },
@@ -16118,6 +16846,17 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "1541017:B1": {
+  "bpm": 135.4,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "D",
+  "key_strength": 0.72603058815,
+  "mbid": "313b2254-8311-4c7a-84ca-ba87278437ec",
+  "note": "D",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "1541017:B2": {
   "bpm": 97.7,
   "camelot": "8A",
@@ -16980,6 +17719,120 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "1584805:A1": {
+  "bpm": 129.6,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.792748093605,
+  "mbid": "49140477-0b2d-4856-8904-5dbd875b679e",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "1584805:A2": {
+  "bpm": 143.8,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.701459527016,
+  "mbid": "4a0d7872-2319-40f5-93cc-cda6bd2e26c8",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1584805:A3": {
+  "bpm": 139.3,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.790041387081,
+  "mbid": "eba9f428-96d5-4803-9d31-7d8ef3990035",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1584805:A4": {
+  "bpm": 129.4,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Dm",
+  "key_strength": 0.665060818195,
+  "mbid": "b324e97a-7fcd-4717-b190-f2c18c7cbcb7",
+  "note": "D",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "1584805:B1": {
+  "bpm": 146.9,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "D",
+  "key_strength": 0.715055823326,
+  "mbid": "b7251a75-a18f-427a-a853-20a501e57dea",
+  "note": "D",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1584805:B2": {
+  "beat_confidence": 3.64,
+  "bpm": 99.1,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 14615079,
+  "key": "C",
+  "key_strength": 0.69,
+  "match": 1.0,
+  "note": "C",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "1584805:B3": {
+  "beat_confidence": 2.39,
+  "bpm": 114.2,
+  "camelot": "9A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 14615080,
+  "key": "Em",
+  "key_strength": 0.83,
+  "match": 1.0,
+  "note": "E",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "1584805:B4": {
+  "bpm": 113.8,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.514990210533,
+  "mbid": "2001a165-69b2-4874-90fb-bdea2b015a88",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1584805:B5": {
+  "bpm": 111.8,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "D",
+  "key_strength": 0.567552447319,
+  "mbid": "602a5f3d-f10a-48fc-8c21-18ece5f794f6",
+  "note": "D",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1584805:B6": {
+  "bpm": 84.1,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.81270557642,
+  "mbid": "90063927-95e0-42c9-93ec-b028eb41018c",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "15993828:A1": {
   "beat_confidence": 3.37,
   "bpm": 117.7,
@@ -17156,6 +18009,83 @@
   "checked": "2026-11-26T12:58:21.827450+00:00",
   "source": "none"
  },
+ "16175459:A1": {
+  "bpm": 96.5,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.769455254078,
+  "mbid": "9c7b936b-3c30-47d1-9e1c-36b871792af2",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "16175459:A2": {
+  "bpm": 92.6,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.808916985989,
+  "mbid": "b9e6abfd-4196-4151-8719-ca3410599c3a",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "16175459:A3": {
+  "bpm": 104.6,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "D",
+  "key_strength": 0.791200578213,
+  "mbid": "73960b65-12b1-4793-9dac-5d4f59f70fce",
+  "note": "D",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "16175459:A4": {
+  "bpm": 139.8,
+  "camelot": "3B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Db",
+  "key_strength": 0.62901610136,
+  "mbid": "e5ba44a3-29fe-44b4-a298-ab93c2a8c1b0",
+  "note": "C#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "16175459:B1": {
+  "bpm": 139.5,
+  "camelot": "1A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "G#m",
+  "key_strength": 0.713168919086,
+  "mbid": "76855c29-2f32-460b-89ae-41dd97c5521a",
+  "note": "G#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "16175459:B2": {
+  "bpm": 94.9,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.653272211552,
+  "mbid": "91498eac-fb7b-4254-8262-821695cef5aa",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "16175459:B3": {
+  "bpm": 135.0,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "D",
+  "key_strength": 0.746982514858,
+  "mbid": "bbc17c5f-9f4e-4ff5-be93-e2168f02b2d3",
+  "note": "D",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "1632890:A1": {
   "beat_confidence": 3.65,
   "bpm": 118.8,
@@ -17167,6 +18097,19 @@
   "match": 1.0,
   "note": "D",
   "scale": "major",
+  "source": "deezer-preview"
+ },
+ "1632890:A2": {
+  "beat_confidence": 3.4,
+  "bpm": 158.4,
+  "camelot": "6A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 137104280,
+  "key": "Gm",
+  "key_strength": 0.8,
+  "match": 1.0,
+  "note": "G",
+  "scale": "minor",
   "source": "deezer-preview"
  },
  "1632890:A3": {
@@ -17195,6 +18138,10 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "1632890:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "1632890:B2": {
   "beat_confidence": 3.71,
   "bpm": 107.4,
@@ -17206,6 +18153,19 @@
   "match": 1.0,
   "note": "D",
   "scale": "major",
+  "source": "deezer-preview"
+ },
+ "1632890:B3": {
+  "beat_confidence": 3.48,
+  "bpm": 125.3,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 137104290,
+  "key": "Am",
+  "key_strength": 0.88,
+  "match": 1.0,
+  "note": "A",
+  "scale": "minor",
   "source": "deezer-preview"
  },
  "1632890:B4": {
@@ -17233,6 +18193,107 @@
   "note": "E",
   "scale": "major",
   "source": "deezer-preview"
+ },
+ "16341555:A1": {
+  "bpm": 140.5,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.742909908295,
+  "mbid": "f6dc46a0-f45d-4e94-bb52-59e0b05f6304",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "16341555:A2": {
+  "bpm": 153.3,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Dm",
+  "key_strength": 0.800514101982,
+  "mbid": "eed79206-d0f3-4fd5-bb0a-210a2c60789a",
+  "note": "D",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "16341555:A3": {
+  "bpm": 101.1,
+  "camelot": "6A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Gm",
+  "key_strength": 0.841213345528,
+  "mbid": "c1df5168-93bb-4079-bdb8-0cfa7382911c",
+  "note": "G",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "16341555:A4": {
+  "bpm": 100.6,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.735266625881,
+  "mbid": "ebdda3cb-e5e9-481e-a0d0-6292e03b170b",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "16341555:B1": {
+  "bpm": 105.0,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.548363566399,
+  "mbid": "d7c14ffb-3da0-4c60-9e62-b2690cf0b04f",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "16341555:B2": {
+  "beat_confidence": 3.5,
+  "bpm": 130,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 61397431,
+  "key": "C",
+  "key_strength": 0.86,
+  "match": 1.0,
+  "note": "C",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "16341555:B3": {
+  "bpm": 87.5,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.762164771557,
+  "mbid": "643f05e4-3c35-4979-837b-afc7e090674f",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "16341555:B4": {
+  "bpm": 134.7,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.689126849174,
+  "mbid": "29ef4b3f-b879-43e7-87c3-6ca82af93bdc",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "16341555:B5": {
+  "bpm": 153.3,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.842385649681,
+  "mbid": "ecce800f-73b2-4f2e-9aa0-695af3ff34da",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
  },
  "16424160:A1": {
   "bpm": 110.0,
@@ -17454,6 +18515,17 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "1701642:A1": {
+  "bpm": 135.7,
+  "camelot": "12B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "E",
+  "key_strength": 0.751041710377,
+  "mbid": "4ad29137-0486-4c03-8057-6fb9dd2af9fe",
+  "note": "E",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "1701642:A2": {
   "bpm": 152.7,
   "camelot": "7B",
@@ -17485,6 +18557,17 @@
   "mbid": "254cb303-e7aa-487e-a738-4cd6bb89a34a",
   "note": "G",
   "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "1701642:A5": {
+  "bpm": 90.7,
+  "camelot": "12A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C#m",
+  "key_strength": 0.569697320461,
+  "mbid": "9f98b682-5178-4713-b188-e1826ccaecd8",
+  "note": "C#",
+  "scale": "minor",
   "source": "acousticbrainz"
  },
  "1701642:B1": {
@@ -18092,6 +19175,28 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "179840:A": {
+  "bpm": 111.8,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.593135774136,
+  "mbid": "5288c8c9-4631-4641-aace-45c67bf81bd9",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "179840:B": {
+  "bpm": 111.8,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.54910492897,
+  "mbid": "ec359187-a182-46e6-8111-d663c4953b76",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "1818331:A": {
   "bpm": 162.1,
   "camelot": "11B",
@@ -18112,6 +19217,83 @@
   "mbid": "566d3a5c-5b98-4db2-97fc-041faff83dfc",
   "note": "D",
   "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "18281404:A1": {
+  "bpm": 93.1,
+  "camelot": "5B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Eb",
+  "key_strength": 0.598779857159,
+  "mbid": "f1b0405d-bfea-438b-a3a5-f4a33b9136a2",
+  "note": "D#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "18281404:A2": {
+  "bpm": 132.3,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.853482544422,
+  "mbid": "d6c18234-2548-4129-b053-fc0c87f10509",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "18281404:A3": {
+  "bpm": 96.0,
+  "camelot": "5B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Eb",
+  "key_strength": 0.671160161495,
+  "mbid": "4d0ad8e7-f4c1-46c9-bcbe-548ec3469477",
+  "note": "D#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "18281404:A4": {
+  "bpm": 83.1,
+  "camelot": "9B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "G",
+  "key_strength": 0.84795165062,
+  "mbid": "9298c217-8c8d-4545-a34c-5cf39951dbc0",
+  "note": "G",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "18281404:B1": {
+  "bpm": 110.6,
+  "camelot": "2B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F#",
+  "key_strength": 0.808237731457,
+  "mbid": "abbc948f-cffd-4595-90d3-598548535bc3",
+  "note": "F#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "18281404:B2": {
+  "bpm": 114.6,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.85586887598,
+  "mbid": "1eb160db-ab0b-414c-9e73-f51319adf642",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "18281404:B3": {
+  "bpm": 136.1,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.768245100975,
+  "mbid": "2a4a5c31-bf74-4adc-9ec1-8d74527ec671",
+  "note": "C",
+  "scale": "major",
   "source": "acousticbrainz"
  },
  "1830640:A": {
@@ -18589,12 +19771,59 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "189292:A1": {
+  "beat_confidence": 3.78,
+  "bpm": 126.8,
+  "camelot": "4B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 11351049,
+  "key": "Ab",
+  "key_strength": 0.85,
+  "match": 1.0,
+  "note": "Ab",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "189292:A2": {
+  "beat_confidence": 3.92,
+  "bpm": 116.1,
+  "camelot": "5A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 71038289,
+  "key": "Cm",
+  "key_strength": 0.92,
+  "match": 0.7,
+  "note": "C",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "189292:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "189292:B2": {
+  "beat_confidence": 2.42,
+  "bpm": 108.0,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 436679922,
+  "key": "D",
+  "key_strength": 0.76,
+  "match": 0.76,
+  "note": "D",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
  "19151824:A1": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
  },
  "19151824:A2": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
+  "source": "none"
+ },
+ "19151824:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
   "source": "none"
  },
  "19151824:B2": {
@@ -18727,6 +19956,32 @@
   "note": "G#",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "192478:A": {
+  "beat_confidence": 3.89,
+  "bpm": 106.0,
+  "camelot": "5A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2120812517,
+  "key": "Cm",
+  "key_strength": 0.8,
+  "match": 0.85,
+  "note": "C",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "192478:B": {
+  "beat_confidence": 3.89,
+  "bpm": 106.0,
+  "camelot": "5A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2120812517,
+  "key": "Cm",
+  "key_strength": 0.8,
+  "match": 1.0,
+  "note": "C",
+  "scale": "minor",
+  "source": "deezer-preview"
  },
  "19299820:A1": {
   "checked": "2026-11-26T12:58:21.827450+00:00",
@@ -19173,6 +20428,97 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "20168647:A2": {
+  "beat_confidence": 3.67,
+  "bpm": 116.9,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1261261532,
+  "key": "Dm",
+  "key_strength": 0.83,
+  "match": 1.0,
+  "note": "D",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "20168647:A3": {
+  "beat_confidence": 3.94,
+  "bpm": 114.0,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1261261542,
+  "key": "Am",
+  "key_strength": 0.83,
+  "match": 1.0,
+  "note": "A",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "20168647:A4": {
+  "beat_confidence": 3.46,
+  "bpm": 117.9,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1261261552,
+  "key": "A",
+  "key_strength": 0.86,
+  "match": 1.0,
+  "note": "A",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "20168647:B1": {
+  "beat_confidence": 1.23,
+  "bpm": 139.9,
+  "camelot": "11A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3623019732,
+  "key": "F#m",
+  "key_strength": 0.91,
+  "match": 0.75,
+  "note": "F#",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "20168647:B2": {
+  "beat_confidence": 3.59,
+  "bpm": 112.0,
+  "camelot": "9B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1261261572,
+  "key": "G",
+  "key_strength": 0.77,
+  "match": 1.0,
+  "note": "G",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "20168647:B3": {
+  "beat_confidence": 3.6,
+  "bpm": 118.5,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1261261582,
+  "key": "C",
+  "key_strength": 0.83,
+  "match": 1.0,
+  "note": "C",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "20168647:B4": {
+  "beat_confidence": 3.37,
+  "bpm": 110.1,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1261261592,
+  "key": "Am",
+  "key_strength": 0.85,
+  "match": 1.0,
+  "note": "A",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
  "2040423:A1": {
   "beat_confidence": 3.46,
   "bpm": 126.1,
@@ -19185,6 +20531,10 @@
   "note": "F#",
   "scale": "major",
   "source": "deezer-preview"
+ },
+ "2040423:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "2040423:A3": {
   "bpm": 132.3,
@@ -19229,6 +20579,19 @@
   "key_strength": 0.87,
   "match": 0.92,
   "note": "A",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "2040423:B1": {
+  "beat_confidence": 3.24,
+  "bpm": 153.0,
+  "camelot": "12B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 17139324,
+  "key": "E",
+  "key_strength": 0.77,
+  "match": 1.0,
+  "note": "E",
   "scale": "major",
   "source": "deezer-preview"
  },
@@ -19908,6 +21271,17 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "20913:B": {
+  "bpm": 106.7,
+  "camelot": "4A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Fm",
+  "key_strength": 0.717091262341,
+  "mbid": "41ab40ec-f04b-46fd-8a95-726bb12392ec",
+  "note": "F",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
  "213375:A1": {
   "bpm": 127.3,
   "camelot": "9B",
@@ -19938,6 +21312,17 @@
   "key_strength": 0.726132512093,
   "mbid": "69cb6589-22b5-48d0-a95f-c84fe080e4ea",
   "note": "C#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "213375:A4": {
+  "bpm": 135.6,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.789023756981,
+  "mbid": "853b549b-a0c9-4269-8273-f96f36394cc4",
+  "note": "C",
   "scale": "major",
   "source": "acousticbrainz"
  },
@@ -19982,6 +21367,17 @@
   "key_strength": 0.826212406158,
   "mbid": "146da786-d9f0-49ca-9732-df0472545f0a",
   "note": "G",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "213375:B4": {
+  "bpm": 86.3,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.735417842865,
+  "mbid": "cd6a3892-2a1f-40a8-8efc-89f2ebe6a4ad",
+  "note": "C",
   "scale": "major",
   "source": "acousticbrainz"
  },
@@ -20032,6 +21428,19 @@
   "key_strength": 0.9,
   "match": 1.0,
   "note": "C#",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "2144405:A3": {
+  "beat_confidence": 2.9,
+  "bpm": 85.7,
+  "camelot": "1A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2294360935,
+  "key": "G#m",
+  "key_strength": 0.84,
+  "match": 1.0,
+  "note": "Ab",
   "scale": "minor",
   "source": "deezer-preview"
  },
@@ -20111,6 +21520,26 @@
   "scale": "major",
   "source": "deezer-preview"
  },
+ "2151902:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2151902:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2151902:A3": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2151902:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2151902:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "2153846:A": {
   "bpm": 112.0,
   "camelot": "4B",
@@ -20141,6 +21570,10 @@
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
  },
+ "21787408:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "21787408:B2": {
   "beat_confidence": 0.57,
   "bpm": 90.0,
@@ -20153,6 +21586,10 @@
   "note": "G",
   "scale": "major",
   "source": "deezer-preview"
+ },
+ "21804301:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "21804301:B": {
   "bpm": 172.3,
@@ -20626,6 +22063,19 @@
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
  },
+ "22078261:B": {
+  "beat_confidence": 3.62,
+  "bpm": 115.1,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1665325052,
+  "key": "Dm",
+  "key_strength": 0.89,
+  "match": 1.0,
+  "note": "D",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
  "22307746:A": {
   "beat_confidence": 2.94,
   "bpm": 101.8,
@@ -20637,6 +22087,19 @@
   "match": 1.0,
   "note": "E",
   "scale": "major",
+  "source": "deezer-preview"
+ },
+ "22307746:B": {
+  "beat_confidence": 2.94,
+  "bpm": 144.5,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1581169622,
+  "key": "Dm",
+  "key_strength": 0.8,
+  "match": 1.0,
+  "note": "D",
+  "scale": "minor",
   "source": "deezer-preview"
  },
  "22379017:A1": {
@@ -21734,6 +23197,59 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "238863:A1": {
+  "bpm": 123.5,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.69420582056,
+  "mbid": "e7f1c65b-0e3d-41c1-ab15-6475e90b7bcc",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "238863:A3": {
+  "bpm": 119.6,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Dm",
+  "key_strength": 0.766244351864,
+  "mbid": "cd3f8ad3-8d19-497a-bfc0-c44588c200cb",
+  "note": "D",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "238863:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "238863:B2": {
+  "bpm": 134.8,
+  "camelot": "4A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Fm",
+  "key_strength": 0.512929558754,
+  "mbid": "f8a9409c-6bb5-4175-885d-ac435daa4077",
+  "note": "F",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "24022787:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "24022787:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "24022787:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "24022787:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "24037769:A1": {
   "bpm": 172.3,
   "camelot": "9B",
@@ -22217,6 +23733,58 @@
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
  },
+ "24532874:A1": {
+  "beat_confidence": 3.61,
+  "bpm": 118.0,
+  "camelot": "2B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1940273987,
+  "key": "F#",
+  "key_strength": 0.95,
+  "match": 1.0,
+  "note": "F#",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "24532874:A2": {
+  "beat_confidence": 3.01,
+  "bpm": 105.1,
+  "camelot": "6A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1940273997,
+  "key": "Gm",
+  "key_strength": 0.88,
+  "match": 1.0,
+  "note": "G",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "24532874:B1": {
+  "beat_confidence": 3.71,
+  "bpm": 104.8,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1940274007,
+  "key": "F",
+  "key_strength": 0.79,
+  "match": 1.0,
+  "note": "F",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "24532874:B2": {
+  "beat_confidence": 3.81,
+  "bpm": 115.1,
+  "camelot": "3A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1940274017,
+  "key": "Bbm",
+  "key_strength": 0.8,
+  "match": 1.0,
+  "note": "Bb",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
  "24582140:A1": {
   "bpm": 116.2,
   "camelot": "8A",
@@ -22372,6 +23940,10 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "248702:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "248702:B": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
@@ -22395,6 +23967,17 @@
   "key_strength": 0.823782444,
   "mbid": "2880430b-e2fd-4360-a5b3-0476fbdfc66b",
   "note": "C#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "2508043:A3": {
+  "bpm": 156.2,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.861339509487,
+  "mbid": "e3b18e5d-8a1b-4473-89dd-92685f632e5f",
+  "note": "A",
   "scale": "major",
   "source": "acousticbrainz"
  },
@@ -22428,6 +24011,17 @@
   "key_strength": 0.690866231918,
   "mbid": "d4612756-265d-45ba-bbc2-c24a533cc31a",
   "note": "F#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "2508043:B2": {
+  "bpm": 156.1,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "D",
+  "key_strength": 0.847865641117,
+  "mbid": "19a08867-6dcf-43b3-b09e-4fe188dc5195",
+  "note": "D",
   "scale": "major",
   "source": "acousticbrainz"
  },
@@ -22815,6 +24409,22 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "2520041:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2520041:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2520041:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2520041:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "25246954:A1": {
   "bpm": 162.7,
   "camelot": "10A",
@@ -23131,6 +24741,29 @@
  },
  "25698604:B4": {
   "checked": "2026-12-19T09:32:50.164620+00:00",
+  "source": "none"
+ },
+ "2574780:A1": {
+  "bpm": 112.0,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.61663711071,
+  "mbid": "abcb9165-75ac-42f6-bf5f-68c4d797328f",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "2574780:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2574780:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2574780:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
   "source": "none"
  },
  "25901449:A1": {
@@ -24361,6 +25994,10 @@
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
  },
+ "26855918:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "26855918:B2": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
@@ -24550,6 +26187,17 @@
   "note": "C",
   "scale": "major",
   "source": "deezer-preview"
+ },
+ "2717270:A4": {
+  "bpm": 95.6,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.849515855312,
+  "mbid": "748abcce-05f2-47ad-b157-b652f6e1e30f",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
  },
  "2717270:A5": {
   "bpm": 154.5,
@@ -24958,6 +26606,26 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "2739466:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2739466:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2739466:A3": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2739466:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "2739466:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "2745734:A1": {
   "bpm": 108.6,
   "camelot": "7B",
@@ -25278,6 +26946,102 @@
   "match": 1.0,
   "note": "A",
   "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "2763602:A1": {
+  "beat_confidence": 3.73,
+  "bpm": 124.5,
+  "camelot": "1B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 143782586,
+  "key": "B",
+  "key_strength": 0.94,
+  "match": 1.0,
+  "note": "B",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "2763602:A2": {
+  "bpm": 118.1,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.56085306406,
+  "mbid": "9b50c0e1-47be-473c-87cc-852176e48564",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "2763602:A4": {
+  "bpm": 136.9,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.703354001045,
+  "mbid": "ebface1e-ff39-4333-a5b9-efc2552c545c",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "2763602:B1": {
+  "beat_confidence": 3.69,
+  "bpm": 123.8,
+  "camelot": "11A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 107758348,
+  "key": "F#m",
+  "key_strength": 0.91,
+  "match": 1.0,
+  "note": "F#",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "2763602:B2": {
+  "bpm": 123.2,
+  "camelot": "11A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F#m",
+  "key_strength": 0.682037353516,
+  "mbid": "db37b351-47be-4430-9ca2-df3218b2652c",
+  "note": "F#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "2763602:B3": {
+  "bpm": 111.0,
+  "camelot": "3B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Db",
+  "key_strength": 0.53375929594,
+  "mbid": "7138d5fc-d648-4aa0-bddc-3059f8976f8e",
+  "note": "C#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "2763602:B4": {
+  "beat_confidence": 2.65,
+  "bpm": 111.4,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 143782600,
+  "key": "Dm",
+  "key_strength": 0.81,
+  "match": 1.0,
+  "note": "D",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "2763602:B5": {
+  "beat_confidence": 3.43,
+  "bpm": 114.5,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 143782602,
+  "key": "F",
+  "key_strength": 0.76,
+  "match": 1.0,
+  "note": "F",
+  "scale": "major",
   "source": "deezer-preview"
  },
  "27681351:A1": {
@@ -25851,6 +27615,66 @@
   "note": "A#",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "28633684:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28633684:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28633684:A3": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28633684:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28633684:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28670962:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28670962:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28670962:A3": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28670962:A4": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28670962:A5": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28670962:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28670962:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28670962:B3": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28670962:B4": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "28670962:B5": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "28780759:A": {
   "beat_confidence": 3.98,
@@ -26795,6 +28619,14 @@
   "note": "G#",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "293921:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "293921:B": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "297076:A1": {
   "checked": "2026-11-26T12:58:21.827450+00:00",
@@ -31266,6 +33098,17 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "345059:B2": {
+  "bpm": 81.5,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.855950057507,
+  "mbid": "ff74e845-1aef-4e19-8038-dcf97e8141e8",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "345059:B3": {
   "bpm": 129.6,
   "camelot": "8B",
@@ -31619,6 +33462,19 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "347789:A": {
+  "beat_confidence": 2.68,
+  "bpm": 119.1,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 8146782,
+  "key": "F",
+  "key_strength": 0.87,
+  "match": 1.0,
+  "note": "F",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
  "347789:B": {
   "bpm": 124.1,
   "camelot": "7A",
@@ -31822,6 +33678,10 @@
  },
  "34895048:A3": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
+  "source": "none"
+ },
+ "34895048:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
   "source": "none"
  },
  "34895048:B2": {
@@ -32347,6 +34207,10 @@
   "note": "G",
   "scale": "minor",
   "source": "acousticbrainz"
+ },
+ "3515744:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "3515744:B": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
@@ -33847,6 +35711,19 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "3732903:A4": {
+  "beat_confidence": 3.28,
+  "bpm": 126.6,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1842766137,
+  "key": "A",
+  "key_strength": 0.84,
+  "match": 1.0,
+  "note": "A",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
  "3732903:A5": {
   "bpm": 139.3,
   "camelot": "8B",
@@ -33870,6 +35747,17 @@
   "note": "D",
   "scale": "minor",
   "source": "deezer-preview"
+ },
+ "3732903:B1": {
+  "bpm": 140.3,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.816523253918,
+  "mbid": "103719fa-3ccd-4cfd-9fc2-73ea6a0af3e4",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
  },
  "3732903:B2": {
   "bpm": 102.9,
@@ -33925,6 +35813,23 @@
   "note": "E",
   "scale": "minor",
   "source": "acousticbrainz"
+ },
+ "376676:A": {
+  "beat_confidence": 3.01,
+  "bpm": 98.9,
+  "camelot": "9A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2863369122,
+  "key": "Em",
+  "key_strength": 0.44,
+  "match": 1.0,
+  "note": "E",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "376676:B": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "3772742:A": {
   "beat_confidence": 3.87,
@@ -34746,6 +36651,28 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "3901485:A": {
+  "bpm": 126.3,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.581793189049,
+  "mbid": "97508a37-217f-4e71-9721-bffaafdd6c69",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "3901485:B": {
+  "bpm": 99.2,
+  "camelot": "11A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F#m",
+  "key_strength": 0.520464539528,
+  "mbid": "06bc8179-5d75-49b5-a015-f58a734679f7",
+  "note": "F#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
  "390254:A": {
   "bpm": 120.2,
   "camelot": "7A",
@@ -34769,6 +36696,127 @@
   "note": "D",
   "scale": "minor",
   "source": "deezer-preview"
+ },
+ "3931191:A1": {
+  "bpm": 114.2,
+  "camelot": "9B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "G",
+  "key_strength": 0.824413776398,
+  "mbid": "d7c4a592-15aa-43ad-b3a7-a742502a692c",
+  "note": "G",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "3931191:A2": {
+  "bpm": 83.6,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.90680128336,
+  "mbid": "86786c94-d9e3-4580-b9c5-94df82f5d1ba",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "3931191:A3": {
+  "bpm": 122.6,
+  "camelot": "5A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Cm",
+  "key_strength": 0.609916567802,
+  "mbid": "124cf10a-80b3-453a-b6de-bb49d7e0dec7",
+  "note": "C",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "3931191:A4": {
+  "bpm": 109.5,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.907233834267,
+  "mbid": "be82f4ff-bf9a-48f9-bae5-ed15d8ab53d3",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "3931191:A5": {
+  "bpm": 138.4,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.747188806534,
+  "mbid": "1bc7afb6-ef14-44ec-ae25-c02ccd9f0b47",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "3931191:B1": {
+  "bpm": 125.8,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.776126086712,
+  "mbid": "89632e83-da1e-471e-b7a1-91209194c89b",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "3931191:B2": {
+  "bpm": 140.0,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.748220741749,
+  "mbid": "c8282091-ff58-498a-b9e6-49e61a6f437c",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "3931191:B3": {
+  "bpm": 118.8,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.854794085026,
+  "mbid": "c6fb22fe-4f37-4bcb-817c-324ec0d51265",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "3931191:B4": {
+  "bpm": 97.3,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.750926554203,
+  "mbid": "4b7df097-5e4e-476a-9870-eb6f87f1a80b",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "3931191:B5": {
+  "bpm": 164.8,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.792950332165,
+  "mbid": "effbfdcc-4b51-4cc3-89f0-563f8610e780",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "3931191:B6": {
+  "bpm": 114.2,
+  "camelot": "9B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "G",
+  "key_strength": 0.824413776398,
+  "mbid": "d7c4a592-15aa-43ad-b3a7-a742502a692c",
+  "note": "G",
+  "scale": "major",
+  "source": "acousticbrainz"
  },
  "39434:A1": {
   "bpm": 102.9,
@@ -34870,6 +36918,17 @@
   "note": "D",
   "scale": "minor",
   "source": "deezer-preview"
+ },
+ "396813:B": {
+  "bpm": 152.7,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Dm",
+  "key_strength": 0.782260596752,
+  "mbid": "3ace6507-bf16-4ee2-930c-b422b88c9399",
+  "note": "D",
+  "scale": "minor",
+  "source": "acousticbrainz"
  },
  "3975953:A1": {
   "bpm": 89.5,
@@ -35095,6 +37154,10 @@
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
  },
+ "413315:A3.2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "413315:A4": {
   "bpm": 119.1,
   "camelot": "7B",
@@ -35136,6 +37199,17 @@
   "key_strength": 0.622536838055,
   "mbid": "caec61a9-bb96-44f7-b86d-9cc4044c777d",
   "note": "D",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "413315:B4": {
+  "bpm": 97.1,
+  "camelot": "3A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bbm",
+  "key_strength": 0.631174862385,
+  "mbid": "5b4dbd3a-cef3-4d55-aa49-83d2cb5df906",
+  "note": "A#",
   "scale": "minor",
   "source": "acousticbrainz"
  },
@@ -35260,6 +37334,17 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "4205142:A1": {
+  "bpm": 117.0,
+  "camelot": "2B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F#",
+  "key_strength": 0.679730594158,
+  "mbid": "c20815eb-4feb-43f1-86d6-94e151c0e4dc",
+  "note": "F#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "4205142:A2": {
   "bpm": 119.4,
   "camelot": "8A",
@@ -35282,6 +37367,19 @@
   "match": 1.0,
   "note": "A",
   "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "4205142:A4": {
+  "beat_confidence": 3.54,
+  "bpm": 128.0,
+  "camelot": "1B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1761117567,
+  "key": "B",
+  "key_strength": 0.74,
+  "match": 1.0,
+  "note": "B",
+  "scale": "major",
   "source": "deezer-preview"
  },
  "4205142:B1": {
@@ -35316,6 +37414,127 @@
   "note": "G",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "4205142:B4": {
+  "bpm": 118.4,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.594021439552,
+  "mbid": "6216ce34-fb80-4bf0-b1d1-7e90cf6032c1",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "4228546:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "4228546:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "4228546:A3": {
+  "beat_confidence": 3.97,
+  "bpm": 92.0,
+  "camelot": "9A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 640548602,
+  "key": "Em",
+  "key_strength": 0.89,
+  "match": 0.76,
+  "note": "E",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "4228546:A4": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "4228546:A5": {
+  "beat_confidence": 2.97,
+  "bpm": 82.9,
+  "camelot": "12B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1587798812,
+  "key": "E",
+  "key_strength": 0.78,
+  "match": 1.0,
+  "note": "E",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "4228546:B1": {
+  "beat_confidence": 2.71,
+  "bpm": 139.4,
+  "camelot": "12B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1899930647,
+  "key": "E",
+  "key_strength": 0.91,
+  "match": 0.88,
+  "note": "E",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "4228546:B2": {
+  "beat_confidence": 3.42,
+  "bpm": 117.0,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 4425777661,
+  "key": "Dm",
+  "key_strength": 0.82,
+  "match": 0.75,
+  "note": "D",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "4228546:B3": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "4228546:B4": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "4228546:B5": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "435601:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "435601:A2": {
+  "beat_confidence": 1.01,
+  "bpm": 122.0,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 107683664,
+  "key": "Am",
+  "key_strength": 0.84,
+  "match": 1.0,
+  "note": "A",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "435601:B1": {
+  "beat_confidence": 3.74,
+  "bpm": 122.0,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 107683666,
+  "key": "Am",
+  "key_strength": 0.88,
+  "match": 1.0,
+  "note": "A",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "435601:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "449402:A": {
   "beat_confidence": 3.67,
@@ -35485,6 +37704,10 @@
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
  },
+ "4598496:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "4598496:B": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
@@ -35615,6 +37838,19 @@
   "note": "A#",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "4858577:B3": {
+  "beat_confidence": 3.31,
+  "bpm": 115.8,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 447760522,
+  "key": "Dm",
+  "key_strength": 0.95,
+  "match": 1.0,
+  "note": "D",
+  "scale": "minor",
+  "source": "deezer-preview"
  },
  "4858577:B4": {
   "bpm": 122.6,
@@ -36048,6 +38284,18 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "527276:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "527276:AA1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "527276:AA2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "528607:A": {
   "bpm": 166.4,
   "camelot": "11B",
@@ -36210,6 +38458,17 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "534301:A": {
+  "bpm": 121.8,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.874181389809,
+  "mbid": "ed12bfb2-10bd-4b82-84e6-745b7123c836",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "534301:B": {
   "beat_confidence": 3.84,
   "bpm": 126.8,
@@ -36222,6 +38481,25 @@
   "note": "C",
   "scale": "minor",
   "source": "deezer-preview"
+ },
+ "5398491:A1": {
+  "bpm": 122.3,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.672034680843,
+  "mbid": "4440f6d8-e689-45f6-9ca6-dbd806e4dc96",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "5398491:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "5398491:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "554380:A1": {
   "beat_confidence": 0.65,
@@ -36258,6 +38536,17 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "554380:A4": {
+  "bpm": 128.1,
+  "camelot": "9B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "G",
+  "key_strength": 0.77663654089,
+  "mbid": "1b8942b5-c4ab-49e1-8a55-f73c73a6614b",
+  "note": "G",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "554380:A5": {
   "bpm": 133.2,
   "camelot": "3B",
@@ -36290,6 +38579,19 @@
   "note": "G",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "554380:B2": {
+  "beat_confidence": 2.31,
+  "bpm": 117.7,
+  "camelot": "6A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 546255002,
+  "key": "Gm",
+  "key_strength": 0.92,
+  "match": 1.0,
+  "note": "G",
+  "scale": "minor",
+  "source": "deezer-preview"
  },
  "554380:B3": {
   "beat_confidence": 3.01,
@@ -36325,6 +38627,19 @@
   "note": "D",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "554380:B6": {
+  "beat_confidence": 3.33,
+  "bpm": 108.0,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 115704648,
+  "key": "C",
+  "key_strength": 0.88,
+  "match": 1.0,
+  "note": "C",
+  "scale": "major",
+  "source": "deezer-preview"
  },
  "5590853:A": {
   "beat_confidence": 4.23,
@@ -36556,6 +38871,19 @@
   "match": 1.0,
   "note": "E",
   "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "576060:A": {
+  "beat_confidence": 3.95,
+  "bpm": 104.1,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3212480421,
+  "key": "Bb",
+  "key_strength": 0.91,
+  "match": 1.0,
+  "note": "Bb",
+  "scale": "major",
   "source": "deezer-preview"
  },
  "576060:B": {
@@ -36836,6 +39164,26 @@
   "note": "B",
   "scale": "minor",
   "source": "deezer-preview"
+ },
+ "614952:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "614952:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "614952:A3": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "614952:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "614952:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "6175717:A": {
   "beat_confidence": 3.5,
@@ -37219,6 +39567,28 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "6225171:A": {
+  "bpm": 118.7,
+  "camelot": "2B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F#",
+  "key_strength": 0.872880578041,
+  "mbid": "8a03bf03-ce3d-485c-9a27-7ce1e4a43fad",
+  "note": "F#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "6225171:B": {
+  "bpm": 94.9,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.616849422455,
+  "mbid": "850c1cc1-b81e-40d0-bc08-7c80e4df4830",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
  "6225466:A1": {
   "bpm": 127.0,
   "camelot": "12A",
@@ -37407,6 +39777,27 @@
   "note": "A",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "636197:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "636197:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "636197:B2": {
+  "beat_confidence": 3.81,
+  "bpm": 125.0,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 108664464,
+  "key": "Am",
+  "key_strength": 0.71,
+  "match": 1.0,
+  "note": "A",
+  "scale": "minor",
+  "source": "deezer-preview"
  },
  "6422335:A1": {
   "beat_confidence": 1.7,
@@ -37658,6 +40049,30 @@
   "checked": "2026-11-26T12:58:21.827450+00:00",
   "source": "none"
  },
+ "684148:A": {
+  "beat_confidence": 2.98,
+  "bpm": 138.7,
+  "camelot": "9B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 4124759,
+  "key": "G",
+  "key_strength": 0.78,
+  "match": 1.0,
+  "note": "G",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "684148:B": {
+  "bpm": 147.3,
+  "camelot": "9B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "G",
+  "key_strength": 0.856104195118,
+  "mbid": "958ac3c0-9faf-4ec3-a1b9-7bdf37321164",
+  "note": "G",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "686974:A": {
   "checked": "2026-11-26T12:58:21.827450+00:00",
   "source": "none"
@@ -37673,6 +40088,17 @@
  "687130:A-a": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
+ },
+ "687130:A-b": {
+  "bpm": 136.5,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.760800123215,
+  "mbid": "70f3aa52-027c-4c60-a4fa-59d5eeac41c5",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
  },
  "687130:B-a": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
@@ -37732,6 +40158,118 @@
   "key_strength": 0.730756759644,
   "mbid": "86c0cacd-1da5-4e46-918b-c014c488056a",
   "note": "C",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "6924181:A1": {
+  "bpm": 153.5,
+  "camelot": "5A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Cm",
+  "key_strength": 0.516322910786,
+  "mbid": "e6d52698-5722-49db-ad59-87329e858ee3",
+  "note": "C",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "6924181:A2": {
+  "bpm": 102.0,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.674695909023,
+  "mbid": "9fc4d27f-0103-4ac2-9511-e0afc287e140",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "6924181:A3": {
+  "beat_confidence": 3.65,
+  "bpm": 145.3,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2959278921,
+  "key": "C",
+  "key_strength": 0.88,
+  "match": 1.0,
+  "note": "C",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "6924181:A4": {
+  "bpm": 178.2,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Dm",
+  "key_strength": 0.735939562321,
+  "mbid": "8361e06d-df36-4393-be40-f697109ff3f5",
+  "note": "D",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "6924181:A5": {
+  "bpm": 83.0,
+  "camelot": "1A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "G#m",
+  "key_strength": 0.640017032623,
+  "mbid": "5b75b5b2-63b9-4941-99da-3fb851650dc7",
+  "note": "G#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "6924181:B1": {
+  "bpm": 98.8,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.870764434338,
+  "mbid": "d3c6f50b-fa9a-4ce1-a91e-b31f48180efe",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "6924181:B2": {
+  "bpm": 107.3,
+  "camelot": "8B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "C",
+  "key_strength": 0.640271782875,
+  "mbid": "3491b06f-3038-46d5-9d4e-3ba60f28c629",
+  "note": "C",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "6924181:B3": {
+  "bpm": 172.3,
+  "camelot": "10A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bm",
+  "key_strength": 0.646280825138,
+  "mbid": "c1065bb2-f008-41bb-8189-a01616136667",
+  "note": "B",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "6924181:B4": {
+  "bpm": 135.7,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.74703091383,
+  "mbid": "6681aacf-c1d4-43fa-883b-4581a918feb1",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "6924181:B5": {
+  "bpm": 148.7,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.754695177078,
+  "mbid": "3f58f98f-0788-4fdd-baf8-b743623564c0",
+  "note": "A",
   "scale": "minor",
   "source": "acousticbrainz"
  },
@@ -37968,6 +40506,98 @@
  "711623:B": {
   "checked": "2026-12-19T13:08:42.611233+00:00",
   "source": "none"
+ },
+ "721890:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "721890:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "721890:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "721890:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "724417:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "724417:B": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "7339680:A1": {
+  "bpm": 91.0,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.588568329811,
+  "mbid": "f8ec3908-bf46-48d8-8281-da853c02df9e",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "7339680:A2": {
+  "bpm": 122.8,
+  "camelot": "4A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Fm",
+  "key_strength": 0.840129315853,
+  "mbid": "e112c2b3-81f3-46df-8805-447f828b92d9",
+  "note": "F",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "7339680:A4": {
+  "bpm": 104.9,
+  "camelot": "9A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Em",
+  "key_strength": 0.726245820522,
+  "mbid": "3fe0ee03-ed4f-498e-b5ce-c9523bda94f0",
+  "note": "E",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "7339680:B1": {
+  "bpm": 114.8,
+  "camelot": "4B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Ab",
+  "key_strength": 0.662172496319,
+  "mbid": "3aad8ae0-228f-4aa0-9c11-191a881740a5",
+  "note": "G#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "7339680:B3": {
+  "beat_confidence": 4.15,
+  "bpm": 96.6,
+  "camelot": "1B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 61424386,
+  "key": "B",
+  "key_strength": 0.9,
+  "match": 1.0,
+  "note": "B",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "7339680:B4": {
+  "bpm": 98.5,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.892704606056,
+  "mbid": "198b139d-f83f-42e1-a9f6-b78b348a08b2",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
  },
  "7345093:A1": {
   "beat_confidence": 3.05,
@@ -38414,6 +41044,19 @@
   "scale": "major",
   "source": "deezer-preview"
  },
+ "754252:A": {
+  "beat_confidence": 1.5,
+  "bpm": 98.9,
+  "camelot": "2B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 10392083,
+  "key": "F#",
+  "key_strength": 0.81,
+  "match": 1.0,
+  "note": "F#",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
  "754252:B": {
   "beat_confidence": 1.5,
   "bpm": 98.9,
@@ -38632,6 +41275,21 @@
   "note": "D",
   "scale": "major",
   "source": "acousticbrainz"
+ },
+ "775012:A": {
+  "bpm": 115.3,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.512185513973,
+  "mbid": "010ab44b-39b1-4e47-acc7-981199790758",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "775012:B": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
  },
  "7753999:A1": {
   "bpm": 172.3,
@@ -39465,6 +42123,14 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "8098212:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "8098212:B": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "8125774:A1": {
   "bpm": 114.0,
   "camelot": "5B",
@@ -39686,6 +42352,10 @@
   "scale": "major",
   "source": "acousticbrainz"
  },
+ "817412:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "8192702:A1": {
   "beat_confidence": 2.93,
   "bpm": 120.0,
@@ -39777,6 +42447,45 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "829627:A": {
+  "beat_confidence": 1.77,
+  "bpm": 164.1,
+  "camelot": "2B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3936151,
+  "key": "F#",
+  "key_strength": 0.88,
+  "match": 1.0,
+  "note": "F#",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "829627:B1": {
+  "beat_confidence": 3.54,
+  "bpm": 126,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3936152,
+  "key": "F",
+  "key_strength": 0.88,
+  "match": 1.0,
+  "note": "F",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "829627:B2": {
+  "beat_confidence": 3.63,
+  "bpm": 126.7,
+  "camelot": "2A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3936153,
+  "key": "Ebm",
+  "key_strength": 0.86,
+  "match": 1.0,
+  "note": "Eb",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
  "8313301:A1": {
   "bpm": 120.0,
   "camelot": "4A",
@@ -39819,6 +42528,105 @@
   "mbid": "371e3aad-d8a9-4dc8-92e9-f3220bf69548",
   "note": "A",
   "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "834957:A1": {
+  "bpm": 125.0,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.502768278122,
+  "mbid": "c0144b9c-2419-4f4b-90b8-33802573d56b",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "834957:A2": {
+  "bpm": 104.9,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Dm",
+  "key_strength": 0.470999777317,
+  "mbid": "9cc12c08-4910-4f0a-994b-a121c4d5b63f",
+  "note": "D",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "834957:A3": {
+  "bpm": 139.8,
+  "camelot": "6B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bb",
+  "key_strength": 0.59228438139,
+  "mbid": "00d7b2ed-0e37-44e6-ad54-124360a09b4f",
+  "note": "A#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "834957:A4": {
+  "bpm": 116.0,
+  "camelot": "4A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Fm",
+  "key_strength": 0.686726987362,
+  "mbid": "3235bd73-4d84-49db-9634-7512b1f29fea",
+  "note": "F",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "834957:A5": {
+  "bpm": 91.9,
+  "camelot": "4A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Fm",
+  "key_strength": 0.443605422974,
+  "mbid": "6cc96f3f-a342-4f36-a00e-a5028521d6e4",
+  "note": "F",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "834957:B1": {
+  "bpm": 88.0,
+  "camelot": "5B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Eb",
+  "key_strength": 0.599337637424,
+  "mbid": "69d8064a-1b6e-49af-933d-3e689b380af0",
+  "note": "D#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "834957:B2": {
+  "bpm": 110.0,
+  "camelot": "3A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bbm",
+  "key_strength": 0.431906700134,
+  "mbid": "30097574-d765-4c22-9344-5332ebb47eb5",
+  "note": "A#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "834957:B3": {
+  "bpm": 95.2,
+  "camelot": "3A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bbm",
+  "key_strength": 0.438080608845,
+  "mbid": "23f5d991-1938-4163-983f-02f4eab5cb15",
+  "note": "A#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "834957:B5": {
+  "bpm": 89.0,
+  "camelot": "4A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Fm",
+  "key_strength": 0.482267409563,
+  "mbid": "8d2ad1fa-397d-4563-aecc-a5c1ad401910",
+  "note": "F",
+  "scale": "minor",
   "source": "acousticbrainz"
  },
  "8403745:A": {
@@ -39892,6 +42700,28 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "845787:A": {
+  "bpm": 126.0,
+  "camelot": "2A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Ebm",
+  "key_strength": 0.651499271393,
+  "mbid": "62ab4ffe-37da-410a-8604-66adc14a25ef",
+  "note": "D#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "845787:B": {
+  "bpm": 120.0,
+  "camelot": "9A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Em",
+  "key_strength": 0.62857478857,
+  "mbid": "d3c856c7-58e7-4d46-a3a3-811b5274974a",
+  "note": "E",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
  "8532567:A1": {
   "beat_confidence": 1.07,
   "bpm": 104.7,
@@ -39927,6 +42757,17 @@
   "mbid": "adfcaea9-ee6a-46ba-abdd-65ef4220ac53",
   "note": "C",
   "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "8532567:A4": {
+  "bpm": 114.3,
+  "camelot": "11A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F#m",
+  "key_strength": 0.715296566486,
+  "mbid": "7d62ea16-e775-442f-ac40-d3e46ffb8736",
+  "note": "F#",
+  "scale": "minor",
   "source": "acousticbrainz"
  },
  "8532567:A5": {
@@ -39981,6 +42822,17 @@
   "key_strength": 0.877906143665,
   "mbid": "4f92616a-a7bd-4100-8064-acee489e9dad",
   "note": "D",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "8532567:B5": {
+  "bpm": 137.1,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.799634993076,
+  "mbid": "f945677c-a8c8-4224-9ce5-71f7f6fb3e4f",
+  "note": "A",
   "scale": "major",
   "source": "acousticbrainz"
  },
@@ -40069,6 +42921,39 @@
   "key_strength": 0.660052955151,
   "mbid": "b7e01fdf-a6f2-442c-a6ff-e8598ae449ae",
   "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "8569023:A1": {
+  "bpm": 101.9,
+  "camelot": "9A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Em",
+  "key_strength": 0.769730865955,
+  "mbid": "77b032f3-3d5d-4b7f-8d41-d39ad12e14ed",
+  "note": "E",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "8569023:B1 ": {
+  "bpm": 99.5,
+  "camelot": "12B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "E",
+  "key_strength": 0.71531522274,
+  "mbid": "4c381dfc-187e-400b-8bf0-d869fc7779c4",
+  "note": "E",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "8569023:B2": {
+  "bpm": 101.0,
+  "camelot": "9A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Em",
+  "key_strength": 0.763831913471,
+  "mbid": "8972deb9-59f7-4da6-8500-b6024c609e36",
+  "note": "E",
   "scale": "minor",
   "source": "acousticbrainz"
  },
@@ -40208,6 +43093,67 @@
   "note": "B",
   "scale": "minor",
   "source": "deezer-preview"
+ },
+ "8978700:A1": {
+  "beat_confidence": 3.83,
+  "bpm": 108.1,
+  "camelot": "2A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1564994432,
+  "key": "Ebm",
+  "key_strength": 0.76,
+  "match": 1.0,
+  "note": "Eb",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "8978700:A2": {
+  "beat_confidence": 3.19,
+  "bpm": 116.4,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1564994442,
+  "key": "Am",
+  "key_strength": 0.79,
+  "match": 1.0,
+  "note": "A",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "8978700:B": {
+  "beat_confidence": 3.19,
+  "bpm": 123.8,
+  "camelot": "2A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1564994452,
+  "key": "Ebm",
+  "key_strength": 0.78,
+  "match": 1.0,
+  "note": "Eb",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "899528:A": {
+  "bpm": 113.3,
+  "camelot": "2B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F#",
+  "key_strength": 0.796680092812,
+  "mbid": "d9b266d5-fb91-4794-93e2-e84aacd13a69",
+  "note": "F#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "899528:B": {
+  "bpm": 154.9,
+  "camelot": "1A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "G#m",
+  "key_strength": 0.505349874496,
+  "mbid": "45f29391-c0b9-4c78-832e-2110f4e11861",
+  "note": "G#",
+  "scale": "minor",
+  "source": "acousticbrainz"
  },
  "9003690:A": {
   "beat_confidence": 3.75,
@@ -40859,6 +43805,73 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "944843:A": {
+  "beat_confidence": 3.92,
+  "bpm": 119.0,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3562724291,
+  "key": "Dm",
+  "key_strength": 0.93,
+  "match": 1.0,
+  "note": "D",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "944843:AA1": {
+  "beat_confidence": 3.67,
+  "bpm": 122.0,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3562761551,
+  "key": "Dm",
+  "key_strength": 0.88,
+  "match": 1.0,
+  "note": "D",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "944843:AA2": {
+  "beat_confidence": 3.23,
+  "bpm": 122.3,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 3562724311,
+  "key": "Am",
+  "key_strength": 0.85,
+  "match": 1.0,
+  "note": "A",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "94769:A1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "94769:A2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "94769:A3": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "94769:A4": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "94769:B1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "94769:B2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "94769:B3": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
  "9600402:A1": {
   "bpm": 124.0,
   "camelot": "10B",
@@ -41336,6 +44349,105 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "9696643:A1": {
+  "bpm": 140.4,
+  "camelot": "11A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F#m",
+  "key_strength": 0.769683480263,
+  "mbid": "5e4a546b-2f25-4dcc-935e-ae7323e9fde0",
+  "note": "F#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "9696643:A2": {
+  "bpm": 129.3,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.614071786404,
+  "mbid": "504ca9c5-037b-4bb4-a506-443a4e9c7af4",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "9696643:A3": {
+  "bpm": 131.4,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "A",
+  "key_strength": 0.797669947147,
+  "mbid": "8201742f-3d16-4802-a9b2-7a1767e7784f",
+  "note": "A",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "9696643:A4": {
+  "bpm": 137.3,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.769530177116,
+  "mbid": "b0f828af-02e2-42c9-b4b7-306f80bfb050",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "9696643:B1": {
+  "bpm": 184.6,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.431832134724,
+  "mbid": "a704ff2f-9845-4668-8e89-07aeb76c85b9",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "9696643:B2": {
+  "bpm": 135.1,
+  "camelot": "10B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "D",
+  "key_strength": 0.798786044121,
+  "mbid": "9c5e2971-90c7-4d82-b171-b74d265fd012",
+  "note": "D",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "9696643:B3": {
+  "bpm": 139.5,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.632431030273,
+  "mbid": "26937d4b-e41d-4ef3-bc51-f6b4dd29055e",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "9696643:B4": {
+  "bpm": 161.7,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Dm",
+  "key_strength": 0.742987513542,
+  "mbid": "de28abe1-7872-4d10-8c63-6e6150db2868",
+  "note": "D",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "9696643:B5": {
+  "bpm": 136.1,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.874258518219,
+  "mbid": "fcadc0d4-1a26-478e-99e9-5ce80688416e",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
  "972344:A": {
   "bpm": 90.2,
   "camelot": "12B",
@@ -41500,6 +44612,177 @@
   "scale": "minor",
   "source": "deezer-preview"
  },
+ "977108:A1": {
+  "beat_confidence": 3.9,
+  "bpm": 109.1,
+  "camelot": "4A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 137022044,
+  "key": "Fm",
+  "key_strength": 0.98,
+  "match": 0.85,
+  "note": "F",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "977108:A2": {
+  "beat_confidence": 3.55,
+  "bpm": 88.3,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 139898623,
+  "key": "Am",
+  "key_strength": 0.92,
+  "match": 1.0,
+  "note": "A",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "977108:A3": {
+  "bpm": 117.3,
+  "camelot": "10A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bm",
+  "key_strength": 0.628344774246,
+  "mbid": "8723ff71-7c04-4920-afaf-256949fa2b3f",
+  "note": "B",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "977108:A4": {
+  "beat_confidence": 3.94,
+  "bpm": 118.8,
+  "camelot": "10A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2717656102,
+  "key": "Bm",
+  "key_strength": 0.93,
+  "match": 0.97,
+  "note": "B",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "977108:A5": {
+  "beat_confidence": 3.86,
+  "bpm": 126,
+  "camelot": "2A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1841421,
+  "key": "Ebm",
+  "key_strength": 0.87,
+  "match": 1.0,
+  "note": "Eb",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "977108:A6": {
+  "beat_confidence": 3.59,
+  "bpm": 112.5,
+  "camelot": "3B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 1327112472,
+  "key": "Db",
+  "key_strength": 0.85,
+  "match": 0.85,
+  "note": "C#",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "977108:A7": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "977108:B1.1": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "977108:B1.2": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "977108:B1.4": {
+  "beat_confidence": 4.01,
+  "bpm": 86.0,
+  "camelot": "1B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2587241442,
+  "key": "B",
+  "key_strength": 0.9,
+  "match": 1.0,
+  "note": "B",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "977108:B1.5": {
+  "beat_confidence": 2.77,
+  "bpm": 108.2,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 861145582,
+  "key": "Dm",
+  "key_strength": 0.76,
+  "match": 0.85,
+  "note": "D",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "977108:B1.6": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "977108:B1.7": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "977108:B2": {
+  "beat_confidence": 2.5,
+  "bpm": 130.0,
+  "camelot": "11B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2541548551,
+  "key": "A",
+  "key_strength": 0.84,
+  "match": 0.7,
+  "note": "A",
+  "scale": "major",
+  "source": "deezer-preview"
+ },
+ "977108:B3": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "977108:B4": {
+  "beat_confidence": 1.89,
+  "bpm": 154.7,
+  "camelot": "3A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "deezer_id": 2589799882,
+  "key": "Bbm",
+  "key_strength": 0.97,
+  "match": 0.73,
+  "note": "Bb",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
+ "977108:B5": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "977108:B6": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "977108:B7": {
+  "bpm": 106.3,
+  "camelot": "9B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "G",
+  "key_strength": 0.765507042408,
+  "mbid": "f418c07a-a3fe-45f6-8941-13837c423347",
+  "note": "G",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
  "9806558:A1": {
   "bpm": 148.0,
   "camelot": "9B",
@@ -41627,6 +44910,113 @@
   "mbid": "ff393676-7b62-4598-980d-459d0ad0d551",
   "note": "A",
   "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "9824:A": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "9824:B": {
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "source": "none"
+ },
+ "9835314:A1": {
+  "bpm": 105.9,
+  "camelot": "4A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Fm",
+  "key_strength": 0.590329706669,
+  "mbid": "262d3f00-0e82-4e87-a254-238e4bec99e6",
+  "note": "F",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "9835314:A2": {
+  "bpm": 100.0,
+  "camelot": "7B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "F",
+  "key_strength": 0.761949419975,
+  "mbid": "3d39e032-85d2-43e8-bdf6-bda35559c9dd",
+  "note": "F",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "9835314:A3": {
+  "bpm": 112.9,
+  "camelot": "3A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Bbm",
+  "key_strength": 0.642457306385,
+  "mbid": "be36a2fc-b62a-4944-a9eb-28ba5ebec4d6",
+  "note": "A#",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "9835314:A4": {
+  "bpm": 92.8,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Dm",
+  "key_strength": 0.853769779205,
+  "mbid": "6130bb90-fb70-480b-b7ce-9c690b7051f3",
+  "note": "D",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "9835314:B1": {
+  "bpm": 117.0,
+  "camelot": "7A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Dm",
+  "key_strength": 0.746971547604,
+  "mbid": "3186a868-98c8-4d74-9f32-95542522f422",
+  "note": "D",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "9835314:B2": {
+  "bpm": 110.0,
+  "camelot": "8A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Am",
+  "key_strength": 0.736685812473,
+  "mbid": "a1d09b14-0440-4ce4-898e-22221847e6cd",
+  "note": "A",
+  "scale": "minor",
+  "source": "acousticbrainz"
+ },
+ "9835314:B3": {
+  "bpm": 112.0,
+  "camelot": "9B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "G",
+  "key_strength": 0.531705915928,
+  "mbid": "ae7f60f2-1e93-42d0-a347-afa3a52bcd6e",
+  "note": "G",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "9835314:B4": {
+  "bpm": 93.0,
+  "camelot": "5B",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Eb",
+  "key_strength": 0.801491737366,
+  "mbid": "42ac0222-b584-4d98-9308-83b68618097d",
+  "note": "D#",
+  "scale": "major",
+  "source": "acousticbrainz"
+ },
+ "9835314:B5": {
+  "bpm": 89.3,
+  "camelot": "6A",
+  "checked": "2026-12-20T09:43:59.960409+00:00",
+  "key": "Gm",
+  "key_strength": 0.733184278011,
+  "mbid": "249927d1-0b9c-43d8-b360-bc3025e475b5",
+  "note": "G",
+  "scale": "minor",
   "source": "acousticbrainz"
  },
  "9891801:A": {
