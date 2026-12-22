@@ -26577,8 +26577,8 @@
       "resource_url": "https://api.discogs.com/labels/1934211"
      }
     ],
-    "master_id": 0,
-    "master_url": null,
+    "master_id": 4448550,
+    "master_url": "https://api.discogs.com/masters/4448550",
     "resource_url": "https://api.discogs.com/releases/24480020",
     "styles": [
      "Disco",
