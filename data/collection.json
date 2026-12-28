@@ -24571,8 +24571,8 @@
       "resource_url": "https://api.discogs.com/labels/39357"
      }
     ],
-    "master_id": 0,
-    "master_url": null,
+    "master_id": 4455254,
+    "master_url": "https://api.discogs.com/masters/4455254",
     "resource_url": "https://api.discogs.com/releases/3826735",
     "styles": [
      "Religious",
@@ -30667,7 +30667,7 @@
       "tracks": ""
      }
     ],
-    "cover_image": "https://i.discogs.com/VTKBrNEhZpV1nNsJThUhoobl1rurw_lycMjxcO1ZcfU/rs:fit/g:sm/q:90/h:293/w:293/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzkz/OC0xMDk5MzkxODI1/LmpwZw.jpeg",
+    "cover_image": "https://i.discogs.com/8CkGe2hBbp4pirteFSyVJqv4wjYGvJZrvBnnovueQBQ/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzkz/OC0xNzk4NDE4ODI1/LTkzMTguanBlZw.jpeg",
     "formats": [
      {
       "descriptions": [
@@ -30697,7 +30697,7 @@
     "styles": [
      "Hard House"
     ],
-    "thumb": "https://i.discogs.com/AlfkZ-0knMeXtDthxWx4nbxjbCp7O3hwI7ZXEH4EU8w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzkz/OC0xMDk5MzkxODI1/LmpwZw.jpeg",
+    "thumb": "https://i.discogs.com/2WHq-BqoHpm504UGKoPRl3JclS4v25DkHo5iuRsMCMo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzkz/OC0xNzk4NDE4ODI1/LTkzMTguanBlZw.jpeg",
     "title": "We.Feel.The.Same",
     "year": 2002
    },
