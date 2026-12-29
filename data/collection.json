@@ -24521,7 +24521,8 @@
     "master_url": "https://api.discogs.com/masters/8471",
     "resource_url": "https://api.discogs.com/releases/772367",
     "styles": [
-     "Hard Rock"
+     "Hard Rock",
+     "Blues Rock"
     ],
     "thumb": "https://i.discogs.com/0UZj-hNmLmw8Nvd04p4WLDCTRxlFjbXpR8nxKma2oJM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MjM2/Ny0xNTM3NjM5NTE3/LTY4NDIuanBlZw.jpeg",
     "title": "Back In Black",
@@ -26898,7 +26899,8 @@
      {
       "descriptions": [
        "12\"",
-       "45 RPM"
+       "45 RPM",
+       "Stereo"
       ],
       "name": "Vinyl",
       "qty": "1"
@@ -26925,7 +26927,7 @@
      "Disco"
     ],
     "thumb": "https://i.discogs.com/mmzZ2BnoPZ7DaqU-20DR5ptMBq8gxlG758Ar8lU676s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MzY1/LTExODMwNzQ2NDUu/anBlZw.jpeg",
-    "title": "Plato's Retreat / A Place In Space",
+    "title": "Plato's Retreat",
     "year": 1978
    },
    "date_added": "2023-11-10T10:27:47-08:00",
