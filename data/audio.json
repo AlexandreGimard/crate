@@ -48157,6 +48157,19 @@
   "scale": "minor",
   "source": "acousticbrainz"
  },
+ "351112:B2": {
+  "beat_confidence": 3.53,
+  "bpm": 129.4,
+  "camelot": "7A",
+  "checked": "2027-01-01T11:37:46.639251+00:00",
+  "deezer_id": 3786044762,
+  "key": "Dm",
+  "key_strength": 0.95,
+  "match": 1.0,
+  "note": "D",
+  "scale": "minor",
+  "source": "deezer-preview"
+ },
  "351112:B3": {
   "beat_confidence": 3.6,
   "bpm": 129.3,
